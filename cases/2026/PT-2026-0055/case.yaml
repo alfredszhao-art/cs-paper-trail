@@ -10,6 +10,11 @@ acceptance:
   url: https://doi.org/10.1145/3774904.3792148
   label: WWW 2026 论文集
 kind: 测试集早停
+authors:
+- Xian Mo
+- Yijun Hu
+- Jun Pang
+authors_source: byline
 finding: 训练脚本用 test 上召回率与 NDCG 之和选轮次并输出该轮成绩。
 limit: README 列有验证文件，复核者称公开数据目录只有训练和测试文件。需查实际划分。
 disciplines:

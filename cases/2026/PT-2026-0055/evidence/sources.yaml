@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/HCoder-PY/SEDIRec_WWW2026/blob/3066e060a667acffbe6f77ce6916cefdd15de164/train.py#L126-L157
+- id: byline
+  role: publication
+  label: Crossref · 公开署名 / Byline
+  url: https://api.crossref.org/works/10.1145/3774904.3792148
