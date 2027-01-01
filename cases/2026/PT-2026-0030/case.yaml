@@ -10,6 +10,14 @@ acceptance:
   url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bc1d640f841f752c689aae20b31198c1-Abstract-Conference.html
   label: ICLR 2026 论文集
 kind: 训练曲线异常
+authors:
+- Jiansong Zhang
+- Zhuoqin Yang
+- Xu Wu
+- Xiaoling Luo
+- Peizhong Liu
+- Linlin Shen
+authors_source: byline
 finding: 图 5 用增量熵与 InfoNCE 损失解释训练收敛。两条曲线的二阶差分与 NumPy RandomState(42) 连续两段、每段 100 个标准正态数的二阶差分相关系数分别为 0.974、0.980。
 limit: 第 9 页正文将图 4、5 用作收敛加快的证据。此处仅检验图 5，不能据此判断图 4 的准确率。
 check: checks/iclr_figures.py
