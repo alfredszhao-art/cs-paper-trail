@@ -10,6 +10,12 @@ acceptance:
   url: https://proceedings.iclr.cc/paper_files/paper/2025/hash/27b89ae947228a7195861e3eb307d1a8-Abstract-Conference.html
   label: ICLR 2025 论文集
 kind: 训练曲线异常
+authors:
+- Zeyuan Ma
+- Jiacheng Chen
+- Hongshu Guo
+- Yue-Jiao Gong
+authors_source: byline
 finding: NeurELA 图 4 用六条曲线说明微调效率。各曲线纵坐标的二阶差分与 NumPy RandomState(42) 连续六段、每段 100 个标准正态数的二阶差分相关系数均超过 0.994。
 limit: 正文第 9 页用该图支撑少量训练即可适应新任务。这里只核对曲线波动，不涉及图 3 的零样本结果。
 check: checks/iclr_figures.py
