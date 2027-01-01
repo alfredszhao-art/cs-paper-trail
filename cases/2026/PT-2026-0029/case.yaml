@@ -10,6 +10,14 @@ acceptance:
   url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bffac03a2830d04dc69c6d26c15cd2e4-Abstract-Conference.html
   label: ICLR 2026 论文集
 kind: 学习曲线异常
+authors:
+- Johan S Obando Ceron
+- Walter Mayor
+- Samuel Lavoie
+- Scott Fujimoto
+- Aaron Courville
+- Pablo Samuel Castro
+authors_source: byline
 finding: 图 38 称汇总 18 款游戏各三次运行的结果。两条曲线的二阶差分与 NumPy default_rng(0) 连续两段、每段 120 个标准正态数的二阶差分相关系数均超过 0.9999。
 limit: 未复核误差带和原始运行。仅核对图 38 中 PQN 与加入 SEM 后的学习曲线，不外推至其他任务。
 check: checks/iclr_figures.py
