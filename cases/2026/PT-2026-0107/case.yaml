@@ -9,6 +9,14 @@ acceptance:
   url: https://doi.org/10.1145/3477495.3531985
   label: SIGIR 2022 论文集
 kind: 重复交互改变评测结果
+authors:
+- Wenqi Fan
+- Xiaorui Liu
+- Wei Jin
+- Xiangyu Zhao
+- Jiliang Tang
+- Qing Li
+authors_source: byline
 finding: 复核者对 GTN 单独重跑，去除 Last-FM 划分中与测试集重合的训练记录后，NDCG@20 为 0.1776，原文为 0.0857。
 limit: 该划分沿用 KGAT。复测能重现 Yelp2018 和 Gowalla 的结果，差异不能外推到全部数据集。
 disciplines:
