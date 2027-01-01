@@ -3,6 +3,32 @@
   source: main
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
+  type: response
+  id: response
+  claim: fig2-9-rewards
+  version: paper
+  source: main
+  summary: 据 SRI，作者称 AI 替换了实验结果。此解释未经独立确认。
+  summary_en: SRI relays the authors’ account that AI replaced measured results. The explanation is unverified.
+  attribution: reported
+- recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
   source: main
   summary: 录用后撤回
+  id: publication
+  claim: fig2-9-rewards
+  version: paper
+  resolution: withdrawn
+  summary_en: SRI reports withdrawal after acceptance.
+- recorded_at: '2027-01-01T01:09:49-08:00'
+  type: check
+  id: check
+  claim: fig2-9-rewards
+  version: paper
+  source: main
+  summary: 按 OpenReview ID 核对 SRI 主报告中的条目和状态标记。
+  summary_en: Checked the entry and status in the SRI main report by OpenReview ID.
+  result: checked
+  records:
+  - main
+  checked_on: '2027-01-01'
