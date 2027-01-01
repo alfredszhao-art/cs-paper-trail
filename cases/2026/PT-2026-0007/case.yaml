@@ -10,6 +10,13 @@ acceptance:
   url: https://doi.org/10.1109/CVPR.2015.7298670
   label: CVPR 2015 论文集
 kind: 文字与来源标注
+authors:
+- Hang Yang
+- Ming Zhu
+- Yan Niu
+- Yujing Guan
+- Zhongbo Zhang
+authors_source: byline
 finding: 数据库将文字抄袭、引用或归属问题以及出版方调查列入撤稿记录。
 limit: 记录没有可靠的撤稿日期，年份按原会议标注。
 record: 45172
