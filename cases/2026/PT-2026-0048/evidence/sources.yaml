@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/harpoonix/GC-xLSTM/blob/e2064778dc11d1f6c961e517fffd127bc0bf4898/GC-xLSTM/models/clstm.py#L661-L669
+- id: byline
+  role: publication
+  label: NeurIPS · 公开署名 / Byline
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b558190825286a3defcc78d02fa2189-Abstract-Conference.html
