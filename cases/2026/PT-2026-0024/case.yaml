@@ -10,6 +10,10 @@ acceptance:
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-n9zG3wmMK9
   label: SRI 记录 · 获录用
 kind: 训练曲线异常
+claim:
+  id: fig3-residuals
+  zh: 图 3 损失曲线的残差与随机序列相似
+  en: Fig. 3 · Loss residuals resemble seeded noise
 finding: SRI 从图 3 的损失曲线去除趋势后，发现 Scene15 和 RGBD 的残差与种子 42 的随机序列相关系数分别为 0.99 和 0.91。
 limit: SRI 未能恢复完整趋势公式，仅报告残差匹配。不能据此推断聚类分数失实。
 disciplines:

@@ -2,3 +2,15 @@
   type: added
   source: main
   summary: 收录公开报告
+- recorded_at: '2027-01-01T01:09:49-08:00'
+  type: check
+  id: check
+  claim: fig3-residuals
+  version: paper
+  source: main
+  summary: 按 OpenReview ID 核对 SRI 主报告中的条目和状态标记。
+  summary_en: Checked the entry and status in the SRI main report by OpenReview ID.
+  result: checked
+  records:
+  - main
+  checked_on: '2027-01-01'
