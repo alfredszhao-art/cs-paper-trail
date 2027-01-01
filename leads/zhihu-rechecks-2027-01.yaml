@@ -1,0 +1,1202 @@
+defaults:
+  recorded_at: '2027-01-01T04:36:10-08:00'
+papers:
+- title: 'Deformable DETR: Deformable Transformers for End-to-End Object Detection'
+  venue: ICLR
+  year: 2021
+  paper: https://iclr.cc/virtual/2021/poster/3105
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/424814377/answer/1515182172
+  topic: K 取 1 时，表 2 的增益来自哪些改动
+  note: 答主将表 2 第三行和表 1 的 DETR 设置比较，追问单点采样是否足以解释分差，去掉多尺度输入后是否仍用了 DC5。针对早期稿。
+  locator: 社交线索 · 知乎 · 消融质疑 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1537109023
+  - label: 代码对照与 DETR 复现
+    url: https://www.zhihu.com/question/424814377/answer/1640597255
+- title: End-to-End Object Detection with Transformers
+  venue: ECCV
+  year: 2020
+  paper: https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/832_ECCV_2020_paper.php
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/424814377/answer/1640597255
+  topic: MMDetection 复现 DETR 反而高出 0.5 个点
+  note: 答主称训练 150 轮得到 40.1 bbox mAP，比其对照的官方记录高 0.5 点，原因待查。同一回答还比较了 Deformable DETR 的代码。
+  locator: 社交线索 · 知乎 · 复现实验 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1537109023
+  - label: 消融提问
+    url: https://www.zhihu.com/question/424814377/answer/1515182172
+- title: 'Deformable DETR: Deformable Transformers for End-to-End Object Detection'
+  venue: ICLR
+  year: 2021
+  paper: https://iclr.cc/virtual/2021/poster/3105
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/424814377/answer/1686788939
+  topic: 稀疏采样为何不直接计算查询与键的点积
+  note: 答主对照代码和论文，追问用全连接层预测注意力权重、跨尺度归一化和参考点初始化的设计依据。
+  locator: 社交线索 · 知乎 · 代码讨论 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1537109023
+- title: 'Deformable DETR: Deformable Transformers for End-to-End Object Detection'
+  venue: ICLR
+  year: 2021
+  paper: https://iclr.cc/virtual/2021/poster/3105
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/424814377/answer/1708529392
+  topic: DETR 收敛慢能否只归因于匈牙利匹配
+  note: 答主认为注意力模块的表达能力和权重计算方式也会影响收敛。没有分离几个因素的独立消融。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1537109023
+- title: 'Deformable DETR: Deformable Transformers for End-to-End Object Detection'
+  venue: ICLR
+  year: 2021
+  paper: https://iclr.cc/virtual/2021/poster/3105
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/424814377/answer/1537109023
+  topic: 局部注意力是怎样加快收敛的
+  note: 答主从全局搜索转向局部搜索的角度解释训练难度变化，同时关注计算量和显存开销。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/1537109023
+- title: 'Deformable DETR: Deformable Transformers for End-to-End Object Detection'
+  venue: ICLR
+  year: 2021
+  paper: https://iclr.cc/virtual/2021/poster/3105
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/424814377/answer/1515471942
+  topic: 缩短训练周期后显存瓶颈是否还在
+  note: 答主认为训练时长、编码器内存和推理速度需要分别评估。没有给出完整的显存分析或配置。
+  locator: 社交线索 · 知乎 · 实施成本 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1537109023
+- title: 'BoxInst: High-Performance Instance Segmentation With Box Annotations'
+  venue: CVPR
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/CVPR2021/html/Tian_BoxInst_High-Performance_Instance_Segmentation_With_Box_Annotations_CVPR_2021_paper.html
+  paper_info:
+    authors:
+    - Zhi Tian
+    - Chunhua Shen
+    - Xinlong Wang
+    - Hao Chen
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/433790273/answer/1631369975
+  topic: 为什么表 3 只用投影损失就超过了 BBTP
+  note: 答主追问单项损失的对照结果，并讨论相邻像素预测一致性如何提供监督。尚未核对两套方法的骨干和训练日程。
+  locator: 社交线索 · 知乎 · 消融质疑 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1627555619
+- title: 'BoxInst: High-Performance Instance Segmentation With Box Annotations'
+  venue: CVPR
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/CVPR2021/html/Tian_BoxInst_High-Performance_Instance_Segmentation_With_Box_Annotations_CVPR_2021_paper.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/433790273/answer/1626150939
+  topic: 成对损失如何定义属于同一区域的像素
+  note: 答主追问把两点划为同类的设计依据和分数图的含义。原页公式显示不完整。
+  locator: 社交线索 · 知乎 · 方法疑问 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1627555619
+  - label: 同题解释
+    url: https://www.zhihu.com/question/433790273/answer/1627555619
+- title: 'BoxInst: High-Performance Instance Segmentation With Box Annotations'
+  venue: CVPR
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/CVPR2021/html/Tian_BoxInst_High-Performance_Instance_Segmentation_With_Box_Annotations_CVPR_2021_paper.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/433790273/answer/1627555619
+  topic: 成对约束能否解释为框内外的颜色聚类
+  note: 答主提出一种从颜色相似度理解正负样本构造的解释。没有验证背景与前景颜色相近时的效果。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/1627555619
+  - label: 关于成对损失的提问
+    url: https://www.zhihu.com/question/433790273/answer/1626150939
+- title: Densely Connected Convolutional Networks
+  venue: CVPR
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_cvpr_2017/papers/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.pdf
+  paper_info:
+    authors:
+    - Gao Huang
+    - Zhuang Liu
+    - Laurens van der Maaten
+    - Kilian Q. Weinberger
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/60109389/answer/172421994
+  topic: DenseNet 逐层拼接的显存增长能否从平方降到线性
+  note: 答主介绍 Caffe 中用共享缓冲区和步长描述符避免重复存储的实现。这里讨论中间数据的存储，不代表整个训练的显存复杂度。
+  locator: 社交线索 · 知乎 · 实现改进 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/172421994
+- title: Densely Connected Convolutional Networks
+  venue: CVPR
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_cvpr_2017/papers/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/60109389/answer/173011950
+  topic: 直接拼接和残差相加在显存上差多少
+  note: 答主称在 GTX 1070 上运行原模型时遇到显存不足，并比较两种连接方式。未给出批量、网络深度和软件版本。
+  locator: 社交线索 · 知乎 · 实验反馈 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/172421994
+- title: Densely Connected Convolutional Networks
+  venue: CVPR
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_cvpr_2017/papers/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/60109389/answer/624347514
+  topic: 特征复用热力图为何可以用均值代表依赖
+  note: 答主希望了解特征复用实验的计算细节，并询问取平均值衡量依赖的理由。
+  locator: 社交线索 · 知乎 · 复现疑问 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/172421994
+- title: Densely Connected Convolutional Networks
+  venue: CVPR
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_cvpr_2017/papers/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/60109389/answer/208714926
+  topic: 密集连接本身能否视作正则化
+  note: 答主将论文关于减轻过拟合的观察与正则化作用联系起来。尚未分离参数量与连接方式的影响。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/172421994
+- title: 'YOLO9000: Better, Faster, Stronger'
+  venue: CVPR
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_cvpr_2017/papers/Redmon_YOLO9000_Better_Faster_CVPR_2017_paper.pdf
+  paper_info:
+    authors:
+    - Joseph Redmon
+    - Ali Farhadi
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/269909535/answer/350850434
+  topic: 提高分辨率后，相同帧率下的 YOLOv2 精度如何
+  note: 答主报告在高分辨率图像上进行速度匹配后，与其他检测器的精度差距缩小。回答出现在 YOLOv3 讨论下，具体比较指向 v2。
+  locator: 社交线索 · 知乎 · 性能对照 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/350850434
+- title: 'YOLO9000: Better, Faster, Stronger'
+  venue: CVPR
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_cvpr_2017/papers/Redmon_YOLO9000_Better_Faster_CVPR_2017_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/301277757/answer/558752970
+  topic: YOLO9000 与两阶段检测器能否只比较 mAP 和速度
+  note: 答主提出应区分速度、精度和扩展到其他任务的灵活性，举例讨论实例分割。没有重新测量。
+  locator: 社交线索 · 知乎 · 比较设置 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/528171198
+- title: 'Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks'
+  venue: NeurIPS
+  year: 2015
+  paper: https://proceedings.neurips.cc/paper/2015/hash/14bfa6bb14875e45bba028a21ed38046-Abstract.html
+  paper_info:
+    authors:
+    - Shaoqing Ren
+    - Kaiming He
+    - Ross Girshick
+    - Jian Sun
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/301277757/answer/549772650
+  topic: 密集小目标是否会缩小两类检测器的速度差距
+  note: 答主报告小目标较多时需放大 YOLOv3 的输入，速度优势变小，此时更倾向 Faster R-CNN。体验来自特定场景。
+  locator: 社交线索 · 知乎 · 性能对照 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/528171198
+- title: 'Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks'
+  venue: NeurIPS
+  year: 2015
+  paper: https://proceedings.neurips.cc/paper/2015/hash/14bfa6bb14875e45bba028a21ed38046-Abstract.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/60263098/answer/1775723841
+  topic: 小目标漏检时如何排查输入分辨率和候选框尺度
+  note: 答主建议对照小目标增强、输入分辨率和按数据分布重设锚框三种策略，未报告各项的独立收益。
+  locator: 社交线索 · 知乎 · 复现条件 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1777506496
+- title: 'SSD: Single Shot MultiBox Detector'
+  venue: ECCV
+  year: 2016
+  paper: https://doi.org/10.1007/978-3-319-46448-0_2
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/52185576/answer/129823005
+  topic: 单帧训练的 SSD 用于视频中部分遮挡目标
+  note: 答主报告在自己的视频中可以识别部分遮挡的物体。仅属样例观察，另附不同使用者的反馈。
+  locator: 社交线索 · 知乎 · 应用反馈 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/298921652
+  - label: 另一位使用者反映的限制
+    url: https://www.zhihu.com/question/52185576/answer/152700234
+- title: 'SSD: Single Shot MultiBox Detector'
+  venue: ECCV
+  year: 2016
+  paper: https://doi.org/10.1007/978-3-319-46448-0_2
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/52185576/answer/152700234
+  topic: 逐帧检测为何有时会跟丢远处小目标
+  note: 答主也认可 SSD 在视频中的部分效果，但反映远处小物体容易漏检，连续帧的结果可能不稳定。
+  locator: 社交线索 · 知乎 · 适用范围 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/298921652
+  - label: 其他使用反馈
+    url: https://www.zhihu.com/question/52185576/answer/129823005
+- title: Rethinking ImageNet Pre-Training
+  venue: ICCV
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_ICCV_2019/papers/He_Rethinking_ImageNet_Pre-Training_ICCV_2019_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/303234604/answer/536738647
+  topic: 从头训练的两阶段检测器能否与单阶段工作直接比较
+  note: 答主将相关实验和 DSOD、ScratchDet 等早期工作对照，指出检测器类别、数据集与训练方式的差异。
+  locator: 社交线索 · 知乎 · 研究对照 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/536964566
+- title: MetaFormer Is Actually What You Need for Vision
+  venue: CVPR
+  year: 2022
+  paper: https://openaccess.thecvf.com/content/CVPR2022/html/Yu_MetaFormer_Is_Actually_What_You_Need_for_Vision_CVPR_2022_paper.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/500955125/answer/2790025080
+  topic: 分类中的 token mixer 结论适用于场景文字识别吗
+  note: 答主结合自己的方向质疑跨任务推广，也明确表示没有细读论文。仅作适用范围的提问。
+  locator: 社交线索 · 知乎 · 适用范围 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/2240613379
+- title: 'DeepFM: A Factorization-Machine based Neural Network for CTR Prediction'
+  venue: IJCAI
+  year: 2017
+  paper: https://www.ijcai.org/proceedings/2017/239
+  paper_info:
+    authors:
+    - Huifeng Guo
+    - Ruiming Tang
+    - Yunming Ye
+    - Zhenguo Li
+    - Xiuqiang He
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/291643080/answer/2320603213
+  topic: 连续与类别特征如何进入 DeepFM 交叉项
+  note: 答主质疑原始网络处理不同类型特征的方式，并讨论高维稀疏输入的影响。对架构的理解未核实。
+  locator: 社交线索 · 知乎 · 方法质疑 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/2320603213
+- title: 'DeepFM: A Factorization-Machine based Neural Network for CTR Prediction'
+  venue: IJCAI
+  year: 2017
+  paper: https://www.ijcai.org/proceedings/2017/239
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/291643080/answer/581630868
+  topic: 显式特征交叉主要改善收敛还是最终点击率预测
+  note: 答主认为在固定容量下，交叉模块的主要作用可能是加快收敛，最终表现仍依赖输入特征。没有报告对照数据。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/2320603213
+  - label: 与 DNN 的比较
+    url: https://www.zhihu.com/question/291643080/answer/91488140780
+- title: 'DeepFM: A Factorization-Machine based Neural Network for CTR Prediction'
+  venue: IJCAI
+  year: 2017
+  paper: https://www.ijcai.org/proceedings/2017/239
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/291643080/answer/772271541
+  topic: 用 PyTorch 对照多种点击率模型
+  note: 答主分享 DeepFM 与其他点击率模型的实现及比较入口。未重新运行代码或核对评测划分。
+  locator: 社交线索 · 知乎 · 复现材料 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/2320603213
+  - label: 答主的实验代码
+    url: https://github.com/GitHub-HongweiZhang/prediction-flow
+- title: 'DeepFM: A Factorization-Machine based Neural Network for CTR Prediction'
+  venue: IJCAI
+  year: 2017
+  paper: https://www.ijcai.org/proceedings/2017/239
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/291643080/answer/91488140780
+  topic: 加入因子分解机后是否一定优于纯 DNN
+  note: 答主从共享嵌入的约束讨论精度上下限，质疑增加该模块能否稳定提升最终得分。
+  locator: 社交线索 · 知乎 · 基线讨论 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/2320603213
+  - label: 收敛与精度讨论
+    url: https://www.zhihu.com/question/291643080/answer/581630868
+- title: 'LightGBM: A Highly Efficient Gradient Boosting Decision Tree'
+  venue: NeurIPS
+  year: 2017
+  paper: https://proceedings.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html
+  paper_info:
+    authors:
+    - Guolin Ke
+    - Qi Meng
+    - Thomas Finley
+    - Taifeng Wang
+    - Wei Chen
+    - Weidong Ma
+    - Qiwei Ye
+    - Tie-Yan Liu
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/51644470/answer/127082415
+  topic: 30 万样本分类任务上的耗时和准确率
+  note: 答主报告 LightGBM 在 40 维分类数据上用时 22 秒，准确率与 XGBoost 相近。涉及早期版本，设备与线程数待查。
+  locator: 社交线索 · 知乎 · 独立实验 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/127102826
+- title: 'LightGBM: A Highly Efficient Gradient Boosting Decision Tree'
+  venue: NeurIPS
+  year: 2017
+  paper: https://proceedings.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/51644470/answer/127732383
+  topic: 小额信贷预测的速度优势有多大
+  note: 答主称沿用所参考材料的对比参数，在 DataCastle 数据上取得相近精度，速度提高约 30%。未复算。
+  locator: 社交线索 · 知乎 · 独立实验 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/127102826
+- title: 'LightGBM: A Highly Efficient Gradient Boosting Decision Tree'
+  venue: NeurIPS
+  year: 2017
+  paper: https://proceedings.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/51644470/answer/127102826
+  topic: 单机与分布式查找切分点时，默认算法是否一致
+  note: 答主对照早期实现的精确贪心与直方图策略，讨论叶子生长顺序和数据访问对速度的影响。
+  locator: 社交线索 · 知乎 · 比较设置 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/127102826
+  - label: 后续版本讨论
+    url: https://www.zhihu.com/question/51644470/answer/130946285
+- title: 'LightGBM: A Highly Efficient Gradient Boosting Decision Tree'
+  venue: NeurIPS
+  year: 2017
+  paper: https://proceedings.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/51644470/answer/130946285
+  topic: XGBoost 也支持直方图之后如何比较速度
+  note: 答主在 2020 年更新中提醒两套软件均已迭代，并给出新的性能对照文档。网页文档可能继续变化。
+  locator: 社交线索 · 知乎 · 版本更新 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/127102826
+  - label: 项目实验文档
+    url: https://github.com/microsoft/LightGBM/blob/master/docs/Experiments.rst#comparison-experiment
+  - label: 早期比较
+    url: https://www.zhihu.com/question/51644470/answer/127102826
+- title: 'XGBoost: A Scalable Tree Boosting System'
+  venue: KDD
+  year: 2016
+  paper: https://doi.org/10.1145/2939672.2939785
+  paper_info:
+    authors:
+    - Tianqi Chen
+    - Carlos Guestrin
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/51644470/answer/130970392
+  topic: 论文提到的两种近似切分策略能否在单机切换
+  note: 答主对照 XGBoost 论文与当时的实现，追问分裂候选的全局或逐层更新能否配置。未核实当前版本。
+  locator: 社交线索 · 知乎 · 代码疑问 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/127102826
+  - label: 后续版本讨论
+    url: https://www.zhihu.com/question/51644470/answer/130946285
+- title: 'XGBoost: A Scalable Tree Boosting System'
+  venue: KDD
+  year: 2016
+  paper: https://doi.org/10.1145/2939672.2939785
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/312398598/answer/2212474578
+  topic: 按特征重要性做筛选能否稳定提升时序测试结果
+  note: 在讨论 LightGBM 与 XGBoost 的问题下，答主报告剔除低重要性特征也可能导致表现下降。未分开给出两种实现的结果。
+  locator: 社交线索 · 知乎 · 实验反馈 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/912647330
+- title: Semi-Supervised Classification with Graph Convolutional Networks
+  venue: ICLR
+  year: 2017
+  paper: https://openreview.net/forum?id=SJU4ayYgl
+  paper_info:
+    authors:
+    - Thomas N. Kipf
+    - Max Welling
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/367121177/answer/2536084359
+  topic: 一层图卷积加深层网络能替代两层图卷积吗
+  note: 答主在同一节点分类任务上尝试这两种结构，报告两层图卷积效果较好。未确认参数量和训练开销是否相当。
+  locator: 社交线索 · 知乎 · 独立实验 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/980639700
+  - label: 关于深度的讨论
+    url: https://www.zhihu.com/question/367121177/answer/1965118396
+- title: Semi-Supervised Classification with Graph Convolutional Networks
+  venue: ICLR
+  year: 2017
+  paper: https://openreview.net/forum?id=SJU4ayYgl
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/367121177/answer/1965118396
+  topic: 多加图卷积层究竟加深了特征提取还是信息传播
+  note: 答主区分特征变换深度与图上的传播步数，讨论过平滑出现前是否已有足够的邻域信息。
+  locator: 社交线索 · 知乎 · 方法质疑 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/980639700
+  - label: 节点分类实验
+    url: https://www.zhihu.com/question/367121177/answer/2536084359
+- title: Semi-Supervised Classification with Graph Convolutional Networks
+  venue: ICLR
+  year: 2017
+  paper: https://openreview.net/forum?id=SJU4ayYgl
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/3320585936/answer/25736953049
+  topic: 推荐场景中 GCN 为什么可能不及 MLP
+  note: 答主报告一些试验中 GCN 不及 MLP，也强调不能由此推及其他图网络。数据集和比较设置未列全。
+  locator: 社交线索 · 知乎 · 实验反馈 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/26179378689
+- title: Graph Attention Networks
+  venue: ICLR
+  year: 2018
+  paper: https://iclr.cc/virtual/2018/poster/299
+  paper_info:
+    authors:
+    - Petar Veličković
+    - Guillem Cucurull
+    - Arantxa Casanova
+    - Adriana Romero
+    - Pietro Liò
+    - Yoshua Bengio
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/338051122/answer/2343601832
+  topic: 增加 GAT 层数后加入残差连接能否恢复表现
+  note: 答主报告尝试加深 GAT，使用残差连接后表现仍差。短答没有给出模型配置或数据集。
+  locator: 社交线索 · 知乎 · 实验反馈 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1182563322
+- title: Simplifying Graph Convolutional Networks
+  venue: ICML
+  year: 2019
+  paper: https://icml.cc/virtual/2019/poster/3683
+  paper_info:
+    authors:
+    - Felix Wu
+    - Amauri Souza
+    - Tianyi Zhang
+    - Christopher Fifty
+    - Tao Yu
+    - Kilian Weinberger
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/367121177/answer/1075230283
+  topic: 多步图传播是否需要多层非线性
+  note: 答主引用简化图卷积实验，讨论线性模型在部分任务保持表现的可能性，并指出未覆盖三维点云。
+  locator: 社交线索 · 知乎 · 对照研究 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/980639700
+- title: 'Revisiting Graph Based Collaborative Filtering: A Linear Residual Graph Convolutional Network Approach'
+  venue: AAAI
+  year: 2020
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/5330
+  paper_info:
+    authors:
+    - Lei Chen
+    - Le Wu
+    - Richang Hong
+    - Kun Zhang
+    - Meng Wang
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/338051122/answer/1182563322
+  topic: 去掉非线性后协同过滤的传播能否更深
+  note: 答主结合线性残差图卷积讨论非线性和邻居权重带来的限制。将推荐场景推广到一般图仍需对照。
+  locator: 社交线索 · 知乎 · 消融讨论 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/1182563322
+- title: Revisiting Heterophily For Graph Neural Networks
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/092359ce5cf60a80e882378944bf1be4-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Sitao Luan
+    - Chenqing Hua
+    - Qincheng Lu
+    - Jiaqi Zhu
+    - Mingde Zhao
+    - Shuyuan Zhang
+    - Xiao-Wen Chang
+    - Doina Precup
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/635978596/answer/3336566139
+  topic: 跨类邻居占比能否说明聚合会损害分类
+  note: 答主引用后续研究，讨论邻域聚合后的特征可分性及多种滤波通道。附同一主题下的二部图反例讨论。
+  locator: 社交线索 · 知乎 · 方法讨论 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/3338759320
+  - label: 异配与特征可分性的讨论
+    url: https://www.zhihu.com/question/630384958/answer/3339261647
+- title: 'GloVe: Global Vectors for Word Representation'
+  venue: EMNLP
+  year: 2014
+  paper: https://aclanthology.org/D14-1162/
+  paper_info:
+    authors:
+    - Jeffrey Pennington
+    - Richard Socher
+    - Christopher Manning
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/292482891/answer/492247284
+  topic: 偏置项是否会影响词向量求和时停用词的相对权重
+  note: 答主从可训练偏置与参数平移出发，质疑停用词在下游简单求和中的影响。未核实数学推导和比较数据。
+  locator: 社交线索 · 知乎 · 理论质疑 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/549124058
+- title: 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'
+  venue: NAACL
+  year: 2019
+  paper: https://aclanthology.org/N19-1423/
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/388894020/answer/1168218114
+  topic: 分类精度相差半个百分点时，需要多大训练成本
+  note: 答主在企业内部数据上报告 BERT 与 fastText 准确率为 82% 和 81.5%，设备、训练时间和在线速度差别较大。没有公开可复现实验。
+  locator: 社交线索 · 知乎 · 成本对照 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1731880621
+- title: 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'
+  venue: NAACL
+  year: 2019
+  paper: https://aclanthology.org/N19-1423/
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/388894020/answer/1364419563
+  topic: 分类数据量如何改变 BERT 相对轻量方法的收益
+  note: 答主认为大样本任务中额外收益可能缩小，小样本时更值得使用。未将个人经验当作样本量阈值。
+  locator: 社交线索 · 知乎 · 适用范围 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/1731880621
+- title: 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'
+  venue: NAACL
+  year: 2019
+  paper: https://aclanthology.org/N19-1423/
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/354129879/answer/882023183
+  topic: 未微调的末层均值池化能否超过 GloVe 均值
+  note: 答主称两种方法在句子相似度任务上效果接近，建议与有监督的配对微调分开比较。
+  locator: 社交线索 · 知乎 · 评测对照 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/882623472
+- title: 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'
+  venue: NAACL
+  year: 2019
+  paper: https://aclanthology.org/N19-1423/
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/354129879/answer/885354861
+  topic: 用多分类任务微调后，CLS 余弦相似度仍不理想
+  note: 答主报告一次句向量实验效果不佳，并说明类别本身很接近，可能影响结果。
+  locator: 社交线索 · 知乎 · 实验反馈 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/882623472
+- title: 'ALBERT: A Lite BERT for Self-supervised Learning of Language Representations'
+  venue: ICLR
+  year: 2020
+  paper: https://openreview.net/forum?id=H1eA7AEtvS
+  paper_info:
+    authors:
+    - Zhenzhong Lan
+    - Mingda Chen
+    - Sebastian Goodman
+    - Kevin Gimpel
+    - Piyush Sharma
+    - Radu Soricut
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/347898375/answer/1039495843
+  topic: 共享权重能否降低相同效果下的实际计算量
+  note: 答主质疑仅看参数压缩能否判断部署收益，提出按相近计算量与 BERT 比较。
+  locator: 社交线索 · 知乎 · 成本质疑 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/839028590
+  - label: 同题实验解读
+    url: https://www.zhihu.com/question/347898375/answer/836563636
+- title: 'ALBERT: A Lite BERT for Self-supervised Learning of Language Representations'
+  venue: ICLR
+  year: 2020
+  paper: https://openreview.net/forum?id=H1eA7AEtvS
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/347898375/answer/836563636
+  topic: 共享注意力和共享前馈层的效果是否一致
+  note: 答主对照共享范围的消融结果，另讨论训练后期关掉 Dropout 时掩码预测表现的变化。针对早期稿。
+  locator: 社交线索 · 知乎 · 消融讨论 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/839028590
+  - label: 对计算量的质疑
+    url: https://www.zhihu.com/question/347898375/answer/1039495843
+- title: 'ALBERT: A Lite BERT for Self-supervised Learning of Language Representations'
+  venue: ICLR
+  year: 2020
+  paper: https://openreview.net/forum?id=H1eA7AEtvS
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/347898375/answer/838661897
+  topic: 句序任务的收益有多少来自负样本的选择
+  note: 答主认为随机选不相关句子可能让模型仅依赖主题相关性，提出与更难的段落顺序对照。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/839028590
+- title: 'ALBERT: A Lite BERT for Self-supervised Learning of Language Representations'
+  venue: ICLR
+  year: 2020
+  paper: https://openreview.net/forum?id=H1eA7AEtvS
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/347898375/answer/902882971
+  topic: 扩大隐藏层是否抵消了共享参数的代价
+  note: 答主提出一种解释，认为增大隐藏维度带来的收益可能超过共享权重的损失。短答没有给出复测。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/839028590
+- title: 'ALBERT: A Lite BERT for Self-supervised Learning of Language Representations'
+  venue: ICLR
+  year: 2020
+  paper: https://openreview.net/forum?id=H1eA7AEtvS
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/347898375/answer/965737972
+  topic: 显存、训练算力和推理时间中哪项才是瓶颈
+  note: 答主关注部署推理的资源开销，认为减少参数量不一定缓解实际瓶颈。与同题的实验解读并列。
+  locator: 社交线索 · 知乎 · 部署讨论 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/839028590
+- title: 'ALBERT: A Lite BERT for Self-supervised Learning of Language Representations'
+  venue: ICLR
+  year: 2020
+  paper: https://openreview.net/forum?id=H1eA7AEtvS
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/354129879/answer/893141843
+  topic: 用中文 ALBERT 做 LCQMC 阈值判定
+  note: 答主提到一项中文预训练实现中的相似度示例，称简单阈值可达 85% 准确率。数据划分和阈值选择未确认。
+  locator: 社交线索 · 知乎 · 评测反馈 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/882623472
+- title: 'SimCSE: Simple Contrastive Learning of Sentence Embeddings'
+  venue: EMNLP
+  year: 2021
+  paper: https://aclanthology.org/2021.emnlp-main.552/
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/483524293/answer/2327769398
+  topic: 扩大批量后句向量效果反而下降
+  note: 答主报告自己重跑时批量 64 表现最好，增大后变差，怀疑与假负例或训练步数有关。其引用的 512 是否对应同一设置待核。
+  locator: 社交线索 · 知乎 · 复现差异 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/2551464161
+  - label: 相关的优化研究
+    url: https://www.zhihu.com/question/483524293/answer/2551464161
+  - label: 假负例讨论
+    url: https://www.zhihu.com/question/483524293/answer/2097839096
+- title: 'Provable Stochastic Optimization for Global Contrastive Learning: Small Batch Does Not Harm Performance'
+  venue: ICML
+  year: 2022
+  paper: https://icml.cc/virtual/2022/poster/16561
+  paper_info:
+    authors:
+    - Zhuoning Yuan
+    - Yuexin Wu
+    - Zi-Hao Qiu
+    - Xianzhi Du
+    - Lijun Zhang
+    - Denny Zhou
+    - Tianbao Yang
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/483524293/answer/2551464161
+  topic: 批量 256 能否追平 SimCLR 的大批量结果
+  note: 答主介绍后续优化工作，称在 ImageNet 上用 256 的批量达到原 SimCLR 批量 8192 的表现。未对齐训练轮数、开销等条件。
+  locator: 社交线索 · 知乎 · 后续对照 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/2551464161
+  - label: 答主所引预印本
+    url: https://arxiv.org/abs/2202.12387
+  - label: 同题的 SimCSE 复现
+    url: https://www.zhihu.com/question/483524293/answer/2327769398
+- title: Momentum Contrast for Unsupervised Visual Representation Learning
+  venue: CVPR
+  year: 2020
+  paper: https://openaccess.thecvf.com/content_CVPR_2020/html/He_Momentum_Contrast_for_Unsupervised_Visual_Representation_Learning_CVPR_2020_paper.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/483524293/answer/2097839096
+  topic: 负样本队列能否缓解小批量训练的不稳定
+  note: 答主对比 MoCo 和 SimCLR，认为队列有助于小批量训练，同时提醒在类别较少、数据多样性低时留意假负例。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/2551464161
+- title: Exploring Simple Siamese Representation Learning
+  venue: CVPR
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/CVPR2021/html/Chen_Exploring_Simple_Siamese_Representation_Learning_CVPR_2021_paper.html
+  paper_info:
+    authors:
+    - Xinlei Chen
+    - Kaiming He
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/answer/1937016276
+  topic: 不用负样本时，权重衰减会影响训练稳定性吗
+  note: 答主在比较 BYOL 和 SimSiam 时报告 CIFAR-10 试验中两个权重衰减设置表现不同。原回答未区分这次试验具体采用哪种实现。
+  locator: 社交线索 · 知乎 · 训练反馈 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/1937016276
+  - label: 同帖涉及的 BYOL
+    url: https://proceedings.neurips.cc/paper_files/paper/2020/hash/f3ada80d5c4ee70142b17b8192b2958e-Abstract.html
+- title: Understanding Contrastive Learning via Distributionally Robust Optimization
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/48aaa5ea741ae8430bd58e25917d267d-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Junkang Wu
+    - Jiawei Chen
+    - Jiancan Wu
+    - Wentao Shi
+    - Xiang Wang
+    - Xiangnan He
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/638096321/answer/3356353339
+  topic: 负样本分布如何影响 InfoNCE
+  note: 答主用分布鲁棒优化解释对比损失对负样本分布变化的反应，介绍自己的方法和实验。结论适用条件未复核。
+  locator: 社交线索 · 知乎 · 理论解释 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/3356353339
+  - label: 代码
+    url: https://github.com/junkangwu/ADNCE
+  - label: 知乎专栏
+    url: https://zhuanlan.zhihu.com/p/670251964
+- title: Masked Diffusion Models are Secretly Time-Agnostic Masked Models and Exploit Inaccurate Categorical Sampling
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/9e3b203e72c4e058de26d02a92a81844-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Kaiwen Zheng
+    - Yongxin Chen
+    - Hanzi Mao
+    - Ming-Yu Liu
+    - Jun Zhu
+    - Qinsheng Zhang
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/1908479621466396378/answer/1910672718174589774
+  topic: 掩码扩散的时间输入与采样数值误差
+  note: 答主梳理多组研究关于去掉时间输入的论证，并特别提到后续工作指出的采样精度问题。应区分模型假设、采样实现和早期实验。
+  locator: 社交线索 · 知乎 · 研究回顾 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/1910672718174589774
+- title: 'LoRA: Low-Rank Adaptation of Large Language Models'
+  venue: ICLR
+  year: 2022
+  paper: https://iclr.cc/virtual/2022/poster/6319
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/608674675/answer/4811668594
+  topic: 任务分布变化时，秩从 64 调到 256 有什么影响
+  note: 答主报告在某些任务中秩的选择明显影响效果，同时提醒比较达到目标效果所需的迭代次数。未附统一的训练预算。
+  locator: 社交线索 · 知乎 · 训练反馈 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/4811668594
+- title: 'LoRA: Low-Rank Adaptation of Large Language Models'
+  venue: ICLR
+  year: 2022
+  paper: https://iclr.cc/virtual/2022/poster/6319
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/649093831/answer/3542134732
+  topic: 第二轮开头的损失骤降在 LoRA 和全参微调中是否一致
+  note: 答主报告 Llama 2 7B 上全参更新的损失在轮次交界处跳变，LoRA 更平滑。两种方法采用不同学习率，不能单独归因于更新形式。
+  locator: 社交线索 · 知乎 · 补充实验 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/71297723339
+- title: 'LoRA: Low-Rank Adaptation of Large Language Models'
+  venue: ICLR
+  year: 2022
+  paper: https://iclr.cc/virtual/2022/poster/6319
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/608674675/answer/3152533681
+  topic: 训练样本丰富时，低秩假设仍能成立吗
+  note: 答主讨论更新矩阵的冗余和数据分布，提出复杂任务可能需要更高秩。属于假设，未核对增量矩阵的谱。
+  locator: 社交线索 · 知乎 · 适用范围 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/4811668594
+- title: 'LIMA: Less Is More for Alignment'
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/ac662d74829e4407ce1d126477f4a03a-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Chunting Zhou
+    - Pengfei Liu
+    - Puxin Xu
+    - Srinivasan Iyer
+    - Jiao Sun
+    - Yuning Mao
+    - Xuezhe Ma
+    - Avia Efrat
+    - Ping Yu
+    - LILI YU
+    - Susan Zhang
+    - Gargi Ghosh
+    - Mike Lewis
+    - Luke Zettlemoyer
+    - Omer Levy
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/649093831/answer/3442497850
+  topic: 如何区分微调早期学会对话格式与后续记忆训练样本
+  note: 答主用 LIMA 的对齐假设解释跨轮次损失变化，并介绍按困惑度选样的做法。未证明这种机制导致了所观察到的变化。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/71297723339
+- title: Attention is All you Need
+  venue: NeurIPS
+  year: 2017
+  paper: https://papers.nips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/341222779/answer/809356740
+  topic: 删掉部分注意力头后有些任务反而改善吗
+  note: 答主讨论注意力头裁剪与 Dropout 的类比，追问多头机制的可解释性。原回答没有给出可直接复测的完整对照。
+  locator: 社交线索 · 知乎 · 消融讨论 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/849179295
+- title: Attention is All you Need
+  venue: NeurIPS
+  year: 2017
+  paper: https://papers.nips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/451873172/answer/3341791551
+  topic: 去掉 softmax 后还需要多头吗
+  note: 答主对稀疏性与归一化的解释提出问题，并以另一种注意力结构作对照。结构改变较多，不能据此单独归因于 softmax。
+  locator: 社交线索 · 知乎 · 方法讨论 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/3620908068
+- title: Scaling Vision Transformers to 22 Billion Parameters
+  venue: ICML
+  year: 2023
+  paper: https://icml.cc/virtual/2023/poster/23644
+  paper_info:
+    authors:
+    - Mostafa Dehghani
+    - Josip Djolonga
+    - Basil Mustafa
+    - Piotr Padlewski
+    - Jonathan Heek
+    - Justin Gilmer
+    - Andreas Peter Steiner
+    - Mathilde Caron
+    - Robert Geirhos
+    - Ibrahim Alabdulmohsin
+    - Rodolphe Jenatton
+    - Lucas Beyer
+    - Michael Tschannen
+    - Anurag Arnab
+    - Xiao Wang
+    - Carlos Riquelme Ruiz
+    - Matthias Minderer
+    - Joan Puigcerver
+    - Utku Evci
+    - Manoj Kumar
+    - Sjoerd van Steenkiste
+    - Gamaleldin Fathy Elsayed
+    - Aravindh Mahendran
+    - Fisher Yu
+    - Avital Oliver
+    - Fantine Huot
+    - Jasmijn Bastings
+    - Mark Collier
+    - Alexey A. Gritsenko
+    - Vighnesh Birodkar
+    - Cristina Nader Vasconcelos
+    - Yi Tay
+    - Thomas Mensink
+    - Alexander Kolesnikov
+    - Filip Pavetic
+    - Dustin Tran
+    - Thomas Kipf
+    - Mario Lucic
+    - Xiaohua Zhai
+    - Daniel Keysers
+    - Jeremiah J. Harmsen
+    - Neil Houlsby
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/637534515/answer/3616066902
+  topic: 对查询和键做归一化能否稳定大模型训练
+  note: 答主引用 ViT-22B 等工作比较点积与归一化形式，讨论向量长度如何改变注意力分布。引用涉及多个不同的模型。
+  locator: 社交线索 · 知乎 · 数值讨论 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/3359760915
+- title: 'Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift'
+  venue: ICML
+  year: 2015
+  paper: https://proceedings.mlr.press/v37/ioffe15.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/487766088/answer/2130727602
+  topic: 变长序列补齐后能否直接套用批归一化
+  note: 答主以循环模型与 Transformer 为例，讨论补齐位置的统计量及按长度分组的影响。未给出跨任务一致的优劣结论。
+  locator: 社交线索 · 知乎 · 适用范围 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/2888648885
+- title: 'FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness'
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/67d57c32e20fd0a7a302cb81d36e40d5-Abstract-Conference.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/611236756/answer/3274098282
+  topic: 注意力分块在解码时如何合并分块结果
+  note: 答主比较 FlashAttention 和 Flash-Decoding 的分块归约，追问实际代码怎样计算归一化项以及与传统实现的效率差别。
+  locator: 社交线索 · 知乎 · 实现疑问 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/3428322639
+- title: 'FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness'
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/67d57c32e20fd0a7a302cb81d36e40d5-Abstract-Conference.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/665643514/answer/58066786099
+  topic: 分块计算注意力能否让生成时不再保存 KV 缓存
+  note: 答主从不同存储层级和多轮生成的复用需求解释两项优化分别节省了什么，涉及多个实现版本。
+  locator: 社交线索 · 知乎 · 概念澄清 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/58427768368
+- title: 'FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/98ed250b203d1ac6b24bbcf263e3d4a7-Abstract-Conference.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/626100703/answer/3252250911
+  topic: 批量为 1 时，沿 KV 长度并行是否有帮助
+  note: 答主从 NPU 增量推理的低利用率出发，对照 GPU 代码中分段处理和归约的两个内核。不是同一硬件的测速结果。
+  locator: 社交线索 · 知乎 · 性能排查 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/3254288961
+  - label: 批量大小讨论
+    url: https://www.zhihu.com/question/626100703/answer/3254288961
+- title: 'FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/98ed250b203d1ac6b24bbcf263e3d4a7-Abstract-Conference.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/626100703/answer/3254288961
+  topic: Flash-Decoding 对大批量生成仍有优势吗
+  note: 答主认为小批量时拆分能提高并行度，大批量时额外代价可能抵消收益。没有给出统一的分界值。
+  locator: 社交线索 · 知乎 · 适用范围 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/3254288961
+  - label: 单批推理观察
+    url: https://www.zhihu.com/question/626100703/answer/3252250911
+- title: 'FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ede97c3e082c6df10a8d6103a2eebd2-Abstract-Conference.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/661395457/answer/3561306827
+  topic: 早期代码与 cuDNN 的前向和反向表现是否一致
+  note: 答主报告一次简测中前向略快而反向慢得多，并提到当时公开实现的功能限制。不能直接推及后续版本或 FP8 路径。
+  locator: 社交线索 · 知乎 · 独立实验 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/3561747597
+- title: 'FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ede97c3e082c6df10a8d6103a2eebd2-Abstract-Conference.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/661395457/answer/3559517523
+  topic: 换到不同算力的设备后，异步执行能否同样提速
+  note: 答主讨论低精度量化和异步流水线，并提出在 H20、分布式上下文并行下继续比较。属于待测问题。
+  locator: 社交线索 · 知乎 · 适用范围 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/3561747597
+- title: 'Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor'
+  venue: ICML
+  year: 2018
+  paper: https://icml.cc/virtual/2018/poster/1986
+  paper_info:
+    authors:
+    - Tuomas Haarnoja
+    - Aurick Zhou
+    - Pieter Abbeel
+    - Sergey Levine
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/554000016/answer/2677630220
+  topic: 四足机器人行走仿真中 SAC 变体与 PPO 的稳定性
+  note: 答主报告在 Bullet 的 Minitaur 环境里比较时，PPO 更易稳定训练。使用的 SAC 带时变熵权重，与原始设置有别。
+  locator: 社交线索 · 知乎 · 独立实验 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/2677630220
+  - label: 其他机器人场景的分析
+    url: https://www.zhihu.com/question/554000016/answer/2677726160
+- title: 'Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor'
+  venue: ICML
+  year: 2018
+  paper: https://icml.cc/virtual/2018/poster/1986
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/554000016/answer/2677726160
+  topic: 样本效率优势能否转化为并行仿真中的实际收益
+  note: 答主对比历史数据复用、探索熵下降和多环境并行的影响，说明仅讨论机器人学习。未统一采样预算。
+  locator: 社交线索 · 知乎 · 适用范围 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/2677630220
+  - label: Minitaur 对照
+    url: https://www.zhihu.com/question/554000016/answer/2677630220
+- title: Addressing Function Approximation Error in Actor-Critic Methods
+  venue: ICML
+  year: 2018
+  paper: https://icml.cc/virtual/2018/poster/2227
+  paper_info:
+    authors:
+    - Scott Fujimoto
+    - Herke Hoof
+    - David Meger
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/554000016/answer/2678013340
+  topic: 机械臂任务频繁触及动作边界时，策略形式会影响表现吗
+  note: 答主提出在需要频繁取边界动作的任务上对比 TD3 与随机策略。未核对动作缩放和策略实现。
+  locator: 社交线索 · 知乎 · 方法对照 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/2677630220
+- title: Trust Region Policy Optimization
+  venue: ICML
+  year: 2015
+  paper: https://proceedings.mlr.press/v37/schulman15.html
+  paper_info:
+    authors:
+    - John Schulman
+    - Sergey Levine
+    - Philipp Moritz
+    - Michael Jordan
+    - Pieter Abbeel
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/489008889/answer/2571383803
+  topic: 重要性采样、信赖域与目标裁剪的关系
+  note: 答主从 TRPO 的策略改进论证追溯 PPO 的近似与裁剪，反对只用重要性采样概括两种更新方式的差异。
+  locator: 社交线索 · 知乎 · 理论澄清 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/2755129385
+- title: Communication-Efficient Learning of Deep Networks from Decentralized Data
+  venue: AISTATS
+  year: 2017
+  paper: https://proceedings.mlr.press/v54/mcmahan17a.html
+  paper_info:
+    authors:
+    - Brendan McMahan
+    - Eider Moore
+    - Daniel Ramage
+    - Seth Hampson
+    - Blaise Aguera y Arcas
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/12513550266/answer/103820609646
+  topic: 不同论文报告的 FedAvg 准确率为何差距很大
+  note: 答主提出排查客户端数据划分、本地轮数、学习率、软件版本和随机种子等条件。没有定位单篇论文的具体错误。
+  locator: 社交线索 · 知乎 · 复现条件 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/115817111509
+  - label: 骨干网络排查
+    url: https://www.zhihu.com/question/12513550266/answer/115817111509
+- title: Communication-Efficient Learning of Deep Networks from Decentralized Data
+  venue: AISTATS
+  year: 2017
+  paper: https://proceedings.mlr.press/v54/mcmahan17a.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/12513550266/answer/115817111509
+  topic: 在 CIFAR 数据上比较 FedAvg 时是否用了相同的骨干
+  note: 答主建议先区分普通卷积网络和 ResNet，再检查输入层是否适应小图像。未确认相关实验的具体实现。
+  locator: 社交线索 · 知乎 · 复现排查 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/115817111509
+  - label: 训练设置排查
+    url: https://www.zhihu.com/question/12513550266/answer/103820609646
+- title: 'Neural Tangent Kernel: Convergence and Generalization in Neural Networks'
+  venue: NeurIPS
+  year: 2018
+  paper: https://proceedings.neurips.cc/paper/2018/hash/5a4be1fa34e62bb8a6ec6b91d2462f5a-Abstract.html
+  paper_info:
+    authors:
+    - Arthur Jacot
+    - Franck Gabriel
+    - Clément Hongler
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/635337595/answer/3486181933
+  topic: 无限宽极限下的结论能否解释特征学习
+  note: 答主重读论文后讨论无限宽网络与固定特征表示的关系，质疑这种极限对研究表示学习的解释力。
+  locator: 社交线索 · 知乎 · 理论范围 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/3329256755
+- title: 'Neural Tangent Kernel: Convergence and Generalization in Neural Networks'
+  venue: NeurIPS
+  year: 2018
+  paper: https://proceedings.neurips.cc/paper/2018/hash/5a4be1fa34e62bb8a6ec6b91d2462f5a-Abstract.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/635337595/answer/3515439597
+  topic: 神经正切核近似在训练前后期是否同样适用
+  note: 答主区分初始化附近和后期参数分布变化，提出晚期泛化现象可能需要另作分析。讨论同时涉及其他均场理论。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同一问题下的回答整理
+  links:
+  - label: 知乎同一问题下的回答页
+    url: https://www.zhihu.com/en/answer/3329256755
