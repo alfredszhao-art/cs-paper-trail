@@ -10,6 +10,12 @@ acceptance:
   url: https://www.ijcai.org/proceedings/2018/462
   label: IJCAI 2018 论文集
 kind: 测试峰值与冷启动
+authors:
+- Weiyu Cheng
+- Yanyan Shen
+- Yanmin Zhu
+- Linpeng Huang
+authors_source: byline
 finding: 作者分享的实现选用测试过程最佳值。按纯协同过滤常用设置排除 Amazon Music 中的冷启动物品后，复测优势消失。
 limit: 冷启动处理改变了评测对象，结论限于可比较的设置。
 disciplines:
