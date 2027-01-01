@@ -10,6 +10,13 @@ acceptance:
   url: https://www.ijcai.org/proceedings/2017/447
   label: IJCAI 2017 论文集
 kind: 各指标分别取测试峰值
+authors:
+- Hong-Jian Xue
+- Xinyu Dai
+- Jianbing Zhang
+- Shujian Huang
+- Jiajun Chen
+authors_source: byline
 finding: 复核检查作者提供的实现，发现命中率和 NDCG 分别取各轮测试最优值，两个数可能不属于同一模型。
 limit: 复核使用验证集早停并统一轮次。原实现由作者单独提供。
 disciplines:
