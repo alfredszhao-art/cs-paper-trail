@@ -161,7 +161,7 @@ summary:focus-visible {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(290px, 1fr);
   gap: 32px 48px;
-  align-items: end;
+  align-items: center;
   padding: 26px 0 22px;
   border-bottom: 1px solid var(--border);
 }
@@ -188,19 +188,19 @@ summary:focus-visible {
 }
 
 .stat-line {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 6px 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 1.15fr 1fr;
+  gap: 8px;
   font-size: 13px;
-  color: var(--muted);
 }
 
 .stat-btn {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 5px;
-  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  text-align: left;
+  color: var(--ink-2);
   border-bottom: 1px solid transparent;
   padding-bottom: 1px;
 }
@@ -209,10 +209,16 @@ summary:focus-visible {
   border-bottom-color: var(--border-strong);
 }
 .stat-btn strong {
-  font: 600 20px/1.1 var(--mono);
+  font: 600 22px/1.1 var(--mono);
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.03em;
   color: var(--ink);
+}
+
+.stat-note {
+  margin: 5px 0 0;
+  color: var(--ink-2);
+  font-size: 12px;
 }
 
 .dist-head {
@@ -290,6 +296,7 @@ summary:focus-visible {
 
 .scope-tabs {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 2px;
   margin-bottom: -1px;
@@ -1150,6 +1157,7 @@ dialog::backdrop {
   .masthead { padding: 18px 0 16px; gap: 14px; }
   .masthead-copy h1 { font-size: 22px; }
   .dek { font-size: 13px; }
+  .stat-line { font-size: 12px; }
   .stat-btn strong { font-size: 18px; }
 
   .scope-bar { gap: 8px; }
@@ -1314,7 +1322,8 @@ dialog::backdrop {
   .mobile-caption { display: inline; }
 }
 @media (max-width: 600px) {
-  .scope-tabs { width: 100%; justify-content: space-between; flex-wrap: wrap; }
+  .scope-tabs { width: 100%; justify-content: space-between; }
+  .scope-tabs:lang(zh) { display: grid; grid-template-columns: auto auto auto; }
   .scope-tabs :is(button, a) { padding-inline: 4px; font-size: 12.5px; }
   .scope-tabs .tab-n { display: none; }
   #progress-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }

@@ -98,7 +98,7 @@ function dashboard(rows) {
   function available() {
     const n = candidates().length;
     $("availability").textContent = n
-      ? tr(n + " 篇待核。只分配实验数据来源或评测有效性有具体疑点的论文。请先确认实际算力需求。",
+      ? tr("有 " + n + " 篇重点可疑论文可供领取。请先确认实际算力需求。",
         n + " candidates with specific concerns about measurements or evaluation. Verify costs before starting.")
       : tr("暂无符合条件的重点任务。可更换筛选条件或接续已有复核。",
         "No matching priority checks. Change filters or continue an existing review.");

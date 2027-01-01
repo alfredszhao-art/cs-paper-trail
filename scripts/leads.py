@@ -12,12 +12,13 @@ from .validate import fields, require, url
 
 
 # The order selects a starting point for a review, never a verdict on the paper.
-REVIEW_FOCUS = ("references", "general", "evaluation", "reconstruction")
+PRIORITY_FOCUS = ("evaluation", "reconstruction")
+REVIEW_FOCUS = ("references", "general", *PRIORITY_FOCUS)
 
 
 def review_priority(report):
     focus = report.get("focus", "general")
-    return REVIEW_FOCUS.index(focus), focus in ("reconstruction", "evaluation") and bool(report.get("links"))
+    return REVIEW_FOCUS.index(focus), focus in PRIORITY_FOCUS and bool(report.get("links"))
 
 
 def title_key(title):

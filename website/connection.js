@@ -102,7 +102,7 @@ function card(r) {
   const meta = el("div", "", "line meta");
   const label = el("span");
   label.append(el("b", "P. " + r.page), "　" + r.venue);
-  const tag = {新增: "新增 · 待核", 补充: "已有待核 · 补充来源", 档案: r.id}[r.kind];
+  const tag = {新增: "新增 · 质疑待核实", 补充: "已有质疑 · 补充来源", 档案: r.id}[r.kind];
   meta.append(label, link("./?lang=zh&case=" + encodeURIComponent(r.id), tag + " ↗"));
   const title = el("h3");
   title.append(link(r.paper, r.title));
@@ -186,6 +186,6 @@ $("q").oninput = results;
 $("state").onchange = results;
 const count = kind => papers.filter(p => p.kind === kind).length;
 $("coverage").textContent = "本页收录其中 " + papers.length + " 篇有录用记录的会议论文。新增 " +
-  count("新增") + " 篇，为 " + count("补充") + " 篇待核论文和 " + count("档案") + " 份档案补充出处。";
+  count("新增") + " 篇，为 " + count("补充") + " 篇被质疑的论文和 " + count("档案") + " 份档案补充出处。";
 window.addEventListener("popstate", readGroup);
 readGroup();

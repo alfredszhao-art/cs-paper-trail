@@ -5,7 +5,7 @@ from io import BytesIO
 from urllib.parse import urlsplit
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-from .leads import review_priority
+from .leads import PRIORITY_FOCUS, review_priority
 
 
 def review_zip(folder):
@@ -83,7 +83,7 @@ def participation(cases, papers):
             item.update(source=report["url"], topic=report.get("topic") or report["source"])
             if report.get("focus"):
                 item["focus"] = report["focus"]
-                if report["focus"] in ("reconstruction", "evaluation"):
+                if report["focus"] in PRIORITY_FOCUS:
                     item["lead"] = {k: report[k] for k in ("locator", "note", "links") if k in report}
             if row.get("case_id"):
                 item["case_id"] = row["case_id"]

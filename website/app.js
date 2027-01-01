@@ -4,6 +4,7 @@ const $ = id => document.getElementById(id);
 let params = new URL(location.href).searchParams;
 let en = params.has("lang") ? params.get("lang") === "en" : !navigator.language.startsWith("zh");
 const t = (zh, eng) => (en ? eng : zh);
+const formatCount = new Intl.NumberFormat("en-US").format;
 
 const captions = {
   trails: ["串联线索", "Build a trail (中文)"],
@@ -23,14 +24,18 @@ const captions = {
   links: ["跨论文关联", "Cross-paper links"],
   title: ["论文线索与复核目录", "CS paper leads & case files"],
   mission: [
-    "主目录收录计算机会议已录用论文的公开线索、独立复核与回应。期刊与预印本另列。收录不代表事实认定。",
-    "The main catalog covers accepted CS conference papers. Journals and preprints have a separate index. Inclusion is not a finding of misconduct."
+    "主目录收录计算机会议已录用论文的公开质疑、复核和回应，重点关注实验数据真实性与评测有效性。期刊与预印本另列。收录不代表认定不端。",
+    "This catalog tracks public concerns, checks and responses about accepted CS conference papers, prioritizing experimental data and evaluation validity. Journals and preprints are listed separately. Inclusion is not a finding of misconduct."
   ],
   scopeAll: ["全部会议", "All conferences"],
   csPapers: ["期刊与预印本 ↗", "Journals & preprints (中文) ↗"],
   scopeCases: ["事件档案", "Case files"],
-  scopeLeads: ["待核论文", "Unverified leads"],
-  scopeChecks: ["重点复核", "Priority checks"],
+  scopeLeads: ["被质疑的论文", "Questioned papers"],
+  scopeChecks: ["重点可疑论文", "Priority papers"],
+  subsetNote: [
+    "重点可疑论文已计入被质疑的论文，事件档案另计。",
+    "Priority papers are included in questioned papers. Case files are counted separately."
+  ],
   distribution: ["事件档案证据分布", "Evidence breakdown (case files)"],
   filters: ["筛选", "Filters"],
   reset: ["清除全部", "Clear all"],
@@ -52,7 +57,7 @@ const captions = {
   lead: ["提交线索", "Submit lead"],
   linked: ["跨论文关联索引 ↗", "Cross-paper index ↗"],
   browseCases: ["事件档案页", "Cases index"],
-  browseLeads: ["待核论文页", "Leads index"],
+  browseLeads: ["按会议浏览被质疑的论文", "Questioned papers by venue"],
   allData: ["档案 JSON", "Cases JSON"],
   leadData: ["线索 JSON", "Leads JSON"],
   correct: ["纠错或回应", "Correct or respond"]
@@ -158,7 +163,7 @@ function evidenceBadge(row) {
     return el("span", t("有撤稿记录", "Retraction recorded"), "badge");
   if (row.reports && row.resolution)
     return el("span", label("resolution", row.resolution), "badge");
-  if (row.reports) return el("span", t("线索待核", "Unverified"), "badge is-pending");
+  if (row.reports) return el("span", t("质疑待核实", "Unverified concern"), "badge is-pending");
   const node = el("span", label("evidence_level", row.evidence_level), "badge");
   node.prepend(swatch(colors[row.evidence_level]));
   return node;
@@ -192,15 +197,30 @@ function displayLang() {
   $("copy-link").textContent = t("复制链接", "Copy link");
 }
 
-function drawChart() {
-  const pending = data.filter(r => r.reports).length;
-  const casesCount = data.length - pending;
+function scopeCounts(rows) {
+  const papers = rows.filter(r => r.reports);
+  return {
+    all: rows.length,
+    leads: papers.length,
+    checks: papers.filter(priorityCheck).length,
+    cases: rows.length - papers.length
+  };
+}
 
-  const caseStat = button("", () => change("scope", "cases"), "stat-btn");
-  caseStat.append(el("strong", String(casesCount)), el("span", t("份事件档案", "case files")));
-  const leadStat = button("", () => change("scope", "leads"), "stat-btn");
-  leadStat.append(el("strong", String(pending)), el("span", t("篇待核论文", "unverified leads")));
-  $("stat").replaceChildren(caseStat, leadStat);
+function drawChart() {
+  const counts = scopeCounts(data);
+  function stat(scope, unit, label) {
+    const item = button("", () => change("scope", scope), "stat-btn");
+    const value = el("span");
+    value.append(el("strong", formatCount(counts[scope])), t(" " + unit, ""));
+    item.append(value, el("span", t(...label)));
+    return item;
+  }
+  $("stat").replaceChildren(
+    stat("leads", "篇", captions.scopeLeads),
+    stat("checks", "篇", captions.scopeChecks),
+    stat("cases", "份", captions.scopeCases)
+  );
 
   $("bar").replaceChildren();
   $("legend").replaceChildren();
@@ -609,12 +629,9 @@ function render() {
     const val = params.get(key);
     if (val) tabBase = tabBase.filter(r => vals(r, key).includes(val));
   }
-  const tabCases = tabBase.filter(r => !r.reports).length;
-  const tabLeads = tabBase.length - tabCases;
-  $("n-all").textContent = String(tabBase.length);
-  $("n-cases").textContent = String(tabCases);
-  $("n-leads").textContent = String(tabLeads);
-  $("n-checks").textContent = String(tabBase.filter(priorityCheck).length);
+  for (const [key, count] of Object.entries(scopeCounts(tabBase))) {
+    $("n-" + key).textContent = formatCount(count);
+  }
 
   document.querySelectorAll("[data-scope]").forEach(b => {
     b.setAttribute("aria-pressed", String(!isProgress() && b.dataset.scope === scope));
@@ -666,22 +683,32 @@ function render() {
   };
   matches.sort(sorters[$("sort").value] || sorters.cases);
 
-  const matchedCases = matches.filter(r => !r.reports).length;
-  const matchedLeads = matches.length - matchedCases;
+  const matched = scopeCounts(matches);
+  const total = formatCount(matched.all);
   if (scope === "checks") {
     $("count").textContent = t(
-      `${matches.length} 篇有实验数据或评测疑点的论文 · 含已有复核，未认定不端`,
-      `${matches.length} papers with measurement or evaluation questions, including prior checks. No verdict implied.`
+      `${total} 篇重点可疑论文 · 实验数据或评测存在具体疑点，含已有复核的论文`,
+      `${total} priority papers with concerns about measurements or evaluation, including papers with prior checks.`
     );
-  } else if (scope === "all" && matchedCases && matchedLeads) {
+  } else if (scope === "leads") {
     $("count").textContent = t(
-      `${matches.length} 条记录（${matchedCases} 份事件档案 · ${matchedLeads} 篇待核）`,
-      `${matches.length} records (${matchedCases} case files · ${matchedLeads} leads)`
+      `${total} 篇被质疑的论文，其中 ${formatCount(matched.checks)} 篇重点可疑论文`,
+      `${total} questioned papers, including ${formatCount(matched.checks)} priority papers`
+    );
+  } else if (scope === "cases") {
+    $("count").textContent = t(
+      `${total} 份事件档案`,
+      `${total} ${matched.cases === 1 ? "case file" : "case files"}`
+    );
+  } else if (matched.cases && matched.leads) {
+    $("count").textContent = t(
+      `${total} 条记录（${formatCount(matched.leads)} 篇被质疑的论文 · ${formatCount(matched.cases)} 份事件档案）`,
+      `${total} records (${formatCount(matched.leads)} questioned papers · ${formatCount(matched.cases)} case files)`
     );
   } else {
     $("count").textContent = t(
-      `${matches.length} 条记录`,
-      `${matches.length} ${matches.length === 1 ? "record" : "records"}`
+      `${total} 条记录`,
+      `${total} ${matches.length === 1 ? "record" : "records"}`
     );
   }
 
@@ -704,7 +731,7 @@ function renderList() {
     colVenue.append(el("span", [r.venue || "—", r.year || ""].filter(Boolean).join(" "), "venue-line"));
     colVenue.append(
       r.reports
-        ? el("span", t("待核", "Lead"), "rec-id is-lead")
+        ? el("span", t(...(priorityCheck(r) ? captions.scopeChecks : captions.scopeLeads)), "rec-id is-lead")
         : el("span", r.id, "rec-id")
     );
 
@@ -878,7 +905,7 @@ function show(row) {
       "已有社区复核报告，尚未经人工审核。请结合原始材料、复算过程及最新回应判断本次检查的适用范围。",
       "Community checks are unreviewed. Consult the primary sources, methods and latest replies to assess their scope."
     ) : t(
-      "待核线索仅供追溯公开出处。PaperTrail 尚未独立核实相关说法，不能据此认定论文有误或作者不端。",
+      "以下公开质疑仍待核实。请查看原始出处和后续回应，不能仅凭收录认定论文有误或作者不端。",
       "These public reports have not been independently checked by PaperTrail. They establish neither error nor misconduct."
     ), "lead-notice"));
 

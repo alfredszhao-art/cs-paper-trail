@@ -5,6 +5,7 @@ from pathlib import Path
 
 import yaml
 
+from scripts.build import paper_summary
 from scripts.leads import load_leads
 
 
@@ -51,6 +52,17 @@ class PaperLeads(unittest.TestCase):
         self.assertEqual(row["status"], "unverified")
         self.assertEqual(len(row["reports"]), 2)
         self.assertEqual(row["reports"][1]["source"], "Checklist")
+
+    def test_priority_papers_are_a_subset_counted_once_per_paper(self):
+        batch = [
+            {**self.paper, "url": "https://example.org/trace", "focus": "reconstruction"},
+            {**self.paper, "url": "https://example.org/score", "focus": "evaluation"},
+            {**self.paper, "title": "Other", "paper": "https://example.org/other", "focus": "references"},
+        ]
+        (self.root / "two.yaml").write_text(yaml.safe_dump({"papers": batch}))
+        summary = paper_summary(load_leads([], self.root))
+        self.assertIn("[2 篇被质疑的论文](leads.md)", summary)
+        self.assertIn("[1 篇重点可疑论文](index.html?scope=checks)", summary)
 
     def test_promotion_preserves_link_and_does_not_change_case(self):
         before, = load_leads([], self.root)

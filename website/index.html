@@ -38,11 +38,12 @@
     <section class="masthead">
       <div class="masthead-copy">
         <h1 id="title" data-i="title">论文线索与复核目录</h1>
-        <p id="mission" class="dek" data-i="mission">主目录收录计算机会议已录用论文的公开线索、独立复核与回应。期刊与预印本另列。收录不代表事实认定。</p>
+        <p id="mission" class="dek" data-i="mission">主目录收录计算机会议已录用论文的公开质疑、复核和回应，重点关注实验数据真实性与评测有效性。期刊与预印本另列。收录不代表认定不端。</p>
       </div>
       <aside id="coverage" hidden></aside>
       <aside id="ledger" class="ledger-summary" aria-label="Catalog summary">
         <div id="stat" class="stat-line"></div>
+        <p class="stat-note" data-i="subsetNote">重点可疑论文已计入被质疑的论文，事件档案另计。</p>
         <div class="dist-head"><span data-i="distribution">事件档案证据分布</span></div>
         <div id="bar" class="dist-bar"></div>
         <div id="legend" class="dist-legend"></div>
@@ -53,10 +54,10 @@
       <div class="scope-bar">
         <div id="scope" class="scope-tabs" role="group" aria-label="Record type">
           <button type="button" data-scope="all"><span data-i="scopeAll">全部会议</span><span class="tab-n" id="n-all"></span></button>
-          <button type="button" data-scope="checks"><span data-i="scopeChecks">重点复核</span><span class="tab-n" id="n-checks"></span></button>
+          <button type="button" data-scope="leads"><span data-i="scopeLeads">被质疑的论文</span><span class="tab-n" id="n-leads"></span></button>
+          <button type="button" data-scope="checks"><span data-i="scopeChecks">重点可疑论文</span><span class="tab-n" id="n-checks"></span></button>
           <button type="button" data-scope="cases"><span data-i="scopeCases">事件档案</span><span class="tab-n" id="n-cases"></span></button>
           <a id="progress-link" data-i="progress" href="?scope=cases&amp;view=progress">案件进展</a>
-          <button type="button" data-scope="leads"><span data-i="scopeLeads">待核论文</span><span class="tab-n" id="n-leads"></span></button>
           <a id="cs-link" data-i="csPapers" href="trails.html?collection=cs">期刊与预印本 ↗</a>
         </div>
         <button type="button" id="download" class="util-btn"><span data-i="download">导出 JSON</span></button>
@@ -126,7 +127,7 @@
           <span data-i="colRecord">论文与公开记录</span>
           <span data-i="colStatus">证据状态</span>
         </div>
-        <div id="rows"><noscript><a href="browse.html">事件档案 / Cases</a> · <a href="leads.html">待核论文 / Leads</a></noscript></div>
+        <div id="rows"><noscript><a href="leads.html">被质疑的论文 / Questioned papers</a> · <a href="browse.html">事件档案 / Cases</a></noscript></div>
         <button id="more" type="button" hidden></button>
       </section>
     </section>
@@ -136,7 +137,7 @@
     <span class="foot-brand">PaperTrail</span>
     <div class="foot-links">
       <a href="browse.html" data-i="browseCases">事件档案页</a>
-      <a href="leads.html" data-i="browseLeads">待核论文页</a>
+      <a href="leads.html" data-i="browseLeads">按会议浏览被质疑的论文</a>
       <a href="index/links.html" data-i="links">跨论文关联</a>
       <a href="feed.xml">RSS</a>
       <a href="data/cases.json" download data-i="allData">档案 JSON</a>

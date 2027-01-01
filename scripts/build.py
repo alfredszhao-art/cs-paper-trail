@@ -16,7 +16,7 @@ from scripts.bibliography import add_bibliography
 from scripts.catalog import (AXES, ISSUE, LEGACY, REPO, ROLES, ROOT, SITE, as_json, by_update,
                              group, label, load_cases, read, taxonomy, timestamp, values)
 from scripts.connection import connection_page
-from scripts.leads import load_leads
+from scripts.leads import PRIORITY_FOCUS, load_leads
 from scripts.monitor_pages import monitor_files, prepare
 from scripts.pages import OUTPUT, publish
 from scripts.participation import index_reviews, participation
@@ -153,6 +153,12 @@ def browse(axis, keys=None, prefix=""):
                       for k in keys if k in items)
 
 
+def paper_summary(pending):
+    priority = sum(p["reports"][0].get("focus") in PRIORITY_FOCUS for p in pending)
+    return (f"[{len(pending):,} 篇被质疑的论文](leads.md)，其中 "
+            f"[{priority:,} 篇重点可疑论文](index.html?scope=checks)")
+
+
 def home(rows, pending):
     groups = ["| 领域 / Area | 会议 / Conferences |", "|---|---|"]
     shown = set()
@@ -167,7 +173,7 @@ def home(rows, pending):
                 " · ".join([link("搜索案例 / Search", SITE) if SITE else link("所有案例 / Catalog", "INDEX.md"), link("按会议查 / Browse", "index/by-venue/"),
                             link("案件进展 / Case progress", "index.html?view=progress"), link("关联查询 / Explore", "index/links.md"), link("下载 JSON", SITE + "data/cases.json"),
                             link("RSS", SITE + "feed.xml")]), "",
-                f"**{len(rows)} 份事件档案** · [另有 {len(pending)} 篇待核论文](leads.md) · 两类分开统计。", "",
+                f"{paper_summary(pending)}。另有 **{len(rows):,} 份事件档案**。", "",
                 CAUTION + " 同一事件只计一次。**Inclusion is not a finding of misconduct.**", "",
                 "## 最新收录与进展 / Latest updates", "", table(by_update(rows)[:6], "", True), "",
                 "[全部更新](index/latest.md) · [每周汇总](index/weekly/) · [来源与检查时间](sources/) · [收录标准](STANDARDS.md)", "",
@@ -216,8 +222,8 @@ def weekly(rows):
 
 
 def lead_index(pending):
-    intro = ["# 待核论文 / Unverified leads", "",
-             f"{len(pending)} 篇论文有公开线索，暂未整理成事件档案。疑点未经本库核实，收录不代表结论成立。",
+    intro = ["# 被质疑的论文 / Questioned papers", "",
+             f"以下 {len(pending):,} 篇论文有公开质疑，尚未建立事件档案。其中[重点可疑论文](index.html?scope=checks)涉及实验数据真实性或评测有效性。收录不代表认定不端。",
              "", "[搜索全部](index.html) · [事件档案](INDEX.md) · [来源说明](leads/README.md) · [分配复核任务](participate.html)", ""]
     for venue in sorted({row["venue"] or "其他" for row in pending}):
         subset = [p for p in pending if (p["venue"] or "其他") == venue]
@@ -255,7 +261,7 @@ def render(rows, papers):
     yield "feed.xml", feeds(rows)
     for r in rows:
         yield r["path"] + "/README.md", detail(r, linked[r["id"]])
-    intro = ["# PaperTrail · 事件档案 / Case files", "", f"[另有 {len(pending)} 篇待核论文](leads.md) · " + link("组合搜索 / Search", SITE),
+    intro = ["# PaperTrail · 事件档案 / Case files", "", paper_summary(pending) + " · " + link("组合搜索 / Search", SITE),
              "", "[更新](index/latest.md) · [关联](index/links.md) · [周报](index/weekly/) · [首页](README.md)"]
     for key, (folder, name) in AXES.items():
         ordered = sorted(G[key], reverse=key == "year")
@@ -351,7 +357,7 @@ def main():
                 dst.unlink()
     if stale:
         sys.exit("Regenerate with python scripts/build.py\n" + "\n".join(stale))
-    print(f"{sum(not p['case_id'] for p in papers)} pending papers, {len(rows)} cases, {len(G['venue'])} venues, {len(generated)} generated files")
+    print(f"{sum(not p['case_id'] for p in papers)} questioned papers, {len(rows)} cases, {len(G['venue'])} venues, {len(generated)} generated files")
 
 
 if __name__ == "__main__":

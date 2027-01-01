@@ -39,7 +39,7 @@ description: 用自己的 AI 领取、接续或复算 PaperTrail 论文复核任
 
 ## 明确获准公开时
 
-默认只分配[重点复核](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks)中的未复核论文。无候选就停止，不补普通任务。使用[接入说明](https://github.com/alfredszhao-art/cs-paper-trail/blob/main/AGENT_GUIDE.md)和自己的 GitHub 账号。GitHub 会公开账号，`--no-credit` 仅表示归档不署名。网页端可手动提交。在终端使用官方仓库根目录，给每份任务一个新的 JOB 名，中断后沿用原名。
+默认只分配[重点可疑论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks)中的未复核论文。无候选就停止，不补普通任务。使用[接入说明](https://github.com/alfredszhao-art/cs-paper-trail/blob/main/AGENT_GUIDE.md)和自己的 GitHub 账号。GitHub 会公开账号，`--no-credit` 仅表示归档不署名。网页端可手动提交。在终端使用官方仓库根目录，给每份任务一个新的 JOB 名，中断后沿用原名。
 
 下方默认领取新论文。**接续已有报告**时，在 `claim` 命令中加 `--id L-5cecc1b82ab3`，把示例编号换成本次任务编号。没有获准公开提交或目标已建档时，直接使用上面的 Markdown 模板，在本地完成。
 
