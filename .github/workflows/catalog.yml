@@ -25,7 +25,7 @@ jobs:
       github.repository == 'alfredszhao-art/cs-paper-trail' && github.ref == 'refs/heads/main' &&
       (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 55
     concurrency: papertrail-watch
     permissions:
       contents: write
@@ -43,6 +43,14 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - name: Compare public sources and preserve unavailable feeds
         run: python -m scripts.monitor ${{ inputs.weekly && '--weekly' || '' }}
+      - name: Check public preprints and proceedings
+        run: python -m scripts.watch_channels ${{ inputs.weekly && '--weekly' || '' }}
+      - name: Check public OpenReview notes
+        env:
+          OPENREVIEW_TOKEN: ${{ secrets.OPENREVIEW_TOKEN }}
+          OPENREVIEW_USERNAME: ${{ secrets.OPENREVIEW_USERNAME }}
+          OPENREVIEW_PASSWORD: ${{ secrets.OPENREVIEW_PASSWORD }}
+        run: python -m scripts.watch_channels --openreview ${{ inputs.weekly && '--weekly' || '' }}
       - name: Verify the site before saving the new snapshot
         run: python scripts/build.py && python scripts/build.py --check
       - name: Save only watch state on its own branch

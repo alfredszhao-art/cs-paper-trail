@@ -41,6 +41,7 @@ def catalog_records(cases, papers):
                 repos.add("/".join(path[:2]).removesuffix(".git"))
         authors = next((byline(row) for row in rows if row["paper"] == r["paper"] and byline(row)), [])
         yield dict(id=key, t=r["title"], v=f"{r['venue']} {r['year']}", p=r["paper"], a=authors,
+                   forum=r.get("forum"), arxiv=r.get("arxiv"), proceedings=r.get("proceedings"),
                    doi=r.get("doi"), topics=list(dict.fromkeys(filter(None, topics))), src=list(dict.fromkeys(sources)),
                    repo=sorted(repos), aliases=[p["id"] for p in rows[1:]], ref=SITE + "?lang=zh&case=" + key)
 

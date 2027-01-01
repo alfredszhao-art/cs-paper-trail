@@ -120,7 +120,7 @@ for (const r of all) {
   r.names = r.a.map(clean);
   r.search = clean(
     [r.id, r.t, r.v, ...r.a, ...r.repo, ...r.topics, ...r.src, r.p, r.loc, r.pg,
-      r.kind, r.note, r.doi, ...(r.status || []), ...(r.cs ? r.src.map(sourceName) : [])].join(" "),
+      r.kind, r.note, r.doi, r.forum, r.arxiv, r.proceedings, ...(r.status || []), ...(r.cs ? r.src.map(sourceName) : [])].join(" "),
   );
 }
 function overlap(a, b) {
@@ -160,6 +160,11 @@ function ref(row) {
     link(row.pg ? "报告所链原文" : "论文", row.p),
   );
   if (row.doi && !row.p.startsWith("https://doi.org/")) box.append(link("出版 DOI", "https://doi.org/" + row.doi));
+  if (row.forum && !row.p.startsWith("https://openreview.net/"))
+    box.append(link("OpenReview", "https://openreview.net/forum?id=" + row.forum));
+  if (row.arxiv && !row.p.startsWith("https://arxiv.org/"))
+    box.append(link("arXiv", "https://arxiv.org/abs/" + row.arxiv));
+  if (row.proceedings && row.proceedings !== row.p) box.append(link("会议官网", row.proceedings));
   if (journalLinks.has(row.id)) box.append(link("期刊条目", journalLinks.get(row.id)));
   if (row.main) box.append(link("主目录", entry(row.main).ref));
   if (row.group)

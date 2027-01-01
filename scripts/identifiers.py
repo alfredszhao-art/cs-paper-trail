@@ -92,7 +92,8 @@ def assign(rows, extra=None):
         if not number and info and work(info) == work(r):
             ref = info["source"]
             require(ref.startswith(("https://dblp.org/rec/", "https://aclanthology.org/",
-                                    "https://www.ijcai.org/proceedings/", "https://api.crossref.org/works/")),
+                                    "https://www.ijcai.org/proceedings/", "https://api.crossref.org/works/",
+                                    "https://proceedings.neurips.cc/paper_files/")),
                     "DOI 书目来源无效")
             number = doi(info["doi"])
             require(number, "DOI 格式错误")

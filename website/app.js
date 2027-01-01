@@ -833,10 +833,15 @@ function show(row) {
   } else {
     primary.append(el("span", t("出版 DOI 待补", "Proceedings DOI pending"), "muted"));
   }
+  if (row.forum) primary.append(anchor("OpenReview ↗", "https://openreview.net/forum?id=" + row.forum));
+  if (row.arxiv) primary.append(anchor("arXiv ↗", "https://arxiv.org/abs/" + row.arxiv));
+  if (row.proceedings) primary.append(anchor(t("会议官网 ↗", "Proceedings ↗"), row.proceedings));
   for (const notice of row.notices || [])
     primary.append(anchor(t("待核 · ", "Check · ") + notice.source + " · " + notice.label + " ↗", notice.url));
   if (row.reports) {
-    primary.append(anchor(t("论文与会议记录 ↗", "Paper record ↗"), row.paper));
+    if (![row.proceedings, "https://openreview.net/forum?id=" + row.forum, "https://arxiv.org/abs/" + row.arxiv,
+          "https://doi.org/" + row.doi].includes(row.paper))
+      primary.append(anchor(t("论文与会议记录 ↗", "Paper record ↗"), row.paper));
     body.append(heading, primary);
 
     const ledger = el("dl", undefined, "dossier-meta");
@@ -1029,6 +1034,8 @@ async function start() {
     const extra = bylines.searchText(r);
     const terms = Object.keys(axes).flatMap(k => vals(r, k).flatMap(v => tax[k]?.[v] || []));
     if (r.venue === "NeurIPS") terms.push("NIPS");
+    if (r.forum) terms.push("https://openreview.net/forum?id=" + r.forum);
+    if (r.arxiv) terms.push("https://arxiv.org/abs/" + r.arxiv);
     if (r.doi) terms.push("https://doi.org/" + r.doi);
     return [r, (JSON.stringify(r) + " " + terms.concat(extra).join(" ")).toLocaleLowerCase()];
   }));

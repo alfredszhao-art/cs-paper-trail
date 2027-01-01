@@ -6,7 +6,7 @@ import xml.etree.ElementTree as ET
 import json
 import re
 from datetime import datetime, timedelta, timezone
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import urlencode
 
 from . import monitor_sources as feeds
 from .catalog import ROOT, load_cases, taxonomy
@@ -19,7 +19,8 @@ STATE = ROOT / ".cache/watch/state.json"
 DAILY = {"rw": "Retraction Watch", "cr": "Crossref 变更通知"}
 WEEKLY = {"catalog": "站内收录、线索与档案", "dblp": "DBLP 书目匹配",
           "titles": "Crossref DOI 书目", "mo": "Metascience Observatory", "bl": "Blacklight",
-          "sri": "ETH SRI 逐案记录", "arxiv": "arXiv 版本", "proceedings": "ICLR / NeurIPS 论文集",
+          "sri": "ETH SRI 逐案记录", "arxiv": "arXiv 版本", "proceedings": "会议官网与论文集",
+          "openreview": "OpenReview 公开讨论与决定",
           "discussion": "档案关联的 GitHub 讨论", "inbox": "本站更正与回应投稿"}
 NAMES = DAILY | WEEKLY
 
@@ -189,18 +190,10 @@ def refresh(state, rows, cases, surveys, now, get=feeds.fetch, force=False):
     snapshot("mo", lambda: feeds.observatory(get))
     snapshot("bl", lambda: feeds.blacklight(get))
     snapshot("sri", lambda: feeds.sri(get, cases))
-    snapshot("arxiv", lambda: feeds.arxiv(get, cases))
     snapshot("discussion", lambda: feeds.github(get, cases))
     snapshot("inbox", lambda: feeds.submissions(get))
 
-    def proceedings():
-        results = {}
-        for r in cases:
-            if urlsplit(r["paper"]).hostname in {"proceedings.neurips.cc", "proceedings.iclr.cc"}:
-                results[r["id"]] = feeds.proceedings(get, r["paper"])
-        return results
-    snapshot("proceedings", proceedings)
-    log["errors"] = [k for k in NAMES if checks[k].get("failed")]
+    log["errors"] = [k for k in NAMES if checks.get(k, {}).get("failed")]
     log["scope"] = len(targets)
     return failed
 
@@ -214,12 +207,16 @@ def main():
     rows = cases + [p for p in load_leads(cases) if not p["case_id"]]
     now = datetime.now(timezone(timedelta(hours=8)))
     failed = refresh(state, rows, cases, load_surveys(), now, force=args.weekly)
+    save(state)
+    if failed:
+        print("Incomplete:", ", ".join(failed))
+
+
+def save(state):
     STATE.parent.mkdir(parents=True, exist_ok=True)
     tmp = STATE.with_suffix(".tmp")
     tmp.write_text(json.dumps(state, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n")
     tmp.replace(STATE)
-    if failed:
-        print("Incomplete:", ", ".join(failed))
 
 
 if __name__ == "__main__":
