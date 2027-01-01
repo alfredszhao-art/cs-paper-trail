@@ -2,7 +2,7 @@
 
 主目录收录计算机会议论文及相关公开讨论，期刊与预印本另列。**待核论文**和**事件档案**可一起搜索，分开统计。**收录不代表认定不端。**
 
-[搜索全部](https://alfredszhao-art.github.io/cs-paper-trail/) · [待核论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads) · [事件档案](https://alfredszhao-art.github.io/cs-paper-trail/browse.html) · [案件进展](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress) · [最新进展](https://alfredszhao-art.github.io/cs-paper-trail/index/latest.html) · [周报](https://alfredszhao-art.github.io/cs-paper-trail/index/weekly/) · [跨论文关联](https://alfredszhao-art.github.io/cs-paper-trail/index/links.html) · [线索 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/leads.json) · [档案 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cases.json) · [RSS](https://alfredszhao-art.github.io/cs-paper-trail/feed.xml)
+[重点复核](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks) · [搜索全部](https://alfredszhao-art.github.io/cs-paper-trail/) · [待核论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads) · [事件档案](https://alfredszhao-art.github.io/cs-paper-trail/browse.html) · [案件进展](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress) · [最新进展](https://alfredszhao-art.github.io/cs-paper-trail/index/latest.html) · [周报](https://alfredszhao-art.github.io/cs-paper-trail/index/weekly/) · [跨论文关联](https://alfredszhao-art.github.io/cs-paper-trail/index/links.html) · [线索 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/leads.json) · [档案 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cases.json) · [RSS](https://alfredszhao-art.github.io/cs-paper-trail/feed.xml)
 
 **PaperTrail tracks public reports about accepted CS conference papers. Inclusion is not a finding of misconduct.** [Search in English](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en) · [Case progress](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en&scope=cases&view=progress) · [Evidence policy](STANDARDS.md) · [Corrections](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)
 
@@ -28,7 +28,7 @@
 
 **[有空闲算力，分配一篇论文](https://alfredszhao-art.github.io/cs-paper-trail/participate.html)** · [试用 OmniSpatial 讨论页](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?id=L-c62816e9b9ca) · [English](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?lang=en)
 
-- **领取任务**。选阅读、CPU 或 GPU，一次分配 1、3 或 5 篇。默认跳过已索引的复核报告。可以复制给 AI 或下载 JSONL。要避免与别人重复，点「在 GitHub 认领」并确认发帖。
+- **领取任务**。选阅读、CPU 或 GPU，一次分配 1、3 或 5 篇。只分配疑似合成或复用实验数据、严重数据错误和评测有效性问题。默认跳过已有报告的论文，任务不足不补普通线索。可以复制给 AI 或下载 JSONL。要避免与别人重复，点「在 GitHub 认领」并确认发帖。
 - **让自己的 Agent 自动做**。选好条件，点「复制自动复核指令」，交给有终端权限的 Agent。授权后它用你的 GitHub 账号逐篇领题、检查，把认领帖更新为待核报告。已有检查程序也能[用一条命令接入](AGENT_GUIDE.md)。
 - **提交结果**。在论文详情点「提交复核结果」。记录版本、方法、预期与实际即可。结果一致、证据不足也欢迎。可署名、用笔名或选择归档不署名。GitHub 公开发帖始终显示账号。需要隐去账号时可导出匿名报告交人代发，免登录通道需[另行启用](anonymous/README.md)。
 - **参与讨论**。任何读者都能发帖和回复。作者可点「作者澄清」说明版本或补充证据。用 GitHub 账号确认发布，不需要 fork 或开 PR。讨论和正式档案分开。

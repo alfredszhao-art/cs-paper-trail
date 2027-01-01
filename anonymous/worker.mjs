@@ -2,7 +2,7 @@
 const site = new URL("https://alfredszhao-art.github.io/cs-paper-trail/");
 const issues = "https://api.github.com/repos/alfredszhao-art/cs-paper-trail/issues";
 const outcomes = new Map([
-  ["difference", "差异待核 / Discrepancy to check"],
+  ["difference", "主要结果存在差异，待核对 / Material discrepancy to check"],
   ["match", "结果一致 / Matches"],
   ["uncertain", "暂不能判断 / Inconclusive"],
   ["blocked", "运行受阻 / Blocked"]
@@ -37,6 +37,7 @@ function submission(raw) {
   if (!valid(token, 2048) || !valid(id, 40) || !valid(outcome, 20) || !outcomes.has(outcome)
       || !/^(L-[a-f0-9]{12}|PT-\d{4}-(\d{4}|I[1-9]\d*))$/.test(id) || consent !== true
       || !valid(scope, 180) || /[\r\n]/.test(scope) || !valid(detail, 2000)) throw Error("Invalid report");
+  if (outcome === "difference" && !evidence) throw Error("Missing public evidence");
   if (evidence !== "") {
     if (!valid(evidence, 800) || /\s/.test(evidence)) throw Error("Invalid URL");
     const url = new URL(evidence);

@@ -1,4 +1,5 @@
 defaults:
+  focus: references
   recorded_at: "2027-01-01T06:56:11+00:00"
   source: GPTZero · NeurIPS
   venue: NeurIPS

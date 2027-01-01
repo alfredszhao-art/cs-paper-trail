@@ -30,6 +30,7 @@ const captions = {
   csPapers: ["期刊与预印本 ↗", "Journals & preprints (中文) ↗"],
   scopeCases: ["事件档案", "Case files"],
   scopeLeads: ["待核论文", "Unverified leads"],
+  scopeChecks: ["重点复核", "Priority checks"],
   distribution: ["事件档案证据分布", "Evidence breakdown (case files)"],
   filters: ["筛选", "Filters"],
   reset: ["清除全部", "Clear all"],
@@ -449,14 +450,22 @@ function progressRow(r) {
   return row;
 }
 
+function priorityCheck(row) {
+  return ["reconstruction", "evaluation"].includes(row.reports?.[0]?.focus);
+}
+
+function leadScope(scope) {
+  return scope === "leads" || scope === "checks";
+}
+
 function change(key, value) {
   if (key === "scope") {
     for (const k of ["view", "cohort", "status"]) params.delete(k);
   }
-  if (key === "scope" && value === "leads") {
+  if (key === "scope" && leadScope(value)) {
     for (const k of caseFilters) params.delete(k);
   }
-  if (caseFilters.includes(key) && value && params.get("scope") === "leads") {
+  if (caseFilters.includes(key) && value && leadScope(params.get("scope"))) {
     params.delete("scope");
   }
   updateParam(key, value);
@@ -482,7 +491,7 @@ function openCase(row) {
 function renderFacets(scopedRows, scope) {
   const container = $("filters");
   container.replaceChildren();
-  const visibleAxes = scope === "leads" ? commonAxes : Object.keys(axes);
+  const visibleAxes = leadScope(scope) ? commonAxes : Object.keys(axes);
   let caseDividerAdded = false;
 
   for (const key of visibleAxes) {
@@ -605,6 +614,7 @@ function render() {
   $("n-all").textContent = String(tabBase.length);
   $("n-cases").textContent = String(tabCases);
   $("n-leads").textContent = String(tabLeads);
+  $("n-checks").textContent = String(tabBase.filter(priorityCheck).length);
 
   document.querySelectorAll("[data-scope]").forEach(b => {
     b.setAttribute("aria-pressed", String(!isProgress() && b.dataset.scope === scope));
@@ -612,6 +622,7 @@ function render() {
 
   let scopedRows = queryRows;
   if (scope === "leads") scopedRows = scopedRows.filter(r => r.reports);
+  if (scope === "checks") scopedRows = scopedRows.filter(priorityCheck);
   if (scope === "cases") scopedRows = scopedRows.filter(r => !r.reports);
 
   if (isProgress()) scopedRows = filterProgress(scopedRows);
@@ -646,7 +657,8 @@ function render() {
     b.id.localeCompare(a.id);
 
   const sorters = {
-    cases: (a, b) => Number(!!a.reports) - Number(!!b.reports) || recent(a, b),
+    cases: (a, b) => Number(!!a.reports) - Number(!!b.reports) ||
+      Number(priorityCheck(b)) - Number(priorityCheck(a)) || recent(a, b),
     recent,
     newest: (a, b) => (b.year || 0) - (a.year || 0) || Number(!!a.reports) - Number(!!b.reports) || recent(a, b),
     oldest: (a, b) => (a.year || 9999) - (b.year || 9999) || Number(!!a.reports) - Number(!!b.reports) || recent(a, b),
@@ -656,7 +668,12 @@ function render() {
 
   const matchedCases = matches.filter(r => !r.reports).length;
   const matchedLeads = matches.length - matchedCases;
-  if (scope === "all" && matchedCases && matchedLeads) {
+  if (scope === "checks") {
+    $("count").textContent = t(
+      `${matches.length} 篇有实验数据或评测疑点的论文 · 含已有复核，未认定不端`,
+      `${matches.length} papers with measurement or evaluation questions, including prior checks. No verdict implied.`
+    );
+  } else if (scope === "all" && matchedCases && matchedLeads) {
     $("count").textContent = t(
       `${matches.length} 条记录（${matchedCases} 份事件档案 · ${matchedLeads} 篇待核）`,
       `${matches.length} records (${matchedCases} case files · ${matchedLeads} leads)`

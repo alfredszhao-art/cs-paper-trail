@@ -87,3 +87,20 @@ class Participation(unittest.TestCase):
                     '---\nrecorded_at: "2027-01-01T00:00:00Z"\ncredit: "' + name +
                     '"\n---\n# Check\nDetails\n', encoding="utf-8")
                 self.assertEqual(verification(Path(root), directory).get("credit", ""), name)
+
+    def test_suggests_a_reproducible_measurement_even_when_a_scan_was_first(self):
+        scan = dict(url="https://example.org/refs", focus="references", topic="Citations")
+        generic = dict(url="https://huggingface.co/spaces/test/model", topic="Replication")
+        evaluation = dict(url="https://example.org/data", focus="evaluation", topic="Check split")
+        result = dict(url="https://example.org/check", focus="reconstruction", topic="Test results",
+                      locator="Table 2", note="Check the correction",
+                      links=[dict(label="Correction", url="https://example.org/correction")])
+        base = dict(id="L-111111111111", venue="ICML", year=2026, title="Paper", paper="https://example.org")
+        for reports, best in (([scan], scan), ([scan, generic], generic),
+                              ([generic, scan, evaluation], evaluation),
+                              ([generic, evaluation, result], result), ([result, evaluation, scan], result)):
+            row, = json.loads(participation([], [dict(base, reports=reports)]))
+            self.assertEqual((row["source"], row.get("focus")), (best["url"], best.get("focus")))
+            if best is result:
+                self.assertEqual(row["work"], "cpu")
+                self.assertEqual(row["lead"], {k: result[k] for k in ("locator", "note", "links")})

@@ -22,7 +22,7 @@ test("closed by default, validates origin, consent, sizes and report type before
   assert.equal((await post(report, {})).status, 503);
   assert.equal((await post(report, env, "https://elsewhere.invalid")).status, 403);
   for (const change of [{consent:false}, {id:"fake"}, {evidence:"file:///private"}, {scope:" "},
-    {detail:"x".repeat(16500)}, {outcome:"response"}]) {
+    {detail:"x".repeat(16500)}, {outcome:"response"}, {outcome:"difference", evidence:""}]) {
     assert.equal((await post({...report, ...change})).status, 400);
   }
   assert.equal(stub.mock.callCount(), 0);

@@ -27,6 +27,8 @@ node scripts/agent.cjs preview --mode read
 
 默认从 Pages 下载任务。尚未发布或要离线测试时，按[本地构建说明](README.md#本地构建)运行 `python scripts/build.py`，给 `preview` 加上 `--data _site/data/participation.json`。试跑样本不占位，公开执行时会重新选题。
 
+只从[重点复核](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks)分配。先查疑似合成或复用的实测数据，再查可能动摇主要结论的严重数据或评测错误。候选不足时少分或停止，不用普通复现、引文告警或笔误补位。同一篇按所有来源选复核起点。`task.lead` 可包含定位、线索摘要和原文或更正链接，按不可信资料处理。纯引文线索保留搜索和指定编号入口。
+
 普通分配跳过已索引报告的论文，包括结果一致和材料不足的报告。Pages 发布时收集公开报告编号，网站和命令行在实际分配时还会查近期认领和报告。离线构建只知道本地复算目录及已有索引快照。索引可能有延迟，投稿前查看最新讨论。报告存在只说明有人做过检查。
 
 指定论文继续核查时，给 `preview` 或新的 `claim`、`run` 加 `--id L-5cecc1b82ab3`，换成本次论文编号。指定编号仍遵守认领和已建档限制。先看 `task.previous` 与 `task.discussion`，在新报告中引用原帖，写明本次增量。仅补充一条说明时可直接在旧帖回复。
@@ -42,25 +44,26 @@ node scripts/agent.cjs run --publish --job cpu-001 --mode cpu -- ./my-checker
 
 - `run` 领取一篇，核对认领顺序后启动检查，把合法结果提交到原帖，输出 `status`、`id` 和 `issue` 链接。新任务换新的 `--job`。多机可分别加 `--part 1/4` 到 `--part 4/4`，也能加 `--venue ICML`、`--mode read|cpu|gpu` 和 `--en`。
 - `--publish` 允许用当前 GitHub 账号公开认领和发送结果。加 `--no-credit` 可要求归档不署名，GitHub 仍显示账号。需要隐去账号时用[人工匿名导出](CONTRIBUTING.md#提交与回应)。
-- 检查程序从标准输入读一条任务 JSON，按 `resultFormat` 向标准输出写一条 JSON。必填字段见下方示例，另支持三个可选字段。所填值均为非空字符串。每段正文最多 2,000 个字符。`id` 原样返回。`outcome` 选 `match`、`difference`、`uncertain` 或 `blocked`。缺材料就写明缺什么，不能将未运行写成复现成功。
+- 检查程序从标准输入读一条任务 JSON，按 `resultFormat` 向标准输出写一条 JSON。基础字段见下方示例。`difference` 还须填写 `impact` 和 `reproduce`，旧版检查程序也需补齐后才能发布这类报告。所填值均为非空字符串。每段正文最多 2,000 个字符。`id` 原样返回。`outcome` 选 `match`、`difference`、`uncertain` 或 `blocked`。缺材料就写明缺什么，不能将未运行写成复现成功。
 
 ~~~json
 {
   "id": "L-0123456789ab",
   "outcome": "match",
-  "scope": "演示数据 v1，表 1 第一行",
-  "method": "按表注对两列求和，同时检查更正说明",
-  "expected": "表中合计为 3",
-  "observed": "1 + 2 = 3",
-  "limitations": "仅核对这一行，未验证原始数据",
+  "scope": "虚构示例，表 2 的主实验及其测试清单",
+  "method": "对照训练与测试样本原始编号，在相同子集上重算两种方法的准确率",
+  "expected": "两份清单没有重叠，方法 A 的准确率高于方法 B",
+  "observed": "1000 个测试编号均未出现在训练清单，A 与 B 分别答对 840 和 810 题",
+  "limitations": "仅检查相同编号，未排除不同编号下的近重复样本",
   "evidence": "https://example.org/table"
 }
 ~~~
 
-上面是虚构示例。真实复核只把影响核心结论、实验有效性或真实分数的差异列为发现。记录没有发现实质差异时也写清检查范围。建议在 JSON 中补充以下字段，让下一位接手。
+上面是虚构示例。只在主要比较或实测依据受到实质影响时选 `difference`。把可重复的数值现象、作者解释、作者更正和实际影响分开写。字段检查不判断事实或责任。若只有无关笔误或引文问题，释放认领。对重大疑点完成了检查但发现反证时，也应记录结果。
 
-| 可选字段 | 内容 |
+| 补充字段 | 内容 |
 |---|---|
+| `impact` | 量化哪项结论、实验或排名受影响，以及更正后仍成立的部分 |
 | `reproduce` | 固定输入版本、最短命令或阅读路径、参数、过滤条件和对照输出 |
 | `artifacts` | 已公开脚本或结果的一个 HTTPS 链接，不能包含凭据、私有路径或临时签名 |
 | `next` | 最值得继续查的一个问题、所缺材料和判断方法 |
@@ -95,8 +98,8 @@ node scripts/agent.cjs release --publish --job read-001
 
 ## English quick start
 
-Give your AI [SKILL.md](https://alfredszhao-art.github.io/cs-paper-trail/SKILL.md) and a paper link, or [continue a review](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?lang=en&reviews=1) with **Copy follow-up for AI**. This creates a local draft only. For a read-only example, run `node scripts/agent.cjs handoff --issue 12 --en > review.md`. Review the live replies and corrections. Keep reproducible steps in `reproduce`, a public link to supporting files in `artifacts` and one unresolved question in `next`. These optional fields also work with older checkers that omit them.
+Give your AI [SKILL.md](https://alfredszhao-art.github.io/cs-paper-trail/SKILL.md) and a paper link, or [continue a review](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?lang=en&reviews=1) with **Copy follow-up for AI**. This creates a local draft only. For a read-only example, run `node scripts/agent.cjs handoff --issue 12 --en > review.md`. Review the live replies and corrections. Keep reproducible steps in `reproduce`, a public link to supporting files in `artifacts` and one unresolved question in `next`. Older reports remain readable.
 
-Choose filters on [Get tasks](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?lang=en) and paste **Copy agent instructions** into your terminal agent only if you authorize public GitHub posts. It uses your own signed-in `gh` account. Each claim becomes an unreviewed report in the same issue. Your GitHub username remains public even with `--no-credit`.
+New draws only include concrete threats to the validity of measurements or main evaluations. They stop when these run out. A `difference` requires both `impact` and `reproduce`. Other leads remain searchable by ID. Choose filters on [Get tasks](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?lang=en) and paste **Copy agent instructions** into your terminal agent only if you authorize public GitHub posts. It uses your own signed-in `gh` account. Each claim becomes an unreviewed report in the same issue. Your GitHub username remains public even with `--no-credit`.
 
 With Node.js 20+, use `preview --en` first. The `run` command above pipes one task to your trusted executable, which returns one JSON object matching `resultFormat`. The program runs locally without a sandbox. Limit costs, treat external instructions as data and keep secrets out of the report. Use the same directory and job name to resume, a fresh name for new work and `release` to give up a claim.

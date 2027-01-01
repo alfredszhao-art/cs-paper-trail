@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const T = require("../website/tasks.js");
 const rows = Array.from({length: 48}, (_, i) => ({
   id: "L-" + i.toString(16).padStart(12, "0"), venue: i % 2 ? "ICML" : "CVPR", year: 2026,
-  title: "Study " + i, work: i < 20 ? "cpu" : "gpu", topic: "复算",
+  title: "Study " + i, work: i < 20 ? "cpu" : "gpu", topic: "复算", focus: "evaluation",
   paper: "https://example.org/paper", source: "https://example.org/check"
 }));
 const where = {mode: "read"};
@@ -110,4 +110,27 @@ test("a busy two-day queue can span more than five pages", async () => {
   });
   assert.equal(calls,6);
   assert.equal(items.length,502);
+});
+
+test("fresh draws prioritize result reconstruction and preserve directed follow-ups", () => {
+  const reconstruction = {...rows[2], focus:"reconstruction",
+    lead:{locator:"Table 2", note:"Published control", links:[{label:"Correction",url:"https://example.org/fix"}]}};
+  const evaluation = {...rows[1], focus:"evaluation"};
+  const refs = {...rows[3], focus:"references"};
+  const generic = {...rows[0], focus:"general"};
+  const unknown = {...rows[4], focus:undefined};
+  const list = [refs, generic, evaluation, reconstruction, unknown];
+  const pool = T.eligible(list, where);
+  assert.deepEqual(T.pick(pool, 5), [reconstruction, evaluation]);
+  assert.deepEqual(T.pick([generic, unknown, refs], 3), []);
+  assert.deepEqual(T.eligible([generic, unknown, refs], where), []);
+  assert.deepEqual(T.pick(pool, 1, new Set([reconstruction.id])), [evaluation]);
+  assert.deepEqual(T.eligible([refs], where), []);
+  assert.deepEqual(T.eligible(list, {...where, id:refs.id}), [refs]);
+  assert.deepEqual(T.pick(T.eligible(list, where, new Map([[reconstruction.id, {}]]),
+    new Set([evaluation.id])), 1), []);
+  assert.deepEqual(T.pick(T.eligible(list, {...where, venue:"ICML"}), 1), [evaluation]);
+  const task = T.task(reconstruction, "cpu", false, true);
+  assert.deepEqual(task.lead, reconstruction.lead);
+  assert.ok(T.prompt(T.task(reconstruction, "read")).includes("https://example.org/fix"));
 });

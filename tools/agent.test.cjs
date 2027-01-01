@@ -8,7 +8,7 @@ const {spawnSync} = require("node:child_process");
 const T = require("../website/tasks.js");
 const cli = path.resolve(__dirname, "../scripts/agent.cjs");
 const row = {id:"L-0123456789ab", venue:"ICML", year:2026, title:"Example", work:"cpu",
-  topic:"Table", paper:"https://example.org/paper", source:"https://example.org/check"};
+  topic:"Table", focus:"evaluation", paper:"https://example.org/paper", source:"https://example.org/check"};
 const result = {id:row.id, scope:"v1 Table 2", outcome:"match", method:"Recomputed sum",
   expected:"3", observed:"1 + 2 = 3", limitations:"One row only", evidence:row.paper};
 
@@ -211,6 +211,7 @@ test("checker failure keeps the claim for retry, with no public error dump", t =
 test("copied agent steps use only selected filters, a bounded count and unique job names", () => {
   const prompt = T.agentPrompt({mode:"cpu",venue:"ACM MM"}, 3, "012345abcdef", true);
   assert.equal(prompt.match(/claim --publish/g).length, 3);
+  assert.equal(prompt.match(/release --publish/g).length, 3);
   assert.equal(prompt.match(/submit --publish/g).length, 3);
   assert.match(prompt, /--venue "ACM MM" --en/);
   assert.equal(new Set(prompt.match(/--job pt-[a-z0-9-]+/g)).size, 3);
@@ -256,4 +257,22 @@ test("explicit follow-up claims use the requested paper and never replace a prev
   assert.equal(call("submit" + job).issue,claim.issue);
   assert.deepEqual(server().issues[0],old);
   assert.deepEqual(server().writes,["POST","PATCH"]);
+});
+
+test("a general queue cannot create a public claim or run a checker", t => {
+  const {call, server, write} = fixture(t);
+  write("data.json", JSON.stringify([{...row, focus:"general"}, {...row, id:"L-111111111111", focus:"references"}]));
+  call("run" + job, null, /No matching/);
+  assert.deepEqual(server().writes, []);
+});
+
+test("a difference requires reproducible steps and a material impact before the claim can be edited", t => {
+  const {call, server} = fixture(t);
+  const finding = {...result, outcome:"difference", observed:"The test split includes training samples"};
+  call("claim" + job);
+  call("submit" + job, {...finding, reproduce:"Join IDs"}, /impact and reproduce/);
+  call("submit" + job, {...finding, impact:"Ranking reversed"}, /impact and reproduce/);
+  assert.deepEqual(server().writes, ["POST"]);
+  call("submit" + job, {...finding, impact:"Ranking reversed", reproduce:"Join IDs and rescore disjoint subset"});
+  assert.match(server().issues[0].body, /Ranking reversed/);
 });

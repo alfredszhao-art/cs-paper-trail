@@ -24,6 +24,24 @@ class PaperLeads(unittest.TestCase):
                       "url": "https://example.org/report"}
         (self.root / "one.yaml").write_text(yaml.safe_dump(self.paper))
 
+    def test_focus_selects_a_check_without_promoting_the_evidence(self):
+        path = self.root / "one.yaml"
+        path.write_text(yaml.safe_dump({"defaults": {"focus": "evaluation"},
+                                       "papers": [{**self.paper, "focus": "reconstruction"}]}))
+        row, = load_leads([], self.root)
+        self.assertEqual(row["reports"][0]["focus"], "reconstruction")
+        self.assertEqual(row["status"], "unverified")
+        path.write_text(yaml.safe_dump({**self.paper, "focus": "unknown"}))
+        with self.assertRaisesRegex(ValueError, "focus"):
+            load_leads([], self.root)
+
+    def test_a_detailed_measurement_precedes_the_original_generic_lead_in_the_catalog(self):
+        (self.root / "two.yaml").write_text(yaml.safe_dump({
+            **self.paper, "url": "https://example.org/trace", "focus": "reconstruction"}))
+        row, = load_leads([], self.root)
+        self.assertEqual([r["url"] for r in row["reports"]], ["https://example.org/trace", self.paper["url"]])
+        self.assertEqual(row["status"], "unverified")
+
     def test_multiple_public_reports_stay_one_unverified_paper(self):
         batch = {"defaults": {"source": "Checklist"},
                  "papers": [self.paper, {**self.paper, "url": "https://example.org/response"}]}

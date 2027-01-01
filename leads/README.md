@@ -42,6 +42,15 @@
 | [评测讨论](benchmark-discussions.yaml) | 通过 [Benchmark Almanac](https://www.benchmarkalmanac.com/audits/) 查找原始研究、公开博客及更正，记录具体涉及的基准。 | 有些问题只涉及后来的数据版本、使用方式或外部打分服务，不能归到原论文作者身上。 |
 | [RefChecker](https://github.com/markrussinovich/refchecker-iclr2026/tree/0d097918df6dce3d3a8ea4a534df23e0085217da/reports) · [扫描清单](refchecker-scan.yaml) · [复查记录](refchecker-review.yaml) | 收入各会议清单列出的至少三条引文被标记的论文。按会议、年份、题名或论文网址关联，合并重复扫描。另收录获奖论文复查表中被保留的引文疑问。 | 对[复查表](https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md)覆盖的论文只采用复查后保留的疑问。其他扫描没有逐条复查，标记可能源于解析、译名或索引缺失。 |
 
+## 如何分配复核
+
+线索可选填 `focus`，只描述适合做哪种检查，不代表已确认问题。只有前两类进入[重点复核](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks)。标记前要能指出具体实测数据、主要比较或评测流程及其可能失效的原因。普通环境问题、未复现和引文告警不入选。分配程序在同一篇的所有线索中优先展示有复算依据的来源。同类任务随机分配，候选不足时不补普通任务。
+
+- `reconstruction` 有明确生成规则或可复算序列，可检查实验数据来源。注明页表、公开方法和已知更正。
+- `evaluation` 有具体依据追查可能使主要结果失效的实验记录、数据划分、计分或基线问题。
+- `general` 默认。仅索引，不自动分配。未填时也在此组。
+- `references` 仅有引文核对。可按编号指定，自动分配时跳过。
+
 ## 知乎与 X
 
 [搜知乎讨论](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=%E7%9F%A5%E4%B9%8E) · [搜 X 帖](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=X%E5%B8%96) · [搜 GitHub 读者提问](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96)

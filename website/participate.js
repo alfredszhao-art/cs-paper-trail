@@ -80,7 +80,9 @@ function dashboard(rows) {
   $("auto").onclick = e => {
     const key = Array.from(crypto.getRandomValues(new Uint8Array(6)), n => n.toString(16).padStart(2, "0")).join("");
     try {
-      copy(T.agentPrompt(current(), Number($("count").value), key, en), e.currentTarget);
+      const requested = Number($("count").value);
+      const count = Math.min(requested, candidates().length);
+      if (count) copy(T.agentPrompt(current(), count, key, en), e.currentTarget);
     } catch {
       $("notice").textContent = tr("请切换到全部会议再复制指令。", "Choose All venues before copying.");
     }
@@ -95,8 +97,11 @@ function dashboard(rows) {
   }
   function available() {
     const n = candidates().length;
-    $("availability").textContent = tr(n + " 篇候选。按来源建议任务类型，实际算力需求未知。分配后可另行公开认领。",
-      n + " candidates. Workloads are suggestions. Check actual costs first. Reserve your selection separately.");
+    $("availability").textContent = n
+      ? tr(n + " 篇待核。只分配实验数据来源或评测有效性有具体疑点的论文。请先确认实际算力需求。",
+        n + " candidates with specific concerns about measurements or evaluation. Verify costs before starting.")
+      : tr("暂无符合条件的重点任务。可更换筛选条件或接续已有复核。",
+        "No matching priority checks. Change filters or continue an existing review.");
     draw.disabled = !n;
     $("auto").disabled = !n;
   }
@@ -122,6 +127,7 @@ function dashboard(rows) {
       const card = node("article", undefined, "task-card"), links = references(row);
       card.append(citation(row), node("h3", row.title), node("p", row.topic),
         node("p", T.modes[mode][Number(en)]));
+      if (row.lead?.locator) card.append(node("p", row.lead.locator, "muted"));
       const claim = reserved.get(row.id);
       if (reported.has(row.id)) card.append(node("p", tr("已有新报告，请先看讨论。", "A report is available. Check the discussion first."), "muted"));
       if (claim) card.append(link(tr("已认领 · ", "Reserved · ") + claim.name + " #" + claim.number +
@@ -254,15 +260,19 @@ function composer(row) {
       if (kind === "response") group.append(node("p", tr(
         "请说明与论文的关系，提供可以公开核对的依据。署名和身份为发帖者自述。",
         "Describe your role and link public evidence where possible. Authorship is self-declared.")));
-      const label = kind === "report" ? tr("复算步骤、预期和实际、反证与局限、下一步（可附公开脚本链接）", "Steps, expected vs observed, counterevidence, limits and next check. Link public scripts if available.") :
+      const label = kind === "report" ? tr("复算步骤、主要结果受到的影响、仍成立的结论、反证与局限", "Steps, impact on the main result, what still holds, counterevidence and limits") :
         kind === "response" ? tr("澄清、解释或更正", "Clarification or correction") : tr("问题、补充或不同解释", "Question, evidence or a different interpretation");
       fields.detail = field(group, label, "textarea", true);
       if (kind !== "comment") {
-        fields.proof = field(group, tr("公开依据链接（可选）", "Public evidence URL (optional)"), "url", false, 800);
+        const proofLabel = kind === "report"
+          ? tr("公开依据链接（报告重大差异时必填）", "Public evidence URL (required for a material discrepancy)")
+          : tr("公开依据链接（可选）", "Public evidence URL (optional)");
+        fields.proof = field(group, proofLabel, "url", false, 800);
         fields.proof.placeholder = "https://…";
         fields.proof.pattern = "https://.+";
       }
       if (kind === "report") {
+        fields.outcome.onchange = () => { fields.proof.required = fields.outcome.value === "difference"; };
         fields.credit = field(group, tr("报告署名", "Report credit"), "select");
         fields.credit.append(
           new Option(tr("GitHub 账号", "GitHub username"), "github"),
@@ -545,6 +555,7 @@ async function start() {
     for (const el of document.querySelectorAll("[data-en]")) el.textContent = el.dataset.en;
     $("lang").textContent = "中文";
     $("home").href = "./?lang=en";
+    $("priority").href += "&lang=en";
     $("queue").href += "?lang=en";
   }
   const response = await fetch("data/participation.json");

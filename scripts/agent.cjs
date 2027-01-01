@@ -18,7 +18,7 @@ const help = [
   "node scripts/agent.cjs release --job NAME --publish",
   "node scripts/agent.cjs status --job NAME",
   "Filters: --mode read|cpu|gpu --venue ICML --part 1/4 --data FILE --en --id L-0123456789ab",
-  "Default draws skip known reports. Use --id for a specific follow-up, including a previously checked paper.",
+  "Default draws only include flagged measurement or evaluation checks without reports. Use --id to follow up.",
   "Use one job name per paper. Retry with the same name from the same directory.",
   "Only --publish writes to GitHub. Your gh account is public even with --no-credit.",
   "Checkers are trusted local executables, not sandboxed. See AGENT_GUIDE.md."
@@ -28,14 +28,15 @@ const fields = {
   observed: "实际 / Observed", limitations: "局限 / Limitations", evidence: "公开依据 / Evidence"
 };
 const optional = {
-  reproduce: "复算步骤 / Reproduction", artifacts: "复核材料 / Materials", next: "下一步 / Next check"
+  impact: "实质影响 / Impact", reproduce: "复算步骤 / Reproduction", artifacts: "复核材料 / Materials", next: "下一步 / Next check"
 };
 const resultFormat = {
   id: "exact task id", outcome: Object.keys(T.outcomes).join("|"),
-  scope: "version and location", method: "what you checked, including counterevidence",
+  scope: "primary claim, version and location", method: "what you checked, including counterevidence and corrections",
   expected: "public claim or control", observed: "what you actually found",
   limitations: "uncertainty and missing materials", evidence: "one public HTTPS URL",
-  reproduce: "optional: pinned inputs, steps or commands, control and output",
+  impact: "required for difference: affected primary result, changed comparison and what still holds",
+  reproduce: "required for difference: pinned inputs, steps or commands, control and output",
   artifacts: "optional: existing public HTTPS URL for shareable scripts or results",
   next: "optional: one outstanding question, evidence needed and how to interpret it"
 };
@@ -46,6 +47,8 @@ function report(job, raw) {
   if (result?.id !== job.task.id || typeof result.outcome !== "string" ||
       !Object.hasOwn(T.outcomes, result.outcome) || Object.keys(result).some(k => !Object.hasOwn(resultFormat, k)))
     throw Error("Wrong task ID, outcome or extra fields. Follow resultFormat.");
+  if (result.outcome === "difference" && (!result.impact || !result.reproduce))
+    throw Error("A material difference needs impact and reproduce. Do not submit minor discrepancies.");
   const lines = ["Agent 自动提交 · 未经人工核验 / Automated check · unreviewed",
     job.noCredit ? "归档不署名 / No archive credit" : "署名 / Credit · GitHub poster",
     T.outcomes[result.outcome].join(" / ")];
@@ -111,8 +114,8 @@ async function choose(opt, items) {
   const [part, parts] = opt.part.split("/").map(Number);
   const rows = await queue(opt);
   const pool = T.eligible(rows, {...opt, part, parts}, T.claimed(items), T.reported(items));
-  const [row] = T.pick(pool, 1);
-  if (!row) throw Error("No matching tasks free. Try another venue or partition.");
+  const row = opt.id ? pool[0] : T.pick(pool, 1)[0];
+  if (!row) throw Error("No matching tasks free for a material check. Try another venue or partition.");
   if (opt.id) {
     row.review_issues ||= [];
     for (const i of items) {

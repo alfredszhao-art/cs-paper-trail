@@ -8,25 +8,29 @@ papers:
 - title: A Bayesian Nonparametric Framework for Private, Fair, and Balanced Tabular Data Synthesis
   year: 2026
   paper: https://openreview.net/forum?id=j0czDrEnFc
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #16600 · j0czDrEnFc · pp. 35, 36'
 - title: 'Adaptive Reward Routing: Dynamic Multi-Reward Optimization for Joint Audio-Video Diffusion via Forward-Process RL'
   year: 2027
   paper: https://openreview.net/forum?id=vW2hr4Awpk
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 不同实验曲线的缩放关系
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #5840 · vW2hr4Awpk · Fig. 4(a)'
 - title: 'AdaUpMoE: Adaptive Fine-grained Compression of Upcycled MoE Models'
   year: 2027
   paper: https://openreview.net/forum?id=3i0T7NzSqi
-  topic: 图表或结果对照
+  focus: evaluation
+  topic: 跨论文重复的实验读数
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #33383 · 3i0T7NzSqi · appendix per-seed table'
 - title: 'AgentMath: Empowering Mathematical Reasoning for Large Language Models via Tool-Augmented Agent'
   year: 2026
   paper: https://openreview.net/forum?id=e2s7YHeVZW
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #18148 · e2s7YHeVZW · p. 9'
 - title: 'AIS-Bench: An AI Scientist Benchmark for Autonomous Scientific Discovery'
@@ -38,37 +42,43 @@ papers:
 - title: 'AlphaDreamer: Model-Predictive Prefix Planning for Formulaic Alpha Discovery'
   year: 2027
   paper: https://openreview.net/forum?id=hvN9PUG7VG
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 不同实验曲线的缩放关系
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #11870 · hvN9PUG7VG · #11870 Fig. 3a, #12174 Fig. 2'
 - title: 'Beyond Static Interpretability: Anticipating Post-SFT Mechanisms from Pre-SFT Parameters for Better Tuning'
   year: 2027
   paper: https://openreview.net/forum?id=CONFJT1Bkx
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #1916 · CONFJT1Bkx · Fig. 6, p. 19'
 - title: 'Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining'
   year: 2027
   paper: https://openreview.net/forum?id=XQ4fu2Go1z
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #28544 · XQ4fu2Go1z · Fig. 8, p. 18'
 - title: 'Bitrate-Constrained DRO: Beyond Worst Case Robustness To Unknown Group Shifts'
   year: 2023
   paper: https://openreview.net/forum?id=2QzNuaRHn4Z
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #6129 · 2QzNuaRHn4Z · p. 9'
 - title: 'Bootstrap Your Own Noise: Denoising and Latent Prediction Cooperate Only When Noise Is Informative and Alignment Is Gated'
   year: 2027
   paper: https://openreview.net/forum?id=FX2vBjYfZN
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #33939 · FX2vBjYfZN · Fig. 3, p. 9'
 - title: Bridging the Gap between Variational Inference and Stochastic Gradient MCMC in Function Space
   year: 2025
   paper: https://openreview.net/forum?id=bNVbOS3lrl
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 不同实验曲线的缩放关系
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #9299 · bNVbOS3lrl · Fig. 7 vs ICLR 2024 WdhtdjoaVw'
 - title: 'Broximal Gradient Descent: A Projection-Free Sister of Projected Gradient Descen'
@@ -80,37 +90,43 @@ papers:
 - title: 'Calibration Is Grouping: VR-SAG with Intra-Group Variance Control and Logit-Cluster Evaluation'
   year: 2027
   paper: https://openreview.net/forum?id=zobgEn3cul
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #32035 · zobgEn3cul · Fig. 6, p. 20'
 - title: 'CL-DPS: A Contrastive Learning Approach to Blind Nonlinear Inverse Problem Solving via Diffusion Posterior Sampling'
   year: 2026
   paper: https://openreview.net/forum?id=KoLYNHJRBY
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #32 · KoLYNHJRBY · p. 10'
 - title: 'CO2: Efficient Distributed Training with Full Communication-Computation Overlap'
   year: 2024
   paper: https://openreview.net/forum?id=ZO5cn4IfaN
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #2582 · ZO5cn4IfaN · pp. 7, 16'
 - title: 'CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution'
   year: 2027
   paper: https://openreview.net/forum?id=7UXKgr1Akp
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #30277 · 7UXKgr1Akp · Fig. 5b, Fig. 8b, pp. 9, 32'
 - title: Dealing with Non-Stationarity in MARL via Trust-Region Decomposition
   year: 2022
   paper: https://openreview.net/forum?id=XHUxf5aRB3s
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #2975 · XHUxf5aRB3s · pp. 8, 20'
 - title: 'DeepSADR: Deep Transfer Learning with Subsequence Interaction and Adaptive Readout for Cancer Drug Response Prediction'
   year: 2026
   paper: https://openreview.net/forum?id=jrFJWpDZvq
-  topic: 基线比较
+  focus: evaluation
+  topic: 基线数值与原始报告的差异
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #17585 · jrFJWpDZvq · CODE-AE (Table 1 and Table 6)'
 - title: 'Diagnosing Recoverability: Suppression-Like vs. Overwrite-Like Capability Loss in LLM Post-Training'
@@ -122,25 +138,29 @@ papers:
 - title: 'DiffRTL: Differential Reward Models for Synthesis-Efficient Reinforcement Learning of RTL Optimizers'
   year: 2027
   paper: https://openreview.net/forum?id=tcsQppcisk
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #56730 · tcsQppcisk · Fig. 3 (top right), p. 7'
 - title: Discrete Adjoint Matching
   year: 2026
   paper: https://openreview.net/forum?id=VXB4xxAgOf
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #15413 · VXB4xxAgOf · p. 32'
 - title: 'DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR'
   year: 2027
   paper: https://openreview.net/forum?id=FSBDGqCv9R
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #52737 · FSBDGqCv9R · Fig. 1, pp. 2, 21'
 - title: 'DuoDiscover: Code Optimization by Discovering What to Optimize and How to Evaluate'
   year: 2027
   paper: https://openreview.net/forum?id=8ToDSnOfqT
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #22401 · 8ToDSnOfqT · Fig. 12a, p. 29'
 - title: 'ENGRAM: Associative Recall for Prolonged Test-Time Adaptation'
@@ -152,13 +172,15 @@ papers:
 - title: 'Entropy Flow Graphs: Analytic Spatio-Temporal Graph Representations for No-Reference Video Quality Assessment'
   year: 2027
   paper: https://openreview.net/forum?id=H2CxkGecWg
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #19173 · H2CxkGecWg · Fig. 4 (middle), p. 6'
 - title: Every Step Counts in RL for Diffusion Language Models
   year: 2027
   paper: https://openreview.net/forum?id=KqZWjDn0td
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #35664 · KqZWjDn0td · Fig. 3, p. 6'
 - title: 'Faithful by Construction: Hierarchy-Aware Decision Rules for Better Mistakes'
@@ -170,49 +192,57 @@ papers:
 - title: 'FocusDreamer: Task-Directed Model-Based Reinforcement Learning Guided by Return Relevance'
   year: 2027
   paper: https://openreview.net/forum?id=bTFXpRaA8A
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #17728 · bTFXpRaA8A · Fig. 5b, p. 18'
 - title: 'GALAX: Graph-Augmented Language Model for Explainable Reinforcement-Guided Subgraph Reasoning in Precision Medicine'
   year: 2026
   paper: https://openreview.net/forum?id=ADFXCeYXvR
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #9691 · ADFXCeYXvR · pp. 18, 19, 23'
 - title: 'GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics'
   year: 2027
   paper: https://openreview.net/forum?id=0AdawuC1tj
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #23429 · 0AdawuC1tj · Fig. 4, p. 17'
 - title: 'GeMS-SC: Learning a Cross-Attentive State-Skill Policy for Runtime Graph-Memory Control in Long-Horizon Agents'
   year: 2027
   paper: https://openreview.net/forum?id=vFndAgYUwc
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #43161 · vFndAgYUwc · Fig. 6, p. 37'
 - title: 'GPS: Geometry-aware and Peripheral-background Synergy for Cross-Domain Few-Shot Medical Image Segmentation'
   year: 2027
   paper: https://openreview.net/forum?id=1oxXmuogPk
-  topic: 图表或结果对照
+  focus: evaluation
+  topic: 跨论文重复的实验读数
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #58418 · 1oxXmuogPk · Tables 1–2'
 - title: 'Gradient as Behavior Fingerprint: Stable Sequential Model Editing via Gradient Drift Regularization'
   year: 2027
   paper: https://openreview.net/forum?id=SMBFj6xJeQ
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #11480 · SMBFj6xJeQ · Fig. 7(a), p. 29'
 - title: 'GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives'
   year: 2027
   paper: https://openreview.net/forum?id=xvloOO0IWo
-  topic: 图表或结果对照
+  focus: evaluation
+  topic: 跨论文重复的实验读数
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #4097 · xvloOO0IWo · baseline tables, data and appendix text'
 - title: 'GRVM: Goal-Relative Value Modeling Beyond Temporal Progress for Robot Manipulation'
   year: 2027
   paper: https://openreview.net/forum?id=qZf5wk7p0F
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #13033 · qZf5wk7p0F · Fig. 5, p. 8'
 - title: 'Hierarchical Contrastive Control: Learning Subgoals via Future-State Density Estimation'
@@ -224,67 +254,78 @@ papers:
 - title: Improved Adversarial Diffusion Compression for Real-World Video Super-Resolution
   year: 2026
   paper: https://openreview.net/forum?id=U2SJE6W3wT
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #999 · U2SJE6W3wT · p. 17'
 - title: 'LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning'
   year: 2027
   paper: https://openreview.net/forum?id=8QDrmv2Qn9
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #16882 · 8QDrmv2Qn9 · Fig. 5, p. 29'
 - title: Learning AND–OR Templates for Compositional Representation in Art and Design
   year: 2026
   paper: https://openreview.net/forum?id=cJ4h1FhChe
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #11270 · cJ4h1FhChe · pp. 20, 21'
 - title: 'Mantis: Mamba-native Tuning is Efficient for 3D Point Cloud Foundation Models'
   year: 2027
   paper: https://openreview.net/forum?id=5niUOG4ceT
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #28656 · 5niUOG4ceT · Fig. 9, p. 24'
 - title: 'MasterStudyBench: Can Agents Paint a Painting, or Only Replay Its Pixels?'
   year: 2027
   paper: https://openreview.net/forum?id=nLXlq5njgS
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #47217 · nLXlq5njgS · Fig. 3a-c, p. 8'
 - title: Maximizing Incremental Information Entropy for Contrastive Learning
   year: 2026
   paper: https://openreview.net/forum?id=XL7ValpExh
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #12571 · XL7ValpExh · p. 10'
 - title: Modulating Language Model Reinforcement Learning with Internal Dynamics
   year: 2027
   paper: https://openreview.net/forum?id=5MORDsKLoJ
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #42518 · 5MORDsKLoJ · Fig. 2b, p. 5'
 - title: 'MoL: Adaptive Mixture-of-Length Reasoning for Efficient Question Answering with Context'
   year: 2026
   paper: https://openreview.net/forum?id=oWWAeLEdE3
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #12255 · oWWAeLEdE3 · p. 17'
 - title: 'MoLan: Motion-Language Understanding and Generation for Traffic Simulation'
   year: 2027
   paper: https://openreview.net/forum?id=Gerho7PViH
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #14354 · Gerho7PViH · Fig. 6(a), p. 16'
 - title: 'Mosaic: Multi-Session Agentic Reinforcement Learning'
   year: 2027
   paper: https://openreview.net/forum?id=QORmIdG82Z
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #12933 · QORmIdG82Z · Fig. 4(d), p. 8'
 - title: Neural Exploratory Landscape Analysis for Meta-Black-Box-Optimization
   year: 2025
   paper: https://openreview.net/forum?id=EEI5R89Cmv
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #5530 · EEI5R89Cmv · p. 8'
 - title: 'Not All Privilege Is Distillable: Calibrating Teacher Corrections for Few-Step Video Generation'
@@ -296,19 +337,22 @@ papers:
 - title: 'OmniPortrait: Fine-Grained Personalized Portrait Synthesis via Pivotal Optimization'
   year: 2026
   paper: https://openreview.net/forum?id=DVmR3Ij0ap
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #5817 · DVmR3Ij0ap · p. 19'
 - title: 'OmniVR: Joint Audio-Video Conditional Generation for Archival Footage Restoration'
   year: 2027
   paper: https://openreview.net/forum?id=5ufwDMSmQT
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #3793 · 5ufwDMSmQT · Fig. 30, p. 62'
 - title: 'One for Two: A Unified Framework for Imbalanced Graph Classification via Dynamic Balanced Prototype'
   year: 2026
   paper: https://openreview.net/forum?id=MraQM41SNS
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #939 · MraQM41SNS · p. 27'
   links:
@@ -319,25 +363,29 @@ papers:
 - title: 'One Size Fits None: Exercise-Adaptive Cognitive Route Induction for Cognitive Diagnosis with LLM Supervision'
   year: 2027
   paper: https://openreview.net/forum?id=CYM1zEOfZi
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #60340 · CYM1zEOfZi · Fig. 13, p. 23'
 - title: 'OpenSIR: Open-Ended Self-Improving Reasoner'
   year: 2027
   paper: https://openreview.net/forum?id=C5y0EAtAV9
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #44059 · C5y0EAtAV9 · Fig. 17, p. 20'
 - title: 'Overshoot and Shrinkage in Classifier-Free Guidance: From Theory to Practice'
   year: 2026
   paper: https://openreview.net/forum?id=cNsoOr1hTH
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #16647 · cNsoOr1hTH · pp. 9, 36, 39'
 - title: 'PRO-MOF: Policy Optimization with Universal Atomistic Models for Controllable MOF Generation'
   year: 2026
   paper: https://openreview.net/forum?id=BIzrFlp0hv
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #10487 · BIzrFlp0hv · pp. 8, 9'
   links:
@@ -346,19 +394,22 @@ papers:
 - title: 'Probing to Refine: Reinforcement Distillation of LLM Reasoners via Explanatory Inversion'
   year: 2026
   paper: https://openreview.net/forum?id=rkIw2GqYEt
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #12954 · rkIw2GqYEt · p. 8'
 - title: Process Reward Informed Tree Rollout for Effective Multi-Turn RL
   year: 2027
   paper: https://openreview.net/forum?id=CpPTXbK9Xv
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #51253 · CpPTXbK9Xv · Fig. 3, p. 8'
 - title: Progressive Agent Skill Generation via Reinforcement Learning
   year: 2027
   paper: https://openreview.net/forum?id=V1zG5WErz2
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #1431 · V1zG5WErz2 · Fig. 2(a), p. 8'
   links:
@@ -367,7 +418,8 @@ papers:
 - title: 'Q-SFT: Q-Learning for Language Models via Supervised Fine-Tuning'
   year: 2025
   paper: https://openreview.net/forum?id=v4MTnPiYXY
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 不同实验曲线的缩放关系
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #11981 · v4MTnPiYXY · Fig. 3 vs ICLR 2024 GnOLWS4Llt'
 - title: 'ReAl: Refine neural operators via aligning dynamical flow'
@@ -379,73 +431,85 @@ papers:
 - title: Reversible Primitive–Composition Alignment for Continual Vision–Language Learning
   year: 2026
   paper: https://openreview.net/forum?id=eiTy6AYeQi
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #9572 · eiTy6AYeQi · p. 9'
 - title: 'SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation'
   year: 2026
   paper: https://openreview.net/forum?id=hC9Ny8iMLi
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #9957 · hC9Ny8iMLi · pp. 21, 22'
 - title: 'Scaffolding Minds: Optimizing Latent Visual Target Representations for Multimodal Reasoning'
   year: 2027
   paper: https://openreview.net/forum?id=xyIDJGaPB5
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #16885 · xyIDJGaPB5 · Fig. 2, p. 2'
 - title: 'SEED-SET: Scalable Evolving Experimental Design for System-level Ethical Testing'
   year: 2026
   paper: https://openreview.net/forum?id=lfsjVdi72l
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 不同实验曲线的缩放关系
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #13745 · lfsjVdi72l · Fig. 18 vs Neye9jlM73'
 - title: Sensitivity-Constrained Fourier Neural Operators for Forward and Inverse Problems in Parametric Differential Equations
   year: 2025
   paper: https://openreview.net/forum?id=DPzQ5n3mNm
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #10470 · DPzQ5n3mNm · pp. 6, 21'
 - title: 'Show or Stow: Learning Evidence Admission from Stage-Specific Utility in Multi-Agent Search'
   year: 2027
   paper: https://openreview.net/forum?id=PFfM7tEwTn
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #9724 · PFfM7tEwTn · Fig. 5, p. 9'
 - title: Simplicial Embeddings Improve Sample Efficiency in Actor–Critic Agents
   year: 2026
   paper: https://openreview.net/forum?id=mCpq1GCKxA
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #18504 · mCpq1GCKxA · pp. 9, 37, 38, 45'
 - title: SNAPHARD CONTRAST LEARNING
   year: 2026
   paper: https://openreview.net/forum?id=4cZvjp8Iwk
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #14893 · 4cZvjp8Iwk · p. 9'
 - title: 'SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism'
   year: 2026
   paper: https://openreview.net/forum?id=BrnlCSqO6n
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #12802 · BrnlCSqO6n · p. 10'
 - title: 'SPRA: Scaffold-Preserving Representation Alignment for Robust Socratic Tutors'
   year: 2027
   paper: https://openreview.net/forum?id=kUdSgVshAm
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #38556 · kUdSgVshAm · Fig. 7a, p. 9'
 - title: 'SRFT: A Single-Stage Method with Supervised and Reinforcement Fine-Tuning for Reasoning'
   year: 2026
   paper: https://openreview.net/forum?id=n6E0r6kQWQ
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #1626 · n6E0r6kQWQ · pp. 6, 18'
 - title: 'STEPS: Selective On-Policy Self-Distillation for Reasoning'
   year: 2027
   paper: https://openreview.net/forum?id=1GB4DBIf4p
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #1539 · 1GB4DBIf4p · Fig. 4, Table 2, p. 7'
   links:
@@ -456,49 +520,57 @@ papers:
 - title: 'TabStruct: Measuring Structural Fidelity of Tabular Data'
   year: 2026
   paper: https://openreview.net/forum?id=XOPH34Extq
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #2769 · XOPH34Extq · p. 43'
 - title: 'Taming Hierarchical Image Coding Optimization: A Spectral Regularization Perspective'
   year: 2026
   paper: https://openreview.net/forum?id=lO6I66lweK
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #10905 · lO6I66lweK · p. 8'
 - title: 'The Curvature Floor: A Geometric Criterion for Early Stopping'
   year: 2027
   paper: https://openreview.net/forum?id=H7gWOcdqWj
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #42897 · H7gWOcdqWj · Fig. 1(c), p. 2'
 - title: Time-Gated Multi-Scale Flow Matching for Time-Series Imputation
   year: 2026
   paper: https://openreview.net/forum?id=txvc61ONbs
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #20132 · txvc61ONbs · pp. 17, 19'
 - title: 'Time-LLM: Time Series Forecasting by Reprogramming Large Language Models'
   year: 2024
   paper: https://openreview.net/forum?id=Unb5CVPtae
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 不同实验曲线的缩放关系
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #4366 · Unb5CVPtae · M4 showcase vs 7oLshfEIC2'
 - title: 'TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting'
   year: 2024
   paper: https://openreview.net/forum?id=7oLshfEIC2
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 不同实验曲线的缩放关系
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #680 · 7oLshfEIC2 · M4 showcase vs Unb5CVPtae'
 - title: 'Timing is Everything: Learning to Act Selectively with Costly Actions and Budgetary Constraints'
   year: 2023
   paper: https://openreview.net/forum?id=_BoPed4tYww
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #4210 · _BoPed4tYww · p. 8'
 - title: 'TokenCast: Forecasting Token Consumption During LLM Agent Execution'
   year: 2027
   paper: https://openreview.net/forum?id=4ZVWEhcgT4
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #22873 · 4ZVWEhcgT4 · Fig. 5b/5f, p. 9'
   links:
@@ -507,7 +579,8 @@ papers:
 - title: 'Towards Generalizable Reasoning: Group Causal Counterfactual Policy Optimization for LLMs'
   year: 2027
   paper: https://openreview.net/forum?id=A74TiwMI64
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #11105 · A74TiwMI64 · Fig. 4, Fig. 5(b), p. 8'
 - title: Towards Hierarchical Invariant Semantics for Inductive Knowledge Graph Reasoning
@@ -519,13 +592,15 @@ papers:
 - title: Towards High Data Efficiency in Reinforcement Learning with Verifiable Reward
   year: 2026
   paper: https://openreview.net/forum?id=sruA4AZmZI
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #1876 · sruA4AZmZI · p. 7'
 - title: Tree-Wasserstein Distance for High Dimensional Data with a Latent Feature Hierarchy
   year: 2025
   paper: https://openreview.net/forum?id=nYjAzwor9R
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #9361 · nYjAzwor9R · p. 33'
 - title: Uncertainty-Driven Trustworthy Multi-modal Information Bottleneck Clustering
@@ -543,12 +618,14 @@ papers:
 - title: 'Video-KTR: Reinforcing Video Reasoning via Key Token Attribution'
   year: 2026
   paper: https://openreview.net/forum?id=p0sDIEsYG3
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #15586 · p0sDIEsYG3 · p. 15'
 - title: 'Where Credit Lands: Verifiable Step Credit for Bounded-Memory EHR Agents'
   year: 2027
   paper: https://openreview.net/forum?id=Qm9lrLBdxp
-  topic: 图表与实验记录
+  focus: evaluation
+  topic: 实验曲线与随机序列的对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #7868 · Qm9lrLBdxp · Fig. 6, p. 22'

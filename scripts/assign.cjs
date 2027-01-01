@@ -22,7 +22,7 @@ async function main() {
   const recent = opt.offline ? [] : await tasks.recent();
   const pool = tasks.eligible(rows, {...opt, part, parts}, tasks.claimed(recent), tasks.reported(recent));
   const selected = tasks.pick(pool, Number(opt.count));
-  if (!selected.length) throw Error("No matching tasks");
+  if (!selected.length) throw Error("No matching priority tasks. Try another venue or partition.");
   if (opt.offline) console.error("Offline sample only. Public claims have not been checked.");
   console.error("Not reserved. Confirm on GitHub before starting a costly run:\n" + tasks.claimURL(selected));
   for (const row of selected) console.log(JSON.stringify(tasks.task(row, opt.mode, opt.en)));

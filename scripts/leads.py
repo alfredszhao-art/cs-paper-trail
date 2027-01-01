@@ -11,6 +11,15 @@ from .progress import forum_id
 from .validate import fields, require, url
 
 
+# The order selects a starting point for a review, never a verdict on the paper.
+REVIEW_FOCUS = ("references", "general", "evaluation", "reconstruction")
+
+
+def review_priority(report):
+    focus = report.get("focus", "general")
+    return REVIEW_FOCUS.index(focus), focus in ("reconstruction", "evaluation") and bool(report.get("links"))
+
+
 def title_key(title):
     return re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", title).casefold())
 
@@ -43,6 +52,8 @@ def records(path):
             value = row["credit"]
             require(isinstance(value, str) and len(value) <= 80 and len(value.splitlines()) <= 1,
                     "贡献者署名需为 80 字符内的单行文本")
+        if "focus" in row:
+            require(row["focus"] in REVIEW_FOCUS, "Unknown review focus")
         if "claim" in row:
             fields(row, "claim")
         if "publication_status" in row:
@@ -110,7 +121,7 @@ def load_leads(cases, directory=ROOT / "leads"):
             entry["case_id"] = entry["case_id"] or case_id
             if any(report["url"] == r["url"] for report in entry["reports"]):
                 continue
-            report = {k: r[k] for k in ("url", "topic", "claim", "note", "locator", "overview", "links",
+            report = {k: r[k] for k in ("url", "topic", "focus", "claim", "note", "locator", "overview", "links",
                                         "recorded_at", "credit", "publication_status")
                       if r.get(k)}
             report["source"] = r.get("source") or urlsplit(r["url"]).hostname
@@ -126,6 +137,8 @@ def load_leads(cases, directory=ROOT / "leads"):
     # A notice describes the published version, never the merits of a report.
     # Linked cases retain their own source-backed timeline and disposition.
     for paper in papers.values():
+        # Use the same first public source on catalog cards and in the task feed.
+        paper["reports"].sort(key=review_priority, reverse=True)
         if not paper["case_id"]:
             outcomes = {r["publication_status"] for r in paper["reports"] if "publication_status" in r}
             require(len(outcomes) <= 1, f"{paper['id']} 出版状态冲突，请核对版本和来源")

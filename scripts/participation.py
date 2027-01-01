@@ -5,6 +5,8 @@ from io import BytesIO
 from urllib.parse import urlsplit
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
+from .leads import review_priority
+
 
 def review_zip(folder):
     """Package only named public files, never the working directory or a symlink."""
@@ -54,6 +56,8 @@ def index_reviews(cases, papers, root):
 
 def workload(report):
     """Suggest a starting point. Never infer required hardware or a verdict."""
+    if report.get("focus") == "reconstruction":
+        return "cpu"
     source = urlsplit(report["url"])
     if ((source.hostname == "github.com" and re.fullmatch(r"/[^/]+/[^/]+/issues/\d+/?", source.path)
          and "复现" in report.get("topic", "")) or
@@ -74,8 +78,13 @@ def participation(cases, papers):
         if row.get("review_issues"):
             item["review_issues"] = row["review_issues"]
         if "reports" in row:
-            report = row["reports"][0]
+            # A generic scan is often imported before a specific result or correction.
+            report = max(row["reports"], key=review_priority)
             item.update(source=report["url"], topic=report.get("topic") or report["source"])
+            if report.get("focus"):
+                item["focus"] = report["focus"]
+                if report["focus"] in ("reconstruction", "evaluation"):
+                    item["lead"] = {k: report[k] for k in ("locator", "note", "links") if k in report}
             if row.get("case_id"):
                 item["case_id"] = row["case_id"]
             else:

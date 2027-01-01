@@ -1,4 +1,5 @@
 defaults:
+  focus: references
   recorded_at: '2027-01-01T07:18:20+00:00'
   source: RefChecker · 逐条复查记录
   topic: 引文元数据对照

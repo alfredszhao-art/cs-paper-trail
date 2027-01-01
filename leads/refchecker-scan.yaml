@@ -1,4 +1,5 @@
 defaults:
+  focus: references
   recorded_at: '2027-01-01T07:18:20+00:00'
   source: RefChecker · 自动扫描
   topic: 引文匹配待核

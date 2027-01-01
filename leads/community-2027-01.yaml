@@ -70,6 +70,7 @@ papers:
   paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/11c483499c285f30daf832c17dc752bd-Abstract-Conference.html
   source: 社区讨论 · GitHub Issues
   url: https://github.com/UCSC-VLAA/MedTrinity-25M/issues/26
+  focus: evaluation
   topic: 数据划分与评测
   note: 提问者报告 VQA-RAD 测试集与训练样本重合。仓库合作者确认旧评测误用了含训练样本的测试集，称训练划分正确，已更换测试集、重评并更新论文。
   links:
@@ -92,6 +93,7 @@ papers:
   paper: https://ojs.aaai.org/index.php/AAAI/article/view/28153
   source: 社区讨论 · GitHub Issues
   url: https://github.com/jiaq-liu/UCAD/issues/27
+  focus: evaluation
   topic: 模型选择与测试集
   note: 提问者指出 run_ucad.py 根据测试集 AUROC 更新各任务的记忆特征。维护者解释这是为了保留当前任务的最优状态，并提出各任务固定训练轮数的替代方案。
   links:
@@ -369,6 +371,7 @@ papers:
   paper: https://openaccess.thecvf.com/content/ICCV2021/papers/Shou_Generic_Event_Boundary_Detection_A_Benchmark_for_Event_Segmentation_ICCV_2021_paper.pdf
   source: 社区讨论 · GitHub Issues
   url: https://github.com/StanLei52/GEBD/issues/2
+  focus: evaluation
   topic: 事件检测基线计分
   note: 提问者指出评测代码对列表做乘法时重复了元素，未按比例缩放帧号。维护者确认影响 Kinetics-GEBD 和 TAPOS 上的 PA 基线，并公布更新后的评测。
   links:
@@ -415,6 +418,7 @@ papers:
   paper: https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123540341.pdf
   source: 社区讨论 · GitHub Issues
   url: https://github.com/hzxie/GRNet/issues/8
+  focus: evaluation
   topic: 点云补全与模型选择
   note: 复现者发现预训练模型在测试集上的距离指标优于验证集。维护者称所讨论的模型按测试集表现选择，另说明 Completion3D 基准按验证集选择。
   links:
@@ -526,6 +530,7 @@ papers:
   paper: https://proceedings.mlr.press/v97/verma19a.html
   source: 社区讨论 · GitHub Issues
   url: https://github.com/vikasverma1077/manifold_mixup/issues/3
+  focus: evaluation
   topic: 半监督分类复现
   note: 提问者称早期代码在 CIFAR-10 半监督任务上测得约 18% 错误率，高于所引约 10%。维护者回复称找到了计算 ZCA 时维度排列的问题。
   links:
