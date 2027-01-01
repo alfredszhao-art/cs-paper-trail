@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/126541/ORCD/blob/e9ecb9b6eea1c4042ba7d3ef5c168f1f66533018/clickbait_detection/ORCD/train-bert.py#L438-L452
+- id: byline
+  role: publication
+  label: Crossref · 公开署名 / Byline
+  url: https://api.crossref.org/works/10.1145/3774904.3792506

@@ -10,6 +10,14 @@ acceptance:
   url: https://doi.org/10.1145/3774904.3792506
   label: WWW 2026 论文集
 kind: 测试集选模型
+authors:
+- Chaowei Zhang
+- Xiansheng Luo
+- Zewei Zhang
+- Yi Zhu
+- Jipeng Qiang
+- Longwei Wang
+authors_source: byline
 finding: 公开训练脚本根据检测测试准确率和测试损失的组合决定是否更新最佳模型。
 limit: 疑点限于该检测任务的公开脚本。需核对主表所用版本和实际数据文件。
 disciplines:
