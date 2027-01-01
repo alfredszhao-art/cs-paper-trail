@@ -1,0 +1,15 @@
+title: Measuring Massive Multitask Language Understanding
+paper: https://arxiv.org/abs/2009.03300v3
+venue: ICLR
+year: 2021
+claim: mmlu-split-overlap
+source: Paper Broadside · PIR-2026-000057 · @SplashCrBy
+url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000057/
+topic: MMLU 分组间题目重合 / MMLU split overlap
+locator: EVID-000061 · test vs dev / val
+note: 线索涉及公开文件中的跨分组重复，尚未核对历史训练清单。PT-2026-0040 讨论剔除争议题后的评分，属于另一问题。
+links:
+- label: 公开文件与方法 / Data and method
+  url: https://github.com/stlin256/paper-broadside/blob/acae66a4745994ad77911bc555bff9c8fb33000e/submissions/mmlu-dev-val-overlap/README.md
+- label: 核对脚本 / Comparison script
+  url: https://github.com/stlin256/paper-broadside/blob/acae66a4745994ad77911bc555bff9c8fb33000e/submissions/mmlu-dev-val-overlap/evidence/reproduce.py

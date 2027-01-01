@@ -1,0 +1,36 @@
+# Display translations of legacy issue headings. Never used to classify outcomes.
+同行评审受损: Compromised peer review
+抄袭: Plagiarism
+文字挪用: Misappropriation of text
+实验与结论错误: Errors in experiments and conclusions
+文字与来源标注: Text attribution and citations
+跨论文预测曲线高度相关: Highly correlated prediction curves across papers
+训练曲线异常: Irregularities in training curves
+学习曲线异常: Irregularities in learning curves
+测试集选轮次: Epoch selection on the test set
+各指标分别取测试峰值: Separate peak test scores for each metric
+数据划分与测试集选轮次: Data splits and epoch selection on the test set
+测试峰值与冷启动: Peak test scores and cold-start items
+测试集与基线设置: Test set use and baseline settings
+测试峰值与指标实现: Peak test scores and metric implementation
+测试物品分布偏移: Distribution shift in test items
+题面泄露解法: Solutions exposed in problem statements
+数值评分失真: Scoring of numerical answers
+基准与语料重合: Overlap between benchmark and training corpus
+未来信息进入评测: Future information in evaluation
+匹配规则误判: False matches in grading
+统计检验样本: Samples used for significance tests
+答案进入评测输入: Reference answers in evaluation inputs
+测试集选模型: Model selection on the test set
+真值参与选模型: Ground truth used for model selection
+调参与报告共用样本: Same samples for tuning and reporting
+按验证峰值报分: Reporting peak validation performance
+基线配置差异: Differences in baseline configuration
+对照条件: Comparability of control conditions
+判定结果复用: Reuse of previous judgments
+测试集早停: Early stopping on the test set
+鲁棒性界的证明缺口: Gap in the proof of a robustness bound
+填充词元进入困惑度: Padding tokens included in perplexity
+训练与测试交互重合: Interactions shared by train and test sets
+测试集早停与重复交互: Test-based early stopping and duplicate interactions
+重复交互改变评测结果: Effect of duplicate interactions on scores

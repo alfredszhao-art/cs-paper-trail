@@ -1,8 +1,10 @@
 """Offline structural checks. No fetching evidence or executing attachments."""
 import re
+from datetime import date
 from urllib.parse import urlsplit
 
 from .catalog import ROOT, ROLES, timestamp
+from .progress import EVENTS
 
 ACCEPTANCE_KINDS = {"论文集", "会议日程", "录用名单", "会议书目", "录用记录"}
 EXCLUDED_TRACKS = {"投稿", "演示", "预印本", "未录用", "拒稿", "撤回未录用"}
@@ -24,6 +26,64 @@ def url(value):
     require(u.scheme == "https" and u.hostname and not re.search(r"\s", value),
             f"请使用 HTTPS 链接 {value}")
     return u.hostname
+
+
+def validate_progress(row, sources, outcomes):
+    claim = row.get("claim")
+    if claim is not None:
+        fields(claim, "id zh en")
+    if "authors" in row:
+        names = row["authors"]
+        require(isinstance(names, list) and names and all(isinstance(n, str) and n.strip() for n in names)
+                and row.get("authors_source") in sources, "署名需要公开来源")
+    known, retired = set(), set()
+    for event in row["timeline"]:
+        kind = event["type"]
+        require(kind in EVENTS | {"added", "verification", "disposition"}, "未知时间线类型")
+        for key in ("occurred_on", "checked_on"):
+            if key in event:
+                fields(event, key)
+                require(date.fromisoformat(event[key]).isoformat() == event[key], f"{key} 应为 YYYY-MM-DD")
+        if kind in EVENTS or "supersedes" in event or "claim" in event:
+            fields(event, "id claim version summary_en")
+            require(claim and event["claim"] == claim["id"], "事件须对应本案疑点")
+            require(event["version"] == "paper" or event["version"] in sources, "未知论文版本")
+        if kind == "response":
+            require(event.get("attribution") in {"direct", "reported"}, "回应须区分原文与转述")
+        if kind in {"decision", "sanction"}:
+            fields(event, "body")
+            require(sources[event["source"]]["role"] == "official", "决定与处分须引用官方公告")
+        if kind == "decision":
+            require(event.get("result") in {"misconduct", "other"}, "须明确认定范围")
+        if kind == "review":
+            require(event.get("result") in {"clarified", "rebutted", "unresolved"}
+                    and sources[event["source"]]["role"] in {"verification", "official"},
+                    "澄清或反驳须有复核来源")
+        if kind == "check":
+            fields(event, "checked_on")
+            records = event.get("records")
+            require(isinstance(records, list) and event["source"] in records and
+                    all(s in sources for s in records), "列出本次查询的公开记录")
+            require(event.get("result") in {"no-decision", "unavailable", "checked"}, "核查结果无效")
+        if kind == "disposition" and "resolution" in event:
+            require(event["resolution"] in outcomes, "未知处理结果")
+        if "supersedes" in event or kind == "reversal":
+            targets = event.get("supersedes")
+            require(kind in (EVENTS - {"check"}) | {"disposition"} and isinstance(targets, list)
+                    and targets and set(targets) <= known - retired, "只能替代此前有效的事件")
+            retired.update(targets)
+        if "id" in event:
+            fields(event, "id")
+            require(event["id"] not in known, "重复事件编号")
+            known.add(event["id"])
+    current = [e for e in row["timeline"] if e.get("id") not in retired]
+    require(any(e["type"] == "added" for e in current), "须保留初始收录记录")
+    outcomes_now = [e for e in current if e["type"] == "disposition"]
+    if row["resolution"] != "unconfirmed":
+        require(outcomes_now, "处理结果须有 disposition 来源")
+    if outcomes_now:
+        require(outcomes_now[-1].get("resolution", row["resolution"]) == row["resolution"],
+                "最新 disposition 须与 resolution 一致")
 
 
 def validate_row(r, tax):
@@ -64,6 +124,7 @@ def validate_row(r, tax):
         fields(e, "recorded_at type source summary")
         timestamp(e["recorded_at"])
         require(e["source"] in refs, "时间线引用未知来源")
+    validate_progress(r, {s["id"]: s for s in r["sources"]}, tax["resolution"])
     require(isinstance(r["links"], list), "links 应为列表")
     for item in r["links"]:
         fields(item, "title url relation source")

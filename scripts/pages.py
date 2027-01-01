@@ -66,6 +66,7 @@ def html_page(path, content, generated):
 <nav class="links" aria-label="Primary">
 <a href="{root}index.html">检索首页</a>
 <a href="{root}browse.html">事件档案</a>
+<a href="{root}index.html?view=progress">案件进展</a>
 <a href="{root}leads.html">待核论文</a>
 <a href="{root}index/weekly/">周报</a>
 <a href="{root}sources/">来源</a>

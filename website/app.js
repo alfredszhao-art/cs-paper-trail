@@ -6,6 +6,11 @@ let en = params.has("lang") ? params.get("lang") === "en" : !navigator.language.
 const t = (zh, eng) => (en ? eng : zh);
 
 const captions = {
+  progress: ["案件进展", "Case progress"],
+  paperVenue: ["论文与会议", "Paper · venue"],
+  reportedIssue: ["公开质疑", "Reported issue"],
+  development: ["最新进展", "Latest development"],
+  checked: ["最近核查", "Last checked"],
   weekly: ["周报", "Weekly"],
   sources: ["来源", "Sources"],
   standards: ["收录标准", "Standards"],
@@ -209,7 +214,233 @@ function drawChart() {
   }
 }
 
+const quickFilters = {
+  finding: ["正式不端认定", "Formal misconduct finding", "#be3939"],
+  withdrawn: ["已撤稿或撤回", "Retracted or withdrawn", "#d86b21"],
+  responded: ["作者已回应，处理结果待确认", "Author responded, outcome pending", "#e3b524"],
+  "no-decision": ["尚未查到公开处理结果", "No public decision found", "#fff"],
+  resolved: ["已澄清或质疑被推翻", "Clarified or rebutted", "#308055"]
+};
+const isProgress = () => params.get("view") === "progress";
+
+function progressLink() {
+  const next = new URLSearchParams(params);
+  next.set("scope", "cases");
+  next.set("view", "progress");
+  next.delete("case");
+  next.delete("section");
+  return "?" + next;
+}
+
+function renderProgressHeader() {
+  const on = isProgress();
+  $("progress-link").href = progressLink();
+  $("progress-link").setAttribute("aria-current", on ? "page" : "false");
+  $("progress-controls").hidden = $("coverage").hidden = !on;
+  $("ledger").hidden = on;
+  $("catalog-head").hidden = on;
+  $("progress-head").hidden = !on;
+  const title = t(...captions[on ? "progress" : "title"]);
+  document.title = "PaperTrail · " + title;
+  $("title").textContent = title;
+  $("mission").textContent = on ? t(
+    "对照原始质疑、作者回应和处理结果。可选多个状态，符合任一项的档案只计一次。未核查不代表没有处分。",
+    "Compare reports, responses and decisions. Each case matching any selected status counts once. Missing records do not rule out sanctions."
+  ) : t(...captions.mission);
+  if (!on) return;
+
+  const coverage = $("coverage");
+  coverage.replaceChildren();
+  for (const [key, group] of Object.entries(tax.cohorts)) {
+    const selected = params.get("cohort") === key;
+    const cases = data.filter(r => r.progress?.cohorts.includes(key));
+    const ids = new Set(cases.map(r => r.progress.openreview));
+    const missing = group.openreview.filter(id => !ids.has(id));
+    const unknown = cases.filter(r => r.resolution === "unconfirmed").length;
+    const missingNames = cases.filter(r => !r.authors).length;
+    const toggle = button(t(...group.label), () => change("cohort", selected ? "" : key), "cohort-toggle");
+    toggle.setAttribute("aria-pressed", String(selected));
+    const note = el("div", t(
+      `已建档 ${ids.size}/${group.openreview.length} · 处置未核实 ${unknown} · 署名未录 ${missingNames}`,
+      `${ids.size}/${group.openreview.length} indexed · ${unknown} dispositions unverified · ${missingNames} bylines missing`
+    ));
+    note.append(" · ", anchor(t("原报告 ↗", "Report ↗"), group.url));
+    coverage.append(toggle, note);
+    if (missing.length) {
+      const gaps = el("div", t("缺档", "Missing"));
+      for (const id of missing) gaps.append(" ", anchor(id, group.url + "#case-" + id));
+      coverage.append(gaps);
+    }
+  }
+}
+
+function filterProgress(rows) {
+  const group = params.get("cohort");
+  if (group) rows = rows.filter(r => r.progress.cohorts.includes(group));
+  const selected = new Set((params.get("status") || "").split(",").filter(k => Object.hasOwn(quickFilters, k)));
+  let base = rows;
+  for (const key of Object.keys(axes)) {
+    const val = params.get(key);
+    if (val) base = base.filter(r => vals(r, key).includes(val));
+  }
+  const controls = $("progress-controls");
+  controls.replaceChildren();
+  for (const [key, [zh, english, color]] of Object.entries(quickFilters)) {
+    const count = base.filter(r => r.progress.flags.includes(key)).length;
+    const toggle = button(t(zh, english), () => {
+      if (selected.has(key)) selected.delete(key);
+      else selected.add(key);
+      change("status", [...selected].join(","));
+    });
+    toggle.prepend(swatch(color));
+    toggle.append(el("span", String(count), "tab-n"));
+    toggle.setAttribute("aria-pressed", String(selected.has(key)));
+    controls.append(toggle);
+  }
+  if (!selected.size) return rows;
+  return rows.filter(r => r.progress.flags.some(key => selected.has(key)));
+}
+
+function sourceLink(row, id, text) {
+  const ref = row.sources.find(s => s.id === id);
+  return anchor((text || ref.label) + " ↗", ref.url);
+}
+
+function eventText(row, event) {
+  if (en && !event.summary_en) {
+    if (event.type === "added") return "Report added";
+    if (event.type === "disposition") return label("resolution", event.resolution || row.resolution);
+    if (event.type === "verification") return "Verification report";
+  }
+  const parts = [];
+  if (event.body) parts.push(event.body);
+  if (event.attribution) parts.push(event.attribution === "direct"
+    ? t("作者原文", "Direct statement") : t("转述", "Third-party account"));
+  parts.push(en && event.summary_en ? event.summary_en : event.summary);
+  return parts.join(" · ");
+}
+
+function eventLink(row, e) {
+  const line = el("span");
+  line.append(sourceLink(row, e.source, eventText(row, e)));
+  if (e.occurred_on) line.append(t(" · 公开于 ", " · Public on "), el("time", e.occurred_on));
+  if (e.version && e.version !== "paper") line.append(" · ", sourceLink(row, e.version, t("版本", "Version")));
+  for (const id of e.records || []) {
+    if (id !== e.source) line.append(" · ", sourceLink(row, id));
+  }
+  return line;
+}
+
+function disposition(row) {
+  const event = row.timeline[row.progress.disposition];
+  const text = label("resolution", row.resolution);
+  return event ? sourceLink(row, event.source, text) : el("span", text);
+}
+
+function progressDetails(row) {
+  const fields = el("dl", undefined, "dossier-meta progress-detail");
+  const events = row.progress.current.map(i => row.timeline[i]);
+  const unknown = t("未记录", "Not recorded");
+  fields.append(
+    metaField(row.links.length ? t("首篇论文的公开署名", "Byline of the first paper")
+      : t("公开署名", "Published authors"), row.authors
+      ? sourceLink(row, row.authors_source, row.authors.join(", "))
+      : anchor(t("未收录署名 · 查看论文", "Not indexed · Paper"), row.paper)),
+    metaField(t("论文版本与疑点", "Paper version and concern"), anchor(t(...row.progress.issue), row.paper)),
+    metaField(t("发表状态", "Publication status"), disposition(row)),
+    metaField(t("录用依据", "Acceptance record"), anchor(row.venue + " " + row.year, row.acceptance.url))
+  );
+  for (const [type, zh, english] of [
+    ["response", "作者回应", "Author response"], ["decision", "正式决定", "Formal decision"],
+    ["sanction", "处分及适用范围", "Sanction and scope"], ["review", "复核结果", "Review of the concern"],
+    ["check", "查询记录", "Public records checked"]
+  ]) {
+    const items = events.filter(e => e.type === type);
+    if (!items.length && ["review", "check"].includes(type)) continue;
+    const value = el("span");
+    if (!items.length) value.textContent = unknown;
+    for (const item of items) {
+      if (item.checked_on) value.append(item.checked_on + " · ");
+      value.append(eventLink(row, item), el("br"));
+    }
+    fields.append(metaField(t(zh, english), value));
+  }
+  return fields;
+}
+
+function progressRow(r) {
+  const p = r.progress;
+  const row = el("article", undefined, "progress-row");
+  row.dataset.id = r.id;
+  const paper = el("div");
+  const target = new URLSearchParams(params);
+  target.set("case", r.id);
+  const title = localAnchor(r.title, "?" + target);
+  title.className = "ptitle";
+  paper.append(el("span", r.venue + " " + r.year + " · " + r.id, "rec-id"), title);
+  const details = progressDetails(r);
+  details.id = "detail-" + r.id;
+  details.hidden = true;
+  const expand = button(t("展开详情", "Show details"), () => {
+    details.hidden = !details.hidden;
+    expand.setAttribute("aria-expanded", String(!details.hidden));
+    expand.textContent = details.hidden ? t("展开详情", "Show details") : t("收起详情", "Hide details");
+  }, "text-btn");
+  expand.setAttribute("aria-controls", details.id);
+  expand.setAttribute("aria-expanded", "false");
+  paper.append(expand);
+  const issue = el("div");
+  issue.append(sourceLink(r, "main", t(...p.issue)), evidenceBadge(r));
+
+  const latest = el("div", undefined, "development");
+  for (const key of p.flags) {
+    const [zh, english, color] = quickFilters[key];
+    const mark = el("span", t(zh, english), "progress-mark");
+    mark.prepend(swatch(color));
+    latest.append(mark);
+  }
+  const recent = p.current.map(i => r.timeline[i]).reverse();
+  const event = r.timeline[p.latest];
+  const summary = recent.filter(e => ["decision", "review", "reversal"].includes(e.type)
+    || (e.type === "response" && (p.flags.includes("responded") || e === event))
+    || (e === r.timeline[p.search] && p.flags.includes("no-decision"))
+    || (e === event && e.type === "verification"));
+  for (const e of summary) latest.append(eventLink(r, e));
+  for (const sanction of recent.filter(e => e.type === "sanction")) {
+    latest.append(sourceLink(r, sanction.source, sanction.body + t(" · 处分公告", " · Sanction notice")));
+  }
+  latest.append(disposition(r));
+
+  const checked = el("div", undefined, "check-date");
+  const check = r.timeline[p.last_check];
+  checked.append(el("span", t("最近核查", "Last checked"), "mobile-caption"));
+  if (check) {
+    const date = sourceLink(r, check.source, check.checked_on);
+    date.title = eventText(r, check);
+    checked.append(date);
+    if (check.result === "unavailable") checked.append(el("span", t("无法核实", "Unable to verify")));
+  } else checked.append(t("未核查", "Not checked"));
+  const sources = el("div", undefined, "progress-sources");
+  target.set("section", "timeline");
+  const trace = localAnchor(t("时间线", "Timeline"), "?" + target);
+  for (const link of [title, trace]) {
+    link.onclick = e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      updateParam("section", link === trace ? "timeline" : "");
+      openCase(r);
+    };
+  }
+  sources.append(sourceLink(r, "main", t("原始报告", "Report")), trace,
+    anchor(t("补充进展", "Submit an update"), repo + "/issues/new?template=correction.yml&case=" + encodeURIComponent(r.id)));
+  row.append(paper, issue, latest, checked, sources, details);
+  return row;
+}
+
 function change(key, value) {
+  if (key === "scope") {
+    for (const k of ["view", "cohort", "status"]) params.delete(k);
+  }
   if (key === "scope" && value === "leads") {
     for (const k of caseFilters) params.delete(k);
   }
@@ -223,7 +454,8 @@ function change(key, value) {
 }
 
 function reset() {
-  for (const key of [...Object.keys(axes), "q", "sort", "case", "scope"]) params.delete(key);
+  for (const key of [...Object.keys(axes), "q", "sort", "case", "section", "scope", "cohort", "status"]) params.delete(key);
+  if (isProgress()) params.set("scope", "cases");
   sync();
   limit = PAGE_SIZE;
   render();
@@ -329,6 +561,8 @@ function renderFacets(scopedRows, scope) {
 }
 
 function render() {
+  if (isProgress()) params.set("scope", "cases");
+  renderProgressHeader();
   const qVal = params.get("q") || "";
   $("query").value = qVal;
   $("clear-query").hidden = !qVal;
@@ -359,16 +593,25 @@ function render() {
   $("n-leads").textContent = String(tabLeads);
 
   document.querySelectorAll("[data-scope]").forEach(b => {
-    b.setAttribute("aria-pressed", String(b.dataset.scope === scope));
+    b.setAttribute("aria-pressed", String(!isProgress() && b.dataset.scope === scope));
   });
 
   let scopedRows = queryRows;
   if (scope === "leads") scopedRows = scopedRows.filter(r => r.reports);
   if (scope === "cases") scopedRows = scopedRows.filter(r => !r.reports);
 
+  if (isProgress()) scopedRows = filterProgress(scopedRows);
+
   const active = $("active");
   active.replaceChildren();
   let activeFilterCount = 0;
+  if (isProgress()) {
+    for (const [key, name] of [["cohort", t("SRI 主报告", "SRI main report")], ["status", t("进展状态", "Progress status")]]) {
+      if (!params.has(key)) continue;
+      activeFilterCount++;
+      active.append(button(name + " ×", () => change(key, ""), "chip"));
+    }
+  }
 
   matches = scopedRows;
   for (const key of Object.keys(axes)) {
@@ -420,6 +663,10 @@ function render() {
 function renderList() {
   $("rows").replaceChildren();
   for (const r of matches.slice(0, limit)) {
+    if (isProgress()) {
+      $("rows").append(progressRow(r));
+      continue;
+    }
     const row = button("", () => openCase(r), "row");
 
     const colVenue = el("span", undefined, "col-venue");
@@ -599,11 +846,13 @@ function show(row) {
   const ledger = el("dl", undefined, "dossier-meta");
   ledger.append(
     metaField(t("证据状态", "Evidence"), evidenceBadge(row)),
-    metaField(t("处理结果", "Outcome"), label("resolution", row.resolution)),
+    metaField(t("处理结果", "Outcome"), disposition(row)),
     metaField(t("影响范围", "Impact"), label("impact", row.impact)),
     metaField(t("最近更新", "Updated"), (row.updated_at || "").slice(0, 10))
   );
   body.append(ledger);
+
+  if (isProgress()) body.append(progressDetails(row));
 
   if (en) {
     body.append(el("p", "The original case notes below are written in Chinese. Follow the public sources for underlying evidence.", "hint"));
@@ -634,11 +883,14 @@ function show(row) {
   body.append(refs, el("h3", t("数据库记录时间线", "Database timeline")));
 
   const trace = el("ol", undefined, "trace");
-  for (const e of [...row.timeline].reverse()) {
+  const current = new Set(row.progress.current);
+  for (const [i, e] of [...row.timeline.entries()].reverse()) {
     const line = el("li");
-    const source = row.sources.find(s => s.id === e.source);
-    const stamp = e.recorded_at.slice(0, 10) + (e.occurred_on ? ` (${t("发生于 ", "occurred ")}${e.occurred_on})` : "");
-    line.append(el("time", stamp), source ? anchor(e.summary + " ↗", source.url) : el("span", e.summary));
+    const stamp = t("入库 ", "Recorded ") + e.recorded_at.slice(0, 10)
+      + (e.checked_on ? t(" · 核查 ", " · Checked ") + e.checked_on : "");
+    line.append(el("time", stamp));
+    if (!current.has(i)) line.append(t("已被取代 · ", "Superseded · "));
+    line.append(eventLink(row, e));
     trace.append(line);
   }
   body.append(trace);
@@ -677,6 +929,9 @@ function show(row) {
   if (!d.open) d.showModal();
   d.scrollTop = 0;
   heading.focus({ preventScroll: true });
+  if (params.get("section") === "timeline") {
+    trace.previousElementSibling.scrollIntoView({block: "center"});
+  }
 }
 
 function fromURL() {
@@ -768,6 +1023,7 @@ async function start() {
   $("details").onclose = () => {
     if (!$("details").open && params.has("case")) {
       params.delete("case");
+      params.delete("section");
       sync();
     }
   };

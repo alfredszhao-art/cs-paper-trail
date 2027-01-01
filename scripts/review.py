@@ -36,7 +36,16 @@ def level(ref, folder):
     path = f"{ref}:{folder}/case.yaml"
     if subprocess.run(["git", "cat-file", "-e", path], stderr=subprocess.DEVNULL).returncode:
         return None
-    return yaml.safe_load(git("show", path))["evidence_level"]
+    row = yaml.safe_load(git("show", path))
+    # This script is executed in isolation from the trusted base branch.
+    # Inspect both revisions, including reversals and edits to cited sources.
+    if row.get("resolution", "unconfirmed") != "unconfirmed":
+        return "action"
+    history = yaml.safe_load(git("show", f"{ref}:{folder}/timeline.yaml"))
+    for event in history:
+        if event["type"] not in {"added", "verification", "check"} or event.get("supersedes"):
+            return "action"
+    return row["evidence_level"]
 
 
 def check(base, merged, pr):

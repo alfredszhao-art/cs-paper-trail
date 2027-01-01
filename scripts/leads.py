@@ -7,6 +7,7 @@ from urllib.parse import urlencode, urlsplit
 import yaml
 
 from .catalog import ROOT, timestamp
+from .progress import forum_id
 from .validate import fields, require, url
 
 
@@ -34,6 +35,12 @@ def records(path):
         for extra in row.get("links", []):
             fields(extra, "url label")
             url(extra["url"])
+        if urlsplit(row["url"]).hostname == "stlin256.github.io" and "/paper-broadside/" in row["url"]:
+            fields(row, "claim source")
+            pir = re.search(r"/(PIR-\d{4}-\d+)/?", row["url"])
+            require(pir and pir[1] in row["source"] and row.get("links"), "请署名 PIR 编号并附原始证据")
+        if "claim" in row:
+            fields(row, "claim")
         if "paper_info" in row:
             info = row["paper_info"]
             authors = info.get("authors")
@@ -48,9 +55,16 @@ def records(path):
         yield row
 
 
+def identifier(link):
+    forum = forum_id(link)
+    return "openreview:" + forum if forum else paper_key(link)
+
+
 def load_leads(cases, directory=ROOT / "leads"):
-    by_url, by_title = {}, {}
+    by_url, by_title, reviewed = {}, {}, {}
     for case in cases:
+        if "claim" in case:
+            reviewed[(identifier(case["paper"]), case["claim"]["id"])] = case["id"]
         for link in [case["paper"], case["acceptance"]["url"], *case["related"]]:
             by_url[paper_key(link)] = case["id"]
         for title in [case["title"], *case["title"].split(" / "), *(p["title"] for p in case["links"])]:
@@ -60,8 +74,17 @@ def load_leads(cases, directory=ROOT / "leads"):
     for path in sorted(directory.glob("*.yaml")):
         for r in records(path):
             original, title = paper_key(r["paper"]), title_key(r["title"])
-            key = aliases.get(original) or aliases.get(title) or original
-            aliases[title] = aliases[original] = key
+            if "claim" in r:
+                # Never let a title alias or another report about this paper promote a PIR.
+                identity = (identifier(r["paper"]), r["claim"])
+                key = "claim:" + "\0".join(identity)
+                case_id = r.get("case_id")
+                if case_id:
+                    require(reviewed.get(identity) == case_id, "论文标识和疑点须与指定档案同时相符")
+            else:
+                key = aliases.get(original) or aliases.get(title) or original
+                aliases[title] = aliases[original] = key
+                case_id = by_url.get(original) or by_title.get(title)
             if key not in papers:
                 papers[key] = {
                     "id": "L-" + hashlib.sha256(key.encode()).hexdigest()[:12],
@@ -71,10 +94,10 @@ def load_leads(cases, directory=ROOT / "leads"):
                     "reports": [], "updated_at": None,
                 }
             entry = papers[key]
-            entry["case_id"] = entry["case_id"] or by_url.get(original) or by_title.get(title)
+            entry["case_id"] = entry["case_id"] or case_id
             if any(report["url"] == r["url"] for report in entry["reports"]):
                 continue
-            report = {k: r[k] for k in ("url", "topic", "note", "locator", "overview", "links", "recorded_at")
+            report = {k: r[k] for k in ("url", "topic", "claim", "note", "locator", "overview", "links", "recorded_at")
                       if r.get(k)}
             report["source"] = r.get("source") or urlsplit(r["url"]).hostname
             if "paper_info" in r:

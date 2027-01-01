@@ -1,0 +1,20 @@
+# Initial acceptance in SRI's main report, including later withdrawals.
+# A Withdrawn* badge alone does not establish initial acceptance.
+sri-iclr-2027-accepted:
+  label: [SRI 主报告 · ICLR 2027 最初录用, SRI main report · Initially accepted at ICLR 2027]
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities
+  venue: ICLR
+  year: 2027
+  openreview:
+    - pIJ0FMoWhq
+    - ifnqPJaf0e
+    - RT78MFtfKQ
+    - t09qJcvW7h
+    - bkwlR0ND2g
+    - CQhfkgeoPM
+    - ZFCw6a3QKH
+    - wUmx9uhfE5
+    - n9zG3wmMK9
+    - hoVTOkIhvt
+    - RoZ1M00W0a
+    - 6vvzb6nMSe

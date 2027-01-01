@@ -32,10 +32,11 @@
   <main class="wrap">
     <section class="masthead">
       <div class="masthead-copy">
-        <h1 data-i="title">论文线索与复核目录</h1>
-        <p class="dek" data-i="mission">收录计算机会议已录用论文的公开线索、独立复核与回应。收录不代表事实认定，待核线索与事件档案分开统计。</p>
+        <h1 id="title" data-i="title">论文线索与复核目录</h1>
+        <p id="mission" class="dek" data-i="mission">收录计算机会议已录用论文的公开线索、独立复核与回应。收录不代表事实认定，待核线索与事件档案分开统计。</p>
       </div>
-      <aside class="ledger-summary" aria-label="Catalog summary">
+      <aside id="coverage" hidden></aside>
+      <aside id="ledger" class="ledger-summary" aria-label="Catalog summary">
         <div id="stat" class="stat-line"></div>
         <div class="dist-head"><span data-i="distribution">事件档案证据分布</span></div>
         <div id="bar" class="dist-bar"></div>
@@ -48,6 +49,7 @@
         <div id="scope" class="scope-tabs" role="group" aria-label="Record type">
           <button type="button" data-scope="all"><span data-i="scopeAll">全部</span><span class="tab-n" id="n-all"></span></button>
           <button type="button" data-scope="cases"><span data-i="scopeCases">事件档案</span><span class="tab-n" id="n-cases"></span></button>
+          <a id="progress-link" data-i="progress" href="?scope=cases&amp;view=progress">案件进展</a>
           <button type="button" data-scope="leads"><span data-i="scopeLeads">待核论文</span><span class="tab-n" id="n-leads"></span></button>
         </div>
         <button type="button" id="download" class="util-btn"><span data-i="download">导出 JSON</span></button>
@@ -61,6 +63,7 @@
         </label>
         <button id="mobile" type="button" class="util-btn" aria-expanded="false"><span data-i="filters">筛选</span><span id="mobile-n" class="filter-badge" hidden></span></button>
       </form>
+      <div id="progress-controls" role="group" aria-label="Case progress" hidden></div>
     </section>
 
     <section class="catalog">
@@ -89,7 +92,14 @@
           </label>
         </div>
         <div id="active"></div>
-        <div class="colhead" aria-hidden="true">
+        <div id="progress-head" class="colhead" hidden aria-hidden="true">
+          <span data-i="paperVenue">论文与会议</span>
+          <span data-i="reportedIssue">公开质疑</span>
+          <span data-i="development">最新进展</span>
+          <span data-i="checked">最近核查</span>
+          <span data-i="sources">来源</span>
+        </div>
+        <div id="catalog-head" class="colhead" aria-hidden="true">
           <span data-i="colVenue">会议 / 编号</span>
           <span data-i="colRecord">论文与公开记录</span>
           <span data-i="colStatus">证据状态</span>

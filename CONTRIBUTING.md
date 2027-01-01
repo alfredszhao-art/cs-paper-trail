@@ -31,6 +31,17 @@ python scripts/new.py case 42
 - `evidence/sources.yaml` 用 `main` 标记公开报告，按需补充代码、回应、反证等来源。每个来源有独立 ID。
 - `timeline.yaml` 的 `source` 对应来源 ID。首次记录时间与 `added_at` 一致，保留引号和时区。只有能确认原事件日期时才写 `occurred_on`。
 
+### 补充案件进展
+
+读者从进展页点「补充进展」，贴公开链接即可。整理者按[状态标准](STANDARDS.md#案件进展)核对版本和疑点。参考 [AIS-Bench 的回应及核查](cases/2026/PT-2026-0013/timeline.yaml) 和 [ISCA 评审流程决定与处分](cases/2026/PT-2026-0001/timeline.yaml)。
+
+- 在 `case.yaml` 用 `claim: {id: fig3-data, zh: 图 3 数据, en: Figure 3 data}` 指明疑点。可用 `authors` 列出已公开的署名，`authors_source` 指向相应来源。无法核实时留空。
+- 在 `evidence/sources.yaml` 登记各条公开证据。新进展沿用时间线的 `type`、`source`、`summary` 及带时区的 `recorded_at`，另填唯一 `id`、同一 `claim` 的 ID、`version`（`paper` 或具体版本的来源 ID）和英文 `summary_en`。摘要须说明对象和适用范围。已知的公开日 `occurred_on`、实际核查日 `checked_on` 分开填，加引号并用 YYYY-MM-DD。
+- `response` 填 `attribution: direct` 或 `reported`，转述写明转述者。发表状态变化用 `disposition`，填与当前 `case.yaml` 一致的 `resolution`，保留此前的记录。归档时引用对应版本的处置依据。
+- `decision` 填 `result: misconduct` 或 `other`。处分另用 `sanction`。两者均须标明 `body`，引用 `role: official` 的公告，注明范围和已知日期。勿把调查总体处罚归到特定作者。
+- `review` 引用 `verification` 或 `official` 来源，用 `result: clarified`、`rebutted` 或 `unresolved` 说明复核结果。翻案时追加 `reversal` 或新事件，用 `supersedes: [旧事件ID]` 列出失效记录，必要时同步更改发表状态，保留原文和历史。
+- `check` 填 `checked_on` 和包含主来源的 `records` 来源 ID 列表。确实查过且未找到公开决定才用 `result: no-decision`，访问失败用 `unavailable`，仅核对来源用 `checked`。例行核查不改变更新时间、周报和 RSS。
+
 ### 独立复核
 
 从单案页点击「独立复核」，或[单独开复核 Issue](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=verification.yml)注明原案与范围。每份复核用自己的主仓 Issue。以下假设复核任务为 #73。
@@ -55,7 +66,7 @@ git status --short
 只暂存自己的目录，提交并推送到 fork，向主仓 main 开 PR 并引用对应 Issue。上面的命令只进行本地操作，不会发帖或提交文件。两个必需检查均通过后才可合并。
 
 - **Catalog** 检查目录、字段、来源引用、编号冲突、标题和论文链接重复，以及录用依据的类型与链接格式。**链接是否真的证明录用、是否对应这次任务，由人核对。**
-- **Evidence review** 检查改动范围和主仓 Issue。每个案例 PR 只动一案，每份复核单独提交。原案或改后为 `author`、`action`、`finding` 时，含降级、删除及补充复核，须有两名不同的非 PR 作者在当前提交上批准。机器人不计，推送新提交后需重新审核。凑不齐两人时保留待审。
+- **Evidence review** 检查改动范围和主仓 Issue。每个案例 PR 只动一案，每份复核单独提交。原案或改后为 `author`、`action`、`finding` 时，含降级、删除及补充复核，须有两名不同的非 PR 作者在当前提交上批准。非默认处理结果、回应、处理决定、处分、结论复核和撤销记录也走双人审核，包含修改前和修改后两个版本。机器人不计，推送新提交后需重新审核。凑不齐两人时保留待审。
 
 [维护者](.github/CODEOWNERS)用标签分流任务，合并后关闭已处理的 Issue。暂时无法继续时请在原 Issue 留言释放任务。
 

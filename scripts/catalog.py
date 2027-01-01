@@ -7,6 +7,8 @@ from pathlib import Path
 
 import yaml
 
+from .progress import derive, substantive
+
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/alfredszhao-art/cs-paper-trail"
 SITE = "https://alfredszhao-art.github.io/cs-paper-trail/"
@@ -37,6 +39,7 @@ def read(path):
 def taxonomy():
     evidence = read("taxonomy/evidence.yaml")
     return {**read("taxonomy/fields.yaml"), "venues": read("taxonomy/venues.yaml"),
+            "cohorts": read("sources/cohorts.yaml"), "kinds": read("taxonomy/kinds.yaml"),
             "issues": read("taxonomy/issues.yaml"), "methods": read("taxonomy/methods.yaml"),
             "evidence_level": evidence["levels"], "resolution": evidence["outcomes"],
             "impact": evidence["impact"]}
@@ -145,7 +148,14 @@ def load_cases(tax):
             r["timeline"].sort(key=lambda e: timestamp(e["recorded_at"]))
         except (KeyError, TypeError, ValueError) as exc:
             raise ValueError(f"{r['path']}/timeline.yaml 请检查 recorded_at · {exc}") from exc
-        r["updated_at"] = r["timeline"][-1]["recorded_at"]
+        updates = substantive(r["timeline"])
+        if not updates:
+            raise ValueError(f"{r['path']} 缺少收录记录")
+        r["updated_at"] = updates[-1]["recorded_at"]
+        try:
+            r["progress"] = derive(r, tax)
+        except (AttributeError, KeyError, TypeError, ValueError) as exc:
+            raise ValueError(f"{r['path']} 请检查进展字段 · {exc}") from exc
         r["feature_keys"] = list(dict.fromkeys(feature_labels(r)))
         r["verifications"] = reports
         # Keep the old export keys available for previous readers.

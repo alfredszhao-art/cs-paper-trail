@@ -48,3 +48,8 @@ research:
   url: https://huggingface.co/blog/icml-2026-open-reproductions
   hours: 24
   mode: 公开报告
+paper-broadside:
+  name: Paper Broadside
+  url: https://github.com/stlin256/paper-broadside
+  hours: 24
+  mode: 人工核对论文与疑点 / Manual lead review
