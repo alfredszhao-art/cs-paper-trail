@@ -155,6 +155,8 @@ function swatch(color) {
 function evidenceBadge(row) {
   if (row.reports && row.resolution === "retracted")
     return el("span", t("有撤稿记录", "Retraction recorded"), "badge");
+  if (row.reports && row.resolution)
+    return el("span", label("resolution", row.resolution), "badge");
   if (row.reports) return el("span", t("线索待核", "Unverified"), "badge is-pending");
   const node = el("span", label("evidence_level", row.evidence_level), "badge");
   node.prepend(swatch(colors[row.evidence_level]));
@@ -852,9 +854,9 @@ function show(row) {
     body.append(ledger);
     bylines.details(row, body);
 
-    body.append(el("p", row.resolution === "retracted" ? t(
-      "下方列出会议版撤稿依据。撤稿不能单独证明具体质疑成立或作者存在不端。",
-      "The sources below document a retraction. It does not by itself establish any allegation or misconduct."
+    body.append(el("p", row.resolution ? t(
+      "下方列出会议版处理依据。出版状态本身不能证明具体质疑成立或作者存在不端。",
+      "The sources below document a change to the conference publication. It does not by itself establish any allegation or misconduct."
     ) : row.review_issues?.length ? t(
       "已有社区复核报告，尚未经人工审核。请结合原始材料、复算过程及最新回应判断本次检查的适用范围。",
       "Community checks are unreviewed. Consult the primary sources, methods and latest replies to assess their scope."

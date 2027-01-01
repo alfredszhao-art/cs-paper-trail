@@ -13,6 +13,7 @@ outcomes:
   withdrawal-announced: [宣布撤回, Withdrawal announced]
   withdrawal-requested: [已申请撤回, Withdrawal requested]
   withdrawn: [录用后撤回, Withdrawn after acceptance]
+  replaced: [原稿已替换, Original paper replaced]
   preprint-withdrawn: [预印本撤回, Preprint withdrawn]
   retracted: [撤稿, Retracted]
   rebutted: [质疑被推翻, Rebutted]

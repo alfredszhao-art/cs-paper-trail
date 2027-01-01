@@ -47,9 +47,9 @@ def records(path):
             fields(row, "claim")
         if "publication_status" in row:
             fields(row, "source note recorded_at")
-            require(row["publication_status"] == "retracted" and row.get("venue")
+            require(row["publication_status"] in ("retracted", "withdrawn", "replaced") and row.get("venue")
                     and type(row.get("year")) is int and "claim" not in row,
-                    "会议撤稿记录须注明会议、年份和出版依据，不能绑定某项质疑")
+                    "会议出版变动须注明会议、年份和出版依据，不能绑定某项质疑")
         if "paper_info" in row:
             info = row["paper_info"]
             authors = info.get("authors")
@@ -126,6 +126,9 @@ def load_leads(cases, directory=ROOT / "leads"):
     # A notice describes the published version, never the merits of a report.
     # Linked cases retain their own source-backed timeline and disposition.
     for paper in papers.values():
-        if not paper["case_id"] and any(r.get("publication_status") == "retracted" for r in paper["reports"]):
-            paper["resolution"] = "retracted"
+        if not paper["case_id"]:
+            outcomes = {r["publication_status"] for r in paper["reports"] if "publication_status" in r}
+            require(len(outcomes) <= 1, f"{paper['id']} 出版状态冲突，请核对版本和来源")
+            if outcomes:
+                paper["resolution"] = outcomes.pop()
     return list(papers.values())

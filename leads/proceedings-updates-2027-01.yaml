@@ -1,0 +1,429 @@
+papers:
+- title: Dynamic 3D Convex Hulls Revisited and Applications
+  venue: SODA
+  year: 2026
+  paper: https://doi.org/10.1137/1.9781611978971.136
+  url: https://epubs.siam.org/doi/10.1137/1.9781611978971.245
+  source: SIAM · 撤稿公告
+  topic: 论文集撤稿公告
+  locator: SODA 2026 · 2026-03-11 公告上线
+  note: 作者在发表后发现结果有缺陷，主动撤稿。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Haitao Wang
+    as_of: '2027-01-01'
+    publication: 论文集撤稿公告。
+  publication_status: retracted
+- title: A Simple and Fast Reduction from Gomory-Hu Trees to Polylog Maxflows
+  venue: SODA
+  year: 2026
+  paper: https://doi.org/10.1137/1.9781611978971.139
+  url: https://epubs.siam.org/doi/10.1137/1.9781611978971.246
+  source: SIAM · 撤稿公告
+  topic: 论文集撤稿公告
+  locator: SODA 2026 · 2026-05-06 公告上线
+  note: SIAM 公告称发表后发现结果存在缺陷，作者主动撤稿。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Maximilian Probst Gutenberg
+    - Rasmus Kyng
+    - Weixuan Yuan
+    - Wuwei Yuan
+    as_of: '2027-01-01'
+    publication: 论文集撤稿公告。
+  publication_status: retracted
+- title: 'GL-LowPopArt: A Nearly Instance-Wise Minimax-Optimal Estimator for Generalized Low-Rank Trace Regression'
+  venue: ICML
+  year: 2025
+  paper: https://openreview.net/forum?id=TyArXyYnvz
+  url: https://github.com/mlresearch/v267/pull/3
+  source: PMLR · ICML 2025 卷编辑说明
+  topic: 终稿提交后撤回，误收录后移除
+  locator: ICML 2025 · 2025-11-11 论文集移除记录
+  note: 原论文集第 33057–33109 页。卷编辑称三篇论文在提交终稿后已撤回，制作脚本误将它们收入论文集，后统一移除。编辑列出了对应的 OpenReview 记录，撤回原因未独立核实。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Junghyun Lee
+    - Kyoungseok Jang
+    - Kwang-Sung Jun
+    - Milan Vojnovic
+    - Se-Young Yun
+    as_of: '2027-01-01'
+    publication: 终稿提交后撤回，误收录后移除。
+  links:
+  - label: 原论文集条目
+    url: https://github.com/mlresearch/v267/blob/a2b23f0151f0b07820dd3eeb68e50ad0311c06f8/_posts/2025-10-06-lee25i.md
+  - label: 编辑引用的 OpenReview 记录
+    url: https://openreview.net/forum?id=TyArXyYnvz&noteId=niDkqCC0Hw
+  - label: 移除清单
+    url: https://github.com/mlresearch/v267/commit/fcd4e7dc1685531407ef09dce36f6d75bd7a1d00
+  publication_status: withdrawn
+- title: Understanding Bias Reinforcement in LLM Agents Debate
+  venue: ICML
+  year: 2025
+  paper: https://openreview.net/forum?id=23iGt7BBtl
+  url: https://github.com/mlresearch/v267/pull/3
+  source: PMLR · ICML 2025 卷编辑说明
+  topic: 终稿提交后撤回，误收录后移除
+  locator: ICML 2025 · 2025-11-11 论文集移除记录
+  note: 原论文集第 46971–47002 页。卷编辑称三篇论文在提交终稿后已撤回，制作脚本误将它们收入论文集，后统一移除。编辑列出了对应的 OpenReview 记录，撤回原因未独立核实。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Jihwan Oh
+    - Minchan Jeong
+    - Jongwoo Ko
+    - Se-Young Yun
+    as_of: '2027-01-01'
+    publication: 终稿提交后撤回，误收录后移除。
+  links:
+  - label: 原论文集条目
+    url: https://github.com/mlresearch/v267/blob/a2b23f0151f0b07820dd3eeb68e50ad0311c06f8/_posts/2025-10-06-oh25b.md
+  - label: 编辑引用的 OpenReview 记录
+    url: https://openreview.net/forum?id=23iGt7BBtl&noteId=Iu4of50n0o
+  - label: 移除清单
+    url: https://github.com/mlresearch/v267/commit/fcd4e7dc1685531407ef09dce36f6d75bd7a1d00
+  publication_status: withdrawn
+- title: 'PhySpec: Physically Consistent Spectral Reconstruction via Orthogonal Subspace Decomposition and Self-Supervised Meta-Auxiliary Learning'
+  venue: ICML
+  year: 2025
+  paper: https://openreview.net/forum?id=WISfJyOA6M
+  url: https://github.com/mlresearch/v267/pull/3
+  source: PMLR · ICML 2025 卷编辑说明
+  topic: 终稿提交后撤回，误收录后移除
+  locator: ICML 2025 · 2025-11-11 论文集移除记录
+  note: 原论文集第 70565–70575 页。卷编辑称三篇论文在提交终稿后已撤回，制作脚本误将它们收入论文集，后统一移除。编辑列出了对应的 OpenReview 记录，撤回原因未独立核实。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Xingxing Yang
+    - Jie Chen
+    - Zaifeng Yang
+    as_of: '2027-01-01'
+    publication: 终稿提交后撤回，误收录后移除。
+  links:
+  - label: 原论文集条目
+    url: https://github.com/mlresearch/v267/blob/a2b23f0151f0b07820dd3eeb68e50ad0311c06f8/_posts/2025-10-06-yang25e.md
+  - label: 编辑引用的 OpenReview 记录
+    url: https://openreview.net/forum?id=WISfJyOA6M&noteId=DAndlgZmMT
+  - label: 移除清单
+    url: https://github.com/mlresearch/v267/commit/fcd4e7dc1685531407ef09dce36f6d75bd7a1d00
+  publication_status: withdrawn
+- title: Tractable n-Metrics for Multiple Graphs
+  venue: ICML
+  year: 2019
+  paper: https://github.com/mlresearch/v97/blob/8f30385f1d7f4b3f5530286dfe08533b37b6b1fb/_posts/2019-05-24-safavi19a.md
+  url: https://github.com/mlresearch/v97/commit/05ad0d76b36b0949c8522150dde17a63f9fe0cd9
+  source: PMLR · ICML 2019 出版仓库
+  topic: 论文集明确标为撤稿并移除
+  locator: ICML 2019 · 2019-07-03 仓库变动
+  note: 原论文集第 5568–5578 页。PMLR 明确标为 Retracted paper，同次变动移除目录、论文和补充材料。撤稿决定日期和原因未确认。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Sam Safavi
+    - Jose Bento
+    as_of: '2027-01-01'
+    publication: 论文集明确标为撤稿并移除。
+  publication_status: retracted
+- title: SSL Enables Learning from Sparse Rewards in Image-Goal Navigation
+  venue: ICML
+  year: 2022
+  paper: https://github.com/mlresearch/v162/blob/d6ba1e34162c8cc290705e536a73af08ffdd6cc8/_posts/2022-06-28-majumdar22b.md
+  url: https://github.com/mlresearch/v162/pull/11
+  source: PMLR · 出版主席说明
+  topic: 获准撤回并移出论文集
+  locator: ICML 2022 · 2022-07-17 论文集移除记录
+  note: 原论文集第 14774–14785 页。出版主席说明作者获程序主席许可撤回，合并记录显示论文条目和 PDF 一并移除。未说明原因。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Arjun Majumdar
+    - Gunnar A Sigurdsson
+    - Robinson Piramuthu
+    - Jesse Thomason
+    - Dhruv Batra
+    - Gaurav S Sukhatme
+    as_of: '2027-01-01'
+    publication: 获准撤回并移出论文集。
+  links:
+  - label: 删除记录
+    url: https://github.com/mlresearch/v162/pull/11/files
+  publication_status: withdrawn
+- title: Probabilistic computation and linear time
+  venue: STOC
+  year: 1989
+  paper: https://doi.org/10.1145/73007.73021
+  url: https://doi.org/10.1145/258533.258677
+  source: ACM · STOC 1997 撤稿说明
+  topic: 论文集撤稿公告
+  locator: STOC 1989 · 1997 年另刊公告
+  note: Fortnow 与 Sipser 的原文刊于 STOC 1989，第 148–156 页。同两位作者在 STOC 1997 第 750 页另刊同题撤稿说明。未据题名判断原因。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Lance Fortnow
+    - Michael Sipser
+    as_of: '2027-01-01'
+    publication: 论文集撤稿公告。
+  links:
+  - label: 撤稿通知书目
+    url: https://api.crossref.org/works/10.1145/258533.258677
+  publication_status: retracted
+- title: Three-Player Entangled XOR Games Are NP-Hard to Approximate
+  venue: FOCS
+  year: 2013
+  paper: https://doi.org/10.1109/focs.2013.87
+  url: https://api.crossref.org/works/10.1109/focs.2013.87
+  source: IEEE · Crossref 与 Retraction Watch
+  topic: 出版方标注撤稿
+  locator: FOCS 2013 · 撤稿日期未确认
+  note: 'IEEE 登记题名带有 Notice of Retraction。Retraction Watch #45189 列为撤稿。会议版与后续期刊版分开，期刊版另刊勘误。'
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Thomas Vidick
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 'Retraction Watch #45189'
+    url: https://gitlab.com/crossref/retraction-watch-data/-/blob/90b37afe6261ff32ef8d9b50558f9e6260f418f4/retraction_watch.csv
+  - label: 期刊版勘误
+    url: https://doi.org/10.1137/20M1368598
+  publication_status: retracted
+- title: Dynamic Probabilistic Relational Models
+  venue: IJCAI
+  year: 2003
+  paper: https://www.ijcai.org/proceedings/2003/142
+  url: https://sigmod.org/publications/dblp/db/about/retracted1.html
+  source: DBLP 历史书目 · SIGMOD 镜像
+  topic: 旧版 DBLP 记载作者撤回
+  locator: IJCAI 2003 · 2007-01 共同声明
+  note: 旧版 DBLP 记载作者因数据问题提出撤稿并标明已撤回。声明明确限定责任范围，不能外推至全体作者。未确认当前出版方是否另发撤稿公告。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Sumit K. Sanghai
+    - Pedro Domingos
+    - Daniel S. Weld
+    as_of: '2027-01-01'
+    publication: 旧版 DBLP 记载作者撤回。
+- title: 'Linear Assignment on Tile-Centric Accelerators: Redesigning Hungarian Algorithm on IPUs'
+  venue: ALENEX
+  year: 2025
+  paper: https://doi.org/10.1137/1.9781611978339.9
+  url: https://epubs.siam.org/doi/10.1137/1.9781611978339.18
+  source: SIAM · 撤稿公告
+  topic: 论文集撤稿公告
+  locator: ALENEX 2025 · 2025-05-23 公告上线
+  note: 主席获悉主要贡献此前已发表，公告说明这违反投稿政策，作者撤稿。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Cheng Huang
+    - Alexander Mathiasen
+    - Josef Dean
+    - Johannes Langguth
+    - Davide Mottin
+    - Ira Assent
+    as_of: '2027-01-01'
+    publication: 论文集撤稿公告。
+  publication_status: retracted
+- title: Building global view with log files in a distributed/network system
+  venue: GLOBECOM
+  year: 2010
+  paper: https://doi.org/10.1109/glocom.2010.5683553
+  url: https://api.crossref.org/works/10.1109/glocom.2010.5683553
+  source: IEEE · Crossref 与 Retraction Watch
+  topic: 出版方标注撤稿
+  locator: GLOBECOM 2010 · 撤稿日期未确认
+  note: 'IEEE 登记题名带有 Notice of Retraction。Retraction Watch #45192 列为撤稿。'
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Songqing Yue
+    - Yang Xiao
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 'Retraction Watch #45192'
+    url: https://gitlab.com/crossref/retraction-watch-data/-/blob/90b37afe6261ff32ef8d9b50558f9e6260f418f4/retraction_watch.csv
+  publication_status: retracted
+- title: Intensity-Image Reconstruction for Event Cameras Using Convolutional Neural Network
+  venue: ICASSP
+  year: 2020
+  paper: https://doi.org/10.1109/icassp40776.2020.9054439
+  url: https://api.crossref.org/works/10.1109/icassp40776.2020.9054439
+  source: IEEE · Crossref 与 Retraction Watch
+  topic: 撤稿库收录，IEEE 标注出版规范违规
+  locator: ICASSP 2020 · 撤稿日期未确认
+  note: 'IEEE 题名标注违反出版规范。撤稿分类依据为 Retraction Watch，不能单凭违规标题判断。Retraction Watch #45276 列为撤稿。'
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Yongwei Chen
+    - Weitong Chen
+    - Xixin Cao
+    - Qianting Hua
+    as_of: '2027-01-01'
+    publication: 撤稿库收录，IEEE 标注出版规范违规。
+  links:
+  - label: 'Retraction Watch #45276'
+    url: https://gitlab.com/crossref/retraction-watch-data/-/blob/90b37afe6261ff32ef8d9b50558f9e6260f418f4/retraction_watch.csv
+- title: 'DP-SIGNSGD: When Efficiency Meets Privacy and Robustness'
+  venue: ICASSP
+  year: 2021
+  paper: https://doi.org/10.1109/icassp39728.2021.9414538
+  url: https://api.crossref.org/works/10.1109/icassp39728.2021.9414538
+  source: IEEE · Crossref 与 Retraction Watch
+  topic: 撤稿库收录，IEEE 标注出版规范违规
+  locator: ICASSP 2021 · 撤稿日期未确认
+  note: 'IEEE 题名标注违反出版规范。撤稿分类依据为 Retraction Watch，不能单凭违规标题判断。Retraction Watch #45275 列为撤稿。'
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Lingjuan Lyu
+    as_of: '2027-01-01'
+    publication: 撤稿库收录，IEEE 标注出版规范违规。
+  links:
+  - label: 'Retraction Watch #45275'
+    url: https://gitlab.com/crossref/retraction-watch-data/-/blob/90b37afe6261ff32ef8d9b50558f9e6260f418f4/retraction_watch.csv
+- title: A 160-2550MHz CMOS active clock deskewing PLL using analog phase interpolation
+  venue: ISSCC
+  year: 2004
+  paper: https://doi.org/10.1109/isscc.2004.1332736
+  url: https://api.crossref.org/works/10.1109/isscc.2004.1332736
+  source: IEEE · Crossref 与 Retraction Watch
+  topic: 撤稿库收录，IEEE 标注出版规范违规
+  locator: ISSCC 2004 · 撤稿日期未确认
+  note: 'IEEE 题名标注违反出版规范。撤稿分类依据为 Retraction Watch，不能单凭违规标题判断。Retraction Watch #16306 列为撤稿。'
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Adrian Maxim
+    as_of: '2027-01-01'
+    publication: 撤稿库收录，IEEE 标注出版规范违规。
+  links:
+  - label: 'Retraction Watch #16306'
+    url: https://gitlab.com/crossref/retraction-watch-data/-/blob/90b37afe6261ff32ef8d9b50558f9e6260f418f4/retraction_watch.csv
+- title: Improved Online Hitting Set Algorithms for Structured and Geometric Set Systems
+  venue: SoCG
+  year: 2026
+  paper: https://doi.org/10.4230/lipics.socg.2026.14
+  url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SoCG.2026.14
+  source: Dagstuhl · LIPIcs 卷末撤稿说明
+  topic: 论文集撤稿公告
+  locator: SoCG 2026 · 2026-10-09 公告
+  note: 作者报告定理 6 的分析有误，原文声称的改进不成立。详见 PDF 第 15 页。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Sujoy Bhore
+    - Anupam Gupta
+    - Amit Kumar
+    as_of: '2027-01-01'
+    publication: 论文集撤稿公告。
+  publication_status: retracted
+- title: Two-Player Entangled Games are NP-Hard
+  venue: CCC
+  year: 2018
+  paper: https://doi.org/10.4230/lipics.ccc.2018.20
+  url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2018.20
+  source: Dagstuhl · LIPIcs 卷末撤稿说明
+  topic: 论文集撤稿公告
+  locator: CCC 2018 · 撤稿日期未确认
+  note: 论文集说明主结果的证明受所引用的期刊论文中的错误影响，作者、编辑和出版方同意撤稿。该记录与 FOCS 会议版分开计算。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Anand Natarajan
+    - Thomas Vidick
+    as_of: '2027-01-01'
+    publication: 论文集撤稿公告。
+  publication_status: retracted
+- title: Nonparametric Regression with Shallow Overparameterized Neural Networks Trained by GD with Early Stopping
+  venue: COLT
+  year: 2021
+  paper: https://proceedings.mlr.press/v134/kuzborskij21a.html
+  url: https://proceedings.mlr.press/v134/kuzborskij21a/kuzborskij21a.pdf
+  source: PMLR · COLT 论文集和撤稿说明
+  topic: 作者撤稿说明
+  locator: COLT 2021 · 2022-12-02 说明入库
+  note: 论文集标明作者请求撤稿。作者在说明中指出定理 1 与定理 2 存在同一个关键问题。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Ilja Kuzborskij
+    - Csaba Szepesvári
+    as_of: '2027-01-01'
+    publication: 作者撤稿说明。
+  links:
+  - label: 最初合并记录
+    url: https://github.com/mlresearch/v134/pull/8
+  publication_status: retracted
+- title: 'Synthetic Principal Component Design: Fast Covariate Balancing with Synthetic Controls'
+  venue: UAI
+  year: 2024
+  paper: https://openreview.net/forum?id=I8YtZqLjFc
+  url: https://github.com/mlresearch/v244/commit/cac3a6aefe83a6024711e3920fde95987f4b0e0f
+  source: PMLR · UAI 2024 出版仓库
+  topic: 论文集标为撤稿并移除
+  locator: UAI 2024 · 2024-08-22 仓库变动
+  note: 原 UAI 2024 书目第 2350–2371 页。PMLR 提交明确写明撤稿并删除书目及 PDF，次日重新编页。原因未确认。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Yiping Lu
+    - Jiajin Li
+    - Lexing Ying
+    - Jose Blanchet
+    as_of: '2027-01-01'
+    publication: 论文集标为撤稿并移除。
+  links:
+  - label: 重新编页
+    url: https://github.com/mlresearch/v244/commit/d086418ba300e265f57a064c2adbccb4b2b58af2
+  publication_status: retracted
+- title: Optimal Regret Bounds for Generalized Linear Bandits under Parameter Drift
+  venue: ALT
+  year: 2021
+  paper: https://github.com/mlresearch/v132/blob/54fd444436ba699f5243dd495aee83bd0f4e9a6a/_posts/2021-03-01-faury21a.md
+  url: https://github.com/mlresearch/v132/pull/2
+  source: PMLR · ALT 2021 版本变更
+  topic: 原稿撤回，替换为技术说明
+  locator: ALT 2021 · 2021-03-18 替换合并
+  note: PMLR 合并记录称原稿已撤，原链接现为另一标题的技术说明。撤回仅涉及旧稿，不能把新说明标为撤稿。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Louis Faury
+    - Yoan Russac
+    - Marc Abeille
+    - Clément Calauzènes
+    as_of: '2027-01-01'
+    publication: 原稿撤回，替换为技术说明。
+  links:
+  - label: 替换后的技术说明
+    url: https://proceedings.mlr.press/v132/faury21a.html
+  - label: 旧题和新题对照
+    url: https://github.com/mlresearch/v132/pull/2/files
+  publication_status: replaced
+- title: Learning Models of Relational Stochastic Processes
+  venue: ECML
+  year: 2005
+  paper: https://doi.org/10.1007/11564096_73
+  url: https://sigmod.org/publications/dblp/db/about/retracted1.html
+  source: DBLP 历史书目 · SIGMOD 镜像
+  topic: 旧版 DBLP 记载作者撤回
+  locator: ECML 2005 · 2007-01 共同声明
+  note: 旧版 DBLP 记载作者因数据问题提出撤稿并标明已撤回。声明明确限定责任范围，不能外推至全体作者。未确认当前出版方是否另发撤稿公告。
+  recorded_at: '2027-01-01T05:47:42-08:00'
+  paper_info:
+    authors:
+    - Sumit K. Sanghai
+    - Pedro Domingos
+    - Daniel S. Weld
+    as_of: '2027-01-01'
+    publication: 旧版 DBLP 记载作者撤回。

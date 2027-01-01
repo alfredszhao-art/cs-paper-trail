@@ -81,6 +81,18 @@ class PaperLeads(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "撤稿版本"):
             load_leads([], self.root)
 
+    def test_withdrawal_and_replacement_are_not_retractions(self):
+        notice = {**self.paper, "venue": "ICML", "year": 2025, "source": "Proceedings",
+                  "note": "Publication change", "recorded_at": "2027-01-01T00:00:00Z"}
+        for outcome in ("withdrawn", "replaced"):
+            (self.root / "one.yaml").write_text(yaml.safe_dump({**notice, "publication_status": outcome}))
+            row, = load_leads([], self.root)
+            self.assertEqual((row["resolution"], row["status"]), (outcome, "unverified"))
+        (self.root / "two.yaml").write_text(yaml.safe_dump(
+            {**notice, "publication_status": "retracted", "url": "https://example.org/second"}))
+        with self.assertRaisesRegex(ValueError, "出版状态冲突"):
+            load_leads([], self.root)
+
     def test_author_only_import_does_not_infer_visibility_or_retraction(self):
         (self.root / "one.yaml").write_text(yaml.safe_dump({
             **self.paper, "paper_info": {"authors": ["First Author"]},

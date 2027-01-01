@@ -12,7 +12,9 @@
 
 ## 会议撤稿
 
-[查看会议撤稿记录](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&resolution=retracted) · [论文集及出版方记录](proceedings-retractions.yaml)
+[会议撤稿](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&resolution=retracted) · [录用后撤回](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&resolution=withdrawn) · [原稿已替换](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&resolution=replaced) · [首批出处](proceedings-retractions.yaml) · [第二批出处](proceedings-updates-2027-01.yaml)
+
+卷编辑或会议说明录用后已撤回时用 `publication_status: withdrawn`。论文集将旧稿换为另一份说明时用 `publication_status: replaced`，并分别链接原稿和替换稿。仅有历史书目或未明确撤稿的出版规范通知时保留出处，暂不填处理结果。
 
 核对会议版原文与正式公告、论文集标注或出版方登记的撤稿题名后，才在对应来源上填写 `publication_status: retracted`，附会议、年份、出处、说明和记录时间。撤稿申请、预印本撤回和自动监控提示不能使用该字段。每篇论文只在“处理结果”筛选中显示一次。未建档的论文保留待核线索身份，撤稿事实不证明质疑成立。已有档案的处理结果仍取自该档案时间线。
 
