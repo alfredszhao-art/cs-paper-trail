@@ -13,7 +13,7 @@ const captions = {
   recent:["最近更新","Recently updated"], newest:["会议年份从新到旧","Newest conference"], oldest:["会议年份从旧到新","Oldest conference"],
   name:["论文标题 A–Z","Title A–Z"], more:["显示更多","Show more"], guide:["参与指南","Contribute"],
   hint:["多个条件取交集。共同特征本身不能证明不端。","Filters intersect. Shared features alone do not establish misconduct."],
-  linked:["查看跨论文关联 ↗","Cross-paper links ↗"], allData:["完整数据","All data"], correct:["纠错或回应","Correct or respond"]
+  lead:["提交线索","Submit a lead"], linked:["查看跨论文关联 ↗","Cross-paper links ↗"], allData:["完整数据","All data"], correct:["纠错或回应","Correct or respond"]
 };
 const axes = {
   venue:["会议","Conference"], year:["会议年份","Conference year"], issues:["问题类型","Issue"],
@@ -191,6 +191,8 @@ function show(row) {
   const primary=el("div",undefined,"actions");
   primary.append(anchor(t("论文原文","Paper"),row.paper),anchor(t("录用依据","Acceptance"),row.acceptance.url),
     anchor(t("GitHub 档案","GitHub record"),repo+"/tree/main/"+row.path));
+  const issue = row.id.match(/-I([1-9][0-9]*)$/);
+  if(issue) primary.append(anchor(t("线索","Issue")+" #"+issue[1],repo+"/issues/"+issue[1]));
   for(const l of row.links)primary.append(anchor(t("关联论文","Related paper")+" · "+l.title,l.url));
   body.append(heading,primary);
   const chips=el("div",undefined,"actions");
@@ -200,14 +202,17 @@ function show(row) {
   body.append(el("h3",row.kind),el("p",row.finding),el("h3",t("范围与回应","Scope and responses")),el("p",row.limit));
   body.append(el("h3",t("公开证据","Public evidence")));
   const refs = el("ul");
+  const derived = new Set(row.verifications.map(v=>v.source));
   for(const s of row.sources) {
+    if(derived.has(s.id))continue;
     const li=el("li");
     li.append(anchor(s.label+" ↗",s.url));
     refs.append(li);
   }
   for(const v of row.verifications) {
     const li=el("li");
-    li.append(anchor(t("复算记录","Verification")+" · "+v.title,repo+"/blob/main/"+row.path+"/"+v.report));
+    li.append(anchor(t("复核报告","Verification")+" · "+v.title,repo+"/blob/main/"+row.path+"/"+v.report));
+    if(v.recorded_at) li.append(" · ",anchor("#"+Number(v.id),repo+"/issues/"+Number(v.id)));
     refs.append(li);
   }
   body.append(refs,el("h3",t("数据库记录时间","Database timeline")));
@@ -218,7 +223,12 @@ function show(row) {
     line.append(el("time",e.recorded_at.slice(0,10)),anchor(e.summary,source.url));
     trace.append(line);
   }
-  body.append(trace,el("h3",t("查找相似案例","Explore related cases")));
+  const contribute = el("div",undefined,"actions");
+  const form = name => repo+"/issues/new?template="+name+".yml&case="+encodeURIComponent(row.id);
+  contribute.append(anchor(t("独立复核","Verify independently"),form("verification")),
+    anchor(t(...captions.correct),form("correction")),
+    anchor(t(...captions.guide),repo+"/blob/main/CONTRIBUTING.md"));
+  body.append(trace,contribute,el("h3",t("查找相似案例","Explore related cases")));
   const related=el("div",undefined,"actions");
   for(const k of ["feature","methods","issues","directions"]) for(const v of vals(row,k)) {
     const n=data.filter(r=>vals(r,k).includes(v)).length;
