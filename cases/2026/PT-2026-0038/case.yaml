@@ -10,6 +10,13 @@ acceptance:
   url: https://doi.org/10.1145/3240323.3240343
   label: RecSys 2018 论文集
 kind: 测试物品分布偏移
+authors:
+- Lei Zheng
+- Chun-Ta Lu
+- Fei Jiang
+- Jiawei Zhang
+- Philip S. Yu
+authors_source: byline
 finding: 唯一表现有竞争力的数据集使用作者提供的划分。图 2b 显示测试物品热度分布异常，重新随机划分后落后于非个性化基线。
 limit: 复核支持划分方式影响比较，无法据此判断产生原因。
 disciplines:
