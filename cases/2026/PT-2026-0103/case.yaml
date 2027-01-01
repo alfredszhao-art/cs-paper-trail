@@ -9,6 +9,13 @@ acceptance:
   url: https://icml.cc/virtual/2026/poster/65351
   label: ICML 2026 · 海报 65351
 kind: 鲁棒性界的证明缺口
+authors:
+- Peng Chen
+- Hailiang Zhao
+- Xueyan Tang
+- Yixuan Wang
+- Shuiguang Deng
+authors_source: byline
 finding: 复核发现分页算法证明中一处分支的条件概率与无条件概率混用。参赛者及主办方分别重算，后者把缓存容量扩展至 1,024，报告超出调和数的项随容量近似对数增长。
 limit: 所质疑的是 Hₖ 加常数的最坏情形上界。预测完全正确时的一致性仍获支持，有限规模趋势本身不能证明渐近结论。
 disciplines:
