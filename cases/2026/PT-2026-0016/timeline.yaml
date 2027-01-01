@@ -2,3 +2,24 @@
   type: added
   source: main
   summary: 收录公开报告
+- recorded_at: '2026-12-31T22:00:01-08:00'
+  type: response
+  id: response
+  claim: fig8-seeds
+  version: paper
+  source: main
+  summary: 据 SRI 检索表，作者称第二条曲线由编程助手根据第一条模拟生成。
+  summary_en: SRI reports that the authors described the second curve as simulated from the first by a coding assistant.
+  attribution: reported
+- recorded_at: '2027-01-01T01:09:49-08:00'
+  type: check
+  id: check
+  claim: fig8-seeds
+  version: paper
+  source: main
+  summary: 核对 SRI 补充表的录用标记和回应附注。
+  summary_en: Checked the acceptance entry and response note in the SRI supplementary list.
+  result: checked
+  records:
+  - main
+  checked_on: '2027-01-01'

@@ -10,6 +10,10 @@ acceptance:
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   label: 'SRI 检索表 · #28544 标为 Accepted'
 kind: 模拟重复实验
+claim:
+  id: fig8-seeds
+  zh: 图 8 的第二个随机种子是否独立运行
+  en: Fig. 8 · Independence of the second seed run
 finding: SRI 的检索表记录第 18 页图 8 的第二个随机种子曲线由第一个种子的结果模拟而来，不能作为第二次独立运行的证据。
 limit: 据 SRI 转述，作者确认这是编程助手生成的模拟曲线。未见直接公开的作者声明。
 disciplines:
