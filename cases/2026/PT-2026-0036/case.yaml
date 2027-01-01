@@ -10,6 +10,14 @@ acceptance:
   url: https://www.ijcai.org/proceedings/2018/308
   label: IJCAI 2018 论文集
 kind: 测试集与基线设置
+authors:
+- Xiangnan He
+- Xiaoyu Du
+- Xiang Wang
+- Feng Tian
+- Jinhui Tang
+- Tat-Seng Chua
+authors_source: byline
 finding: 复核发现测试数据参与选轮次，基线嵌入维度统一固定为 64。重新评测后，近邻基线在两个数据集上几乎全面领先。
 limit: 统一维度本身可以是设计选择，复核同时改变了调参方法。
 disciplines:
