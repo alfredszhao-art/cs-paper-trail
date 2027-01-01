@@ -10,6 +10,16 @@ acceptance:
   url: https://doi.org/10.1145/3774904.3792205
   label: WWW 2026 论文集
 kind: 测试集选轮次
+authors:
+- Haowei Han
+- Yuxiang Wang
+- Guojia Wan
+- Hao Wang
+- Shanshan Feng
+- Hao Huang
+- Jiawei Jiang
+- Xiao Yan
+authors_source: byline
 finding: 每次运行都取各轮最高测试准确率再汇总。复核另指出教师模型筛选也使用测试准确率。
 limit: 应区分多次独立运行的平均值与每次先取测试峰值的平均值。
 disciplines:

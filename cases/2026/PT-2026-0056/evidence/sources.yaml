@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/SundayVHan/TAGSAM/blob/d812f06fd16db3cd4d497804a8e504d2c738faa8/eval.py#L38-L49
+- id: byline
+  role: publication
+  label: Crossref · 公开署名 / Byline
+  url: https://api.crossref.org/works/10.1145/3774904.3792205
