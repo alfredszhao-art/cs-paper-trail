@@ -28,7 +28,15 @@
 
 ## 知乎与 X
 
-[公开讨论](social-2027-01.yaml)与[早期帖子](community-2027-01.yaml)保留原帖链接。部分帖子只能通过截图、转载或 [AINews](https://news.smol.ai/) 的摘录定位。多篇论文可能出现在同一个问题里，较早的对照工作也会注明，不能按论文数计算举报次数。
+[搜知乎讨论](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=%E7%9F%A5%E4%B9%8E) · [搜 X 帖](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=X%E5%B8%96) · [搜 GitHub 读者提问](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96)
+
+[知乎回答](zhihu-discussions-2027-01.yaml)、[X 帖](x-discussions-2027-01.yaml)、[此前的讨论](social-2027-01.yaml)和[早期帖子](community-2027-01.yaml)保留原帖链接。部分帖子只能通过截图、关联回答、转载或 [AINews](https://news.smol.ai/) 的摘录定位。署名沿用会议日程、论文集和下方列出的公开书目。
+
+同一篇论文的新帖子可以单独提交，生成时按论文地址或题名归并。知乎同一个问题下有多条回答时，尽量保留各自的回答链接。明确是转述或回应时，可在 `locator` 里注明，例如 `社交线索 · 知乎 · 作者回应`。
+
+同一份报告涉及多篇论文时，用 `defaults` 共用出处和回应，在 `papers` 里分列各篇涉及的问题。例如[智能体基准讨论](x-agent-benchmarks-2027-01.yaml)里，一条 X 帖转介了[一份研究报告](https://ddkang.substack.com/p/ai-agent-benchmarks-are-broken)，六篇论文都能搜到。
+
+同一讨论可能提到其他论文作对照，也会收录对方法适用条件的提问、转述、答复和更正。帖子数和涉及的论文数都不能当作举报次数。
 
 有现成署名时可在 `paper_info.authors` 按论文顺序填写名字。其他字段可以省略。已知的会议处理和预印本变动分别记在 `publication` 和 `preprint`，附上所据链接和观察日期 `as_of`。申请撤稿不等于正式撤稿。未查的项目留空。
 
