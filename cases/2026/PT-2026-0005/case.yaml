@@ -10,6 +10,10 @@ acceptance:
   url: https://doi.org/10.1609/aaai.v37i5.25813
   label: AAAI 2023 论文集
 kind: 抄袭
+authors:
+- Daoming Zong
+- Shiliang Sun
+authors_source: byline
 finding: 出版方另发撤稿通知，数据库将论文抄袭列入原因。
 limit: 论文与撤稿通知使用不同 DOI，分别列出。
 record: 71096
