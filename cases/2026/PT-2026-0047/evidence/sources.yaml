@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/Learning-for-Seq-Decision-Making/GABAR-Graph-based-action-ranking-for-planning/blob/bd4a35b77e9feb61774a2b5f80db29d16a5b64d6/ploi/test_utils.py#L386-L395
+- id: byline
+  role: publication
+  label: NeurIPS · 公开署名 / Byline
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb3c261cc0a611ec191f3aeb210e2f6f-Abstract-Conference.html

@@ -10,6 +10,12 @@ acceptance:
   url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb3c261cc0a611ec191f3aeb210e2f6f-Abstract-Conference.html
   label: NeurIPS 2025 论文集
 kind: 测试集选模型
+authors:
+- Rajesh Mangannavar
+- Stefan Lee
+- Alan Fern
+- Prasad Tadepalli
+authors_source: byline
 finding: 第 3.4 节称按验证损失选模型，公开汇总函数却把测试覆盖率最高的候选标为最佳。
 limit: 需核对主表取自哪份日志，区分额外诊断输出和最终报告值。
 disciplines:
