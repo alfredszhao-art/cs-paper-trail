@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/FaisalHamman/CoD/blob/355b1f0167919d6fc2f31335196726557601c78b/text-classification/ted_no_trainer_qwen.py#L1085-L1100
+- id: byline
+  role: publication
+  label: NeurIPS · 公开署名 / Byline
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dbb5b038bb6f396ede1da85307a13890-Abstract-Conference.html

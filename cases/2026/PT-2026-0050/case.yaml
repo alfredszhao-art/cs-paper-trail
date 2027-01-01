@@ -10,6 +10,12 @@ acceptance:
   url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dbb5b038bb6f396ede1da85307a13890-Abstract-Conference.html
   label: NeurIPS 2025 论文集
 kind: 按验证峰值报分
+authors:
+- Faisal Hamman
+- Pasan Dissanayake
+- Yanjun Fu
+- Sanghamitra Dutta
+authors_source: byline
 finding: 启用 save_best 后，文件只在验证指标刷新时改写。复核未找到另一个独立测试集来评估选中的轮次。
 limit: 需核实表格的数据源和测试划分。仅保存最佳模型属于常规做法。
 disciplines:
