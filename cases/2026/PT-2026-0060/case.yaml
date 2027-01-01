@@ -10,6 +10,14 @@ acceptance:
   url: https://doi.org/10.1145/3774904.3792734
   label: WWW 2026 论文集
 kind: 测试集选模型
+authors:
+- Xinyi Gao
+- Jingxi Zhang
+- Lijian Chen
+- Tong Chen
+- Lizhen Cui
+- Hongzhi Yin
+authors_source: byline
 finding: 分类分支拿测试表现与历史验证表现比较，回归分支按测试损失更新。入选的测试值随后被写入 CSV。
 limit: 与论文所述验证集搜索需要对照核实，超参数搜索与轮次选择是两个环节。
 disciplines:
