@@ -9,6 +9,13 @@ acceptance:
   url: https://doi.org/10.1145/3477495.3531987
   label: SIGIR 2022 论文集
 kind: 测试集早停与重复交互
+authors:
+- Yuntao Du
+- Xinjun Zhu
+- Lu Chen
+- Baihua Zheng
+- Yunjun Gao
+authors_source: byline
 finding: HAKG 的 Last-FM 划分有 169,782 条训练交互也在测试集内，提供的实现又按测试集早停。复核改用验证集并清理重合，NDCG@20 从原报 0.0931 变为 0.1644。
 limit: 原划分来自更早工作。过滤已交互物品会排除部分正确答案，故清理后分数反而上升。未完成 Yelp2018 的复跑。
 disciplines:
