@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+.cache/
+pdf/
+.DS_Store

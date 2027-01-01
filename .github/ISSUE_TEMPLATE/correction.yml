@@ -1,0 +1,11 @@
+name: 补证、回应或纠错
+description: 补充原文、发现遗漏、申请更正或说明已经解决的问题。
+title: "[更正] "
+body:
+  - type: textarea
+    id: detail
+    attributes:
+      label: 需要补充或更正什么
+      description: 请注明编号或论文名，附上可公开核对的原文或链接。不要提交私人通信和身份信息。
+    validations:
+      required: true
