@@ -2,3 +2,7 @@
   role: report
   label: Aleithan 等 · SWE-Bench+
   url: https://arxiv.org/pdf/2410.06992#page=4
+- id: byline
+  role: publication
+  label: arXiv · 公开署名 / Byline
+  url: https://arxiv.org/abs/2310.06770

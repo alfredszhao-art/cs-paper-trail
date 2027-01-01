@@ -11,6 +11,15 @@ acceptance:
   label: ICLR 2024 论文集
 scope: 评测
 kind: 题面泄露解法
+authors:
+- Carlos E. Jimenez
+- John Yang
+- Alexander Wettig
+- Shunyu Yao
+- Kexin Pei
+- Ofir Press
+- Karthik Narasimhan
+authors_source: byline
 finding: 复核者逐项对照 SWE-Agent 与 GPT-4 通过的补丁及原始 PR，在 251 个成功样例中找到 82 个已有解法出现在问题或评论中的样例。
 limit: 32.67% 的分母仅为该组合当时通过的样例。看得到解法也不能证明代理一定用了它。
 disciplines:
