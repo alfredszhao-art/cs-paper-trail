@@ -2,21 +2,20 @@
 
 **[按会议查论文](INDEX.md) · [贴一个链接提交线索](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)**
 
-把散落在 GitHub、知乎、Reddit、OpenReview 和学术调查里的证据放回同一个事件。可以查谁提出了问题、证据在哪一页、作者怎么回应、哪些问题仍没有答案。
+只收有明确录用依据的计算机顶会论文。把散落在 GitHub、知乎、Reddit、OpenReview 和学术调查里的证据放回同一个事件。可以查谁提出了问题、证据在哪一页、作者怎么回应、哪些问题仍没有答案。
 
 <!-- counts -->
-首批 **100 个事件**，覆盖 **12 个会议**。
+**60 个事件**均涉及已录用论文，覆盖 **11 个会议**。
 
 | 证据与范围 | 事件数 |
 | --- | ---: |
-| [正式处理](cases/decisions.md) | 10 |
+| [正式处理](cases/decisions.md) | 9 |
 | [作者确认具体问题](cases/responses.md) | 8 |
 | [独立复核](cases/studies.md) | 26 |
 | [公开代码待复核](cases/code.md) | 17 |
-| [未查到录用依据的投稿，单列](cases/submissions.md) | 39 |
 <!-- /counts -->
 
-**数字统计的是事件，不能解读为造假认定数。** 上表各行互斥。最后一行只列投稿记录，另四行包括曾获录用、发表或展示的工作，含后来撤回的论文、数据集赛道、短文和一次现场演示。年份按会议届次填写。
+**统计单位是事件。** 同一论文的多条质疑合并，关联论文涉及同一事件也只计一次。已录用后撤回的论文保留并标明后续情况。拒稿、未证实录用的投稿和现场演示不收。录用状态与问题是否成立分别核对，收录不代表认定造假。
 
 ## 从这几条开始
 
@@ -32,6 +31,6 @@
 2. 找不到就[贴原帖链接](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml)。需要 GitHub 账号，无需写代码或提交 PR。标题已预填。
 3. 新线索先进入 [Issues](https://github.com/alfredszhao-art/cs-paper-trail/issues)。核对人把同一问题的转载、反证、作者回应和处置合并到同一编号。
 
-首批样本集中于 [ETH Zürich SRI 的 ICLR 专项调查](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities)，不同会议的数量反映来源覆盖范围，不能用来比较不端发生率。初版使用 AI 辅助检索、翻译、整理和复算，未逐篇重跑原实验。
+部分案例来自 [ETH Zürich SRI 的 ICLR 专项调查](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities)，不同会议的数量反映来源覆盖范围，不能用来比较不端发生率。使用 AI 辅助检索、翻译、整理和复算，未逐篇重跑原实验。
 
 [收录标准与来源](CONTRIBUTING.md) · [结构化数据](data/cases.json) · [图表复算](checks/README.md)

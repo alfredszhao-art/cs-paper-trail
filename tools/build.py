@@ -15,17 +15,14 @@ GROUPS = {
     "作者确认": ("responses", "作者确认了具体问题或实现差异。部分回应由调查方转述，文中已标明。"),
     "独立复核": ("studies", "有研究者给出过逐项对照、复算或重测。评测工具的缺陷、数据污染和比较条件变化都不能直接归因于原作者。"),
     "待复核": ("code", "公开代码中存在值得核对的路径。是否用于论文主表、是否有额外评测步骤以及对分数的影响仍需日志或复测。"),
-    "投稿": ("submissions", "只涉及公开投稿。以下记录均来自 ETH Zürich SRI 的逐案分析，未查到录用依据。状态以首篇投稿为准，关联稿件的结局可能不同。拒稿或撤回原因不能从处理结果倒推。"),
 }
-MANDATORY = "id title venue year status kind finding limit source evidence paper".split()
-
-
-def group(row):
-    return "投稿" if row.get("track") == "投稿" else row["status"]
+ACCEPTANCE_KINDS = {"论文集", "会议日程", "录用名单", "会议书目", "录用记录"}
+EXCLUDED_TRACKS = {"投稿", "演示", "预印本", "未录用", "拒稿", "撤回未录用"}
+MANDATORY = "id title venue year status kind finding limit source evidence paper acceptance".split()
 
 
 def location(row):
-    return f"cases/{GROUPS[group(row)][0]}.md#{row['id'].lower()}"
+    return f"cases/{GROUPS[row['status']][0]}.md#{row['id'].lower()}"
 
 
 def validate(rows):
@@ -36,11 +33,20 @@ def validate(rows):
             raise ValueError(f"{key} 缺字段")
         if not re.fullmatch(r"C[0-9]{3,}", key) or key in ids:
             raise ValueError(f"编号无效或重复 {key}")
+        if key == "C009" or 62 <= int(key[1:]) <= 100:
+            raise ValueError(f"{key} 已退出统计，请使用新编号")
         ids.add(key)
-        if r["status"] not in GROUPS or r["status"] == "投稿" or not isinstance(r["year"], int):
+        if r["status"] not in GROUPS or not isinstance(r["year"], int):
             raise ValueError(f"{key} 证据类型或年份无效")
-        if group(r) == "投稿" and not r.get("outcome"):
-            raise ValueError(f"{key} 缺少投稿状态")
+        acceptance = r["acceptance"]
+        if (not isinstance(acceptance, dict)
+                or acceptance.get("kind") not in ACCEPTANCE_KINDS
+                or not acceptance.get("url") or not acceptance.get("label")):
+            raise ValueError(f"{key} 缺少可追溯的录用依据")
+        if (r.get("track") in EXCLUDED_TRACKS
+                or r.get("outcome") in {"拒稿", "直接拒稿", "撤回", "未录用", "投稿中", "未获录用", "在审"}
+                or urlsplit(acceptance["url"]).hostname in {"arxiv.org", "www.arxiv.org"}):
+            raise ValueError(f"{key} 必须有会议论文获录用的依据")
         title = re.sub(r"[^\w]", "", r["title"].casefold())
         if not title or title in titles:
             raise ValueError(f"标题重复或为空 {key}")
@@ -51,7 +57,7 @@ def validate(rows):
             if canon in papers:
                 raise ValueError(f"请合并同一论文的多条线索 {key} {canon}")
             papers.add(canon)
-        urls = originals + [r[k] for k in ("evidence", "response", "code") if k in r]
+        urls = originals + [acceptance["url"]] + [r[k] for k in ("evidence", "response", "code") if k in r]
         for url in urls + list(r.get("discussion", {}).values()):
             if urlsplit(url).scheme != "https" or not urlsplit(url).hostname or re.search(r"\s", url):
                 raise ValueError(f"{key} 网址格式有误 {url}")
@@ -62,7 +68,9 @@ def validate(rows):
 def entry(r):
     key = r["id"]
     meta = " · ".join(str(r[k]) for k in ("venue", "year", "track", "outcome", "kind") if k in r)
-    links = [f"[{r['source']}]({r['evidence']})"]
+    acceptance = r["acceptance"]
+    links = [f"[录用依据 · {acceptance['label']}]({acceptance['url']})",
+             f"[{r['source']}]({r['evidence']})"]
     for field, label in (("code", "代码现场"), ("response", "回应或更正")):
         if r.get(field):
             links.append(f"[{label}]({r[field]})")
@@ -80,18 +88,18 @@ def entry(r):
 def render(rows):
     groups, venues = defaultdict(list), defaultdict(list)
     for r in rows:
-        groups[group(r)].append(r)
+        groups[r["status"]].append(r)
         venues[r["venue"]].append(r)
-    counts = Counter(group(r) for r in rows)
+    counts = Counter(r["status"] for r in rows)
     idx = ["# 按会议查论文", "", f"[首页](README.md) · [提交线索]({SUBMIT}) · [数据](data/cases.json)",
-           "", f"共 {len(rows)} 个事件。按标题、方法名或编号用页面搜索。点击标题查看原始证据、回应及局限。", ""]
+           "", f"共 {len(rows)} 个已录用论文事件，含录用后撤回。按标题、方法名或编号用页面搜索。点击标题查看原始证据、回应及局限。", ""]
     order = sorted(venues, key=lambda v: (-len(venues[v]), v))
     idx += [" · ".join(f"[{v} {len(venues[v])}](#{v.lower()})" for v in order), ""]
     for venue in order:
         idx += [f"## {venue}", "", "| 年份 | 分类 | 论文与证据 |", "| --- | --- | --- |"]
-        for r in sorted(venues[venue], key=lambda r: (group(r) == "投稿", -r["year"], r["id"])):
+        for r in sorted(venues[venue], key=lambda r: (-r["year"], r["id"])):
             title = r["title"].replace("|", "&#124;")
-            label = "投稿 · " + r["outcome"] if group(r) == "投稿" else r["status"]
+            label = r["status"]
             idx.append(f"| {r['year']} | {label} | [{r['id']} · {title}]({location(r)}) · {r['kind']} |")
         idx.append("")
     yield "INDEX.md", idx
@@ -100,9 +108,9 @@ def render(rows):
         for r in groups[label]:
             page.extend(entry(r))
         yield f"cases/{filename}.md", page
-    stats = [f"<!-- counts -->", f"首批 **{len(rows)} 个事件**，覆盖 **{len(venues)} 个会议**。", "",
+    stats = ["<!-- counts -->", f"**{len(rows)} 个事件**均涉及已录用论文，覆盖 **{len(venues)} 个会议**。", "",
              "| 证据与范围 | 事件数 |", "| --- | ---: |"]
-    labels = ["正式处理", "作者确认具体问题", "独立复核", "公开代码待复核", "未查到录用依据的投稿，单列"]
+    labels = ["正式处理", "作者确认具体问题", "独立复核", "公开代码待复核"]
     for g, label in zip(GROUPS, labels):
         stats.append(f"| [{label}](cases/{GROUPS[g][0]}.md) | {counts[g]} |")
     stats.append("<!-- /counts -->")
@@ -128,7 +136,7 @@ def main():
         else:
             dst.parent.mkdir(parents=True, exist_ok=True)
             dst.write_text(content)
-    print(len(rows), "events", dict(Counter(group(r) for r in rows)))
+    print(len(rows), "accepted-paper events", dict(Counter(r["status"] for r in rows)))
 
 
 if __name__ == "__main__":

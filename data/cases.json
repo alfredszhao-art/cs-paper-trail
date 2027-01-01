@@ -13,7 +13,12 @@
     "evidence": "https://www.sigarch.org/wp-content/uploads/2021/02/JIC-Public-Announcement-Feb-8-2021.pdf",
     "outcome": "撤稿",
     "record": 26150,
-    "check": "checks/retractions.py"
+    "check": "checks/retractions.py",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3307650.3322260",
+      "label": "ISCA 2019 论文集"
+    }
   },
   {
     "id": "C002",
@@ -29,7 +34,12 @@
     "evidence": "https://doi.org/10.1145/3307650.3326634",
     "outcome": "撤稿",
     "record": 71446,
-    "check": "checks/retractions.py"
+    "check": "checks/retractions.py",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3307650.3326634",
+      "label": "ISCA 2019 论文集"
+    }
   },
   {
     "id": "C003",
@@ -45,7 +55,12 @@
     "evidence": "https://doi.org/10.1609/aaai.v33i01.33015133",
     "outcome": "撤稿",
     "record": 33715,
-    "check": "checks/retractions.py"
+    "check": "checks/retractions.py",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1609/aaai.v33i01.33015133",
+      "label": "AAAI 2019 论文集"
+    }
   },
   {
     "id": "C004",
@@ -61,7 +76,12 @@
     "evidence": "https://doi.org/10.1609/aaai.v35i16.17687",
     "outcome": "撤稿",
     "record": 71094,
-    "check": "checks/retractions.py"
+    "check": "checks/retractions.py",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1609/aaai.v35i16.17687",
+      "label": "AAAI 2021 论文集"
+    }
   },
   {
     "id": "C005",
@@ -77,7 +97,12 @@
     "evidence": "https://doi.org/10.1609/aaai.v37i13.27728",
     "outcome": "撤稿",
     "record": 71096,
-    "check": "checks/retractions.py"
+    "check": "checks/retractions.py",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1609/aaai.v37i5.25813",
+      "label": "AAAI 2023 论文集"
+    }
   },
   {
     "id": "C006",
@@ -93,7 +118,12 @@
     "evidence": "https://doi.org/10.1609/aaai.v36i3.20267",
     "outcome": "撤稿",
     "record": 71095,
-    "check": "checks/retractions.py"
+    "check": "checks/retractions.py",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1609/aaai.v36i3.20267",
+      "label": "AAAI 2022 论文集"
+    }
   },
   {
     "id": "C007",
@@ -109,7 +139,12 @@
     "evidence": "https://doi.org/10.1109/CVPR.2015.7298670",
     "outcome": "撤稿",
     "record": 45172,
-    "check": "checks/retractions.py"
+    "check": "checks/retractions.py",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1109/CVPR.2015.7298670",
+      "label": "CVPR 2015 论文集"
+    }
   },
   {
     "id": "C008",
@@ -125,25 +160,12 @@
     "evidence": "https://doi.org/10.1145/3533767.3534411",
     "outcome": "撤稿",
     "record": 71448,
-    "check": "checks/retractions.py"
-  },
-  {
-    "id": "C009",
-    "title": "Pinscreen: Creating Performance-Driven Avatars in Seconds",
-    "venue": "SIGGRAPH",
-    "year": 2017,
-    "paper": "https://doi.org/10.1145/3098333.3107546",
-    "status": "正式处理",
-    "kind": "预生成图像冒充实时结果",
-    "source": "ACM 调查函（由举报人公开）",
-    "evidence": "https://sadeghi.phd/ACM-Investigation-re-Hao-Li-and-Pinscreen-Scientific-Misconduct-at-SIGGRAPH-and-SIGGRAPH-Asia-2017.pdf",
-    "finding": "ACM 调查委员会认定，现场将预先生成的图像呈现为动态生成的结果，且未披露这一点。",
-    "limit": "这是 Real-Time Live! 演示。调查函同时涉及关联的 ACM TOG 论文，合并为一案。",
-    "related": [
-      "https://doi.org/10.1145/3130800.31310887"
-    ],
-    "outcome": "调查认定",
-    "track": "演示"
+    "check": "checks/retractions.py",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3533767.3534411",
+      "label": "ISSTA 2022 论文集"
+    }
   },
   {
     "id": "C010",
@@ -163,6 +185,11 @@
       "知乎": "https://www.zhihu.com/question/539378810/answer/2543302209",
       "GitHub": "https://github.com/KillerPipilu/Immoral_CVPR2022",
       "视频比对": "https://www.youtube.com/watch?v=UCmkpLduptU"
+    },
+    "acceptance": {
+      "kind": "会议日程",
+      "url": "https://cvpr2022.thecvf.com/orals-623-pm",
+      "label": "CVPR 2022 · 6 月 23 日口头报告 25b"
     }
   },
   {
@@ -178,7 +205,15 @@
     "finding": "保持提问和片段时长不变，平移时间区间并重算答案后，报告者测得 288 对数值题的精确匹配从 283 降至 32。作者确认发布的 4B 模型在训练时误用了 Forward 测试子集。",
     "response": "https://github.com/hanxunyu/Stream3D-VLM/issues/11#issuecomment-8142784466",
     "limit": "作者表示将撤回 ECCV 论文。尚未据此确认会议已完成撤稿，也不外推至其他权重。",
-    "outcome": "宣布撤回"
+    "outcome": "宣布撤回",
+    "discussion": {
+      "会议海报": "https://eccv.ecva.net/virtual/2026/poster/3538"
+    },
+    "acceptance": {
+      "kind": "录用名单",
+      "url": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers",
+      "label": "ECCV 2026 录用名单 · Stream3D-VLM"
+    }
   },
   {
     "id": "C012",
@@ -197,6 +232,11 @@
     "discussion": {
       "更正材料": "https://github.com/RUC-NLPIR/Agent-Reflex/blob/f494557d7d66adc333771b071a9721f5fc21c142/experiment_results_bundle.zip",
       "后续讨论": "https://github.com/RUC-NLPIR/Agent-Reflex/issues/9"
+    },
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq",
+      "label": "SRI 记录 · 录用后撤回"
     }
   },
   {
@@ -211,7 +251,12 @@
     "status": "作者确认",
     "finding": "图 3 用 300 次试验论证新颖性与结构对齐的关系。SRI 发现两套系统的 150 对横坐标完全一致，可由种子 42 的随机序列重现。",
     "limit": "据 SRI 转述，第一作者承认误用了设计图表时的随机占位值，已向程序主席申请撤回。是否完成撤回尚未核实。",
-    "outcome": "录用后申请撤回"
+    "outcome": "录用后申请撤回",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ",
+      "label": "SRI 记录 · 录用后申请撤回"
+    }
   },
   {
     "id": "C014",
@@ -225,7 +270,12 @@
     "status": "作者确认",
     "finding": "SRI 用平滑趋势叠加随机噪声重现图 4(c) 的四条在线适应曲线和图 4(d) 的两条曲线，涉及与基线的性能比较。",
     "limit": "据 SRI 记录，作者解释为 AI 生成的占位数据，论文录用后已撤回。",
-    "outcome": "录用后撤回"
+    "outcome": "录用后撤回",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-t09qJcvW7h",
+      "label": "SRI 记录 · 录用后撤回"
+    }
   },
   {
     "id": "C015",
@@ -239,7 +289,12 @@
     "status": "作者确认",
     "finding": "SRI 用指数趋势叠加随机噪声重现图 2 中四条准确率曲线的 164 个点，图 9 左侧 123 个奖励分量点也可按随机数序列重现。",
     "limit": "据 SRI 记录，作者称 AI 将实测结果替换成随机数据，论文录用后已撤回。该原因未经独立确认。",
-    "outcome": "录用后撤回"
+    "outcome": "录用后撤回",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-CQhfkgeoPM",
+      "label": "SRI 记录 · 录用后撤回"
+    }
   },
   {
     "id": "C016",
@@ -253,7 +308,12 @@
     "status": "作者确认",
     "finding": "SRI 的检索表记录第 18 页图 8 的第二个随机种子曲线由第一个种子的结果模拟而来，不能作为第二次独立运行的证据。",
     "limit": "据 SRI 转述，作者确认这是编程助手生成的模拟曲线。未见直接公开的作者声明。",
-    "outcome": "获录用"
+    "outcome": "获录用",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json",
+      "label": "SRI 检索表 · #28544 标为 Accepted"
+    }
   },
   {
     "id": "C017",
@@ -268,7 +328,12 @@
     "finding": "SRI 记录第一作者确认第 8、9 页图 3、4 使用了占位图，原图无法直接支撑对应的实验走势。",
     "limit": "作者已发布更正图、代码和日志。此处保留原版本记录，未复跑更正后的实验。",
     "response": "https://github.com/pone7/PRO-MOF/tree/ff3c83f3ff7954448cc6c8ac1bc268c138b26564",
-    "outcome": "已更正图表"
+    "outcome": "已更正图表",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7f47a73d631c0410cbc2748a8015241-Abstract-Conference.html",
+      "label": "ICLR 2026 论文集"
+    }
   },
   {
     "id": "C018",
@@ -283,7 +348,12 @@
     "finding": "作者在 README 说明，已发表实验使用默认实现，没有一次使用第 2.1 至 2.2 节完整描述的三道过滤组合。",
     "limit": "仓库已主动披露两种模式，按论文公式实现的版本标为未验证。尚无两者差额。",
     "track": "短文",
-    "response": "https://github.com/ZhengGao-30/CSI-Attack/blob/8723e362835a6a61efd11b61f677b3321face3fa/README.md#L347-L351"
+    "response": "https://github.com/ZhengGao-30/CSI-Attack/blob/8723e362835a6a61efd11b61f677b3321face3fa/README.md#L347-L351",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3774904.3792912",
+      "label": "WWW 2026 论文集"
+    }
   },
   {
     "id": "C019",
@@ -297,7 +367,12 @@
     "status": "独立复核",
     "finding": "SRI 指出图 3、7 的两组机器人实验与 TD-MPC2 的曲线相符，八项 DMC 任务仅需将原曲线乘约 0.931，部分演示视频也逐帧对应。",
     "limit": "据 SRI 记录，第一作者在录用后撤回论文并发布实际结果。复核涉及三组基准中的两组。 SRI 所引外部声明访问受限。",
-    "outcome": "录用后撤回"
+    "outcome": "录用后撤回",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RoZ1M00W0a",
+      "label": "SRI 记录 · 录用后撤回"
+    }
   },
   {
     "id": "C020",
@@ -311,7 +386,12 @@
     "status": "独立复核",
     "finding": "SRI 用同一随机数生成脚本重现图 3 的 2,604 个点，其中部分四分位区间与表 7 不符。图 3 用于说明两类能力损失的恢复差异。",
     "limit": "作者将图 1 标作示意图，图 3 没有相同说明。SRI 明确指出摘要的主要指标仍可能正确。",
-    "outcome": "获录用"
+    "outcome": "获录用",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ifnqPJaf0e",
+      "label": "SRI 记录 · 获录用"
+    }
   },
   {
     "id": "C021",
@@ -325,7 +405,12 @@
     "status": "独立复核",
     "finding": "图 8 将细线标为五次不同种子的运行结果。SRI 从粗线均值加同一随机序列的连续片段重现 40 条细线共 800 点。",
     "limit": "复核质疑各次运行与波动范围的证据，单凭这一结果不能判断均值是否源自实测。",
-    "outcome": "获录用"
+    "outcome": "获录用",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-bkwlR0ND2g",
+      "label": "SRI 记录 · 获录用"
+    }
   },
   {
     "id": "C022",
@@ -339,7 +424,12 @@
     "status": "独立复核",
     "finding": "SRI 用种子 2027 生成图 3(c) 的全部 184 个条件点，计算得到的 Spearman 相关系数为 −0.829，与论文报告的 −0.83 吻合。",
     "limit": "论文称每个条件汇总了五次训练和四个生成种子，复核针对该关联及相关分组分析。",
-    "outcome": "获录用"
+    "outcome": "获录用",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ZFCw6a3QKH",
+      "label": "SRI 记录 · 获录用"
+    }
   },
   {
     "id": "C023",
@@ -353,7 +443,12 @@
     "status": "独立复核",
     "finding": "SRI 用种子 42 的随机序列重现图 4 左侧五个系统、每个系统 40 篇论文的全部 400 个坐标。图中 EPM 中心值与表 1 不一致。",
     "limit": "SRI 提出可能是未替换的占位图。正文曾以该图解释系统性差距，表 1 的数值是否有误仍需独立核实。",
-    "outcome": "获录用"
+    "outcome": "获录用",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-wUmx9uhfE5",
+      "label": "SRI 记录 · 获录用"
+    }
   },
   {
     "id": "C024",
@@ -367,7 +462,12 @@
     "status": "独立复核",
     "finding": "SRI 从图 3 的损失曲线去除趋势后，发现 Scene15 和 RGBD 的残差与种子 42 的随机序列相关系数分别为 0.99 和 0.91。",
     "limit": "SRI 未能恢复完整趋势公式，仅报告残差匹配。不能据此推断聚类分数失实。",
-    "outcome": "获录用"
+    "outcome": "获录用",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-n9zG3wmMK9",
+      "label": "SRI 记录 · 获录用"
+    }
   },
   {
     "id": "C025",
@@ -381,7 +481,12 @@
     "status": "独立复核",
     "finding": "SRI 报告图 5(c) 中标作 t-SNE 的 45 个文本点有 40 个与种子 42 的随机序列经变换后的距离小于 3 个排版点。该图用于论证表征分离。",
     "limit": "仅部分匹配，图像点和潜变量点没有相同证据。SRI 标注论文在录用后撤回，未注明撤回原因。",
-    "outcome": "录用后撤回"
+    "outcome": "录用后撤回",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-hoVTOkIhvt",
+      "label": "SRI 记录 · 录用后撤回"
+    }
   },
   {
     "id": "C026",
@@ -395,7 +500,12 @@
     "status": "独立复核",
     "finding": "SRI 比对表 1 与三篇原文的 108 个基线数值，25 项不同，其中 13 项使基线跌至 HiKGR 以下。KnowFormer 在同一划分的三个指标均低了 0.100。",
     "limit": "附录 C.1 称使用官方实现重评基线。是否由重跑造成差异仍需原始运行记录，不据此判断意图。",
-    "outcome": "获录用"
+    "outcome": "获录用",
+    "acceptance": {
+      "kind": "录用记录",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-6vvzb6nMSe",
+      "label": "SRI 记录 · 获录用"
+    }
   },
   {
     "id": "C027",
@@ -411,10 +521,15 @@
     "limit": "两篇为同一对照事件。共同基线 TimesNet 和 Autoformer 的预测也重合。无法由此判断复用方向、原因或总体误差。",
     "check": "checks/iclr_figures.py",
     "related": [
-      "https://openreview.net/forum?id=7oLshfEIC2"
+      "https://proceedings.iclr.cc/paper_files/paper/2024/hash/a7ac8a21e5a27e7ab31a5f42a0117bdb-Abstract-Conference.html"
     ],
     "discussion": {
       "SRI 线索表": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+    },
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/680b2a8135b9c71278a09cafb605869e-Abstract-Conference.html",
+      "label": "ICLR 2024 论文集"
     }
   },
   {
@@ -432,6 +547,11 @@
     "check": "checks/iclr_figures.py",
     "discussion": {
       "SRI 线索表": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+    },
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/27b89ae947228a7195861e3eb307d1a8-Abstract-Conference.html",
+      "label": "ICLR 2025 论文集"
     }
   },
   {
@@ -449,6 +569,11 @@
     "check": "checks/iclr_figures.py",
     "discussion": {
       "SRI 线索表": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+    },
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bffac03a2830d04dc69c6d26c15cd2e4-Abstract-Conference.html",
+      "label": "ICLR 2026 论文集"
     }
   },
   {
@@ -466,6 +591,11 @@
     "check": "checks/iclr_figures.py",
     "discussion": {
       "SRI 线索表": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+    },
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bc1d640f841f752c689aae20b31198c1-Abstract-Conference.html",
+      "label": "ICLR 2026 论文集"
     }
   },
   {
@@ -479,7 +609,12 @@
     "kind": "测试集选轮次",
     "status": "独立复核",
     "finding": "复核在原代码中发现训练轮数通过测试数据选择。重新调优基线后，所提方法未稳定超过非神经网络方法。",
-    "limit": "基线调优和选轮次都发生了变化，无法把差额单独归于某一项。"
+    "limit": "基线调优和选轮次都发生了变化，无法把差额单独归于某一项。",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3038912.3052569",
+      "label": "WWW 2017 论文集"
+    }
   },
   {
     "id": "C032",
@@ -492,7 +627,12 @@
     "kind": "各指标分别取测试峰值",
     "status": "独立复核",
     "finding": "复核检查作者提供的实现，发现命中率和 NDCG 分别取各轮测试最优值，两个数可能不属于同一模型。",
-    "limit": "复核使用验证集早停并统一轮次。原实现由作者单独提供。"
+    "limit": "复核使用验证集早停并统一轮次。原实现由作者单独提供。",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://www.ijcai.org/proceedings/2017/447",
+      "label": "IJCAI 2017 论文集"
+    }
   },
   {
     "id": "C033",
@@ -505,7 +645,12 @@
     "kind": "各指标分别取测试峰值",
     "status": "独立复核",
     "finding": "复核指出不同指标可从不同训练轮次取测试峰值。四个常用数据集上有三个被多种基线稳定超过。",
-    "limit": "研究者与原作者沟通过，原报告与复测差异仍未完全解释。"
+    "limit": "研究者与原作者沟通过，原报告与复测差异仍未完全解释。",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://www.ijcai.org/proceedings/2018/510",
+      "label": "IJCAI 2018 论文集"
+    }
   },
   {
     "id": "C034",
@@ -518,7 +663,12 @@
     "kind": "数据划分与测试集选轮次",
     "status": "独立复核",
     "finding": "提供的数据划分与论文所述流程不一致，并用测试集选训练轮数。复核中两套数据各有传统方法占优。",
-    "limit": "部分对照使用默认超参数，也可能影响比较。"
+    "limit": "部分对照使用默认超参数，也可能影响比较。",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://www.ijcai.org/proceedings/2018/509",
+      "label": "IJCAI 2018 论文集"
+    }
   },
   {
     "id": "C035",
@@ -531,7 +681,12 @@
     "kind": "测试峰值与冷启动",
     "status": "独立复核",
     "finding": "作者分享的实现选用测试过程最佳值。按纯协同过滤常用设置排除 Amazon Music 中的冷启动物品后，复测优势消失。",
-    "limit": "冷启动处理改变了评测对象，结论限于可比较的设置。"
+    "limit": "冷启动处理改变了评测对象，结论限于可比较的设置。",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://www.ijcai.org/proceedings/2018/462",
+      "label": "IJCAI 2018 论文集"
+    }
   },
   {
     "id": "C036",
@@ -544,7 +699,12 @@
     "kind": "测试集与基线设置",
     "status": "独立复核",
     "finding": "复核发现测试数据参与选轮次，基线嵌入维度统一固定为 64。重新评测后，近邻基线在两个数据集上几乎全面领先。",
-    "limit": "统一维度本身可以是设计选择，复核同时改变了调参方法。"
+    "limit": "统一维度本身可以是设计选择，复核同时改变了调参方法。",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://www.ijcai.org/proceedings/2018/308",
+      "label": "IJCAI 2018 论文集"
+    }
   },
   {
     "id": "C037",
@@ -557,7 +717,12 @@
     "kind": "测试峰值与指标实现",
     "status": "独立复核",
     "finding": "不同轮次的测试峰值被组合报告，NDCG 计算也与常用定义有别。物品近邻方法在复测中各指标均领先。",
-    "limit": "实现固定了元路径，复核团队只在较小的 MovieLens 数据上可靠复现。"
+    "limit": "实现固定了元路径，复核团队只在较小的 MovieLens 数据上可靠复现。",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3219819.3219965",
+      "label": "KDD 2018 论文集"
+    }
   },
   {
     "id": "C038",
@@ -570,7 +735,12 @@
     "kind": "测试物品分布偏移",
     "status": "独立复核",
     "finding": "唯一表现有竞争力的数据集使用作者提供的划分。图 2b 显示测试物品热度分布异常，重新随机划分后落后于非个性化基线。",
-    "limit": "复核支持划分方式影响比较，无法据此判断产生原因。"
+    "limit": "复核支持划分方式影响比较，无法据此判断产生原因。",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3240323.3240343",
+      "label": "RecSys 2018 论文集"
+    }
   },
   {
     "id": "C039",
@@ -584,7 +754,12 @@
     "status": "独立复核",
     "finding": "复核者逐项对照 SWE-Agent 与 GPT-4 通过的补丁及原始 PR，在 251 个成功样例中找到 82 个已有解法出现在问题或评论中的样例。",
     "limit": "32.67% 的分母仅为该组合当时通过的样例。看得到解法也不能证明代理一定用了它。",
-    "scope": "评测"
+    "scope": "评测",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html",
+      "label": "ICLR 2024 论文集"
+    }
   },
   {
     "id": "C040",
@@ -598,7 +773,12 @@
     "status": "独立复核",
     "finding": "对 Virology 抽查样本剔除错误题后，Llama 3.1 Instruct Turbo 405B 在该项复测中由第 16 升至第 1。",
     "limit": "排名限于该研究的模型集合及子样本，不能推广为整个 MMLU 的排名变化。",
-    "scope": "评测"
+    "scope": "评测",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://openreview.net/pdf?id=d7KBjmI3GmQ#page=1",
+      "label": "ICLR 2021 · 论文首页会议标识"
+    }
   },
   {
     "id": "C041",
@@ -613,7 +793,12 @@
     "finding": "在 SARA 的 96 道数值题上，保留模型输出与参考答案，只修正小数解析和零值处理后，不同模型的判对数从 8 至 9 升至 87 至 91。",
     "limit": "只涉及该任务、该版本和所测输出，未重算完整榜单。",
     "scope": "评测",
-    "track": "数据集与基准"
+    "track": "数据集与基准",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html",
+      "label": "NeurIPS 2023 论文集"
+    }
   },
   {
     "id": "C042",
@@ -628,7 +813,12 @@
     "finding": "研究报告 APPS 样本重合率为 10.8%。在被标记为重合的题上，StarCoder-7B 的 Pass@1 是其余题的 4.9 倍。",
     "limit": "重合组与非重合组难度可能不同，差距不能直接当作记忆带来的因果效应。",
     "scope": "评测",
-    "track": "数据集与基准"
+    "track": "数据集与基准",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/c24cd76e1ce41366a4bbe8a49b02a028-Abstract-round2.html",
+      "label": "NeurIPS 2021 · Datasets and Benchmarks"
+    }
   },
   {
     "id": "C043",
@@ -643,7 +833,12 @@
     "finding": "研究者按预测时点限制标签可见性后，使用标签的受测方法 NDCG@10 相对下降 3% 至 17%，只用边的方法基本不受这一改动影响。",
     "limit": "仅限节点亲和力任务。边信息本身在部分数据集上的时间泄漏由研究另行分析。",
     "scope": "评测",
-    "track": "数据集与基准"
+    "track": "数据集与基准",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/066b98e63313162f6562b35962671288-Abstract.html",
+      "label": "NeurIPS 2023 论文集"
+    }
   },
   {
     "id": "C044",
@@ -657,7 +852,12 @@
     "status": "独立复核",
     "finding": "复核发现子串匹配会误收答案，并质疑模型裁判的一致性。研究在所测系统上报告了 1.4% 至 5.2% 的成绩高估。",
     "limit": "范围限于研究中的版本和系统，不能用该区间统一修正后续榜单。",
-    "scope": "评测"
+    "scope": "评测",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html",
+      "label": "ICLR 2024 论文集"
+    }
   },
   {
     "id": "C045",
@@ -671,7 +871,12 @@
     "status": "待复核",
     "finding": "公开笔记本将均值、标准差写入程序，每组重新抽取 10 个高斯样本再作 t 检验。请核对附录 C.2 和表 4 的显著性依据。",
     "limit": "该计算无法代替逐次运行的实测检验。尚未确定论文最终使用的脚本及原始样本。",
-    "code": "https://github.com/mpnguyen2/dfPO/blob/9dc65e7d253bd99abe48f3bdff5268b50a40dbff/analysis.ipynb"
+    "code": "https://github.com/mpnguyen2/dfPO/blob/9dc65e7d253bd99abe48f3bdff5268b50a40dbff/analysis.ipynb",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5917b49ca312f8cfcba2fd0c08843922-Abstract-Conference.html",
+      "label": "NeurIPS 2025 论文集"
+    }
   },
   {
     "id": "C046",
@@ -685,7 +890,12 @@
     "status": "待复核",
     "finding": "gaze_score2 从包含标注的同一序列解码预测与参考答案，再计算 SBERT 相似度。预测时可能已看到前面的正确词元。",
     "limit": "同一文件还含独立生成路径。需核对表 1 至 4 实际调用哪个函数。",
-    "code": "https://github.com/anupampani/Gaze-VLM/blob/52292e37b748b600ee3c4c64530749bca1ebf101/open_flamingo/open_flamingo/train/train_utils_attention.py#L719-L747"
+    "code": "https://github.com/anupampani/Gaze-VLM/blob/52292e37b748b600ee3c4c64530749bca1ebf101/open_flamingo/open_flamingo/train/train_utils_attention.py#L719-L747",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ef72fa6579401ffff9da246a5014f055-Abstract-Conference.html",
+      "label": "NeurIPS 2025 论文集"
+    }
   },
   {
     "id": "C047",
@@ -699,7 +909,12 @@
     "status": "待复核",
     "finding": "第 3.4 节称按验证损失选模型，公开汇总函数却把测试覆盖率最高的候选标为最佳。",
     "limit": "需核对主表取自哪份日志，区分额外诊断输出和最终报告值。",
-    "code": "https://github.com/Learning-for-Seq-Decision-Making/GABAR-Graph-based-action-ranking-for-planning/blob/bd4a35b77e9feb61774a2b5f80db29d16a5b64d6/ploi/test_utils.py#L386-L395"
+    "code": "https://github.com/Learning-for-Seq-Decision-Making/GABAR-Graph-based-action-ranking-for-planning/blob/bd4a35b77e9feb61774a2b5f80db29d16a5b64d6/ploi/test_utils.py#L386-L395",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb3c261cc0a611ec191f3aeb210e2f6f-Abstract-Conference.html",
+      "label": "NeurIPS 2025 论文集"
+    }
   },
   {
     "id": "C048",
@@ -713,7 +928,12 @@
     "status": "待复核",
     "finding": "训练代码将预测图与真实因果图逐项比较，并保留准确率最高的模型。",
     "limit": "代码另有按损失选择的路径。需确认各表使用哪个返回值、调参图与评分图是否分开。",
-    "code": "https://github.com/harpoonix/GC-xLSTM/blob/e2064778dc11d1f6c961e517fffd127bc0bf4898/GC-xLSTM/models/clstm.py#L661-L669"
+    "code": "https://github.com/harpoonix/GC-xLSTM/blob/e2064778dc11d1f6c961e517fffd127bc0bf4898/GC-xLSTM/models/clstm.py#L661-L669",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b558190825286a3defcc78d02fa2189-Abstract-Conference.html",
+      "label": "NeurIPS 2025 论文集"
+    }
   },
   {
     "id": "C049",
@@ -727,7 +947,12 @@
     "status": "待复核",
     "finding": "复核指出层、窗口组合的搜索与表 1 准确率使用同批提示，脚本注释也说明此处未另分发现集与测试集。",
     "limit": "若报告的是搜索上界，则需要与独立样本上的泛化效果分开解释。",
-    "code": "https://github.com/technion-cs-nlp/vlm-circuits-analysis/blob/8bb62188acbb580386d9701ba0df54ed0e84bb41/script_backpatching_experiment.py#L379-L391"
+    "code": "https://github.com/technion-cs-nlp/vlm-circuits-analysis/blob/8bb62188acbb580386d9701ba0df54ed0e84bb41/script_backpatching_experiment.py#L379-L391",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fcd540792da599adf1b932624e98f1f-Abstract-Conference.html",
+      "label": "NeurIPS 2025 论文集"
+    }
   },
   {
     "id": "C050",
@@ -741,7 +966,12 @@
     "status": "待复核",
     "finding": "启用 save_best 后，文件只在验证指标刷新时改写。复核未找到另一个独立测试集来评估选中的轮次。",
     "limit": "需核实表格的数据源和测试划分。仅保存最佳模型属于常规做法。",
-    "code": "https://github.com/FaisalHamman/CoD/blob/355b1f0167919d6fc2f31335196726557601c78b/text-classification/ted_no_trainer_qwen.py#L1085-L1100"
+    "code": "https://github.com/FaisalHamman/CoD/blob/355b1f0167919d6fc2f31335196726557601c78b/text-classification/ted_no_trainer_qwen.py#L1085-L1100",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/dbb5b038bb6f396ede1da85307a13890-Abstract-Conference.html",
+      "label": "NeurIPS 2025 论文集"
+    }
   },
   {
     "id": "C051",
@@ -755,7 +985,12 @@
     "status": "待复核",
     "finding": "论文称超参数一致，公开 IQL 配置中方法组与基础组学习率分别为 0.0035 和 0.005，梯度裁剪和探索设置也有差异。",
     "limit": "需核对运行时覆盖项、双方调参预算以及实际日志。",
-    "code": "https://github.com/iamlilAJ/Pre-Strategy-Intervention/blob/c71bf01b863215a3eeceadfb0e9a16fc9802a2e3/baselines/QLearning/config/alg/base_marl_iql.yaml#L15-L22"
+    "code": "https://github.com/iamlilAJ/Pre-Strategy-Intervention/blob/c71bf01b863215a3eeceadfb0e9a16fc9802a2e3/baselines/QLearning/config/alg/base_marl_iql.yaml#L15-L22",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c7f812431607ac5a17973bbf79733013-Abstract-Conference.html",
+      "label": "NeurIPS 2025 论文集"
+    }
   },
   {
     "id": "C052",
@@ -769,7 +1004,12 @@
     "status": "待复核",
     "finding": "公开代码在干预组生成前额外套用 NORMAL_SAFE 指令模板。若基线未用相同模板，难以分离指令与激活干预的贡献。",
     "limit": "尚未确定全部比较组的实际提示文本，不能据此推定分数变化。",
-    "code": "https://github.com/Renovamen/ShiftDC/blob/df91f41b6e3a0834e4e3bb700ea98a948511061e/run_shiftdc.py#L227-L229"
+    "code": "https://github.com/Renovamen/ShiftDC/blob/df91f41b6e3a0834e4e3bb700ea98a948511061e/run_shiftdc.py#L227-L229",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a627b9468c319c13a70b7c2fb8df65a3-Abstract-Conference.html",
+      "label": "NeurIPS 2025 论文集"
+    }
   },
   {
     "id": "C053",
@@ -783,7 +1023,12 @@
     "status": "待复核",
     "finding": "重组流程创建了新的判定请求，但紧接着按先前的判定结果决定是否收录新样本。",
     "limit": "需核对第 3.3 节实验是否走该路径，以及后续是否有独立复审。",
-    "code": "https://github.com/FishT0ucher/EVOREFUSE/blob/6f9d69cba8e68bfbeaf5e7d69b679bc26632acf7/framework/evorefuse.py#L318-L326"
+    "code": "https://github.com/FishT0ucher/EVOREFUSE/blob/6f9d69cba8e68bfbeaf5e7d69b679bc26632acf7/framework/evorefuse.py#L318-L326",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/027613d38d7a8bc9e42ee862fcced7ea-Abstract-Conference.html",
+      "label": "NeurIPS 2025 论文集"
+    }
   },
   {
     "id": "C054",
@@ -797,7 +1042,12 @@
     "status": "待复核",
     "finding": "点击率训练脚本每轮在 test_loader 计算 AUC，并据此保存模型和决定何时停止。",
     "limit": "来源按仓库 README 关联论文，未核到原文全文。还需核实该文件是否对应主表及有无独立终测。",
-    "code": "https://github.com/xiayu-cell/Rec-2/blob/7dcf8958bf5ecfe085e9c5da1bb8d548dc3e6a4f/rec/RS_loss_ad/main_ctr_xiayu.py#L181-L196"
+    "code": "https://github.com/xiayu-cell/Rec-2/blob/7dcf8958bf5ecfe085e9c5da1bb8d548dc3e6a4f/rec/RS_loss_ad/main_ctr_xiayu.py#L181-L196",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3774904.3792130",
+      "label": "WWW 2026 论文集"
+    }
   },
   {
     "id": "C055",
@@ -811,7 +1061,12 @@
     "status": "待复核",
     "finding": "训练脚本用 test 上召回率与 NDCG 之和选轮次并输出该轮成绩。",
     "limit": "README 列有验证文件，复核者称公开数据目录只有训练和测试文件。需查实际划分。",
-    "code": "https://github.com/HCoder-PY/SEDIRec_WWW2026/blob/3066e060a667acffbe6f77ce6916cefdd15de164/train.py#L126-L157"
+    "code": "https://github.com/HCoder-PY/SEDIRec_WWW2026/blob/3066e060a667acffbe6f77ce6916cefdd15de164/train.py#L126-L157",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3774904.3792148",
+      "label": "WWW 2026 论文集"
+    }
   },
   {
     "id": "C056",
@@ -825,7 +1080,12 @@
     "status": "待复核",
     "finding": "每次运行都取各轮最高测试准确率再汇总。复核另指出教师模型筛选也使用测试准确率。",
     "limit": "应区分多次独立运行的平均值与每次先取测试峰值的平均值。",
-    "code": "https://github.com/SundayVHan/TAGSAM/blob/d812f06fd16db3cd4d497804a8e504d2c738faa8/eval.py#L38-L49"
+    "code": "https://github.com/SundayVHan/TAGSAM/blob/d812f06fd16db3cd4d497804a8e504d2c738faa8/eval.py#L38-L49",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3774904.3792205",
+      "label": "WWW 2026 论文集"
+    }
   },
   {
     "id": "C057",
@@ -839,7 +1099,12 @@
     "status": "待复核",
     "finding": "训练脚本以测试 MAE 最低为准保存参数，同时记录这一轮的 XAUC。",
     "limit": "预处理脚本把同一文件称作测试或验证划分，需核对最终评测使用的日期范围。",
-    "code": "https://github.com/snailma0229/GR/blob/0cd35932e8183059fa59794702e7124be3b9ef68/train.py#L297-L307"
+    "code": "https://github.com/snailma0229/GR/blob/0cd35932e8183059fa59794702e7124be3b9ef68/train.py#L297-L307",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3774904.3792290",
+      "label": "WWW 2026 论文集"
+    }
   },
   {
     "id": "C058",
@@ -853,7 +1118,12 @@
     "status": "待复核",
     "finding": "无监督聚类训练逐轮用真实类别计算准确率，最佳模型及其预测被保存，复测脚本又读取该模型。",
     "limit": "应核实论文分数是否来自这份按真值挑选的权重。",
-    "code": "https://github.com/HaobingLiu/CeeGCN/blob/1f9649b6a02cafb2dc3c6da5954bc284ff5f5936/maincode/trainer.py#L56-L68"
+    "code": "https://github.com/HaobingLiu/CeeGCN/blob/1f9649b6a02cafb2dc3c6da5954bc284ff5f5936/maincode/trainer.py#L56-L68",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3774904.3792363",
+      "label": "WWW 2026 论文集"
+    }
   },
   {
     "id": "C059",
@@ -867,7 +1137,12 @@
     "status": "待复核",
     "finding": "公开训练脚本根据检测测试准确率和测试损失的组合决定是否更新最佳模型。",
     "limit": "疑点限于该检测任务的公开脚本。需核对主表所用版本和实际数据文件。",
-    "code": "https://github.com/126541/ORCD/blob/e9ecb9b6eea1c4042ba7d3ef5c168f1f66533018/clickbait_detection/ORCD/train-bert.py#L438-L452"
+    "code": "https://github.com/126541/ORCD/blob/e9ecb9b6eea1c4042ba7d3ef5c168f1f66533018/clickbait_detection/ORCD/train-bert.py#L438-L452",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3774904.3792506",
+      "label": "WWW 2026 论文集"
+    }
   },
   {
     "id": "C060",
@@ -881,7 +1156,12 @@
     "status": "待复核",
     "finding": "分类分支拿测试表现与历史验证表现比较，回归分支按测试损失更新。入选的测试值随后被写入 CSV。",
     "limit": "与论文所述验证集搜索需要对照核实，超参数搜索与轮次选择是两个环节。",
-    "code": "https://github.com/XYGaoG/T2G/blob/814ab7dc39b43cb0884fdbbdf94b1e1fa7f3f44e/src/evaluate.py#L150-L165"
+    "code": "https://github.com/XYGaoG/T2G/blob/814ab7dc39b43cb0884fdbbdf94b1e1fa7f3f44e/src/evaluate.py#L150-L165",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3774904.3792734",
+      "label": "WWW 2026 论文集"
+    }
   },
   {
     "id": "C061",
@@ -896,630 +1176,10 @@
     "finding": "编码器将 phase=test 的数据装入验证加载器，逐轮跟踪测试 micro-F1 并输出所选预测。",
     "limit": "论文披露了择优选轮次。要核实是否另有独立测试集及路由阶段使用的预测版本。",
     "code": "https://github.com/Social-AI-Studio/StreamSense/blob/4f585b54fda4683981fb748051ec006f750f612f/model/Encoder/main.py#L95-L120",
-    "discussion": {
-      "会议书目": "https://ir.webis.de/anthology/publications/rec%2Bconf%2Bwww%2BWangJZLL26"
+    "acceptance": {
+      "kind": "会议书目",
+      "url": "https://ir.webis.de/anthology/publications/rec%2Bconf%2Bwww%2BWangJZLL26",
+      "label": "WWW 2026 · 论文集第 8897–8906 页"
     }
-  },
-  {
-    "id": "C062",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Momentum for Reasoning: Dense Intrinsic Signals in Policy Optimization",
-    "paper": "https://openreview.net/forum?id=znMifjkjwr",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-znMifjkjwr",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 2c、4、6 的 10 条训练曲线共 2,163 个顶点可由一组固定种子的脚本重现，两条基线连峰值形状也按比例对应。",
-    "limit": "作者在答辩解释了熵的统计对象并修改坐标轴，SRI 对比后认为曲线未变。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C063",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "DSE-GRPO: Differential Semantic Entropy for Debiased Noisy-Rollout Policy Optimization",
-    "paper": "https://openreview.net/forum?id=9tCqG6qhEe",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-9tCqG6qhEe",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 4 用于比较策略熵衰减，两条线可由预设的衰减常数 20 和 24 加同一随机序列重建。图 3 奖励曲线也能重建。",
-    "limit": "关键在于熵下降速度是否来自训练日志。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C064",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "IBEC-MVC:INFORMATION BOTTLENECK EHANCED CONTRASTIVE MULTI-VIEW CLUSTERING VIA PROGRESSIVE MATRIX FACTORIZATION",
-    "paper": "https://openreview.net/forum?id=k3WJE02qjS",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-k3WJE02qjS",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 3 的 10 条聚类收敛曲线可用指数衰减叠加噪声重建，所提方法的最低平台和最快下降由公式预先指定。",
-    "limit": "影响第 6.5 节对收敛优势成因的解释。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C065",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "GENO: Diversity-Preserving Green Optimization for Multi-Objective AI Service Orchestration",
-    "paper": "https://openreview.net/forum?id=DYddkBo6u2",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-DYddkBo6u2",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 3 的 10 条曲线可用种子 42 重建，标称来自 30 次运行的基线标准差带为常数。",
-    "limit": "该图用于支持超三倍加速的说法，其中一个平台值还与表 2 的任务列不符。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C066",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Semantic Replay Has a Coordinate System: Claim-Level Evaluation for Delayed-Feedback RL",
-    "paper": "https://openreview.net/forum?id=MIGbmge2uJ",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-MIGbmge2uJ",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "附录图 4 的 1,500 个顶点可由种子 123 与预设曲线重建，WebShop 达到最终成绩九成的时间与表 11 不符。",
-    "limit": "需核对 RQ4 的样本效率结论和多次运行日志。",
-    "track": "投稿",
-    "outcome": "直接拒稿"
-  },
-  {
-    "id": "C067",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "MMSec-R1: Test-Time Scaling for Fake Image Reasoning",
-    "paper": "https://openreview.net/forum?id=AktlF0PRUP",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-AktlF0PRUP",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 3 两种规模模型的六条回复长度曲线可用种子 2026 重建，其中一个阶段的下降幅度由公式直接指定。",
-    "limit": "影响对不同训练阶段如何缩短输出的解释。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C068",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "ASCT: Agentic Search Critical Training",
-    "paper": "https://openreview.net/forum?id=7LfPeP4cXE",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-7LfPeP4cXE",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 3、5 的 15 条曲线可由种子 7 至 9 重建，方差带宽度呈线性变化，后期反超也能由预设趋势产生。",
-    "limit": "论文将曲线交叉作为分阶段训练有效的证据。",
-    "track": "投稿",
-    "outcome": "撤回"
-  },
-  {
-    "id": "C069",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Multi-turn RL with Structural and Performance Aware Rewards for CUDA Kernel Generation",
-    "paper": "https://openreview.net/forum?id=lfFCdrDhP6",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-lfFCdrDhP6",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 2、3 可用同一段种子 42 的噪声重建，图 4 的 60 个损失值也能匹配，末段为等距数列。",
-    "limit": "需对照三次训练的原始记录验证收敛过程。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C070",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Overcoming Skill Credit Blindness: Skill-Conditioned Policy Optimization for LLM Reasoning",
-    "paper": "https://openreview.net/forum?id=1N4J7tr6aB",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-1N4J7tr6aB",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 3 的八条曲线可由种子 908 与固定端点重建，两个子图中的同名技能指标呈现不同轨迹。",
-    "limit": "影响第 5.6 节关于技能库如何演化的论证。",
-    "track": "投稿",
-    "outcome": "直接拒稿"
-  },
-  {
-    "id": "C071",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning",
-    "paper": "https://openreview.net/forum?id=6LAmMM4UIV",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-6LAmMM4UIV",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 3、9、11 共 13 条训练轨迹被复核，图 11 中有六个迭代点违反正文所称始终成立的信息增益排序。",
-    "limit": "SRI 对比答辩修改版，指出图形未改。",
-    "track": "投稿",
-    "outcome": "直接拒稿"
-  },
-  {
-    "id": "C072",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Recovering Silenced Gradients: Noise-Robust Prompt Tuning for Vision-Language Models",
-    "paper": "https://openreview.net/forum?id=pep79Uc1B8",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pep79Uc1B8",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 1 的八条梯度贡献曲线可用种子 0 的随机数重建，按图注做平滑反而使拟合变差。",
-    "limit": "正文将其描述为 Caltech101 上的实测跟踪。",
-    "track": "投稿",
-    "outcome": "撤回"
-  },
-  {
-    "id": "C073",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Learning with a Single Rollout via Pass@k Policy Optimization",
-    "paper": "https://openreview.net/forum?id=uZy3BzTx20",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-uZy3BzTx20",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 1a 在原版和修订版各有一组不同的散点，两版均可由固定种子生成。原版散点的中位数还与表中所报不符。",
-    "limit": "影响难题对应的梯度噪声更低这一经验依据。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C074",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Physio-DPO: Aligning Protein Language Models with Local Energy Gaps to Mitigate Structural Hallucinations",
-    "paper": "https://openreview.net/forum?id=5QXqEF9niI",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-5QXqEF9niI",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 4 的 6,000 个点可由种子 42 的预设分布重建，包括仅在对照组出现的高置信度、高能量点簇。",
-    "limit": "影响实验问题 Q2 中两组结构异常的比较。",
-    "track": "投稿",
-    "outcome": "撤回"
-  },
-  {
-    "id": "C075",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Plausibility Is Not Quality: Observability-Aware Optical Evidence for Surveillance Image Assessment",
-    "paper": "https://openreview.net/forum?id=YKHB1yEnWz",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-YKHB1yEnWz",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 9 中标为人工评分和模型预测的 1,440 个散点可用随机数重建，重算的四个相关系数与正文吻合。",
-    "limit": "需核对真实评分原始记录，相关系数用于支撑论文的核心区分。",
-    "track": "投稿",
-    "outcome": "撤回"
-  },
-  {
-    "id": "C076",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Controlling Functional Drift in Replay-Free Continual Open-Vocabulary Segmentation",
-    "paper": "https://openreview.net/forum?id=Hoj8bAyczQ",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-Hoj8bAyczQ",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 6 左侧 450 个点中有 449 个可由随机公式定位，所谓精确变化量可由预测量加噪声得到。",
-    "limit": "修订稿表 17 的均值也与图中数值对应。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C077",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "BranchFence: Closing Recoverable Query-Planning Hazards under Fixed Native Exposure",
-    "paper": "https://openreview.net/forum?id=PIGKDEmNPQ",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-PIGKDEmNPQ",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 2 的 113 个查询加速比可由随机序列拟合。按图重算，超过两倍加速的占 11.5%，图注报 24.8%。",
-    "limit": "图中易溢出查询的中位加速约 3.46 倍，摘要报 3.8 倍。",
-    "track": "投稿",
-    "outcome": "直接拒稿"
-  },
-  {
-    "id": "C078",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Beyond Modality Importance: Token Routing Attention for Multimodal LLM Quantization",
-    "paper": "https://openreview.net/forum?id=mJmUiHJyf9",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-mJmUiHJyf9",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 3 中 354 个词元的激活量和路由权重可用种子 7 重建，两者的相关性由生成公式直接引入。",
-    "limit": "第 4.4 节将其描述为一个具体多模态输入上的测量。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C079",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "GSPS: Global Style-guided Protection Synthesis for Ownership Verification and Leakage Tracing of Unlabeled Datasets in Semi-Supervised Learning",
-    "paper": "https://openreview.net/forum?id=yFskqfP4mX",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-yFskqfP4mX",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 2 的八条子指标轨迹中有五条与固定随机序列匹配，这些子指标的均值又构成综合得分。",
-    "limit": "正文和答辩均使用该图说明搜索在 20 轮内收敛。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C080",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "OP-GRPO: Efficient Off-Policy GRPO for Flow-Matching Models",
-    "paper": "https://openreview.net/forum?id=w5JR2zPMQM",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-w5JR2zPMQM",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 3c 中第 498 至 1,500 步的 399 个顶点可由种子 7 重建，同一段轨迹也出现在图 6b。",
-    "limit": "作者声明用大模型编写绘图代码并核对过实验。需查对主要结论所依赖的后段训练日志。",
-    "track": "投稿",
-    "outcome": "撤回"
-  },
-  {
-    "id": "C081",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Economics-Informed and Coordination-Aware Multi-Agent RL for Multi-Government Economic Policy Design",
-    "paper": "https://openreview.net/forum?id=BcLTOzeLdx",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-BcLTOzeLdx",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "初稿图 3、4 中，标为五次运行平均值的九条曲线共 1,734 个点可用固定种子生成。",
-    "limit": "初稿有未完成章节。11 月 8 日修订已删去两图并更新实测结果，疑点限于初稿。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C082",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Task-Aligned Context Distillation: Set-Wise Selection with Structural and Geometric Priors",
-    "paper": "https://openreview.net/forum?id=50upNlZ0Z2",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-50upNlZ0Z2",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "附录图 3 的三条曲线及标准差带可由同一脚本生成，消融组更低的上限和更大的波动都由参数指定。",
-    "limit": "涉及稳定性解释，主结果表未在此项复核中被推翻。",
-    "track": "投稿",
-    "outcome": "撤回"
-  },
-  {
-    "id": "C083",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "TempoRoute: Control-Relevance Routing over Temporal Skips and Recurrent Depth in World-Model Planning",
-    "paper": "https://openreview.net/forum?id=7hFGTe1Y1j",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-7hFGTe1Y1j",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "附录图 5 的 620 个点可由脚本重建，概率峰值与接触时刻的对应关系在生成时就已确定。",
-    "limit": "该图支撑第 6 节的机制解释。SRI 明确限定范围，未涉及主实验表。",
-    "track": "投稿",
-    "outcome": "直接拒稿"
-  },
-  {
-    "id": "C084",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration Reinforcement Learning",
-    "paper": "https://openreview.net/forum?id=4kWaRylmcv",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-4kWaRylmcv",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 6 两条训练轨迹可用同一底线加固定噪声生成，其中第 54 步的骤降由公式指定。",
-    "limit": "正文有示意性表述，附录却按具体训练过程解释骤降，需区分示意图与实测。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C085",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "InfoAno: Information-Theoretic Face Anonymization",
-    "paper": "https://openreview.net/forum?id=tjPAfnz7Iv",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-tjPAfnz7Iv",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 18a 的 1,000 个相似度点与两组预设分布的随机样本匹配，文中消融结论依赖两组差距。",
-    "limit": "修订稿仍保留该图，疑点限于所述模块的消融证据。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C086",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Epistemic Variance Reduction Against Hallucinations in VLM Reinforcement Learning",
-    "paper": "https://openreview.net/forum?id=yThP9SXO5W",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-yThP9SXO5W",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "疑似合成图表",
-    "status": "独立复核",
-    "finding": "图 5b 的 400 个点可由随机数重建。图中两个算法的优势值离散程度排序与正文相反。",
-    "limit": "图 10 另有 117 个点与固定种子生成值匹配。未查明直接拒稿的原因。",
-    "track": "投稿",
-    "outcome": "直接拒稿"
-  },
-  {
-    "id": "C087",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "ReL-WM: Grounding World Model in Progress-Aware Scene Graphs",
-    "paper": "https://openreview.net/forum?id=VzgEv5RS75",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-VzgEv5RS75",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "跨稿曲线重合",
-    "status": "独立复核",
-    "finding": "两篇世界模型论文中，不同机器人任务和方法的成功率曲线横坐标逐点相同，纵坐标按 13/11 缩放后重合。",
-    "limit": "仅一条所提方法曲线匹配。SRI 提及共享日志混用或归一化分母不同的解释。",
-    "track": "投稿",
-    "outcome": "拒稿",
-    "related": [
-      "https://openreview.net/forum?id=Ov5aermY35"
-    ]
-  },
-  {
-    "id": "C088",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Taming Preconditioner Drift: Unlocking the Potential of Second-Order Optimizers for Federated Learning on Non-IID Data",
-    "paper": "https://openreview.net/forum?id=VkZkJ9Pw3Z",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-VkZkJ9Pw3Z",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "跨稿曲线重合",
-    "status": "独立复核",
-    "finding": "FedPAC 图 3a 与 FedLore 图 1c 分别指向不同优化器。前者四条漂移曲线除以 44.9 后与后者高度吻合。",
-    "limit": "两稿均撤回。需排查误用同一日志或图例错配。",
-    "track": "投稿",
-    "outcome": "撤回",
-    "related": [
-      "https://openreview.net/forum?id=ubuVHANoTB"
-    ]
-  },
-  {
-    "id": "C089",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "HaLA: Householder-adapted Linear Attention for Vision Transformers",
-    "paper": "https://openreview.net/forum?id=D7Pc87gHKB",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-D7Pc87gHKB",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "基线与排名",
-    "status": "独立复核",
-    "finding": "对照 RAVLT 发表值，40 项有 25 项更低、15 项一致，12 项比较由持平或落后变为 HaLA 领先。",
-    "limit": "计算量也有差异，可能来自重新测量。SRI 未找到解释差值的重测说明。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C090",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "SAPO: Skill-Augmented Policy Optimization",
-    "paper": "https://openreview.net/forum?id=JCbLToErpJ",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-JCbLToErpJ",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "基线与排名",
-    "status": "独立复核",
-    "finding": "表 2 七项的算术均值为 44.7，表列 47.8。表 1 中 D2Skill 的 WebShop 数值与该基线的消融版本对应。",
-    "limit": "若按原基线完整版本比较，WebShop 的领先关系逆转。需核对实际采用的配置。",
-    "track": "投稿",
-    "outcome": "撤回"
-  },
-  {
-    "id": "C091",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "When Privacy Hurts Mergeability: Geometry-Aware Model Merging under Differential Privacy",
-    "paper": "https://openreview.net/forum?id=NUkP7guv48",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-NUkP7guv48",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "结果固定偏移",
-    "status": "独立复核",
-    "finding": "附表 12 中带隐私约束的一个基线，在八项任务及平均值上均比另一篇使用不同模型的无约束结果恰少 20.0。",
-    "limit": "作者答辩提到用未舍入数值计算均值。仍需核对逐任务的独立训练记录。",
-    "track": "投稿",
-    "outcome": "拒稿"
-  },
-  {
-    "id": "C092",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "MuLoRA: Spectrally Balanced Low-Rank Adaptation for Continual Learning",
-    "paper": "https://openreview.net/forum?id=nu3KHzX29K",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-nu3KHzX29K",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "跨稿结果重合",
-    "status": "独立复核",
-    "finding": "两文报告不同优化器与模块，表 3 两行消融的八项却全部相同。另一对消融的七项均值有别而八项标准差均相同。",
-    "limit": "共同基线不计为独立疑点，需查明两种模块是否使用同一对照。",
-    "track": "投稿",
-    "outcome": "直接拒稿",
-    "related": [
-      "https://openreview.net/forum?id=UVfHhKCfjj"
-    ]
-  },
-  {
-    "id": "C093",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Matryoshka Continual Learning: Nested Representations for Continual Learning",
-    "paper": "https://openreview.net/forum?id=fpY4neF0kD",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-fpY4neF0kD",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "跨稿结果重合",
-    "status": "独立复核",
-    "finding": "两稿表 1 的 246 项中有 216 项相同，触觉任务的部分指标相差固定的 3 或 4 个点。",
-    "limit": "改动方向降低了 MCL 的分数，其他两个数据集也存在差异。",
-    "track": "投稿",
-    "outcome": "拒稿",
-    "related": [
-      "https://openreview.net/forum?id=ye0ymxxEE0"
-    ]
-  },
-  {
-    "id": "C094",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Learning What to Trust: Reliability-Conditioned Masked Modeling for Physiological Time Series",
-    "paper": "https://openreview.net/forum?id=u5PBzl1YZJ",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-u5PBzl1YZJ",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "跨稿结果重合",
-    "status": "独立复核",
-    "finding": "QRAFT 与 RAMP 的主结果和多项消融数值重合，两张频谱图中十幅嵌入图片的文件内容相同。",
-    "limit": "共享对照可以解释部分相同数值。需核实不同方法名下的消融和图注。",
-    "track": "投稿",
-    "outcome": "直接拒稿",
-    "related": [
-      "https://openreview.net/forum?id=iPvVOfpJOk"
-    ]
-  },
-  {
-    "id": "C095",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Risk Concealment Across Modalities: Structural Obfuscation Attacks on Multimodal LLMs in Finance",
-    "paper": "https://openreview.net/forum?id=3pQM2t3RJi",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-3pQM2t3RJi",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "投稿重叠",
-    "status": "独立复核",
-    "finding": "两稿中多处实测数值和段落重合，一稿中的无反馈消融在另一稿标作完整配置。",
-    "limit": "应对照原始配置和两个版本的表格，确认实验条件是否相同。",
-    "track": "投稿",
-    "outcome": "拒稿",
-    "related": [
-      "https://openreview.net/forum?id=ncAvxPhboH"
-    ]
-  },
-  {
-    "id": "C096",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Beyond ASR: Evaluating Safety Alignment of Multimodal Large Language Models Across Modalities and Low-Resource Languages",
-    "paper": "https://openreview.net/forum?id=4fEnZd9kF4",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-4fEnZd9kF4",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "投稿重叠",
-    "status": "独立复核",
-    "finding": "四篇多语种模型安全评测有重叠。其中两稿的九组表格共 187 个值中有 185 个一致，指标被重新命名。",
-    "limit": "合为一组。需区分共享评测数据与各篇独立贡献。",
-    "track": "投稿",
-    "outcome": "拒稿",
-    "related": [
-      "https://openreview.net/forum?id=ybivpoFgL7",
-      "https://openreview.net/forum?id=otilssOJMr",
-      "https://openreview.net/forum?id=ZR4b5ajTQC"
-    ]
-  },
-  {
-    "id": "C097",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Higher-order Inter-task Interference Modeling for Flexible Model Merging",
-    "paper": "https://openreview.net/forum?id=ZJyRsnodEd",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ZJyRsnodEd",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "投稿重叠",
-    "status": "独立复核",
-    "finding": "两篇模型合并论文的 78 个基线值相同，其中一稿的四个方法得分在另一稿成为第一阶段结果。",
-    "limit": "后者增加了第二阶段。问题集中于共同方法和实验范围的披露。",
-    "track": "投稿",
-    "outcome": "撤回",
-    "related": [
-      "https://openreview.net/forum?id=DP2OQ5uGGq"
-    ]
-  },
-  {
-    "id": "C098",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "RAFA: Reward-Aligned Flow Tuning for Antibody and Nanobody Design",
-    "paper": "https://openreview.net/forum?id=aRCnhTjvwp",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-aRCnhTjvwp",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "投稿重叠",
-    "status": "独立复核",
-    "finding": "三篇投稿共享预训练模型，不同消融名称下的八项结果完全一致，且各自归因于不同组件。",
-    "limit": "作者向 SRI 道歉并撤回三篇投稿。共用底座本身合理，需辨明消融条件。",
-    "track": "投稿",
-    "outcome": "撤回",
-    "related": [
-      "https://openreview.net/forum?id=A2g2PMJBk1",
-      "https://openreview.net/forum?id=Ts4GQeHYvY"
-    ],
-    "response": "https://x.com/lidongting2022/status/2133465576693715019"
-  },
-  {
-    "id": "C099",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Knowing Without Saying: Code Models Represent the Bottleneck and Do Not Report It",
-    "paper": "https://openreview.net/forum?id=YkOvTOQ2l8",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-YkOvTOQ2l8",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "投稿重叠",
-    "status": "独立复核",
-    "finding": "两篇投稿均分析 1,200 个请求处理程序，表 2、4、5、6 的数值完全一致，附图 3 的 612 个顶点重合。",
-    "limit": "一稿增加模型实验。需核对两稿的独立贡献和相互披露。",
-    "track": "投稿",
-    "outcome": "直接拒稿",
-    "related": [
-      "https://openreview.net/forum?id=RwYMqkNeCg"
-    ]
-  },
-  {
-    "id": "C100",
-    "venue": "ICLR",
-    "year": 2027,
-    "title": "Bounded Domains for Symplectic Groups and Applications to Representation Learning",
-    "paper": "https://openreview.net/forum?id=aqsOlxs5FH",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-aqsOlxs5FH",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "投稿重叠",
-    "status": "独立复核",
-    "finding": "两稿在第 5.2 节都将同一图卷积网络列为贡献，理论推导也有大段重合，未互引。",
-    "limit": "两者处理的空间不同，各有独立任务。SRI 未指称数值被改动。",
-    "track": "投稿",
-    "outcome": "拒稿",
-    "related": [
-      "https://openreview.net/forum?id=MA5s0xrkQr"
-    ]
   }
 ]

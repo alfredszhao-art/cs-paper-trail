@@ -2,9 +2,9 @@
 
 [首页](README.md) · [提交线索](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml) · [数据](data/cases.json)
 
-共 100 个事件。按标题、方法名或编号用页面搜索。点击标题查看原始证据、回应及局限。
+共 60 个已录用论文事件，含录用后撤回。按标题、方法名或编号用页面搜索。点击标题查看原始证据、回应及局限。
 
-[ICLR 60](#iclr) · [NeurIPS 12](#neurips) · [WWW 10](#www) · [IJCAI 5](#ijcai) · [AAAI 4](#aaai) · [CVPR 2](#cvpr) · [ISCA 2](#isca) · [ECCV 1](#eccv) · [ISSTA 1](#issta) · [KDD 1](#kdd) · [RecSys 1](#recsys) · [SIGGRAPH 1](#siggraph)
+[ICLR 21](#iclr) · [NeurIPS 12](#neurips) · [WWW 10](#www) · [IJCAI 5](#ijcai) · [AAAI 4](#aaai) · [CVPR 2](#cvpr) · [ISCA 2](#isca) · [ECCV 1](#eccv) · [ISSTA 1](#issta) · [KDD 1](#kdd) · [RecSys 1](#recsys)
 
 ## ICLR
 
@@ -31,45 +31,6 @@
 | 2024 | 独立复核 | [C039 · SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](cases/studies.md#c039) · 题面泄露解法 |
 | 2024 | 独立复核 | [C044 · WebArena: A Realistic Web Environment for Building Autonomous Agents](cases/studies.md#c044) · 匹配规则误判 |
 | 2021 | 独立复核 | [C040 · Measuring Massive Multitask Language Understanding](cases/studies.md#c040) · 错题影响排名 |
-| 2027 | 投稿 · 拒稿 | [C062 · Momentum for Reasoning: Dense Intrinsic Signals in Policy Optimization](cases/submissions.md#c062) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C063 · DSE-GRPO: Differential Semantic Entropy for Debiased Noisy-Rollout Policy Optimization](cases/submissions.md#c063) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C064 · IBEC-MVC:INFORMATION BOTTLENECK EHANCED CONTRASTIVE MULTI-VIEW CLUSTERING VIA PROGRESSIVE MATRIX FACTORIZATION](cases/submissions.md#c064) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C065 · GENO: Diversity-Preserving Green Optimization for Multi-Objective AI Service Orchestration](cases/submissions.md#c065) · 疑似合成图表 |
-| 2027 | 投稿 · 直接拒稿 | [C066 · Semantic Replay Has a Coordinate System: Claim-Level Evaluation for Delayed-Feedback RL](cases/submissions.md#c066) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C067 · MMSec-R1: Test-Time Scaling for Fake Image Reasoning](cases/submissions.md#c067) · 疑似合成图表 |
-| 2027 | 投稿 · 撤回 | [C068 · ASCT: Agentic Search Critical Training](cases/submissions.md#c068) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C069 · Multi-turn RL with Structural and Performance Aware Rewards for CUDA Kernel Generation](cases/submissions.md#c069) · 疑似合成图表 |
-| 2027 | 投稿 · 直接拒稿 | [C070 · Overcoming Skill Credit Blindness: Skill-Conditioned Policy Optimization for LLM Reasoning](cases/submissions.md#c070) · 疑似合成图表 |
-| 2027 | 投稿 · 直接拒稿 | [C071 · IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning](cases/submissions.md#c071) · 疑似合成图表 |
-| 2027 | 投稿 · 撤回 | [C072 · Recovering Silenced Gradients: Noise-Robust Prompt Tuning for Vision-Language Models](cases/submissions.md#c072) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C073 · Learning with a Single Rollout via Pass@k Policy Optimization](cases/submissions.md#c073) · 疑似合成图表 |
-| 2027 | 投稿 · 撤回 | [C074 · Physio-DPO: Aligning Protein Language Models with Local Energy Gaps to Mitigate Structural Hallucinations](cases/submissions.md#c074) · 疑似合成图表 |
-| 2027 | 投稿 · 撤回 | [C075 · Plausibility Is Not Quality: Observability-Aware Optical Evidence for Surveillance Image Assessment](cases/submissions.md#c075) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C076 · Controlling Functional Drift in Replay-Free Continual Open-Vocabulary Segmentation](cases/submissions.md#c076) · 疑似合成图表 |
-| 2027 | 投稿 · 直接拒稿 | [C077 · BranchFence: Closing Recoverable Query-Planning Hazards under Fixed Native Exposure](cases/submissions.md#c077) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C078 · Beyond Modality Importance: Token Routing Attention for Multimodal LLM Quantization](cases/submissions.md#c078) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C079 · GSPS: Global Style-guided Protection Synthesis for Ownership Verification and Leakage Tracing of Unlabeled Datasets in Semi-Supervised Learning](cases/submissions.md#c079) · 疑似合成图表 |
-| 2027 | 投稿 · 撤回 | [C080 · OP-GRPO: Efficient Off-Policy GRPO for Flow-Matching Models](cases/submissions.md#c080) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C081 · Economics-Informed and Coordination-Aware Multi-Agent RL for Multi-Government Economic Policy Design](cases/submissions.md#c081) · 疑似合成图表 |
-| 2027 | 投稿 · 撤回 | [C082 · Task-Aligned Context Distillation: Set-Wise Selection with Structural and Geometric Priors](cases/submissions.md#c082) · 疑似合成图表 |
-| 2027 | 投稿 · 直接拒稿 | [C083 · TempoRoute: Control-Relevance Routing over Temporal Skips and Recurrent Depth in World-Model Planning](cases/submissions.md#c083) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C084 · Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration Reinforcement Learning](cases/submissions.md#c084) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C085 · InfoAno: Information-Theoretic Face Anonymization](cases/submissions.md#c085) · 疑似合成图表 |
-| 2027 | 投稿 · 直接拒稿 | [C086 · Epistemic Variance Reduction Against Hallucinations in VLM Reinforcement Learning](cases/submissions.md#c086) · 疑似合成图表 |
-| 2027 | 投稿 · 拒稿 | [C087 · ReL-WM: Grounding World Model in Progress-Aware Scene Graphs](cases/submissions.md#c087) · 跨稿曲线重合 |
-| 2027 | 投稿 · 撤回 | [C088 · Taming Preconditioner Drift: Unlocking the Potential of Second-Order Optimizers for Federated Learning on Non-IID Data](cases/submissions.md#c088) · 跨稿曲线重合 |
-| 2027 | 投稿 · 拒稿 | [C089 · HaLA: Householder-adapted Linear Attention for Vision Transformers](cases/submissions.md#c089) · 基线与排名 |
-| 2027 | 投稿 · 撤回 | [C090 · SAPO: Skill-Augmented Policy Optimization](cases/submissions.md#c090) · 基线与排名 |
-| 2027 | 投稿 · 拒稿 | [C091 · When Privacy Hurts Mergeability: Geometry-Aware Model Merging under Differential Privacy](cases/submissions.md#c091) · 结果固定偏移 |
-| 2027 | 投稿 · 直接拒稿 | [C092 · MuLoRA: Spectrally Balanced Low-Rank Adaptation for Continual Learning](cases/submissions.md#c092) · 跨稿结果重合 |
-| 2027 | 投稿 · 拒稿 | [C093 · Matryoshka Continual Learning: Nested Representations for Continual Learning](cases/submissions.md#c093) · 跨稿结果重合 |
-| 2027 | 投稿 · 直接拒稿 | [C094 · Learning What to Trust: Reliability-Conditioned Masked Modeling for Physiological Time Series](cases/submissions.md#c094) · 跨稿结果重合 |
-| 2027 | 投稿 · 拒稿 | [C095 · Risk Concealment Across Modalities: Structural Obfuscation Attacks on Multimodal LLMs in Finance](cases/submissions.md#c095) · 投稿重叠 |
-| 2027 | 投稿 · 拒稿 | [C096 · Beyond ASR: Evaluating Safety Alignment of Multimodal Large Language Models Across Modalities and Low-Resource Languages](cases/submissions.md#c096) · 投稿重叠 |
-| 2027 | 投稿 · 撤回 | [C097 · Higher-order Inter-task Interference Modeling for Flexible Model Merging](cases/submissions.md#c097) · 投稿重叠 |
-| 2027 | 投稿 · 撤回 | [C098 · RAFA: Reward-Aligned Flow Tuning for Antibody and Nanobody Design](cases/submissions.md#c098) · 投稿重叠 |
-| 2027 | 投稿 · 直接拒稿 | [C099 · Knowing Without Saying: Code Models Represent the Bottleneck and Do Not Report It](cases/submissions.md#c099) · 投稿重叠 |
-| 2027 | 投稿 · 拒稿 | [C100 · Bounded Domains for Symplectic Groups and Applications to Representation Learning](cases/submissions.md#c100) · 投稿重叠 |
 
 ## NeurIPS
 
@@ -159,9 +120,3 @@
 | 年份 | 分类 | 论文与证据 |
 | --- | --- | --- |
 | 2018 | 独立复核 | [C038 · Spectral Collaborative Filtering](cases/studies.md#c038) · 测试物品分布偏移 |
-
-## SIGGRAPH
-
-| 年份 | 分类 | 论文与证据 |
-| --- | --- | --- |
-| 2017 | 正式处理 | [C009 · Pinscreen: Creating Performance-Driven Avatars in Seconds](cases/decisions.md#c009) · 预生成图像冒充实时结果 |

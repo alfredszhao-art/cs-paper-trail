@@ -14,7 +14,7 @@
 
 > 作者表示将撤回 ECCV 论文。尚未据此确认会议已完成撤稿，也不外推至其他权重。
 
-[SGEthan · GitHub #11](https://github.com/hanxunyu/Stream3D-VLM/issues/11) · [回应或更正](https://github.com/hanxunyu/Stream3D-VLM/issues/11#issuecomment-8142784466) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C011+)
+[录用依据 · ECCV 2026 录用名单 · Stream3D-VLM](https://eccv.ecva.net/Conferences/2026/AcceptedPapers) · [SGEthan · GitHub #11](https://github.com/hanxunyu/Stream3D-VLM/issues/11) · [回应或更正](https://github.com/hanxunyu/Stream3D-VLM/issues/11#issuecomment-8142784466) · [会议海报](https://eccv.ecva.net/virtual/2026/poster/3538) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C011+)
 
 ---
 
@@ -28,7 +28,7 @@ SRI 用同一随机序列重现图 4(b) 六种算法的 24 条训练曲线。该
 
 > SRI 记录第一作者称图中误用了占位数据，并发布更正材料。录用后撤回，arXiv 撤回声明仅称计算问题有待核实。
 
-[ETH Zürich SRI Lab](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq) · [回应或更正](https://arxiv.org/abs/2610.17953v2) · [更正材料](https://github.com/RUC-NLPIR/Agent-Reflex/blob/f494557d7d66adc333771b071a9721f5fc21c142/experiment_results_bundle.zip) · [后续讨论](https://github.com/RUC-NLPIR/Agent-Reflex/issues/9) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C012+)
+[录用依据 · SRI 记录 · 录用后撤回](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq) · [ETH Zürich SRI Lab](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq) · [回应或更正](https://arxiv.org/abs/2610.17953v2) · [更正材料](https://github.com/RUC-NLPIR/Agent-Reflex/blob/f494557d7d66adc333771b071a9721f5fc21c142/experiment_results_bundle.zip) · [后续讨论](https://github.com/RUC-NLPIR/Agent-Reflex/issues/9) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C012+)
 
 ---
 
@@ -42,7 +42,7 @@ SRI 用同一随机序列重现图 4(b) 六种算法的 24 条训练曲线。该
 
 > 据 SRI 转述，第一作者承认误用了设计图表时的随机占位值，已向程序主席申请撤回。是否完成撤回尚未核实。
 
-[ETH Zürich SRI Lab](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C013+)
+[录用依据 · SRI 记录 · 录用后申请撤回](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ) · [ETH Zürich SRI Lab](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C013+)
 
 ---
 
@@ -56,7 +56,7 @@ SRI 用平滑趋势叠加随机噪声重现图 4(c) 的四条在线适应曲线�
 
 > 据 SRI 记录，作者解释为 AI 生成的占位数据，论文录用后已撤回。
 
-[ETH Zürich SRI Lab](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-t09qJcvW7h) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C014+)
+[录用依据 · SRI 记录 · 录用后撤回](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-t09qJcvW7h) · [ETH Zürich SRI Lab](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-t09qJcvW7h) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C014+)
 
 ---
 
@@ -70,7 +70,7 @@ SRI 用指数趋势叠加随机噪声重现图 2 中四条准确率曲线的 164
 
 > 据 SRI 记录，作者称 AI 将实测结果替换成随机数据，论文录用后已撤回。该原因未经独立确认。
 
-[ETH Zürich SRI Lab](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-CQhfkgeoPM) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C015+)
+[录用依据 · SRI 记录 · 录用后撤回](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-CQhfkgeoPM) · [ETH Zürich SRI Lab](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-CQhfkgeoPM) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C015+)
 
 ---
 
@@ -84,7 +84,7 @@ SRI 的检索表记录第 18 页图 8 的第二个随机种子曲线由第一个
 
 > 据 SRI 转述，作者确认这是编程助手生成的模拟曲线。未见直接公开的作者声明。
 
-[ETH Zürich SRI Lab · 检索表 notes #28544（XQ4fu2Go1z）](https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C016+)
+[录用依据 · SRI 检索表 · #28544 标为 Accepted](https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json) · [ETH Zürich SRI Lab · 检索表 notes #28544（XQ4fu2Go1z）](https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C016+)
 
 ---
 
@@ -98,7 +98,7 @@ SRI 记录第一作者确认第 8、9 页图 3、4 使用了占位图，原图�
 
 > 作者已发布更正图、代码和日志。此处保留原版本记录，未复跑更正后的实验。
 
-[ETH Zürich SRI Lab · 检索表 notes #10487（BIzrFlp0hv）](https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json) · [回应或更正](https://github.com/pone7/PRO-MOF/tree/ff3c83f3ff7954448cc6c8ac1bc268c138b26564) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C017+)
+[录用依据 · ICLR 2026 论文集](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7f47a73d631c0410cbc2748a8015241-Abstract-Conference.html) · [ETH Zürich SRI Lab · 检索表 notes #10487（BIzrFlp0hv）](https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json) · [回应或更正](https://github.com/pone7/PRO-MOF/tree/ff3c83f3ff7954448cc6c8ac1bc268c138b26564) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C017+)
 
 ---
 
@@ -112,6 +112,6 @@ SRI 记录第一作者确认第 8、9 页图 3、4 使用了占位图，原图�
 
 > 仓库已主动披露两种模式，按论文公式实现的版本标为未验证。尚无两者差额。
 
-[ReproCheck W753](https://reprocheck.com/paper?id=www26-w753) · [回应或更正](https://github.com/ZhengGao-30/CSI-Attack/blob/8723e362835a6a61efd11b61f677b3321face3fa/README.md#L347-L351) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C018+)
+[录用依据 · WWW 2026 论文集](https://doi.org/10.1145/3774904.3792912) · [ReproCheck W753](https://reprocheck.com/paper?id=www26-w753) · [回应或更正](https://github.com/ZhengGao-30/CSI-Attack/blob/8723e362835a6a61efd11b61f677b3321face3fa/README.md#L347-L351) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C018+)
 
 ---

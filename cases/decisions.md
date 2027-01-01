@@ -1,4 +1,4 @@
-# 正式处理 · 10
+# 正式处理 · 9
 
 [首页](../README.md) · [按会议查找](../INDEX.md) · [收录规则](../CONTRIBUTING.md)
 
@@ -14,7 +14,7 @@
 
 > 调查对评审流程作出认定。不能从这一决定推断所有被质疑的实验数据均属编造。
 
-[ACM 联合调查公告 · Retraction Watch #26150](https://www.sigarch.org/wp-content/uploads/2021/02/JIC-Public-Announcement-Feb-8-2021.pdf) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C001+)
+[录用依据 · ISCA 2019 论文集](https://doi.org/10.1145/3307650.3322260) · [ACM 联合调查公告 · Retraction Watch #26150](https://www.sigarch.org/wp-content/uploads/2021/02/JIC-Public-Announcement-Feb-8-2021.pdf) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C001+)
 
 ---
 
@@ -28,7 +28,7 @@
 
 > 记录针对评审完整性，未据此断定论文实验有误。
 
-[Retraction Watch #71446](https://doi.org/10.1145/3307650.3326634) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C002+)
+[录用依据 · ISCA 2019 论文集](https://doi.org/10.1145/3307650.3326634) · [Retraction Watch #71446](https://doi.org/10.1145/3307650.3326634) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C002+)
 
 ---
 
@@ -42,7 +42,7 @@
 
 > 以出版方通知和数据库分类为限，未核定具体重合比例。
 
-[Retraction Watch #33715](https://doi.org/10.1609/aaai.v33i01.33015133) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C003+)
+[录用依据 · AAAI 2019 论文集](https://doi.org/10.1609/aaai.v33i01.33015133) · [Retraction Watch #33715](https://doi.org/10.1609/aaai.v33i01.33015133) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C003+)
 
 ---
 
@@ -56,7 +56,7 @@
 
 > 涉及文本来源，不能据此评价全部实验结果。
 
-[Retraction Watch #71094](https://doi.org/10.1609/aaai.v35i16.17687) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C004+)
+[录用依据 · AAAI 2021 论文集](https://doi.org/10.1609/aaai.v35i16.17687) · [Retraction Watch #71094](https://doi.org/10.1609/aaai.v35i16.17687) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C004+)
 
 ---
 
@@ -70,7 +70,7 @@
 
 > 论文与撤稿通知使用不同 DOI，分别列出。
 
-[Retraction Watch #71096](https://doi.org/10.1609/aaai.v37i13.27728) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C005+)
+[录用依据 · AAAI 2023 论文集](https://doi.org/10.1609/aaai.v37i5.25813) · [Retraction Watch #71096](https://doi.org/10.1609/aaai.v37i13.27728) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C005+)
 
 ---
 
@@ -84,7 +84,7 @@
 
 > 记录未确认错误的主观原因。
 
-[Retraction Watch #71095](https://doi.org/10.1609/aaai.v36i3.20267) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C006+)
+[录用依据 · AAAI 2022 论文集](https://doi.org/10.1609/aaai.v36i3.20267) · [Retraction Watch #71095](https://doi.org/10.1609/aaai.v36i3.20267) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C006+)
 
 ---
 
@@ -98,7 +98,7 @@
 
 > 记录没有可靠的撤稿日期，年份按原会议标注。
 
-[Retraction Watch #45172](https://doi.org/10.1109/CVPR.2015.7298670) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C007+)
+[录用依据 · CVPR 2015 论文集](https://doi.org/10.1109/CVPR.2015.7298670) · [Retraction Watch #45172](https://doi.org/10.1109/CVPR.2015.7298670) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C007+)
 
 ---
 
@@ -112,21 +112,7 @@
 
 > 数据库分类不足以推断作者意图。
 
-[Retraction Watch #71448](https://doi.org/10.1145/3533767.3534411) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C008+)
-
----
-
-### C009
-
-**SIGGRAPH · 2017 · 演示 · 调查认定 · 预生成图像冒充实时结果**
-
-[Pinscreen: Creating Performance-Driven Avatars in Seconds](https://doi.org/10.1145/3098333.3107546)
-
-ACM 调查委员会认定，现场将预先生成的图像呈现为动态生成的结果，且未披露这一点。
-
-> 这是 Real-Time Live! 演示。调查函同时涉及关联的 ACM TOG 论文，合并为一案。
-
-[ACM 调查函（由举报人公开）](https://sadeghi.phd/ACM-Investigation-re-Hao-Li-and-Pinscreen-Scientific-Misconduct-at-SIGGRAPH-and-SIGGRAPH-Asia-2017.pdf) · [关联原文 1](https://doi.org/10.1145/3130800.31310887) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C009+)
+[录用依据 · ISSTA 2022 论文集](https://doi.org/10.1145/3533767.3534411) · [Retraction Watch #71448](https://doi.org/10.1145/3533767.3534411) · [复算脚本](../checks/retractions.py) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C008+)
 
 ---
 
@@ -140,6 +126,6 @@ arXiv 管理员以与外部来源存在不当文字重合为由撤回该预印�
 
 > 这里记录的是预印本平台的处理。会议录用与预印本的处置分开记录。
 
-[arXiv 管理员公告](https://arxiv.org/abs/2206.07578) · [Reddit](https://www.reddit.com/r/MachineLearning/comments/vjkssf/d_how_to_copy_text_from_more_than_10_previously/) · [知乎](https://www.zhihu.com/question/539378810/answer/2543302209) · [GitHub](https://github.com/KillerPipilu/Immoral_CVPR2022) · [视频比对](https://www.youtube.com/watch?v=UCmkpLduptU) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C010+)
+[录用依据 · CVPR 2022 · 6 月 23 日口头报告 25b](https://cvpr2022.thecvf.com/orals-623-pm) · [arXiv 管理员公告](https://arxiv.org/abs/2206.07578) · [Reddit](https://www.reddit.com/r/MachineLearning/comments/vjkssf/d_how_to_copy_text_from_more_than_10_previously/) · [知乎](https://www.zhihu.com/question/539378810/answer/2543302209) · [GitHub](https://github.com/KillerPipilu/Immoral_CVPR2022) · [视频比对](https://www.youtube.com/watch?v=UCmkpLduptU) · [补证或纠错](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml&title=C010+)
 
 ---
