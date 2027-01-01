@@ -1,12 +1,14 @@
 # PaperTrail
 
-按事件整理已录用计算机会议论文的公开质疑、独立复核、作者回应和正式处理。每条都保留录用依据、原始出处与适用范围。**收录不代表认定不端。**
+先收录计算机会议论文及相关公开讨论，再逐步整理独立复核、作者回应与正式处理。**待核论文**和**事件档案**可一起搜索，分开统计。**收录不代表认定不端。**
 
-[搜索案例](https://alfredszhao-art.github.io/cs-paper-trail/) · [按会议与问题浏览](https://alfredszhao-art.github.io/cs-paper-trail/browse.html) · [最新进展](https://alfredszhao-art.github.io/cs-paper-trail/index/latest.html) · [周报](https://alfredszhao-art.github.io/cs-paper-trail/index/weekly/) · [跨论文关联](https://alfredszhao-art.github.io/cs-paper-trail/index/links.html) · [JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cases.json) · [RSS](https://alfredszhao-art.github.io/cs-paper-trail/feed.xml)
+[搜索全部](https://alfredszhao-art.github.io/cs-paper-trail/) · [待核论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads) · [事件档案](https://alfredszhao-art.github.io/cs-paper-trail/browse.html) · [最新进展](https://alfredszhao-art.github.io/cs-paper-trail/index/latest.html) · [周报](https://alfredszhao-art.github.io/cs-paper-trail/index/weekly/) · [跨论文关联](https://alfredszhao-art.github.io/cs-paper-trail/index/links.html) · [线索 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/leads.json) · [档案 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cases.json) · [RSS](https://alfredszhao-art.github.io/cs-paper-trail/feed.xml)
 
 **PaperTrail tracks public reports about accepted CS conference papers. Inclusion is not a finding of misconduct.** [Search in English](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en) · [Evidence policy](STANDARDS.md) · [Corrections](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)
 
 ## 参与
+
+**看到一条帖子，直接贴链接即可。** 在[搜索页](https://alfredszhao-art.github.io/cs-paper-trail/)粘贴公开链接可以先查重。没有结果时可把链接带入投稿表单。维护者也可[直接收录](leads/README.md)，无需预先开 Issue 或复算。[查看 OmniSpatial 示例](https://alfredszhao-art.github.io/cs-paper-trail/?case=L-c62816e9b9ca)
 
 | 想做什么 | 从哪里开始 | 需要提交 |
 |---|---|---|
@@ -33,6 +35,6 @@ python scripts/build.py --check
 python -m unittest discover -s tools
 ```
 
-打开 `_site/browse.html` 可离线浏览。搜索页需通过 HTTP 加载 JSON，可在本地运行 `python -m http.server 8000 --bind 127.0.0.1 --directory _site` 后访问 <http://127.0.0.1:8000/>。
+打开 `_site/leads.html` 或 `_site/browse.html` 可离线浏览。搜索页需通过 HTTP 加载 JSON，可在本地运行 `python -m http.server 8000 --bind 127.0.0.1 --directory _site` 后访问 <http://127.0.0.1:8000/>。
 
 [GitHub Actions](https://github.com/alfredszhao-art/cs-paper-trail/actions/workflows/catalog.yml) 在 PR 中检查结构和录用依据字段，合入 main 后构建并部署 GitHub Pages。所有生成物都在专用的 `_site/` 下，重建时会清理旧产物。不要把原始材料放进去，也无需提交索引、JSON、RSS 或网页。
