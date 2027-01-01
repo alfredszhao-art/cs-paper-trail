@@ -10,6 +10,24 @@ acceptance:
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq
   label: SRI 记录 · 录用后撤回
 kind: 合成训练曲线
+claim:
+  id: fig4b-rewards
+  zh: 图 4(b) 的 24 条训练曲线
+  en: Fig. 4(b) · 24 training curves
+authors:
+- Guanting Dong
+- Xinyu Yang
+- Jiajie Jin
+- Yuyang Hu
+- Xiaoshuai Song
+- Yifei Chen
+- Xiaoxi Li
+- Jiejun Tan
+- Yutao Zhu
+- Tat-Seng Chua
+- Ji-Rong Wen
+- Zhicheng Dou
+authors_source: response
 finding: SRI 用同一随机序列重现图 4(b) 六种算法的 24 条训练曲线。该图是摘要所称训练稳定性的唯一直接依据。
 limit: SRI 记录第一作者称图中误用了占位数据，并发布更正材料。录用后撤回，arXiv 撤回声明仅称计算问题有待核实。
 disciplines:

@@ -3,6 +3,32 @@
   source: main
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
+  type: response
+  id: response
+  claim: fig4b-rewards
+  version: paper
+  source: main
+  summary: 据 SRI，第一作者称图 4(b) 误用了占位数据，并发布更正材料。
+  summary_en: SRI reports that the first author described Fig. 4(b) as a placeholder and released corrections.
+  attribution: reported
+- recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
-  source: response
+  source: main
   summary: 录用后撤回
+  id: publication
+  claim: fig4b-rewards
+  version: paper
+  resolution: withdrawn
+  summary_en: SRI reports withdrawal after acceptance.
+- recorded_at: '2027-01-01T01:09:49-08:00'
+  type: check
+  id: check
+  claim: fig4b-rewards
+  version: paper
+  source: main
+  summary: 按 OpenReview ID 核对 SRI 主报告中的条目和状态标记。
+  summary_en: Checked the entry and status in the SRI main report by OpenReview ID.
+  result: checked
+  records:
+  - main
+  checked_on: '2027-01-01'
