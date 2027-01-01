@@ -77,6 +77,14 @@ function dashboard(rows) {
   let reserved = new Map(), checked = null, batch = [], mode = "read";
   const current = () => ({mode: form.elements.mode.value, venue: venue.value});
   const candidates = () => T.eligible(rows, current(), reserved);
+  $("auto").onclick = e => {
+    const key = Array.from(crypto.getRandomValues(new Uint8Array(6)), n => n.toString(16).padStart(2, "0")).join("");
+    try {
+      copy(T.agentPrompt(current(), Number($("count").value), key, en), e.currentTarget);
+    } catch {
+      $("notice").textContent = tr("请切换到全部会议再复制指令。", "Choose All venues before copying.");
+    }
+  };
   function choices() {
     const selected = venue.value;
     const choices = T.eligible(rows, {mode: current().mode});
@@ -90,6 +98,7 @@ function dashboard(rows) {
     $("availability").textContent = tr(n + " 篇候选。按来源建议任务类型，实际算力需求未知。分配后可另行公开认领。",
       n + " candidates. Workloads are suggestions. Check actual costs first. Reserve your selection separately.");
     draw.disabled = !n;
+    $("auto").disabled = !n;
   }
   function showBatch() {
     box.replaceChildren();
@@ -203,12 +212,7 @@ function composer(row) {
   const relay = sitekey && /^https:\/\/[^/]+\/report$/.test(endpoint);
   const tabs = $("tabs"), saved = {};
   let current, submitAnonymous = false, pending = false, widget, proof;
-  const outcomes = {
-    difference: tr("发现差异，待核对", "Discrepancy to check"),
-    match: tr("结果一致或支持原文", "Matches or supports the paper"),
-    uncertain: tr("证据不足，暂不能判断", "Inconclusive"),
-    blocked: tr("缺少材料或运行受阻", "Blocked or missing material")
-  };
+  const outcomes = Object.fromEntries(Object.entries(T.outcomes).map(([key, labels]) => [key, tr(...labels)]));
   function show(kind) {
     if (pending) return;
     if (!saved[kind]) {

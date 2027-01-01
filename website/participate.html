@@ -47,6 +47,11 @@
         </div>
         <p class="muted" id="availability"></p>
       </form>
+      <div class="agent-option">
+        <button id="auto" type="button" data-en="Copy agent instructions">复制自动复核指令</button>
+        <span data-en="Paste into your agent. It will pick papers with the filters above and publicly post checks using your GitHub account.">粘贴给自己的 Agent，按上面的条件另行领题，查完用你的 GitHub 账号公开提交。</span>
+        <a href="https://github.com/alfredszhao-art/cs-paper-trail/blob/main/AGENT_GUIDE.md" data-en="Setup ↗">接入说明 ↗</a>
+      </div>
       <div id="batch" aria-live="polite"></div>
       <section class="lookup">
         <h2 data-en="Already have a paper?">已经有想核对的论文？</h2>
@@ -54,7 +59,10 @@
         <input type="search" id="find" placeholder="输入题名、编号或论文链接" aria-label="搜索论文 / Find a paper">
         <div id="matches" aria-live="polite"></div>
       </section>
-      <details class="how"><summary data-en="Use your own agents or multiple machines">用自己的 Agent 或多台机器领取任务</summary>
+      <details class="how"><summary data-en="Local checker or multiple machines">接入本地检查脚本或多台机器</summary>
+        <p data-en="With Node.js 20+ and gh signed in, replace ./my-checker with your trusted local program. It reads a task and returns a JSON report. One job, one public issue. Use preview first to test without posting.">使用 Node.js 20+ 和已登录的 gh。把 ./my-checker 换成自己信任的检查程序，读入任务，输出一份 JSON 报告。每个任务一个公开帖子。先用 preview 试跑。</p>
+        <pre>node scripts/agent.cjs preview --mode cpu -- ./my-checker
+node scripts/agent.cjs run --publish --job check-001 --mode cpu -- ./my-checker</pre>
         <p data-en="From a checkout with Node.js 20+, use a different part on each machine. The example writes up to three tasks from partition 1 of 4.">在克隆的仓库中使用 Node.js 20+。示例从四个分区的第一个取最多三篇，其他机器分别使用 2/4、3/4、4/4。</p>
         <pre>node scripts/assign.cjs --mode cpu --count 3 --part 1/4 &gt; tasks.jsonl</pre>
         <p data-en="The command prints a claim link to stderr. It does not post, run untrusted code, or start paid jobs.">命令在终端给出公开认领链接。只分配任务，不会发帖、运行论文代码或启动付费任务。</p>

@@ -16,6 +16,9 @@
 .desk .filters { align-items: flex-end; gap: 12px; }
 .desk .filters label { min-width: 106px; }
 .desk .filters label:first-child { flex: 2; }
+.agent-option { display: flex; align-items: center; gap: 6px 12px; flex-wrap: wrap; font-size: 13px; color: var(--ink-2); }
+.agent-option span { flex: 1 1 280px; }
+.agent-option textarea { flex-basis: 100%; min-height: 120px; }
 .desk label, .desk legend { font-weight: 550; font-size: 14px; }
 .desk legend { padding: 0; margin-bottom: 9px; }
 .desk .modes {
