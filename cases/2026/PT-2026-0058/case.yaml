@@ -10,6 +10,13 @@ acceptance:
   url: https://doi.org/10.1145/3774904.3792363
   label: WWW 2026 论文集
 kind: 真值参与选模型
+authors:
+- Haobing Liu
+- Yinuo Zhang
+- Tingting Wang
+- Ruobing Jiang
+- Yanwei Yu
+authors_source: byline
 finding: 无监督聚类训练逐轮用真实类别计算准确率，最佳模型及其预测被保存，复测脚本又读取该模型。
 limit: 应核实论文分数是否来自这份按真值挑选的权重。
 disciplines:

@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/HaobingLiu/CeeGCN/blob/1f9649b6a02cafb2dc3c6da5954bc284ff5f5936/maincode/trainer.py#L56-L68
+- id: byline
+  role: publication
+  label: Crossref · 公开署名 / Byline
+  url: https://api.crossref.org/works/10.1145/3774904.3792363
