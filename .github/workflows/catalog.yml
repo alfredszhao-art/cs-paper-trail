@@ -6,13 +6,59 @@ on:
     types: [submitted, dismissed]
   push:
     branches: [main]
+  schedule:
+    - cron: '37 1 * * *'  # 09:37 Asia/Shanghai. First successful run each ISO week refreshes weekly feeds.
   workflow_dispatch:
+    inputs:
+      weekly:
+        description: Refresh weekly sources now
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 jobs:
+  monitor:
+    name: Refresh watch data
+    if: >-
+      github.repository == 'alfredszhao-art/cs-paper-trail' && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency: papertrail-watch
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          ref: monitor-data
+          path: .cache/watch
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Compare public sources and preserve unavailable feeds
+        run: python -m scripts.monitor ${{ inputs.weekly && '--weekly' || '' }}
+      - name: Verify the site before saving the new snapshot
+        run: python scripts/build.py && python scripts/build.py --check
+      - name: Save only watch state on its own branch
+        working-directory: .cache/watch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update public source checks and weekly changes"
+            git push origin HEAD:refs/heads/monitor-data
+          fi
+
   catalog:
+    needs: monitor
+    if: ${{ !cancelled() && needs.monitor.result != 'failure' }}
     name: Catalog
     runs-on: ubuntu-latest
     steps:
@@ -23,6 +69,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
+      - name: Load durable weekly history on production builds
+        if: github.repository == 'alfredszhao-art/cs-paper-trail' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request_review'
+        uses: actions/checkout@v7
+        with:
+          ref: monitor-data
+          path: .cache/watch
+          persist-credentials: false
       - name: Reject tracked build products
         run: |
           files=$(git ls-files -ci --exclude-standard)
@@ -34,7 +87,7 @@ jobs:
       - run: node --test tools/*.test.cjs
       - run: python scripts/build.py
       - run: python scripts/build.py --check
-      - if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+      - if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
@@ -69,7 +122,7 @@ jobs:
     needs: catalog
     if: >-
       github.repository == 'alfredszhao-art/cs-paper-trail' && github.ref == 'refs/heads/main' &&
-      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
     runs-on: ubuntu-latest
     permissions:
       pages: write

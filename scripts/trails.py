@@ -41,7 +41,7 @@ def catalog_records(cases, papers):
                 repos.add("/".join(path[:2]).removesuffix(".git"))
         authors = next((byline(row) for row in rows if row["paper"] == r["paper"] and byline(row)), [])
         yield dict(id=key, t=r["title"], v=f"{r['venue']} {r['year']}", p=r["paper"], a=authors,
-                   topics=list(dict.fromkeys(filter(None, topics))), src=list(dict.fromkeys(sources)),
+                   doi=r.get("doi"), topics=list(dict.fromkeys(filter(None, topics))), src=list(dict.fromkeys(sources)),
                    repo=sorted(repos), aliases=[p["id"] for p in rows[1:]], ref=SITE + "?lang=zh&case=" + key)
 
 
@@ -92,11 +92,15 @@ def report_csv(rows):
     return "\ufeff" + buf.getvalue()
 
 
-def trail_files(cases, papers):
+def trail_files(cases, papers, flags=None):
     report = list(report_records(papers))
     yield "data/ai-connection-1.csv", report_csv(report)
     items = load_surveys()
     surveys = list(survey_records(items, report))
+    for item in surveys:
+        if notices := (flags or {}).get(item["id"][2:]):
+            item["notices"] = notices
+            item["status"] = [*item["status"], *("待核 · " + n["source"] + " · " + n["label"] for n in notices)]
     yield "data/cs-surveys.csv", survey_csv(items)
     yield "data/cs-surveys.json", json.dumps(items, ensure_ascii=False, separators=(",", ":")) + "\n"
     # Keep the exported HTML editable offline, with the same CSS, JS and data as the site.

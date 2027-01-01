@@ -17,6 +17,7 @@ from scripts.catalog import (AXES, ISSUE, LEGACY, REPO, ROLES, ROOT, SITE, as_js
                              group, label, load_cases, read, taxonomy, timestamp, values)
 from scripts.connection import connection_page
 from scripts.leads import load_leads
+from scripts.monitor_pages import monitor_files, prepare
 from scripts.pages import OUTPUT, publish
 from scripts.participation import participation
 from scripts.progress import substantive
@@ -82,6 +83,8 @@ def detail(r, papers):
                link("参与讨论 / Discuss", "../../../participate.html?id=" + key),
                link("独立复核 / Verify", action("verification", r)),
                link("回应与更正 / Respond", action("correction", r))]
+    if r.get("doi"):
+        actions.insert(0, link("出版 DOI", "https://doi.org/" + r["doi"]))
     if match := NEW_ID.fullmatch(key):
         actions.append(link(f"线索 #{match[2]}", f"{REPO}/issues/{match[2]}"))
     lines += [" · ".join(actions), ""]
@@ -198,7 +201,7 @@ def weekly(rows):
         for e in substantive(r["timeline"]):
             day = timestamp(e["recorded_at"])
             weeks[day.strftime("%G-W%V")].append((day, r, e))
-    index = ["# 每周汇总 / Weekly digests", "", "按入库时间的 ISO 周归档。", ""]
+    index = ["# 每周汇总 / Weekly digests", "", "**[自动监控与每周变化清单](../monitor/)** · 撤稿、更正、回应和来源更新", "", "## 站内档案周报", "", "按入库时间的 ISO 周归档。", ""]
     for name, events in sorted(weeks.items(), reverse=True):
         new = {r["id"] for _, r, e in events if e["type"] == "added"}
         changes = {r["id"] for _, r, e in events if e["type"] != "added"}
@@ -233,8 +236,10 @@ def render(rows, papers):
     for paper in papers:
         if paper["case_id"]:
             linked[paper["case_id"]].append(paper)
+    state, flags = prepare(rows, papers)
+    yield from monitor_files(rows + pending, state, flags, page)
     yield "leads.md", lead_index(pending)
-    yield from trail_files(rows, papers)
+    yield from trail_files(rows, papers, flags)
     yield "ai-connection.html", connection_page(rows, papers)
     yield "participate.html", (ROOT / "website/participate.html").read_text(encoding="utf-8")
     yield "data/participation.json", participation(rows, papers)
@@ -292,7 +297,7 @@ def source_pages(rows):
     config = read("sources/registry.yaml")
     state = read("sources/status.yaml") or {}
     lines = ["# 公开来源 / Source coverage", "", "[首页](../README.md) · [追踪说明](GUIDE.md) · [来源配置](registry.yaml)",
-             "", "下表是目标间隔和最近一次公开的实际检查记录。当前仅登记来源，未接通采集。空白表示没有检查记录。", "",
+             "", "[自动监控与每周变化清单](../index/monitor/)列出实际检查时间、结果与失败状态。下表为原计划来源清单，空白表示此表未记录检查。", "",
              "| 来源 | 目标间隔 | 拟用方式 | 最近成功（UTC） | 最近尝试 |", "|---|---:|---|---|---|"]
     for key, src in config.items():
         cur = state.get(key, {})

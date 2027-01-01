@@ -12,6 +12,8 @@
 
 [SRI 主报告最初录用的论文](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=progress&cohort=sri-iclr-2027-accepted) · [全部 ICLR 2027 档案](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress&venue=ICLR&year=2027)。在案件进展页并排查看疑点、回应和处置，展开可查原文与时间线。可多选状态，每案只计一次。[判定依据](STANDARDS.md#案件进展)
 
+**[自动监控与每周变化清单](https://alfredszhao-art.github.io/cs-paper-trail/index/monitor/)**　每天匹配出版通知，每周比较档案来源、作者回应、公开筛查清单和站内记录。仅提示待核变化，保留原始会议链接。[下载 DOI 对照表](https://alfredszhao-art.github.io/cs-paper-trail/data/doi.csv) · [范围和运行方式](sources/GUIDE.md)
+
 **[期刊与预印本](https://alfredszhao-art.github.io/cs-paper-trail/trails.html?collection=cs)**　从 Metascience Observatory 和 Blacklight 的公开筛查清单中选取计算机研究和跨学科计算应用。按 DOI 去重，保留来源、回应和更正标记。可按来源、方向、版本和期刊筛选。[收录说明](sources/cs-surveys.md) · [CSV](https://alfredszhao-art.github.io/cs-paper-trail/data/cs-surveys.csv) · [JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cs-surveys.json)
 
 **[串联线索](https://alfredszhao-art.github.io/cs-paper-trail/trails.html)**　从站内任一论文出发，沿共同署名或出处选取对照，添加笔记，分享可续编的链接或导出 PDF。分享内容由访客提供，未经本站核实。[全报告索引](https://alfredszhao-art.github.io/cs-paper-trail/trails.html?report=all) · [查报告中的期刊论文](https://alfredszhao-art.github.io/cs-paper-trail/trails.html?report=journal) · [范围与匹配说明](sources/ai-connection-1.md)

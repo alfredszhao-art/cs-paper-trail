@@ -16,7 +16,7 @@ const captions = {
   reportedIssue: ["公开质疑", "Reported issue"],
   development: ["最新进展", "Latest development"],
   checked: ["最近核查", "Last checked"],
-  weekly: ["周报", "Weekly"],
+  monitor: ["监控周报", "Weekly watch"],
   sources: ["来源", "Sources"],
   standards: ["收录标准", "Standards"],
   linksShort: ["关联", "Links"],
@@ -811,6 +811,15 @@ function show(row) {
     localAnchor(t("提交复核结果", "Submit a check"), participate + "&action=report"),
     localAnchor(t("作者澄清", "Author response"), participate + "&action=response")
   );
+  if (row.doi) {
+    primary.append(anchor("DOI ↗", "https://doi.org/" + row.doi));
+    if (row.doi_source !== row.paper)
+      primary.append(anchor(t("书目依据 ↗", "Metadata ↗"), row.doi_source));
+  } else {
+    primary.append(el("span", t("出版 DOI 待补", "Proceedings DOI pending"), "muted"));
+  }
+  for (const notice of row.notices || [])
+    primary.append(anchor(t("待核 · ", "Check · ") + notice.source + " · " + notice.label + " ↗", notice.url));
   if (row.reports) {
     primary.append(anchor(t("论文与会议记录 ↗", "Paper record ↗"), row.paper));
     body.append(heading, primary);
@@ -998,6 +1007,7 @@ async function start() {
     const extra = bylines.searchText(r);
     const terms = Object.keys(axes).flatMap(k => vals(r, k).flatMap(v => tax[k]?.[v] || []));
     if (r.venue === "NeurIPS") terms.push("NIPS");
+    if (r.doi) terms.push("https://doi.org/" + r.doi);
     return [r, (JSON.stringify(r) + " " + terms.concat(extra).join(" ")).toLocaleLowerCase()];
   }));
 

@@ -120,7 +120,7 @@ for (const r of all) {
   r.names = r.a.map(clean);
   r.search = clean(
     [r.id, r.t, r.v, ...r.a, ...r.repo, ...r.topics, ...r.src, r.p, r.loc, r.pg,
-      r.kind, r.note, ...(r.status || []), ...(r.cs ? r.src.map(sourceName) : [])].join(" "),
+      r.kind, r.note, r.doi, ...(r.status || []), ...(r.cs ? r.src.map(sourceName) : [])].join(" "),
   );
 }
 function overlap(a, b) {
@@ -147,6 +147,7 @@ function ref(row) {
   if (row.cs) {
     box.append(link("论文 DOI", row.p));
     for (const u of [...row.src, ...row.repo]) box.append(link(sourceName(u), u));
+    for (const n of row.notices || []) box.append(link(n.label + "出处", n.url));
     if (row.main) {
       const report = entry(row.main);
       box.append(link("报告第 " + report.pg + " 页", report.ref));
@@ -158,6 +159,7 @@ function ref(row) {
     link(row.pg ? "报告第 " + row.pg + " 页" : "站内详情", row.ref),
     link(row.pg ? "报告所链原文" : "论文", row.p),
   );
+  if (row.doi && !row.p.startsWith("https://doi.org/")) box.append(link("出版 DOI", "https://doi.org/" + row.doi));
   if (journalLinks.has(row.id)) box.append(link("期刊条目", journalLinks.get(row.id)));
   if (row.main) box.append(link("主目录", entry(row.main).ref));
   if (row.group)
