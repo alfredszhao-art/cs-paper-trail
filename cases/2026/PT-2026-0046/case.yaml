@@ -10,6 +10,10 @@ acceptance:
   url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ef72fa6579401ffff9da246a5014f055-Abstract-Conference.html
   label: NeurIPS 2025 论文集
 kind: 答案进入评测输入
+authors:
+- Anupam Pani
+- Yanchao Yang
+authors_source: byline
 finding: gaze_score2 从包含标注的同一序列解码预测与参考答案，再计算 SBERT 相似度。预测时可能已看到前面的正确词元。
 limit: 同一文件还含独立生成路径。需核对表 1 至 4 实际调用哪个函数。
 disciplines:

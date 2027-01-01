@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/anupampani/Gaze-VLM/blob/52292e37b748b600ee3c4c64530749bca1ebf101/open_flamingo/open_flamingo/train/train_utils_attention.py#L719-L747
+- id: byline
+  role: publication
+  label: NeurIPS · 公开署名 / Byline
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ef72fa6579401ffff9da246a5014f055-Abstract-Conference.html
