@@ -7,22 +7,26 @@ let en = params.has("lang") ? params.get("lang") === "en" : !navigator.language.
 const t = (zh, eng) => en ? eng : zh;
 const captions = {
   weekly:["周报","Weekly"], sources:["来源","Sources"], standards:["收录标准","Standards"],
-  links:["跨论文关联 ↗","Connections ↗"], title:["研究诚信案例库","Research integrity cases"],
-  mission:["查找已录用论文的公开质疑、复核和回应。收录不代表认定造假。","Explore public reports, checks and responses for accepted papers. Inclusion is not a finding of misconduct."],
+  links:["跨论文关联 ↗","Connections ↗"], title:["论文线索与复核","Paper leads and reviews"],
+  mission:["先收录公开线索，再整理复核与回应。待核信息不代表事实认定。","Search public reports, checks and responses. Unverified leads are not findings of misconduct."],
+  scopeAll:["全部","All"], scopeLeads:["待核论文","Unverified leads"], scopeCases:["事件档案","Case files"],
+  distribution:["事件档案的证据分布","Evidence in case files"],
   filters:["筛选","Filters"], reset:["清除全部","Clear all"], download:["导出 JSON","Export JSON"],
   recent:["最近更新","Recently updated"], newest:["会议年份从新到旧","Newest conference"], oldest:["会议年份从旧到新","Oldest conference"],
   name:["论文标题 A–Z","Title A–Z"], more:["显示更多","Show more"], guide:["参与指南","Contribute"],
   hint:["多个条件取交集。共同特征本身不能证明不端。","Filters intersect. Shared features alone do not establish misconduct."],
-  lead:["提交线索","Submit a lead"], linked:["查看跨论文关联 ↗","Cross-paper links ↗"], allData:["完整数据","All data"], correct:["纠错或回应","Correct or respond"]
+  lead:["提交线索","Submit a lead"], linked:["查看跨论文关联 ↗","Cross-paper links ↗"], allData:["档案 JSON","Cases JSON"], leadData:["线索 JSON","Leads JSON"], correct:["纠错或回应","Correct or respond"]
 };
 const axes = {
-  venue:["会议","Conference"], year:["会议年份","Conference year"], issues:["问题类型","Issue"],
+  venue:["会议","Conference"], year:["会议年份","Conference year"], origin:["线索来源","Lead source"], issues:["问题类型","Issue"],
   methods:["检测方法","Method"], evidence_level:["证据状态","Evidence"], resolution:["处理结果","Outcome"],
   feature:["共同特征","Shared feature"], directions:["研究方向","Field"], impact:["影响范围","Impact"],
   disciplines:["学科","Discipline"]
 };
 const colors = {report:"#9a7030",replication:"#257567",author:"#739556",action:"#63649b",finding:"#a34937"};
 let data, tax, matches, searchable, limit=20;
+const linked = new Map();
+const caseFilters = Object.keys(axes).filter(key=>!["venue","year","origin"].includes(key));
 function el(tag, text, cls) {
   const result = document.createElement(tag);
   if (text !== undefined) result.textContent = text;
@@ -45,10 +49,13 @@ function label(axis, key) {
   return tax[axis]?.[key]?.[en ? 1 : 0] || key;
 }
 function vals(row, axis) {
+  if(axis==="origin") return [...new Set((row.reports || row.relatedLeads || []).map(r=>r.source))];
   const value = axis === "feature" ? row.feature_keys : row[axis];
+  if(value==null) return [];
   return (Array.isArray(value) ? value : [value]).map(String);
 }
 function evidence(row) {
+  if(row.reports) return el("span",t("线索待核","Unverified"),"evidence pending");
   const dot = el("i", "", "dot");
   dot.style.setProperty("--color",colors[row.evidence_level]);
   const node = el("span", label("evidence_level",row.evidence_level),"evidence");
@@ -69,8 +76,8 @@ function displayLang() {
   document.querySelectorAll("[data-i]").forEach(x => {x.textContent=t(...captions[x.dataset.i]);});
   document.querySelectorAll("[data-doc]").forEach(x => {x.href = repo+x.dataset.doc;});
   $("lang").textContent = t("EN","中文");
-  $("query").placeholder = innerWidth < 760 ? t("搜索论文、编号…","Title, ID, keyword…") :
-    t("搜索论文标题、案例编号、数据集、种子或证据来源…","Search titles, IDs, datasets, seeds or sources…");
+  $("query").placeholder = innerWidth < 760 ? t("搜论文或贴链接…","Title or link…") :
+    t("搜索论文、编号、数据集，或粘贴原帖链接…","Search papers, IDs, datasets, or paste a public link…");
   $("download").setAttribute("aria-label", t(...captions.download));
   $("download").title = t(...captions.download);
 }
@@ -95,8 +102,8 @@ function buildFilters() {
   }
 }
 function drawChart() {
-  const count = new Set(data.map(r=>r.venue)).size;
-  $("stat").replaceChildren(el("b",data.length),t(" 个事件"," cases"),el("b",count),t(" 个会议"," venues"));
+  const pending = data.filter(r=>r.reports).length;
+  $("stat").replaceChildren(el("b",pending),t(" 篇待核论文"," leads"),el("b",data.length-pending),t(" 份事件档案"," case files"));
   $("bar").replaceChildren();
   $("legend").replaceChildren();
   for (const [key, color] of Object.entries(colors)) {
@@ -119,13 +126,15 @@ function drawChart() {
   }
 }
 function change(key, value) {
+  if(key==="scope" && value==="leads") for(const k of caseFilters) params.delete(k);
+  if(caseFilters.includes(key) && value && params.get("scope")==="leads") params.delete("scope");
   updateParam(key,value);
   sync();
   limit=20;
   render();
 }
 function reset() {
-  for (const key of [...Object.keys(axes),"q","sort","case"]) params.delete(key);
+  for (const key of [...Object.keys(axes),"q","sort","case","scope"]) params.delete(key);
   sync();
   limit=20;
   render();
@@ -138,7 +147,9 @@ function openCase(row) {
 function render() {
   $("query").value = params.get("q")||"";
   $("sort").value = params.get("sort")||"recent";
-  const terms = $("query").value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+  const query = $("query").value.trim();
+  const post = query.match(/^https?:\/\/(?:www\.)?(?:twitter\.com|x\.com)\/[^/]+\/status\/(\d+)/i);
+  const terms = (post ? post[1] : query).toLocaleLowerCase().split(/\s+/).filter(Boolean);
   const active = $("active");
   active.replaceChildren();
   matches = data.filter(r => terms.every(q => searchable.get(r).includes(q)));
@@ -151,10 +162,16 @@ function render() {
     matches = matches.filter(r => vals(r,key).includes(value));
     active.append(button(label(key,value)+"  ×",()=>change(key,""),"chip"));
   }
-  const recent = (a,b) => Date.parse(b.updated_at)-Date.parse(a.updated_at) || b.id.localeCompare(a.id);
+  const scope=params.get("scope")||"all";
+  document.querySelectorAll("[data-scope]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.scope===scope)));
+  for(const k of caseFilters) $("f-"+k).parentElement.hidden=scope==="leads";
+  if(scope==="leads") matches=matches.filter(r=>r.reports);
+  if(scope==="cases") matches=matches.filter(r=>!r.reports);
+  const recent = (a,b) => (Date.parse(b.updated_at)||0)-(Date.parse(a.updated_at)||0) ||
+    Number(!!a.reports?.[0].overview)-Number(!!b.reports?.[0].overview) || b.id.localeCompare(a.id);
   matches.sort({recent,newest:(a,b)=>b.year-a.year||recent(a,b),
     oldest:(a,b)=>a.year-b.year||recent(a,b),name:(a,b)=>a.title.localeCompare(b.title)}[$("sort").value] || recent);
-  $("count").textContent = t(matches.length+" 条案例",matches.length+(matches.length===1?" case":" cases"));
+  $("count").textContent = t(matches.length+" 条记录",matches.length+(matches.length===1?" result":" results"));
   $("download").disabled = !matches.length;
   drawChart();
   renderList();
@@ -163,13 +180,18 @@ function renderList() {
   $("rows").replaceChildren();
   for (const r of matches.slice(0,limit)) {
     const row = button("",()=>openCase(r),"row");
-    const venue = el("span",r.venue,"venue");
-    venue.append(el("small", r.year));
+    const venue = el("span",r.venue||"—","venue");
+    venue.append(el("small",r.year||""));
     const text = el("span",undefined,"mainrow");
     const meta = el("span",undefined,"metadata");
-    const topic = en ? vals(r,"issues").map(v=>label("issues",v)).join(", ") : r.kind;
-    meta.append(el("span",topic),el("span",r.id));
-    if (r.resolution!=="unconfirmed") meta.append(el("span",label("resolution",r.resolution)));
+    if(r.reports) {
+      meta.append(el("span",vals(r,"origin").join(" · ")));
+      if(!en && r.reports[0].topic) meta.append(el("span",r.reports[0].topic));
+    } else {
+      const topic = en ? vals(r,"issues").map(v=>label("issues",v)).join(", ") : r.kind;
+      meta.append(el("span",topic),el("span",r.id));
+      if (r.resolution!=="unconfirmed") meta.append(el("span",label("resolution",r.resolution)));
+    }
     text.append(el("span",r.title,"ptitle"),meta);
     row.append(venue,text,evidence(r),el("span","↗","arrow"));
     $("rows").append(row);
@@ -177,18 +199,50 @@ function renderList() {
   $("more").hidden = matches.length<=limit;
   if (!matches.length) {
     const blank=el("div",undefined,"empty");
-    blank.append(el("p",t("没有符合这些条件的案例。","No cases match these filters.")),
+    blank.append(el("p",t("没有符合这些条件的记录。","No results match these filters.")),
                  button(t(...captions.reset),reset,"text"));
+    const query=$("query").value.trim();
+    if(/^https:\/\/[^\s]+$/.test(query)) {
+      const target=repo+"/issues/new?template=report.yml&link="+encodeURIComponent(query);
+      blank.append(anchor(t("将这个链接提交到 GitHub ↗","Submit this link on GitHub ↗"),target));
+    }
     $("rows").append(blank);
+  }
+}
+function showReports(body, reports) {
+  for(const report of reports) {
+    const section=el("section",undefined,"lead-report");
+    section.append(el("h3",report.topic||t("公开线索","Public lead")));
+    const links=el("div",undefined,"actions");
+    links.append(anchor(report.source+" ↗",report.url));
+    for(const ref of report.links||[]) links.append(anchor(ref.label,ref.url));
+    if(report.overview) links.append(anchor(t("来源说明","Methodology"),report.overview));
+    section.append(links);
+    if(report.locator) section.append(el("p",report.locator,"locator"));
+    if(report.note) section.append(el("p",report.note));
+    body.append(section);
   }
 }
 function show(row) {
   const d = $("details"), body = $("body");
-  $("number").textContent = row.id+"  /  "+row.venue+" "+row.year;
+  $("number").textContent = row.id+"  /  "+[row.venue,row.year].filter(Boolean).join(" ");
   body.replaceChildren();
   const heading=el("h2",row.title);
   heading.id="paper";
   const primary=el("div",undefined,"actions");
+  if(row.reports) {
+    primary.append(evidence(row),anchor(t("论文与会议信息","Paper record"),row.paper));
+    body.append(heading,primary,el("p",t("待核线索仅供查找出处。尚未核实相关说法，不能据此认定论文有误或作者不端。",
+      "These public reports have not been checked by PaperTrail. They establish neither error nor misconduct."),"lead-notice"));
+    showReports(body,row.reports);
+    const next=el("div",undefined,"actions");
+    next.append(anchor(t(...captions.correct),repo+"/issues/new?template=correction.yml&case="+encodeURIComponent(row.title)),
+      anchor(t("补充公开来源","Add a source"),repo+"/issues/new?template=report.yml&note="+encodeURIComponent(row.title)));
+    body.append(next);
+    if(!d.open) d.showModal();
+    d.scrollTop=0;
+    return;
+  }
   primary.append(anchor(t("论文原文","Paper"),row.paper),anchor(t("录用依据","Acceptance"),row.acceptance.url),
     anchor(t("GitHub 档案","GitHub record"),repo+"/tree/main/"+row.path));
   const issue = row.id.match(/-I([1-9][0-9]*)$/);
@@ -228,7 +282,12 @@ function show(row) {
   contribute.append(anchor(t("独立复核","Verify independently"),form("verification")),
     anchor(t(...captions.correct),form("correction")),
     anchor(t(...captions.guide),repo+"/blob/main/CONTRIBUTING.md"));
-  body.append(trace,contribute,el("h3",t("查找相似案例","Explore related cases")));
+  body.append(trace);
+  if(row.relatedLeads) {
+    body.append(el("h3",t("其他公开线索 · 待核","Additional unverified leads")));
+    showReports(body,row.relatedLeads);
+  }
+  body.append(contribute,el("h3",t("查找相似案例","Explore related cases")));
   const related=el("div",undefined,"actions");
   for(const k of ["feature","methods","issues","directions"]) for(const v of vals(row,k)) {
     const n=data.filter(r=>vals(r,k).includes(v)).length;
@@ -250,7 +309,7 @@ function fromURL() {
   buildFilters();
   render();
   const key=params.get("case");
-  const row=key && data.find(r=>r.id===key || r.legacy_id===key);
+  const row=key && data.find(r=>r.id===(linked.get(key)||key) || r.legacy_id===key);
   if (row) show(row);
   else {
     if ($("details").open) $("details").close();
@@ -259,11 +318,24 @@ function fromURL() {
 }
 async function start() {
   displayLang();
-  [data,tax]=await Promise.all(["cases","taxonomy"].map(async name=>{
+  const [cases,taxonomy,papers]=await Promise.all(["cases","taxonomy","leads"].map(async name=>{
     const res=await fetch(new URL("data/"+name+".json",document.baseURI));
     if(!res.ok)throw new Error(String(res.status));
     return res.json();
   }));
+  tax=taxonomy;
+  data=[...cases];
+  const byId=new Map(cases.map(r=>[r.id,r]));
+  for(const p of papers) {
+    const row=byId.get(p.case_id);
+    if(row) {
+      linked.set(p.id,row.id);
+      (row.relatedLeads??=[]).push(...p.reports);
+    } else data.push(p);
+  }
+  document.querySelectorAll("[data-scope]").forEach(b=>{
+    b.onclick=()=>change("scope",b.dataset.scope==="all"?"":b.dataset.scope);
+  });
   searchable = new Map(data.map(r=>{
     const terms = Object.keys(axes).flatMap(k=>vals(r,k).flatMap(v=>tax[k]?.[v]||[]));
     if(r.venue==="NeurIPS")terms.push("NIPS");

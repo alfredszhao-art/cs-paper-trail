@@ -2,13 +2,19 @@
 
 **PaperTrail collects public reports about accepted CS conference papers. Inclusion does not establish misconduct.** Source attribution, acceptance, evidence, impact and outcome are independent fields. The catalog does not rank authors or infer intent.
 
+## 两种记录
+
+[待核论文](leads/README.md)先收题名、原文和公开线索，会议录用信息可沿用来源清单。自动评测、材料缺失、统计疑问或社交帖子都可以作为后续核对的入口。线索直接进入搜索，不能当作本库已经核实的结论。示例见 [OmniSpatial](leads/omnispatial.yaml)。
+
+**事件档案**再补充录用依据、问题定位、适用范围和回应等材料，采用下方证据标签。已有档案也可处于待复核状态。下方统计口径仅指事件。
+
 ## 范围
 
 - 当前只收有录用依据的计算机主要会议论文。论文集、日程、录用名单或公开的明确录用记录可作依据。没有录用证据的投稿、拒稿、仅有预印本和演示不收。录用后撤回仍保留并标记。年份指会议届次。
 - ICLR 2027 的部分条目引用 [ETH Zürich SRI 的逐案录用记录](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities)。这些条目未逐篇从 OpenReview 独立确认。预印本撤回不等同于会议撤稿。
 - 统计单位为事件。一篇论文的多条线索合并，同一组图的跨论文比较也只计一次。多篇论文各自有独立结果时分别建档。数据库覆盖不完整，不能用条目数推断不端率。
 - 首阶段整理已有公开报告。研究者复测、代码审阅、评测集缺陷与正式调查分开呈现。摘要由 AI 辅助整理，未逐篇复算。存疑之处保留来源、局限及相反证据，不推断作者动机。
-- 只保留公开材料的链接、定位信息、必要摘要与可再分发的复核产物。社交平台上的单纯指控留作线索。私人通信和未公开评审材料不入库。
+- 只保留公开材料的链接、定位信息、必要摘要与可再分发的复核产物。社交平台内容只保留公开出处和可定位的疑点。私人通信和未公开评审材料不入库。
 
 ## 证据状态 / Evidence
 

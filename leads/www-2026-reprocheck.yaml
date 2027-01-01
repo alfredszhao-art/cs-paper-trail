@@ -1,0 +1,268 @@
+defaults:
+  recorded_at: "2027-01-01T06:56:11+00:00"
+  source: ReproCheck
+  venue: WWW
+  year: 2026
+  note: 来自公开代码与论文的对照清单。条目可能涉及版本更新、未公开的工程组件或实验流程差异。需要回到原版本、说明和运行记录核对。
+  overview: https://reprocheck.com/
+papers:
+- title: 'Acting Flatterers via LLMs Sycophancy: Combating Clickbait with LLMs Opposing-Stance Reasoning'
+  paper: https://doi.org/10.1145/3774904.3792506
+  url: https://reprocheck.com/paper?id=www26-w439
+  topic: 数据划分与模型选择
+  locator: www26-w439
+- title: Adaptive Multi-Interaction Web Semantic Graph Representation
+  paper: https://doi.org/10.1145/3774904.3792444
+  url: https://reprocheck.com/paper?id=www26-w377
+  topic: 代码版本与技术细节
+  locator: www26-w377
+- title: Adaptive Task Balancing for Visual Instruction Tuning via Inter-Task Contribution and Intra-Task Difficulty
+  paper: https://doi.org/10.1145/3774904.3792371
+  url: https://reprocheck.com/paper?id=www26-w304
+  topic: 代码版本与技术细节
+  locator: www26-w304
+- title: Augmenting Cross-View Geo-Localization with Spatial Semantics from Vision Foundation Models
+  paper: https://doi.org/10.1145/3774904.3792233
+  url: https://reprocheck.com/paper?id=www26-w166
+  topic: 代码版本与技术细节
+  locator: www26-w166
+- title: 'BeeQoS: A Cloud-Native QoS System for Adaptive and Scalable Multi-Priority Bandwidth Guarantees'
+  paper: https://doi.org/10.1145/3774904.3792487
+  url: https://reprocheck.com/paper?id=www26-w420
+  topic: 代码版本与技术细节
+  locator: www26-w420
+- title: Belief-Driven Multi-Agent Collaboration via Approximate Perfect Bayesian Equilibrium for Social Simulation
+  paper: https://doi.org/10.1145/3774904.3792976
+  url: https://reprocheck.com/paper?id=www26-w816
+  topic: 代码版本与技术细节
+  locator: www26-w816
+- title: 'Beyond Isolated Clients: Integrating Graph-Based Embeddings into Event Sequence Models'
+  paper: https://doi.org/10.1145/3774904.3792886
+  url: https://reprocheck.com/paper?id=www26-w731
+  topic: 代码版本与技术细节
+  locator: www26-w731
+- title: Bias Mitigation for Harmful Meme Detection using Front-door Adjustment
+  paper: https://doi.org/10.1145/3774904.3792627
+  url: https://reprocheck.com/paper?id=www26-w553
+  topic: 代码版本与技术细节
+  locator: www26-w553
+- title: 'Bowling with ChatGPT: On the Evolving User Interactions with Conversational AI Systems'
+  paper: https://doi.org/10.1145/3774904.3792978
+  url: https://reprocheck.com/paper?id=www26-w818
+  topic: 代码版本与技术细节
+  locator: www26-w818
+- title: Breaking Semantic-Aware Watermarks via LLM-Guided Coherence-Preserving Semantic Injection
+  paper: https://doi.org/10.1145/3774904.3792912
+  url: https://reprocheck.com/paper?id=www26-w753
+  topic: 实现与论文对照
+  locator: www26-w753
+- title: Byte-token Enhanced Language Models for Temporal Point Processes Analysis
+  paper: https://doi.org/10.1145/3774904.3792197
+  url: https://reprocheck.com/paper?id=www26-w130
+  topic: 代码版本与技术细节
+  locator: www26-w130
+- title: 'Camel: Frame-Level Bandwidth Estimation for Low-Latency Live Streaming under Video Bitrate Undershooting'
+  paper: https://doi.org/10.1145/3774904.3792535
+  url: https://reprocheck.com/paper?id=www26-w468
+  topic: 代码版本与技术细节
+  locator: www26-w468
+- title: Can Multimodal LLMs Perform Time Series Anomaly Detection?
+  paper: https://doi.org/10.1145/3774904.3792376
+  url: https://reprocheck.com/paper?id=www26-w309
+  topic: 实现与论文对照
+  locator: www26-w309
+- title: 'Debating Truth: Debate-driven Claim Verification with Multiple Large Language Model Agents'
+  paper: https://doi.org/10.1145/3774904.3792993
+  url: https://reprocheck.com/paper?id=www26-w833
+  topic: 实现与论文对照
+  locator: www26-w833
+- title: 'DeepAgent: A General Reasoning Agent with Scalable Toolsets'
+  paper: https://doi.org/10.1145/3774904.3792460
+  url: https://reprocheck.com/paper?id=www26-w393
+  topic: 代码版本与技术细节
+  locator: www26-w393
+- title: 'DTransKT: A Dual Transferable Knowledge Tracing Framework for Cross-Disciplinary Self-Adaptation'
+  paper: https://doi.org/10.1145/3774904.3792501
+  url: https://reprocheck.com/paper?id=www26-w434
+  topic: 代码版本与技术细节
+  locator: www26-w434
+- title: 'EIAN: Explicit Interaction-aware Attention Network for Interpretable Event Modeling'
+  paper: https://doi.org/10.1145/3774904.3792194
+  url: https://reprocheck.com/paper?id=www26-w127
+  topic: 代码版本与技术细节
+  locator: www26-w127
+- title: 'Evidential Matching, Uncertainty Calibration: Towards Robust Composed Video Retrieval with Noisy Triplets'
+  paper: https://doi.org/10.1145/3774904.3792641
+  url: https://reprocheck.com/paper?id=www26-w567
+  topic: 代码版本与技术细节
+  locator: www26-w567
+- title: 'Evolving Proxy Kills Drift: Data-Efficient Streaming Time Series Anomaly Detection'
+  paper: https://doi.org/10.1145/3774904.3792440
+  url: https://reprocheck.com/paper?id=www26-w373
+  topic: 实现与论文对照
+  locator: www26-w373
+- title: 'Fedivertex: a Graph Dataset based on Decentralized Social Media'
+  paper: https://doi.org/10.1145/3774904.3792868
+  url: https://reprocheck.com/paper?id=www26-w717
+  topic: 代码版本与技术细节
+  locator: www26-w717
+- title: 'From Manipulation to Mistrust: Explaining Diverse Micro-Video Misinformation for Robust Debunking in the Wild'
+  paper: https://doi.org/10.1145/3774904.3792721
+  url: https://reprocheck.com/paper?id=www26-w625
+  topic: 代码版本与技术细节
+  locator: www26-w625
+- title: 'FSDI: Frequency-Shaped Diffusion For Time-Series Imputation'
+  paper: https://doi.org/10.1145/3774904.3792330
+  url: https://reprocheck.com/paper?id=www26-w263
+  topic: 代码版本与技术细节
+  locator: www26-w263
+- title: Generative Regression Based Watch Time Prediction for Short-Video Recommendation
+  paper: https://doi.org/10.1145/3774904.3792290
+  url: https://reprocheck.com/paper?id=www26-w223
+  topic: 数据划分与模型选择
+  locator: www26-w223
+- title: 'GraphCogent: Mitigating LLMs'' Working Memory Constraints via Multi-Agent Collaboration in Complex Graph Understanding'
+  paper: https://doi.org/10.1145/3774904.3792314
+  url: https://reprocheck.com/paper?id=www26-w247
+  topic: 实现与论文对照
+  locator: www26-w247
+- title: 'HierCon: Hierarchical Contrastive Attention for Audio Deepfake Detection'
+  paper: https://doi.org/10.1145/3774904.3792873
+  url: https://reprocheck.com/paper?id=www26-w720
+  topic: 代码版本与技术细节
+  locator: www26-w720
+- title: Investigating Web Content Delivery Performance over Starlink
+  paper: https://doi.org/10.1145/3774904.3792227
+  url: https://reprocheck.com/paper?id=www26-w160
+  topic: 实现与论文对照
+  locator: www26-w160
+- title: Large Language Models-Enhanced Semantic Diffusion for User-Centric Recommendation
+  paper: https://doi.org/10.1145/3774904.3792148
+  url: https://reprocheck.com/paper?id=www26-w081
+  topic: 数据划分与模型选择
+  locator: www26-w081
+- title: 'LoVR: A Benchmark for Long Video Retrieval in Multimodal Contexts'
+  paper: https://doi.org/10.1145/3774904.3792099
+  url: https://reprocheck.com/paper?id=www26-w032
+  topic: 实现与论文对照
+  locator: www26-w032
+- title: 'MCoT-MVS: Multi-level Vision Selection by Multi-modal Chain-of-Thought Reasoning for Composed Image Retrieval'
+  paper: https://doi.org/10.1145/3774904.3792287
+  url: https://reprocheck.com/paper?id=www26-w220
+  topic: 代码版本与技术细节
+  locator: www26-w220
+- title: 'Moral Outrage Shapes Commitments Beyond Attention: Multimodal Moral Emotions on YouTube in Korea and the US'
+  paper: https://doi.org/10.1145/3774904.3792728
+  url: https://reprocheck.com/paper?id=www26-w632
+  topic: 代码版本与技术细节
+  locator: www26-w632
+- title: 'ONE-PASS: Single Forward Pass Decoding for Listwise Reranking'
+  paper: https://doi.org/10.1145/3774904.3792243
+  url: https://reprocheck.com/paper?id=www26-w176
+  topic: 代码版本与技术细节
+  locator: www26-w176
+- title: Optimizing Multi-Turn Interactive Recommendation Agents via Generative Intrinsic Motivation
+  paper: https://doi.org/10.1145/3774904.3792209
+  url: https://reprocheck.com/paper?id=www26-w142
+  topic: 代码版本与技术细节
+  locator: www26-w142
+- title: 'PIGCN: Physics-Inspired Graph Convolution Networks for Heterogeneous Social Event Detection'
+  paper: https://doi.org/10.1145/3774904.3792354
+  url: https://reprocheck.com/paper?id=www26-w287
+  topic: 代码版本与技术细节
+  locator: www26-w287
+- title: 'PIXEL: Adaptive Steering Via Position-wise Injection with eXact Estimated Levels under a Subspace Calibration'
+  paper: https://doi.org/10.1145/3774904.3792273
+  url: https://reprocheck.com/paper?id=www26-w206
+  topic: 代码版本与技术细节
+  locator: www26-w206
+- title: 'PRISM: LLM-Guided Semantic Clustering for High-Precision Topics'
+  paper: https://doi.org/10.1145/3774904.3792944
+  url: https://reprocheck.com/paper?id=www26-w785
+  topic: 代码版本与技术细节
+  locator: www26-w785
+- title: 'PRISM: Personalized Recommendation via Information Synergy Module'
+  paper: https://doi.org/10.1145/3774904.3792230
+  url: https://reprocheck.com/paper?id=www26-w163
+  topic: 代码版本与技术细节
+  locator: www26-w163
+- title: 'PruneRAG: Confidence-Guided Query Decomposition Trees for Efficient Retrieval-Augmented Generation'
+  paper: https://doi.org/10.1145/3774904.3792103
+  url: https://reprocheck.com/paper?id=www26-w036
+  topic: 代码版本与技术细节
+  locator: www26-w036
+- title: Reinforcement Learning-Constrained Segmented User Modeling with Large Language Models for Recommendation
+  paper: https://doi.org/10.1145/3774904.3792130
+  url: https://reprocheck.com/paper?id=www26-w063
+  topic: 数据划分与模型选择
+  locator: www26-w063
+- title: 'Relational Database Distillation: From Structured Tables to Condensed Graph Data'
+  paper: https://doi.org/10.1145/3774904.3792734
+  url: https://reprocheck.com/paper?id=www26-w638
+  topic: 数据划分与模型选择
+  locator: www26-w638
+- title: 'ScaleGNN: Towards Scalable Graph Neural Networks via Adaptive High-order Neighboring Feature Fusion'
+  paper: https://doi.org/10.1145/3774904.3792347
+  url: https://reprocheck.com/paper?id=www26-w280
+  topic: 实现与论文对照
+  locator: www26-w280
+- title: Stochastic Wage Suppression on Gig Platforms and How to Organize Against It
+  paper: https://doi.org/10.1145/3774904.3792740
+  url: https://reprocheck.com/paper?id=www26-w644
+  topic: 代码版本与技术细节
+  locator: www26-w644
+- title: 'StreamFP: Fingerprint-guided Data Selection for Efficient Stream Learning'
+  paper: https://doi.org/10.1145/3774904.3792584
+  url: https://reprocheck.com/paper?id=www26-w517
+  topic: 代码版本与技术细节
+  locator: www26-w517
+- title: 'StreamSense: Streaming Social Task Detection with Selective Vision–Language Model Routing'
+  paper: https://doi.org/10.1145/3774904.3793046
+  url: https://reprocheck.com/paper?id=www26-w878
+  topic: 数据划分与模型选择
+  locator: www26-w878
+- title: Text-attributed Graph Condensation via Text Selection and Attribute Matching
+  paper: https://doi.org/10.1145/3774904.3792205
+  url: https://reprocheck.com/paper?id=www26-w138
+  topic: 数据划分与模型选择
+  locator: www26-w138
+- title: 'TFWaveFormer: Temporal-Frequency Collaborative Multi-level Wavelet Transformer for Dynamic Link Prediction'
+  paper: https://doi.org/10.1145/3774904.3792422
+  url: https://reprocheck.com/paper?id=www26-w355
+  topic: 代码版本与技术细节
+  locator: www26-w355
+- title: 'ThinkTank-ME: A Multi-Expert Framework for Middle East Event Forecasting'
+  paper: https://doi.org/10.1145/3774904.3792905
+  url: https://reprocheck.com/paper?id=www26-w746
+  topic: 代码版本与技术细节
+  locator: www26-w746
+- title: 'ToolBox-RL: Learning to Generalize Tool Use Across Massive Repositories'
+  paper: https://doi.org/10.1145/3774904.3792538
+  url: https://reprocheck.com/paper?id=www26-w471
+  topic: 代码版本与技术细节
+  locator: www26-w471
+- title: Towards Efficient and Interpretable Medical Concept Representation via Ontology-driven Residual Vector Quantization
+  paper: https://doi.org/10.1145/3774904.3792930
+  url: https://reprocheck.com/paper?id=www26-w771
+  topic: 代码版本与技术细节
+  locator: www26-w771
+- title: Towards Token-Level Text Anomaly Detection
+  paper: https://doi.org/10.1145/3774904.3792952
+  url: https://reprocheck.com/paper?id=www26-w792
+  topic: 实现与论文对照
+  locator: www26-w792
+- title: Unveiling and Simulating Short-Video Addiction Behaviors via Economic Addiction Theory
+  paper: https://doi.org/10.1145/3774904.3792216
+  url: https://reprocheck.com/paper?id=www26-w149
+  topic: 代码版本与技术细节
+  locator: www26-w149
+- title: Weighted Graph Clustering via Scale Contraction and Graph Structure Learning
+  paper: https://doi.org/10.1145/3774904.3792363
+  url: https://reprocheck.com/paper?id=www26-w296
+  topic: 数据划分与模型选择
+  locator: www26-w296
+- title: 'When Ads Become Profiles: Uncovering the Invisible Risk of Web Advertising at Scale with LLMs'
+  paper: https://doi.org/10.1145/3774904.3793060
+  url: https://reprocheck.com/paper?id=www26-w891
+  topic: 代码版本与技术细节
+  locator: www26-w891

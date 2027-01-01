@@ -4,6 +4,12 @@
 
 **查到相反证据同样欢迎提交。** [更正或回应](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)请注明编号和出处。若材料涉及隐私，请仅说明公开条目的位置，不要转贴隐私内容。
 
+## 快速收录
+
+先收论文，后核实质疑。只提供公开链接可用上方表单。在仓库中直接补充 [leads/](leads/README.md) 时，一个独立文件写题名、论文链接、来源链接即可，无需先开 Issue、分配 PT 编号或复算。一个来源可以批量列出多篇，附已有回应或反证。待核记录直接进入搜索，不改变原案的证据标签。
+
+以下流程供想进一步写详细档案或独立复核的人使用。
+
 ## 从 Issue 到 PR
 
 先在 [Issues](https://github.com/alfredszhao-art/cs-paper-trail/issues) 和[已有案例](https://alfredszhao-art.github.io/cs-paper-trail/)搜索标题、DOI 或 OpenReview ID。已有档案直接补证。认领时在任务下评论“我来整理 + 范围”，确认没有重复认领，再 fork，按 [README](README.md#本地构建) 准备 Python 环境。
@@ -58,7 +64,7 @@ git status --short
 | [needs-verification](https://github.com/alfredszhao-art/cs-paper-trail/labels/needs-verification) | 看认领留言与复核范围，各自使用独立编号 |
 | [correction](https://github.com/alfredszhao-art/cs-paper-trail/labels/correction) | 回应、更正、补证，核对后在原 Issue 说明结果 |
 
-## 什么会进入索引
+## 什么会进入详细档案
 
 - 以计算机领域主要国际会议为范围，按会议届次记录。纳入影响实验有效性、核心论证、数据来源、同行评审或署名归属的具体问题，以及有可追溯记录的正式处理。普通排版错误、缺少仓库、单次没跑通和没有证据的指控不收。
 - 先确认论文获录用。优先采用正式论文集、会议录用名单、日程或公开录用决定。会议记录暂不可用时，可引用明确记载该论文获录用的调查或会议书目，列明来源。预印本、投稿编号、拒稿与单纯撤回都不能作为录用依据。无法确认获录用就停止收集。再核对披露者、首发材料和涉及的版本，随后查作者解释、补充材料、限制说明、更正和相反证据。仅有转载或检测器分数的线索留在 Issues。公开代码要尽量固定版本和行号，区分实验主流程、示例、额外诊断及后续改版。

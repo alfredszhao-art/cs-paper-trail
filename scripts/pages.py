@@ -59,7 +59,7 @@ def html_page(path, content, generated):
 <title>{html.escape(title)} · PaperTrail</title>
 <link rel="stylesheet" href="{root}website/catalog.css"></head>
 <body><nav><a href="{root}index.html">PaperTrail · 搜索</a>
-<a href="{root}browse.html">全部目录</a> <a href="{root}index/latest.html">最近更新</a>
+<a href="{root}leads.html">待核论文</a> <a href="{root}browse.html">事件档案</a> <a href="{root}index/latest.html">最近更新</a>
 <a href="{REPO}/issues/new?template=correction.yml">回应与更正</a></nav>
 <main>{body}</main></body></html>
 """

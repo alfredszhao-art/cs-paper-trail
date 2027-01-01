@@ -1,13 +1,13 @@
 name: 提交一条公开线索
 labels: [lead]
-description: 只收已获录用的计算机顶会论文。已有条目请用补证入口。
-title: "[线索] "
+description: 贴一个公开链接即可。疑点可以后续核实。
+title: "[线索] 公开论文线索"
 body:
   - type: textarea
     id: link
     attributes:
       label: 公开链接
-      description: 只收已获录用的论文，贴一个公开链接即可。可以是论文、GitHub、知乎、Reddit、OpenReview 或撤稿公告。Issue 公开，请勿贴隐私资料。
+      description: 贴论文、X、GitHub、知乎、Reddit 或 OpenReview 等公开链接。Issue 公开，请勿贴隐私资料。
       placeholder: https://...
     validations:
       required: true

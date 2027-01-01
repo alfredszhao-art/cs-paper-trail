@@ -1,0 +1,343 @@
+defaults:
+  recorded_at: "2027-01-01T06:56:11+00:00"
+  source: AuditOwl
+  venue: NeurIPS
+  year: 2025
+  note: 公开代码审阅清单中的一条记录。部分仅涉及代码或数据能否获取。自动检查可能误读版本和运行路径，材料缺失不能证明论文结果错误。
+  overview: https://github.com/PascalIversen/auditowl-neurips2025
+papers:
+- title: A Difference-of-Convex Functions Approach to Energy-Based Iterative Reasoning
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2842e92ac08a1e05aad9a90ff5255751-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L198-L206
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #838 · L168, L178, L188, L198'
+- title: A Differential and Pointwise Control Approach to Reinforcement Learning
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5917b49ca312f8cfcba2fd0c08843922-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1317-L1325
+  topic: 方法与实验设计
+  locator: 'AuditOwl #1867 · L1317'
+- title: A High-Dimensional Statistical Method for Optimizing Transfer Quantities in Multi-Source Transfer Learning
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2459ff8e62f8be569d91e870139e16dd-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1131-L1139
+  topic: 实现与论文对照
+  locator: 'AuditOwl #768 · L138, L1121, L1131'
+- title: A Principle of Targeted Intervention for Multi-Agent Reinforcement Learning
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/c7f812431607ac5a17973bbf79733013-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1417-L1425
+  topic: 方法与实验设计
+  locator: 'AuditOwl #4140 · L858, L1417'
+- title: Accelerated Evolving Set Processes for Local PageRank Computation
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/946ecab300b0695fe24b53a92e632935-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L708-L716
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #3114 · L698, L708'
+- title: 'Ada-R1: Hybrid-CoT via Bi-Level Adaptive Reasoning Optimization'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/558da25ef295121e2d79209a95e45436-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L368-L376
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #1792 · L358, L368'
+- title: Advanced Sign Language Video Generation with Compressed and Quantized Multi-Condition Tokenization
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/72295bbd1260b40a0e26952e1531dbfe-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L548-L556
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #2402 · L538, L548'
+- title: 'AlphaZero Neural Scaling and Zipf''s Law: a Tale of Board Games and Power Laws'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/54c15a3033686e7999aecd2740c5a7c4-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L348-L356
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #1764 · L348'
+- title: Automated Model Discovery via Multi-modal & Multi-step Pipeline
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dd96a5717f18a7389bc3d4cbd96a3bef-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1274-L1282
+  topic: 代码实现
+  locator: 'AuditOwl #4563 · L898, L908, L918, L928, L938, L1274'
+- title: 'BayeSQP: Bayesian Optimization through Sequential Quadratic Programming'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/564ccf9de3a2a959d3d338889bad9d88-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L378-L386
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #1806 · L378'
+- title: Causal Explanation-Guided Learning for Organ Allocation
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fde7a53da2d95f459331e308e684c9a9-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1078-L1086
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #5243 · L1058, L1068, L1078'
+- title: Centralized Reward Agent for Knowledge Sharing and Transfer in Multi-Task Reinforcement Learning
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/eeb273b238606e9186452bed7190a8ab-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1284-L1292
+  topic: 代码实现
+  locator: 'AuditOwl #4932 · L988, L998, L1008, L1284'
+- title: Context-Aware Regularization with Markovian Integration for Attention-Based Nucleotide Analysis
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9bf45b822d99001512149b985511f260-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L718-L726
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #3287 · L718'
+- title: Data Efficient Adaptation in Large Language Models via Continuous Low-Rank Fine-Tuning
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f14c87dcab0d2869a28d6400b2c5e084-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1304-L1312
+  topic: 代码实现
+  locator: 'AuditOwl #4991 · L1038, L1141, L1304'
+- title: 'DePass: Unified Feature Attributing by Simple Decomposed Forward Pass'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d8aaa1eaa23e3d73d5ee802cd5058013-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L878-L886
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #4465 · L878'
+- title: Detoxifying Large Language Models via Autoregressive Reward Guided Representation Editing
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/68eee66183a4db1ecfb32104402c77ae-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L488-L496
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #2188 · L488'
+- title: 'DiCoFlex: Model-Agnostic Diverse Counterfactuals with Flexible Control'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/679fcceef65c3d855aa885bd024542c1-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L478-L486
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #2167 · L468, L478'
+- title: 'Diffusion Models and the Manifold Hypothesis: Log-Domain Smoothing is Geometry Adaptive'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1f1d31f1eefe02dc1ddb4b3258d1175-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L808-L816
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #3715 · L808'
+- title: 'DNAEdit: Direct Noise Alignment for Text-Guided Rectified Flow Editing'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b44ae90136013a8d0e2d24f6015b6097-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L828-L836
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #3764 · L828'
+- title: 'Dynam3D: Dynamic Layered 3D Tokens Empower VLM for Vision-and-Language Navigation'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e1a1847e39a7b79b41199176b152f0e6-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L968-L976
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #4647 · L958, L968'
+- title: Embodied Cognition Augmented End2End Autonomous Driving
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3f28c4340f6172c94f28ad913e7c92a6-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1407-L1415
+  topic: 方法与实验设计
+  locator: 'AuditOwl #1339 · L278, L288, L298, L308, L1407'
+- title: Enhancing Visual Prompting through Expanded Transformation Space and Overfitting Mitigation
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/8337b176767d948275d0b6d17cf4221e-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L578-L586
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #2758 · L568, L578'
+- title: 'Equivariance Everywhere All At Once: A Recipe for Graph Foundation Models'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2b89783b68cdcfa7c8d7b08c09f47b2a-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L208-L216
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #913 · L208'
+- title: Evolving and Regularizing Meta-Environment Learner for Fine-Grained Few-Shot Class-Incremental Learning
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/376b1b131609e764f687afca832e62b3-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L248-L256
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #1171 · L248'
+- title: 'EVOREFUSE: Evolutionary Prompt Optimization for Evaluation and Mitigation of LLM Over-Refusal to Pseudo-Malicious Instructions'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/027613d38d7a8bc9e42ee862fcced7ea-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1174-L1182
+  topic: 代码实现
+  locator: 'AuditOwl #54 · L18, L1164, L1174'
+- title: Execution Guided Line-by-Line Code Generation
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d8b69a226ec6bea8f187ca990abb2dae-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1357-L1365
+  topic: 方法与实验设计
+  locator: 'AuditOwl #4468 · L1357'
+- title: 'Exploring Neural Granger Causality with xLSTMs: Unveiling Temporal Dependencies in Complex Data'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b558190825286a3defcc78d02fa2189-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1397-L1405
+  topic: 方法与实验设计
+  locator: 'AuditOwl #570 · L78, L88, L98, L1397'
+- title: Few-Shot Knowledge Distillation of LLMs With Counterfactual Explanations
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dbb5b038bb6f396ede1da85307a13890-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1367-L1375
+  topic: 方法与实验设计
+  locator: 'AuditOwl #4523 · L888, L1367'
+- title: 'Forging Time Series with Language: A Large Language Model Approach to Synthetic Data Generation'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/70fb27f33beefef137e09bbd875c28ad-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L528-L536
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #2371 · L528'
+- title: 'Gaze-VLM: Bridging Gaze and VLMs through Attention Regularization for Egocentric Understanding'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ef72fa6579401ffff9da246a5014f055-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1387-L1395
+  topic: 方法与实验设计
+  locator: 'AuditOwl #4946 · L1018, L1028, L1294, L1377, L1387'
+- title: Graph Neural Network Based Action Ranking for Planning
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb3c261cc0a611ec191f3aeb210e2f6f-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1427-L1435
+  topic: 方法与实验设计
+  locator: 'AuditOwl #5202 · L1048, L1427'
+- title: Graph Your Own Prompt
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/368b5802665d8151a0e2e787bc4ccf94-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1194-L1202
+  topic: 代码实现
+  locator: 'AuditOwl #1144 · L238, L1194'
+- title: 'GSRF: Complex-Valued 3D Gaussian Splatting for Efficient Radio-Frequency Data Synthesis'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5b5618e7d061748267d74478b7c5b1ab-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L418-L426
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #1908 · L408, L418'
+- title: 'HiFlow: Training-free High-Resolution Image Generation with Flow-Aligned Guidance'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d4ecde5d18d36150c529d1b9c5f0d727-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L868-L876
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #4376 · L868'
+- title: How Patterns Dictate Learnability in Sequential Data
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2200571efe8d04361a0db245b4cdef73-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1098-L1106
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #713 · L1098'
+- title: 'HyPlaneHead: Rethinking Tri-plane-like Representations in Full-Head Image Synthesis'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/8a1d8759bfaeaad3946798e65543c07c-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L618-L626
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #2911 · L598, L608, L618'
+- title: Improving Perturbation-based Explanations by Understanding the Role of Uncertainty Calibration
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/09d320a5b92d74bbde3d0c4f52e680a9-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1184-L1192
+  topic: 代码实现
+  locator: 'AuditOwl #205 · L28, L38, L1184'
+- title: 'L-MTP: Leap Multi-Token Prediction Beyond Adjacent Context for Large Language Models'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/94688d323a78c2f4979eb742f7050c42-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1244-L1252
+  topic: 代码实现
+  locator: 'AuditOwl #3113 · L1234, L1244'
+- title: Large language models can learn and generalize steganographic chain-of-thought under process supervision
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/28131b22fafebba500eb7bb02e3d5b59-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L158-L166
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #828 · L158'
+- title: 'Latent Harmony: Synergistic Unified UHD Image Restoration via Latent Space Regularization and Controllable Refinement'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3ef61f7e4afacf9a2c5b71c726172b86-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1214-L1222
+  topic: 代码实现
+  locator: 'AuditOwl #1333 · L258, L268, L1204, L1214'
+- title: 'LeVo: High-Quality Song Generation with Multi-Preference Alignment'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/944f0b5d4f224f8d2a30e65082b51b76-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L688-L696
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #3109 · L658, L668, L678, L688'
+- title: Memory Injection Attacks on LLM Agents via Query-Only Interaction
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1108-L1116
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #1402 · L1108'
+- title: Mesh Interpolation Graph Network for Dynamic and Spatially Irregular Global Weather Forecasting
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/23cf4f3fd33c2fb071fc40aee0ec2884-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L128-L136
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #760 · L128'
+- title: 'MESS+: Dynamically Learned Inference-Time LLM Routing in Model Zoos with Service Level Guarantees'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/4dd1d9b841712bd37b833559f041530c-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L318-L326
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #1629 · L318'
+- title: Mitigating Instability in High Residual Adaptive Sampling for PINNs via Langevin Dynamics
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b00efe6d4dbf119e2d0d44186cdfe7c8-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L798-L806
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #3680 · L798'
+- title: 'Mixture of Inputs: Text Generation Beyond Discrete Token Sampling'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/25c61012c845908bff2ea6223cdc6192-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L148-L156
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #793 · L148'
+- title: 'On the Closed-Form of Flow Matching: Generalization Does Not Arise from Target Stochasticity'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0ca819b3e8126e19a008c38cd0c371ea-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L48-L56
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #263 · L48'
+- title: 'One-Step is Enough: Sparse Autoencoders for Text-to-Image Diffusion Models'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/90291c8d685db65a8a1e32fd2b66f8bb-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L648-L656
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #3033 · L628, L638, L648'
+- title: Over-squashing in Spatiotemporal Graph Neural Networks
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/30cdb8f140341beda5f7a8767a4b102d-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L228-L236
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #1023 · L218, L228'
+- title: 'Quantization Error Propagation: Revisiting Layer-Wise Post-Training Quantization'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/df2034a516cbd617a96492cc476276c9-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L948-L956
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #4598 · L948'
+- title: 'Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/59b6ba30f798d034a739297e3acbf5ae-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1224-L1232
+  topic: 代码实现
+  locator: 'AuditOwl #1877 · L388, L398, L1224'
+- title: 'ReplaceMe: Network Simplification via Depth Pruning and Transformer Block Linearization'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1c10d0c087c14689628124bbc8fa69f6-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L108-L116
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #585 · L108'
+- title: 'RESAnything: Attribute Prompting for Arbitrary Referring Segmentation'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/608fe7e32f7b773545cc1d656a0fdc98-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L458-L466
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #2021 · L438, L448, L458'
+- title: 'RoPECraft: Training-Free Motion Transfer with Trajectory-Guided RoPE Optimization on Diffusion Transformers'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1f04bedf43be0ee5be9d0d42123069dc-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L118-L126
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #646 · L118'
+- title: 'Same Task, Different Circuits: Disentangling Modality-Specific Mechanisms in VLMs'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fcd540792da599adf1b932624e98f1f-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1327-L1335
+  topic: 方法与实验设计
+  locator: 'AuditOwl #2006 · L428, L1327'
+- title: Scalable, Explainable and Provably Robust Anomaly Detection with One-Step Flow Matching
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/7f2223201858b6ff4cc1832d8856459b-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L558-L566
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #2657 · L558'
+- title: 'Scaling Up Parameter Generation: A Recurrent Diffusion Approach'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/85de6d4171114a24a083b5cdbc49091f-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1347-L1355
+  topic: 方法与实验设计
+  locator: 'AuditOwl #2818 · L588, L1347'
+- title: 'Seg4Diff: Unveiling Open-Vocabulary Semantic Segmentation in Text-to-Image Diffusion Transformers'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/67b87de31003d4f56e3312a2e04b479d-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1337-L1345
+  topic: 方法与实验设计
+  locator: 'AuditOwl #2170 · L1337'
+- title: Self supervised learning for in vivo localization of microelectrode arrays using raw local field potential
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b408053531ce6fd66a96bc3a86527bb9-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L818-L826
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #3759 · L818'
+- title: Sparse Diffusion Autoencoder for Test-time Adapting Prediction of Complex Systems
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/124343e4e4097fe8746dc54fb9fb8000-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1088-L1096
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #376 · L58, L68, L1088'
+- title: Transformer brain encoders explain human high-level visual responses
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5236f6de5c7f15e76978a5c492966aa7-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L338-L346
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #1717 · L328, L338'
+- title: Understanding and Rectifying Safety Perception Distortion in VLMs
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a627b9468c319c13a70b7c2fb8df65a3-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1151-L1159
+  topic: 实现与论文对照
+  locator: 'AuditOwl #3457 · L728, L738, L748, L758, L1151'
+- title: Unifying Reconstruction and Density Estimation via Invertible Contraction Mapping in One-Class Classification
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/c4b652b7e228b18e1c65478da3a4a2cf-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1264-L1272
+  topic: 代码实现
+  locator: 'AuditOwl #4090 · L838, L848, L1264'
+- title: Unleashing Diffusion Transformers for Visual Correspondence by Modulating Massive Activations
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a654298de44ec95dec28aa37e8d0af51-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1254-L1262
+  topic: 代码实现
+  locator: 'AuditOwl #3463 · L768, L778, L788, L1254'
+- title: Unlocking Dataset Distillation with Diffusion Models
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/69413f87e5a34897cd010ca698097d0a-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L498-L506
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #2194 · L498'
+- title: 'VITA-1.5: Towards GPT-4o Level Real-Time Vision and Speech Interaction'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/6ce9d51dded7dac82b3b4d3dbb1d73bc-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L518-L526
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #2278 · L508, L518'
+- title: 'WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e9fa37f81c88c31bdc6c01be72294a1a-Abstract-Conference.html
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L978-L986
+  topic: 代码与数据可用性
+  locator: 'AuditOwl #4828 · L978'

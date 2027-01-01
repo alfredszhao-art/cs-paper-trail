@@ -1,0 +1,75 @@
+"""Index public paper leads without changing evidence or assigning case numbers."""
+import hashlib
+import re
+import unicodedata
+from urllib.parse import urlsplit
+
+import yaml
+
+from .catalog import ROOT, timestamp
+from .validate import fields, url
+
+
+def title_key(title):
+    return re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", title).casefold())
+
+
+def paper_key(link):
+    key = link.split("#", 1)[0].rstrip("/")
+    if urlsplit(key).hostname == "doi.org":
+        return key.casefold()
+    if urlsplit(key).hostname == "arxiv.org":
+        return re.sub(r"(?:v[0-9]+)?(?:\.pdf)?$", "", key.replace("/pdf/", "/abs/"))
+    return key
+
+
+def records(path):
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    for item in data.get("papers", [data]):
+        row = {**data.get("defaults", {}), **item}
+        fields(row, "title paper url")
+        for key in ("paper", "url", "overview"):
+            if key in row:
+                url(row[key])
+        for extra in row.get("links", []):
+            fields(extra, "url label")
+            url(extra["url"])
+        if row.get("recorded_at"):
+            timestamp(row["recorded_at"])
+        yield row
+
+
+def load_leads(cases, directory=ROOT / "leads"):
+    by_url, by_title = {}, {}
+    for case in cases:
+        for link in [case["paper"], case["acceptance"]["url"], *case["related"]]:
+            by_url[paper_key(link)] = case["id"]
+        for title in [case["title"], *case["title"].split(" / "), *(p["title"] for p in case["links"])]:
+            by_title[title_key(title)] = case["id"]
+
+    papers, aliases = {}, {}
+    for path in sorted(directory.glob("*.yaml")):
+        for r in records(path):
+            original, title = paper_key(r["paper"]), title_key(r["title"])
+            key = aliases.get(original) or aliases.get(title) or original
+            aliases[title] = aliases[original] = key
+            if key not in papers:
+                papers[key] = {
+                    "id": "L-" + hashlib.sha256(key.encode()).hexdigest()[:12],
+                    "title": r["title"], "paper": r["paper"],
+                    "venue": r.get("venue"), "year": r.get("year"),
+                    "case_id": None, "status": "unverified",
+                    "reports": [], "updated_at": None,
+                }
+            entry = papers[key]
+            entry["case_id"] = entry["case_id"] or by_url.get(original) or by_title.get(title)
+            if any(report["url"] == r["url"] for report in entry["reports"]):
+                continue
+            report = {k: r[k] for k in ("url", "topic", "note", "locator", "overview", "links", "recorded_at")
+                      if r.get(k)}
+            report["source"] = r.get("source") or urlsplit(r["url"]).hostname
+            entry["reports"].append(report)
+            at = r.get("recorded_at")
+            if at and (not entry["updated_at"] or timestamp(at) > timestamp(entry["updated_at"])):
+                entry["updated_at"] = at
+    return list(papers.values())
