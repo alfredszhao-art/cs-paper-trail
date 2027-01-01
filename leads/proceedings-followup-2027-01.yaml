@@ -1,0 +1,557 @@
+papers:
+- title: 'TOOL4POI: A Tool-Augmented LLM Framework for Next POI Recommendation'
+  venue: AAAI
+  year: 2026
+  paper: https://arxiv.org/abs/2511.06405
+  url: https://arxiv.org/abs/2511.06405v2
+  source: arXiv · 作者说明
+  topic: 作者报告会议撤回
+  locator: AAAI 2026 · 2025-12-08 版本说明
+  note: 录用报道列为口头报告。作者在 v2 说明内部复查发现关键技术错误，实验结果不可靠，已从 AAAI 2026 撤回。未见会议方单独公告。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Dongsheng Wang
+    - Shen Gao
+    - Chengrui Huang
+    - Yuxi Huang
+    - Ruixiang Feng
+    - Shuo Shang
+    as_of: '2027-01-01'
+    publication: 作者报告会议撤回。
+  links:
+  - label: 录用报道
+    url: https://ijiwei.com/n/965613
+- title: Semantic Reranking at Inference Time for Hard Examples in Rhetorical Role Labeling
+  venue: ACL
+  year: 2026
+  paper: https://arxiv.org/abs/2605.18007
+  url: https://arxiv.org/abs/2605.18007v2
+  source: arXiv · 作者说明
+  topic: 作者报告退出会议，会议归属待核
+  locator: ACL 2026 · 2026-10-27 版本说明
+  note: 会议材料提交表列为 600-MAIN。作者称发现归属问题，已在正式出版前退出会议出版流程。作者备注未点名会议，依据同题材料表关联 ACL，待核。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Anas Belfathi
+    - Nicolas Hernandez
+    - Laura Monceaux
+    - Warren Bonnard
+    - Richard Dufour
+    as_of: '2027-01-01'
+    publication: 作者报告撤回，退出的具体会议待核。
+  links:
+  - label: 会议材料表 · 600-MAIN
+    url: https://acl2026-mainconference.paperform.co/
+- title: Diagnosing LLM Arbitration Behavior over Pre-evidence Epistemic States in RAG-based Fact-Checking
+  venue: ACL Findings
+  year: 2026
+  paper: https://arxiv.org/abs/2606.01120
+  url: https://arxiv.org/abs/2606.01120v2
+  source: arXiv · 作者说明
+  topic: 作者报告会议撤回
+  locator: ACL Findings 2026 · 2026-06-05 版本说明
+  note: 作者注明获 ACL 2026 Findings 录用后主动撤回。同题论文后来收入 EMNLP 2026 主会论文集，撤回说明只适用于 ACL Findings。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Yuxi Sun
+    - Wenbo Shang
+    - Wei Gao
+    - Xin Huang
+    - Jing Ma
+    as_of: '2027-01-01'
+    publication: 作者报告会议撤回。
+  links:
+  - label: 后续发表 · EMNLP 2026
+    url: https://aclanthology.org/2026.emnlp-main.714/
+- title: Multimodal Regression for Enzyme Turnover Rates Prediction
+  venue: IJCAI
+  year: 2025
+  paper: https://ijcai-preprints.s3.us-west-1.amazonaws.com/2025/4269.pdf
+  url: https://arxiv.org/abs/2509.11782v1
+  source: arXiv · 作者说明
+  topic: 作者报告会议撤回
+  locator: IJCAI 2025 · 2025-09-15 版本说明
+  note: 会议提供了带录用说明的第 4269 号稿件。作者称因未参会和报告，从 IJCAI 2025 论文集撤回。arXiv 页面保留原文，未见另发的正式撤稿通知。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Bozhen Hu
+    - Cheng Tan
+    - Siyuan Li
+    - Jiangbin Zheng
+    - Sizhe Qiu
+    - Jun Xia
+    - Stan Z. Li
+    as_of: '2027-01-01'
+    publication: 作者报告会议撤回。
+- title: 'Dance Revolution: Long-Term Dance Generation with Music via Curriculum Learning'
+  venue: ICLR
+  year: 2021
+  paper: https://openreview.net/forum?id=xGZG2kS5bFk
+  url: https://arxiv.org/abs/2006.06119v8
+  source: arXiv · 作者说明
+  topic: 作者报告退出会议，会议归属待核
+  locator: ICLR 2021 · 2023-09-09 版本说明
+  note: 作者在 v8 称定量实验不够严谨，论文已从会议撤回。ICLR 2021 有同题论文和报告材料，但撤回备注未点名会议，未确认 ICLR 处理结果。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Ruozi Huang
+    - Huang Hu
+    - Wei Wu
+    - Kei Sawada
+    - Mi Zhang
+    - Daxin Jiang
+    as_of: '2027-01-01'
+    publication: 作者报告撤回，退出的具体会议待核。
+  links:
+  - label: ICLR 报告材料
+    url: https://iclr.cc/media/iclr-2021/Slides/3263.pdf
+  - label: 会议题录
+    url: https://dblp.org/rec/conf/iclr/HuangHWSZJ21
+- title: Phase-aware Speech Enhancement with Deep Complex U-Net
+  venue: ICLR
+  year: 2019
+  paper: https://openreview.net/forum?id=SkeRTsAcYm
+  url: https://arxiv.org/abs/1903.03107v2
+  source: arXiv · 作者说明
+  topic: 作者报告会议撤回
+  locator: ICLR 2019 · 2019-04-02 版本说明
+  note: 作者在 arXiv v2 称数据处理出错，将从 ICLR 2019 撤稿。OpenReview 公开搜索索引另载 2019-04-28 第 850 号论文作者留言，标题表示已撤稿。未读取论坛留言全文，未核实会议方公告。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Hyeong-Seok Choi
+    - Jang-Hyun Kim
+    - Jaesung Huh
+    - Adrian Kim
+    - Jung-Woo Ha
+    - Kyogu Lee
+    as_of: '2027-01-01'
+    publication: 作者报告会议撤回。
+  links:
+  - label: ICLR 录用版
+    url: https://openreview.net/references/pdf?id=SyMiysvfN
+  - label: 作者留言索引
+    url: https://openreview.net/search?content=all&group=all&page=1&source=all&term=iclr
+  - label: 会议题录
+    url: https://dblp.org/rec/conf/iclr/ChoiKHKHL19
+- title: Social Life Simulation for Non-Cognitive Skills Learning
+  venue: CSCW
+  year: 2025
+  paper: https://doi.org/10.1145/3711068
+  url: https://api.crossref.org/works/10.1145/3711068
+  source: ACM · 出版题名
+  topic: 出版平台移除
+  locator: CSCW 2025 · 2026-10-09 移除标记
+  note: PACM HCI 第 9 卷第 2 期的原文记录标注移除。同题预印本在同日撤回，备注提到伦理审查协议。两个版本署名不完全相同，不能据此推断 ACM 移除原因。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Zihan Yan
+    - Yaohong Xiang
+    as_of: '2027-01-01'
+    publication: 出版平台移除。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/journals/pacmhci/YanX25
+  - label: 预印本 v4
+    url: https://arxiv.org/abs/2405.00273v4
+- title: New Constructions for Forward and Backward Private Symmetric Searchable Encryption
+  venue: CCS
+  year: 2018
+  paper: https://doi.org/10.1145/3243734.3243833
+  url: https://api.crossref.org/works/10.1145/3243734.3243833
+  source: ACM · 出版题名
+  topic: 出版平台移除
+  locator: CCS 2018 · 2026-02-26 移除标记
+  note: ACM 在题名中标注 Notice of Removal。未核实移除原因或正式撤稿决定。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Javad Ghareh Chamani
+    - Dimitrios Papadopoulos
+    - Charalampos Papamanthou
+    - Rasool Jalili
+    as_of: '2027-01-01'
+    publication: 出版平台移除。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/ccs/ChamaniPPJ18
+- title: Recurrent Poisson Factorization for Temporal Recommendation
+  venue: KDD
+  year: 2017
+  paper: https://doi.org/10.1145/3097983.3098197
+  url: https://api.crossref.org/works/10.1145/3097983.3098197
+  source: ACM · 出版题名
+  topic: 出版平台移除
+  locator: KDD 2017 · 2026-02-27 移除标记
+  note: ACM 在题名中标注 Notice of Removal。未核实移除原因或正式撤稿决定。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Seyed Abbas Hosseini
+    - Keivan Alizadeh
+    - Ali Khodadadi
+    - Ali Arabzadeh
+    - Mehrdad Farajtabar
+    - Hongyuan Zha
+    - Hamid R. Rabiee
+    as_of: '2027-01-01'
+    publication: 出版平台移除。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/kdd/HosseiniAKAFZR17
+- title: 'RedQueen: An Online Algorithm for Smart Broadcasting in Social Networks'
+  venue: WSDM
+  year: 2017
+  paper: https://doi.org/10.1145/3018661.3018684
+  url: https://api.crossref.org/works/10.1145/3018661.3018684
+  source: ACM · 出版题名
+  topic: 出版平台移除
+  locator: WSDM 2017 · 2026-03-03 移除标记
+  note: ACM 在题名中标注 Notice of Removal。未核实移除原因或正式撤稿决定。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Ali Zarezade
+    - Utkarsh Upadhyay
+    - Hamid R. Rabiee
+    - Manuel Gomez-Rodriguez
+    as_of: '2027-01-01'
+    publication: 出版平台移除。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/wsdm/ZarezadeURG17
+- title: 'Facial-R1: Aligning Reasoning and Recognition for Facial Emotion Analysis'
+  venue: AAAI
+  year: 2026
+  paper: https://doi.org/10.1609/AAAI.V40I32.39906
+  url: https://arxiv.org/abs/2511.10254v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: AAAI 2026 · 2026-06-04 · v2
+  note: 作者说明尚有知识产权问题，需要暂缓公开当前版本。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Jiulong Wu
+    - Yucheng Shen
+    - Lingyong Yan
+    - Haixin Sun
+    - Deguo Xia
+    - Jizhou Huang
+    - Min Cao
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/aaai/WuSYSXHC26
+- title: 'ClimAgent: LLM as Agents for Autonomous Open-ended Climate Science Analysis'
+  venue: ACL Findings
+  year: 2026
+  paper: https://doi.org/10.18653/V1/2026.FINDINGS-ACL.1067
+  url: https://arxiv.org/abs/2604.16922v3
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: ACL Findings 2026 · 2026-05-29 · v3
+  note: 预印本撤回说明称，提交时未取得所有合著者同意。之后论文集仍有同题条目。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Hao Wang
+    - Jindong Han
+    - Wei Fan
+    - Hao Liu
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/acl/WangHFL26
+- title: 'Mind the Motions: Benchmarking Theory-of-Mind in Everyday Body Language'
+  venue: EMNLP Findings
+  year: 2026
+  paper: https://aclanthology.org/2026.findings-emnlp.1979/
+  url: https://arxiv.org/abs/2511.15887v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: EMNLP Findings 2026 · 2026-05-15 · v2
+  note: 作者在预印本中称需要大幅修改。该版本撤回时间早于会议，之后有同题论文集记录。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Seungbeen Lee
+    - Jinhong Jeong
+    - Donghyun Kim
+    - Yejin Son
+    - Youngjae Yu
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/emnlp/LeeJKSY26
+- title: 'SAGEPhos: Sage Bio-Coupled and Augmented Fusion for Phosphorylation Site Detection'
+  venue: ICLR
+  year: 2025
+  paper: https://openreview.net/forum?id=hLwcNSFhC2
+  url: https://arxiv.org/abs/2502.07384v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: ICLR 2025 · 2025-04-16 · v2
+  note: 作者称团队对稿件内容有分歧，撤回当前版本以便进一步核实。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Jingjie Zhang
+    - Hanqun Cao
+    - Zijun Gao
+    - Xiaorui Wang
+    - Chunbin Gu
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/iclr/ZhangCGWG25
+- title: 'Identify, Isolate, and Purge: Mitigating Hallucinations in LVLMs via Self-Evolving Distillation'
+  venue: ACM MM
+  year: 2025
+  paper: https://doi.org/10.1145/3746027.3754784
+  url: https://arxiv.org/abs/2507.04680v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: ACM MM 2025 · 2025-08-19 · v2
+  note: 作者指出图 2 的散点图与相关系数来自两种不同设置。未核实会议版是否仍有该问题。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Wenhao Li
+    - Xiu Su
+    - Jingyi Wu
+    - Feng Yang
+    - Yang Liu
+    - Yi Chen
+    - Shan You
+    - Chang Xu
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/mm/LiSWYLCY025
+- title: Detecting Emotional Incongruity of Sarcasm by Commonsense Reasoning
+  venue: COLING
+  year: 2025
+  paper: https://aclanthology.org/2025.coling-main.608/
+  url: https://arxiv.org/abs/2412.12808v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: COLING 2025 · 2024-12-20 · v2
+  note: 作者称实验设置需要修正。该版本在会议前撤回，论文集后来收录同题稿件。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Ziqi Qiu
+    - Jianxing Yu
+    - Yufeng Zhang
+    - Hanjiang Lai
+    - Yanghui Rao
+    - Qinliang Su
+    - Jian Yin
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/coling/QiuYZLRS025
+- title: Grid Diffusion Models for Text-to-Video Generation
+  venue: CVPR
+  year: 2024
+  paper: https://doi.org/10.1109/CVPR52733.2024.00834
+  url: https://arxiv.org/abs/2404.00234v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: CVPR 2024 · 2024-12-30 · v2
+  note: 作者在撤回说明中提到表 1 和表 5 的实验存在学术规范问题，并致歉。未独立复核表格。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Taegyeong Lee
+    - Soyeong Kwon
+    - Taehwan Kim
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/cvpr/LeeKK24
+  - label: CVF 会议论文
+    url: https://openaccess.thecvf.com/content/CVPR2024/papers/Lee_Grid_Diffusion_Models_for_Text-to-Video_Generation_CVPR_2024_paper.pdf
+- title: 'EquiPocket: an E(3)-Equivariant Geometric Graph Neural Network for Ligand Binding Site Prediction'
+  venue: ICML
+  year: 2024
+  paper: https://proceedings.mlr.press/v235/zhang24bp.html
+  url: https://arxiv.org/abs/2302.12177v5
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: ICML 2024 · 2026-08-18 · v5
+  note: 作者说明技术阐述和实验设计需大幅调整，计划重写。PMLR 保留同题会议记录。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Yang Zhang
+    - Zhewei Wei
+    - Ye Yuan
+    - Chongxuan Li
+    - Wenbing Huang
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/icml/0094W0L024
+- title: Improving Multi-modal Recommender Systems by Denoising and Aligning Multi-modal Content and User Feedback
+  venue: KDD
+  year: 2024
+  paper: https://doi.org/10.1145/3637528.3671703
+  url: https://arxiv.org/abs/2406.12501v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: KDD 2024 · 2025-04-02 · v2
+  note: 作者认为内容仍需改进，明确说明撤回的是预印本。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Guipeng Xv
+    - Xinyu Li
+    - Ruobing Xie
+    - Chen Lin
+    - Chong Liu
+    - Feng Xia
+    - Zhanhui Kang
+    - Leyu Lin
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/kdd/XvLX0L0KL24
+- title: Nearly Optimal Fault Tolerant Distance Oracle
+  venue: STOC
+  year: 2024
+  paper: https://doi.org/10.1145/3618260.3649697
+  url: https://arxiv.org/abs/2402.12832v8
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: STOC 2024 · 2026-04-07 · v8
+  note: 作者指出第 9.3.1 节有一步推导不成立，另在个人主页明确撤回该结果，同时保留部分技术结论。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Dipan Dey
+    - Manoj Gupta
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/stoc/Dey024
+  - label: 作者主页
+    url: https://sites.google.com/view/dipandey/home
+- title: Spatio-Temporal Branching for Motion Prediction using Motion Increments
+  venue: ACM MM
+  year: 2023
+  paper: https://doi.org/10.1145/3581783.3612330
+  url: https://arxiv.org/abs/2308.01097v4
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: ACM MM 2023 · 2024-07-17 · v4
+  note: 作者说明预测使用的增量信息含未来第一帧信息，令运动预测获得不公平优势。预印本列出的 DOI 对应会议论文。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Jiexin Wang
+    - Yujie Zhou
+    - Wenwen Qiang
+    - Ying Ba
+    - Bing Su
+    - Ji-Rong Wen
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/mm/WangZQBSW23
+- title: Discovering Intrinsic Spatial-Temporal Logic Rules to Explain Human Actions
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/d69fdbe4d13080bb7fa33249ca136976-Abstract-Conference.html
+  url: https://arxiv.org/abs/2306.12244v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: NeurIPS 2023 · 2024-01-25 · v2
+  note: 预印本备注提到第 5.6 节结果描述缺失及坐标偏移。会议版与预印本署名有差异。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/nips/CaoYZL23
+- title: Pebble Minimization of Polyregular Functions
+  venue: LICS
+  year: 2020
+  paper: https://doi.org/10.1145/3373718.3394804
+  url: https://arxiv.org/abs/2006.16645v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: LICS 2020 · 2023-02-15 · v2
+  note: 作者说明主要结论错误，并给出反例论文。预印本列出的 DOI 对应会议论文。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Nathan Lhote
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/lics/Lhote20
+  - label: 所引反例
+    url: https://arxiv.org/abs/2301.09234
+- title: 'Dependence in Propositional Logic: Formula-Formula Dependence and Formula Forgetting - Application to Belief Update and Conservative Extension'
+  venue: AAAI
+  year: 2018
+  paper: https://doi.org/10.1609/AAAI.V32I1.11542
+  url: https://arxiv.org/abs/1806.11304v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: AAAI 2018 · 2019-06-12 · v2
+  note: 作者称该版本存在错误，需要时间修正，未在撤回说明中指明具体位置。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Liangda Fang
+    - Hai Wan
+    - Xianqiao Liu
+    - Biqing Fang
+    - Zhaorong Lai
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/aaai/FangWLFL18
+- title: Functional correspondence by matrix completion
+  venue: CVPR
+  year: 2015
+  paper: https://doi.org/10.1109/CVPR.2015.7298692
+  url: https://arxiv.org/abs/1412.8070v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: CVPR 2015 · 2025-10-29 · v2
+  note: 预印本撤回说明质疑实验结果的真实性和可复现性。未独立复核，不推断其他作者的立场。 未确认会议版撤稿。
+  recorded_at: '2027-01-01T06:25:59-08:00'
+  paper_info:
+    authors:
+    - Artiom Kovnatsky
+    - Michael M. Bronstein
+    - Xavier Bresson
+    - Pierre Vandergheynst
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: DBLP 会议题录
+    url: https://dblp.org/rec/conf/cvpr/KovnatskyBBV15
+  - label: CVF 会议记录
+    url: https://www.cv-foundation.org/openaccess/content_cvpr_2015/html/Kovnatsky_Functional_Correspondence_by_2015_CVPR_paper.html

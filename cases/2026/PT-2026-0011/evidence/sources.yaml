@@ -14,3 +14,7 @@
   role: publication
   label: arXiv · 公开署名 / Byline
   url: https://arxiv.org/abs/2606.06891
+- id: arxiv-v2-withdrawal
+  role: response
+  label: 作者的撤稿申请说明 / Authors’ statement on the retraction request
+  url: https://arxiv.org/abs/2606.06891v2

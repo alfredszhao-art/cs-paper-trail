@@ -20,3 +20,15 @@
   version: paper
   resolution: withdrawal-announced
   summary_en: Withdrawal announced.
+- recorded_at: '2027-01-01T06:26:18-08:00'
+  occurred_on: '2026-12-29'
+  type: disposition
+  id: eccv-request
+  claim: forward-test
+  version: paper
+  source: arxiv-v2-withdrawal
+  resolution: withdrawal-requested
+  supersedes:
+  - publication
+  summary: 作者在 arXiv v2 说明已正式申请从 ECCV 2026 论文集撤稿。尚未确认会议处理结果。
+  summary_en: The authors report a formal request to retract the paper from the ECCV 2026 proceedings. The conference outcome remains unconfirmed.

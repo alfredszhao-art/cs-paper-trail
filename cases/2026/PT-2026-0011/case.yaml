@@ -24,7 +24,7 @@ authors:
 - Dong Yu
 authors_source: byline
 finding: 保持提问和片段时长不变，平移时间区间并重算答案后，报告者测得 288 对数值题的精确匹配从 283 降至 32。作者确认发布的 4B 模型在训练时误用了 Forward 测试子集。
-limit: 作者表示将撤回 ECCV 论文。尚未据此确认会议已完成撤稿，也不外推至其他权重。
+limit: 作者在 arXiv v2 表示已正式申请从 ECCV 2026 论文集撤稿，尚未确认会议处理结果。数据误用的确认范围限于所述 4B 权重。
 disciplines:
 - cs
 directions:
@@ -36,7 +36,7 @@ methods:
 - split-audit
 - rerun
 evidence_level: author
-resolution: withdrawal-announced
+resolution: withdrawal-requested
 impact: experimental
 features: []
 links: []
