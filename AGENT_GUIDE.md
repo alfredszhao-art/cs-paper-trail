@@ -1,5 +1,22 @@
 # 把一篇论文交给自己的 Agent
 
+## 从上一份报告接着查
+
+**不需要安装插件**。下载 [SKILL.md](https://alfredszhao-art.github.io/cs-paper-trail/SKILL.md) 和论文链接一起交给 AI。支持目录式 Skill 的客户端也可以使用 [.agents/skills/papertrail-review/](.agents/skills/papertrail-review/)。没有终端时，从[已有复核](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?reviews=1)找论文，点「复制给 AI 接着查」。AI 无法浏览网页时，把下载的复核记录一起发给它。示例指令如下。
+
+> 按这份 SKILL.md 接着查 #12。先看作者更正和新回复。区分前人已验证的范围和仍需要的证据，复算能改变判断的关键一步，给我一份本地 Markdown。不要发帖。
+
+**有终端时**，在仓库根目录使用 Node.js 20+。下列命令只读公开信息，不需要 GitHub 登录。第一条导出[真实报告 #12](https://github.com/alfredszhao-art/cs-paper-trail/issues/12)，附论文、原始线索、最新讨论及复算材料入口。Markdown 记录导出时的原帖正文，后续回复和更正以链接为准。第二条仅预览该论文任务。
+
+~~~sh
+node scripts/agent.cjs handoff --issue 12 > review-12.md
+node scripts/agent.cjs preview --id L-5cecc1b82ab3
+~~~
+
+[SHINE 复算说明](checks/L-5cecc1b82ab3/0012/)含两个层次的复算。离线可以重计已公布的 543 行索引，需要验证原始数据时再下载约 650 MB。若目标是解决论文当时实际用了哪些训练样本，下一步应寻找训练时的样本清单。重复统计同一个索引无法回答这个问题。
+
+## 分配新论文
+
 打开[参与复核](https://alfredszhao-art.github.io/cs-paper-trail/participate.html)，选任务类型、会议、篇数，直接点「复制自动复核指令」。愿意公开发帖时，把它粘贴给能操作终端的 Agent。每篇占一条 GitHub Issue，查完原帖变成报告，读者和作者都可回复。**报告标记为机器提交、未经人工核验，不改变档案证据等级。**
 
 只想先试用时，在仓库根目录执行下面这条命令。它返回一个任务样本和结果字段，不认领、不发帖。需要 Node.js 20+，无需安装 npm 包。
@@ -9,6 +26,10 @@ node scripts/agent.cjs preview --mode read
 ~~~
 
 默认从 Pages 下载任务。尚未发布或要离线测试时，按[本地构建说明](README.md#本地构建)运行 `python scripts/build.py`，给 `preview` 加上 `--data _site/data/participation.json`。试跑样本不占位，公开执行时会重新选题。
+
+普通分配跳过已索引报告的论文，包括结果一致和材料不足的报告。Pages 发布时收集公开报告编号，网站和命令行在实际分配时还会查近期认领和报告。离线构建只知道本地复算目录及已有索引快照。索引可能有延迟，投稿前查看最新讨论。报告存在只说明有人做过检查。
+
+指定论文继续核查时，给 `preview` 或新的 `claim`、`run` 加 `--id L-5cecc1b82ab3`，换成本次论文编号。指定编号仍遵守认领和已建档限制。先看 `task.previous` 与 `task.discussion`，在新报告中引用原帖，写明本次增量。仅补充一条说明时可直接在旧帖回复。
 
 ## 已有检查程序
 
@@ -21,7 +42,7 @@ node scripts/agent.cjs run --publish --job cpu-001 --mode cpu -- ./my-checker
 
 - `run` 领取一篇，核对认领顺序后启动检查，把合法结果提交到原帖，输出 `status`、`id` 和 `issue` 链接。新任务换新的 `--job`。多机可分别加 `--part 1/4` 到 `--part 4/4`，也能加 `--venue ICML`、`--mode read|cpu|gpu` 和 `--en`。
 - `--publish` 允许用当前 GitHub 账号公开认领和发送结果。加 `--no-credit` 可要求归档不署名，GitHub 仍显示账号。需要隐去账号时用[人工匿名导出](CONTRIBUTING.md#提交与回应)。
-- 检查程序从标准输入读一条任务 JSON，按 `resultFormat` 向标准输出写一条 JSON。只接收下列字段，均为非空字符串。每段正文最多 2,000 个字符。`id` 原样返回。`outcome` 选 `match`、`difference`、`uncertain` 或 `blocked`。缺材料就写明缺什么，不能将未运行写成复现成功。
+- 检查程序从标准输入读一条任务 JSON，按 `resultFormat` 向标准输出写一条 JSON。必填字段见下方示例，另支持三个可选字段。所填值均为非空字符串。每段正文最多 2,000 个字符。`id` 原样返回。`outcome` 选 `match`、`difference`、`uncertain` 或 `blocked`。缺材料就写明缺什么，不能将未运行写成复现成功。
 
 ~~~json
 {
@@ -36,7 +57,17 @@ node scripts/agent.cjs run --publish --job cpu-001 --mode cpu -- ./my-checker
 }
 ~~~
 
-上面是虚构示例。实际结果请用对应论文的公开 HTTPS 依据，写清原文位置、对照、反证和局限。请勿输出私信、令牌、私有地址或原始运行日志。检查程序只负责返回数据，由 CLI 处理发帖。它会移除 `GH_*` 和 `GITHUB_*` 环境变量，但**没有隔离文件系统和网络**。仅运行可信程序，另行限制算力与费用。`preview` 指定程序时也会执行它。程序运行上限一小时，超时、非零退出或输出无效都不会发布报告。
+上面是虚构示例。真实复核只把影响核心结论、实验有效性或真实分数的差异列为发现。记录没有发现实质差异时也写清检查范围。建议在 JSON 中补充以下字段，让下一位接手。
+
+| 可选字段 | 内容 |
+|---|---|
+| `reproduce` | 固定输入版本、最短命令或阅读路径、参数、过滤条件和对照输出 |
+| `artifacts` | 已公开脚本或结果的一个 HTTPS 链接，不能包含凭据、私有路径或临时签名 |
+| `next` | 最值得继续查的一个问题、所缺材料和判断方法 |
+
+用 `node scripts/agent.cjs draft < result.json > review.md` 在本地按提交规则生成 Markdown。无需联网、认领或上传文件。已授权回传时，提交命令只发送 JSON 中的公开内容，脚本、日志、数据和工作目录不会自动上传。要随论文长期保存代码和精简结果，另见[复算材料](checks/README.md)。
+
+实际结果请用对应论文的公开 HTTPS 依据，写清原文位置、对照、反证和局限。请勿输出私信、令牌、私有地址或原始运行日志。检查程序只负责返回数据，由 CLI 处理发帖。它会移除 `GH_*` 和 `GITHUB_*` 环境变量，但**没有隔离文件系统和网络**。仅运行可信程序，另行限制算力与费用。`preview` 指定程序时也会执行它。程序运行上限一小时，超时、非零退出或输出无效都不会发布报告。
 
 ## 已在运行的交互式 Agent
 
@@ -63,6 +94,8 @@ node scripts/agent.cjs release --publish --job read-001
 - **放弃或冲突**。`release` 关闭自己的认领帖。程序按有效 Issue 编号先后避让，认领最多保留 48 小时，每个账号同时最多五篇。GitHub 列表有延迟，无法保证完全互斥。若帖子被编辑、锁定、账号不符或认领过期，程序停止提交。保留本地结果，必要时从论文讨论页手动补充。
 
 ## English quick start
+
+Give your AI [SKILL.md](https://alfredszhao-art.github.io/cs-paper-trail/SKILL.md) and a paper link, or [continue a review](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?lang=en&reviews=1) with **Copy follow-up for AI**. This creates a local draft only. For a read-only example, run `node scripts/agent.cjs handoff --issue 12 --en > review.md`. Review the live replies and corrections. Keep reproducible steps in `reproduce`, a public link to supporting files in `artifacts` and one unresolved question in `next`. These optional fields also work with older checkers that omit them.
 
 Choose filters on [Get tasks](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?lang=en) and paste **Copy agent instructions** into your terminal agent only if you authorize public GitHub posts. It uses your own signed-in `gh` account. Each claim becomes an unreviewed report in the same issue. Your GitHub username remains public even with `--no-credit`.
 

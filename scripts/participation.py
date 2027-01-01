@@ -1,7 +1,55 @@
 """Produce a compact work list and stable entry points for public discussions."""
 import json
 import re
+from io import BytesIO
 from urllib.parse import urlsplit
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
+
+
+def review_zip(folder):
+    """Package only named public files, never the working directory or a symlink."""
+    manifest = folder / "bundle.txt"
+    if any(p.is_symlink() for p in (manifest, folder, folder.parent, folder.parent.parent)):
+        raise ValueError(f"Unexpected symlink in {folder}")
+    names = manifest.read_text(encoding="utf-8").splitlines()
+    if "README.md" not in names or len(names) != len(set(names)):
+        raise ValueError(f"Expected README.md and distinct filenames in {manifest}")
+    buf = BytesIO()
+    with ZipFile(buf, "w") as archive:
+        for name in sorted(names):
+            path = folder / name
+            if not re.fullmatch(r"[A-Za-z0-9_][\w.-]*\.(md|py|txt|csv|json|cjs|js|R)", name) or path.is_symlink():
+                raise ValueError(f"Invalid public attachment in {manifest}")
+            # A fixed timestamp keeps build --check stable across runs.
+            archive.writestr(ZipInfo(name), path.read_bytes(), compress_type=ZIP_DEFLATED)
+    return buf.getvalue()
+
+
+def index_reviews(cases, papers, root):
+    """Join public Issue numbers to their records. No issue bodies or executable imports."""
+    records = {r["id"]: r for r in [*cases, *papers]}
+    reviews = {}
+    snapshot = root / ".cache/papertrail/reports.tsv"
+    if snapshot.is_file():
+        for line in snapshot.read_text(encoding="utf-8").splitlines():
+            match = re.fullmatch(r"([1-9]\d{0,14})\t\[PaperTrail report\] ([A-Za-z0-9-]+)", line)
+            if match and match[2] in records:
+                reviews[int(match[1])] = match[2]
+    bundles = set()
+    for manifest in sorted((root / "checks").glob("*/*/bundle.txt")):
+        folder = manifest.parent
+        key = folder.parent.name
+        if key not in records or not re.fullmatch(r"[0-9]{4,15}", folder.name):
+            raise ValueError(f"Unknown paper or review in {folder}")
+        number = int(folder.name)
+        if not number or folder.name != f"{number:04}" or reviews.setdefault(number, key) != key:
+            raise ValueError(f"Review number mismatch in {folder}")
+        bundles.add(number)
+        yield f"checks/{key}/{number:04}.zip", review_zip(folder)
+    for record in records.values():
+        record.pop("review_issues", None)
+    for number, key in sorted(reviews.items(), reverse=True):
+        records[key].setdefault("review_issues", []).append({"number": number, "bundle": number in bundles})
 
 
 def workload(report):
@@ -23,6 +71,8 @@ def participation(cases, papers):
     records = []
     for row in [*cases, *papers]:
         item = {k: row[k] for k in ("id", "title", "venue", "year", "paper")}
+        if row.get("review_issues"):
+            item["review_issues"] = row["review_issues"]
         if "reports" in row:
             report = row["reports"][0]
             item.update(source=report["url"], topic=report.get("topic") or report["source"])

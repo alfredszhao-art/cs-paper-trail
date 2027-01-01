@@ -74,9 +74,9 @@ function dashboard(rows) {
   $("pool").hidden = false;
   const form = $("assign"), venue = $("venue"), box = $("batch"), draw = $("draw");
   const seen = new Set();
-  let reserved = new Map(), checked = null, batch = [], mode = "read";
+  let reserved = new Map(), reported = new Set(), checked = null, batch = [], mode = "read";
   const current = () => ({mode: form.elements.mode.value, venue: venue.value});
-  const candidates = () => T.eligible(rows, current(), reserved);
+  const candidates = () => T.eligible(rows, current(), reserved, reported);
   $("auto").onclick = e => {
     const key = Array.from(crypto.getRandomValues(new Uint8Array(6)), n => n.toString(16).padStart(2, "0")).join("");
     try {
@@ -109,7 +109,7 @@ function dashboard(rows) {
       box.append(node("p", tr("暂无可分配的论文，试试其他筛选。", "No available papers. Try another filter.")));
       return;
     }
-    const free = batch.filter(r => !reserved.has(r.id));
+    const free = batch.filter(r => !reserved.has(r.id) && !reported.has(r.id));
     const actions = node("div", undefined, "actions");
     if (free.length) actions.append(link(tr("在 GitHub 认领 ↗", "Reserve on GitHub ↗"), T.claimURL(free), "action primary"));
     actions.append(button(tr("下载任务 JSONL", "Download JSONL"), () => {
@@ -123,6 +123,7 @@ function dashboard(rows) {
       card.append(citation(row), node("h3", row.title), node("p", row.topic),
         node("p", T.modes[mode][Number(en)]));
       const claim = reserved.get(row.id);
+      if (reported.has(row.id)) card.append(node("p", tr("已有新报告，请先看讨论。", "A report is available. Check the discussion first."), "muted"));
       if (claim) card.append(link(tr("已认领 · ", "Reserved · ") + claim.name + " #" + claim.number +
         " · " + tr("到期 ", "until ") + new Date(claim.until).toLocaleString(), T.issues + "/" + claim.number));
       links.append(assignment(row, mode), link(tr("提交结果", "Report results"), local(row.id, "report"), "action"),
@@ -136,7 +137,9 @@ function dashboard(rows) {
     form.querySelectorAll("input,select,button").forEach(n => n.disabled = true);
     box.replaceChildren(node("p", tr("正在查询公开认领…", "Checking public reservations…")));
     try {
-      reserved = await T.reservations();
+      const recent = await T.recent();
+      reserved = T.claimed(recent);
+      reported = T.reported(recent);
       checked = true;
     } catch {
       checked = false;
@@ -177,16 +180,41 @@ function dashboard(rows) {
       }
     }
   } catch {}
-  if (en) $("find").placeholder = "Paper title, record ID or link";
-  $("find").oninput = () => {
+  if (en) {
+    $("find").placeholder = "Paper title, record ID, review # or link";
+    $("example").href += "&lang=en";
+  }
+  const reviewed = rows.filter(r => r.review_issues?.length)
+    .sort((a, b) => b.review_issues[0].number - a.review_issues[0].number);
+  $("review-count").textContent = tr("上次构建收录了 " + reviewed.length + " 条有复核报告的论文记录。新报告请看论文讨论页，报告内容仍待核。",
+    reviewed.length + " records with reviews at the last build. Check discussions for new reports. Reviews are unverified.");
+  function find() {
     const s = $("find").value.toLowerCase().trim(), box = $("matches");
     box.replaceChildren();
-    if (!s) return;
-    const matches = rows.filter(r => [r.title, r.paper, r.id, r.source].some(v => v.toLowerCase().includes(s)));
-    for (const r of matches.slice(0, 10)) box.append(link(r.title + " · " + r.id, local(r.id)));
-    if (!matches.length) box.append(link(tr("尚未收录？提交公开链接 ↗", "Missing a paper? Share a link ↗"), T.issues + "/new?template=report.yml"));
-    if (matches.length > 10) box.append(link(tr("查看全部匹配", "See more matches"), "./?q=" + encodeURIComponent(s) + (en ? "&lang=en" : "")));
-  };
+    if (!s && !$("reviewed").checked) return;
+    const matches = ($("reviewed").checked ? reviewed : rows).filter(r =>
+      [r.title, r.paper, r.id, r.source].some(v => v.toLowerCase().includes(s)) ||
+      r.review_issues?.some(x => "#" + x.number === s));
+    let pos = 0;
+    function more() {
+      for (const r of matches.slice(pos, pos + 10)) {
+        const reviews = r.review_issues || [];
+        const note = reviews.length ? " · #" + reviews[0].number +
+          (reviews.some(x => x.bundle) ? tr(" · 含复算包", " · Files") : "") : "";
+        box.append(link(r.title + " · " + r.id + note, local(r.id)));
+      }
+      pos += 10;
+      if (pos < matches.length) box.append(button(tr("查看更多", "Show more"), e => { e.currentTarget.remove(); more(); }));
+    }
+    more();
+    if (!matches.length) {
+      if ($("reviewed").checked) box.append(node("p", tr("未找到已索引的报告，取消勾选可查全部论文。", "No indexed reviews found. Clear the filter to search all papers.")));
+      else box.append(link(tr("尚未收录？提交公开链接 ↗", "Missing a paper? Share a link ↗"), T.issues + "/new?template=report.yml"));
+    }
+  }
+  $("find").oninput = $("reviewed").onchange = find;
+  $("continue").onclick = () => { $("reviewed").checked = true; find(); $("find").focus(); };
+  if (params.get("reviews") === "1") $("continue").click();
 }
 
 const types = {
@@ -226,7 +254,7 @@ function composer(row) {
       if (kind === "response") group.append(node("p", tr(
         "请说明与论文的关系，提供可以公开核对的依据。署名和身份为发帖者自述。",
         "Describe your role and link public evidence where possible. Authorship is self-declared.")));
-      const label = kind === "report" ? tr("做了什么？预期、实际结果和局限", "Method, expected vs observed, limitations") :
+      const label = kind === "report" ? tr("复算步骤、预期和实际、反证与局限、下一步（可附公开脚本链接）", "Steps, expected vs observed, counterevidence, limits and next check. Link public scripts if available.") :
         kind === "response" ? tr("澄清、解释或更正", "Clarification or correction") : tr("问题、补充或不同解释", "Question, evidence or a different interpretation");
       fields.detail = field(group, label, "textarea", true);
       if (kind !== "comment") {
@@ -313,7 +341,7 @@ function composer(row) {
       const data = contents(f);
       if (!data) return;
       const draft = T.draft(row.id, "report", data.text);
-      download(row.id + ".txt", draft.title + "\n\n" + draft.text);
+      download(row.id + ".md", "# " + draft.title + "\n\n    " + draft.text.replaceAll("\n", "\n    "), "text/markdown");
     }));
   }
 
@@ -394,7 +422,32 @@ function userLine(entry) {
   return node("small", (entry.user?.login || "GitHub") + " · " + date);
 }
 
-function thread(issue, kind) {
+function continueButton(row, number) {
+  return button(tr("复制给 AI 接着查", "Copy follow-up for AI"),
+    e => copy(T.continuePrompt(row, number, en), e.currentTarget));
+}
+
+function previousChecks(rows, ids) {
+  const box = $("previous");
+  for (const row of rows.filter(r => ids.includes(r.id))) {
+    for (const review of row.review_issues || []) {
+      if (box.hidden) {
+        box.hidden = false;
+        box.append(node("h3", tr("已有复核 · 待核", "Existing reviews · unverified")),
+          node("small", tr("先看最新回复和更正，再接着查。复制的指令只生成本地草稿。运行脚本前请先审阅。",
+            "Read replies and corrections first. The prompt produces a local draft only. Inspect scripts before running them.")));
+      }
+      const urls = T.reviewLinks(row, review.number), actions = node("div", undefined, "actions");
+      actions.append(link("#" + review.number + tr(" 报告与回复 ↗", " Report and replies ↗"), urls.issue),
+        continueButton(row, review.number));
+      if (urls.files) actions.append(link(tr("查看复算过程 ↗", "Read the steps ↗"), urls.files),
+        link(tr("下载复算包 ZIP", "Download ZIP"), urls.zip));
+      box.append(actions);
+    }
+  }
+}
+
+function thread(issue, kind, row) {
   const url = T.issues + "/" + issue.number;
   const root = node("article", undefined, "thread");
   const title = node("div", undefined, "section-title");
@@ -408,6 +461,12 @@ function thread(issue, kind) {
   const replies = node("div");
   root.append(title, node("p", text, "copy"), replies);
   const tools = node("div", undefined, "actions");
+  if (kind === "report") {
+    tools.append(button(tr("下载复核记录 .md", "Download review .md"), () =>
+      download(row.id + "-" + issue.number + ".md", T.handoff(row, issue, en), "text/markdown")));
+    if (!row.review_issues?.some(r => r.number === issue.number))
+      tools.append(continueButton(row, issue.number));
+  }
   const reply = issue.locked ? link(tr("查看已锁定讨论 ↗", "View locked thread ↗"), url) :
     link(tr("回复此帖 ↗", "Reply on GitHub ↗"), url + "#issuecomment-new");
   tools.append(reply);
@@ -438,6 +497,8 @@ function thread(issue, kind) {
 
 function discussion(rows, row) {
   const ids = T.related(rows, row), box = $("threads");
+  const byId = new Map(rows.map(r => [r.id, r]));
+  previousChecks(rows, ids);
   const fallback = node("div", undefined, "actions");
   for (const id of ids) {
     const q = 'is:issue in:title "' + id + '"';
@@ -454,7 +515,7 @@ function discussion(rows, row) {
         if (result.incomplete_results || result.items.length < result.total_count) incomplete = true;
         for (const issue of result.items) {
           const kind = T.topic(issue, ids);
-          if (kind) found.set(issue.number, {kind, issue});
+          if (kind) found.set(issue.number, {kind, issue, paper: byId.get(issue.title.split(" ").at(-1))});
         }
       } catch { incomplete = true; }
     }
@@ -466,7 +527,7 @@ function discussion(rows, row) {
     $("jump").textContent = tr("查看 " + found.size + " 条讨论", "View " + found.size + " threads") +
       (responses ? tr(" · " + responses + " 条作者自述", " · " + responses + " self-identified author posts") : "") + " ↓";
     const sorted = [...found.values()].sort((a, b) => b.issue.updated_at.localeCompare(a.issue.updated_at));
-    for (const item of sorted) box.append(thread(item.issue, item.kind));
+    for (const item of sorted) box.append(thread(item.issue, item.kind, item.paper));
     box.append(fallback);
     $("refresh").disabled = false;
   }

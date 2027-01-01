@@ -1,5 +1,16 @@
 # 复算与原始来源
 
+## 让下一位接着查
+
+[SHINE #12](L-5cecc1b82ab3/0012/) 提供逐题索引和两种复算方法。可[下载 ZIP](https://alfredszhao-art.github.io/cs-paper-trail/checks/L-5cecc1b82ab3/0012.zip)解压后在该目录执行 `python3 replay.py` 离线重计。核对原始数据需要另行下载约 650 MB，步骤见目录里的 README。
+
+一般复核把输入版本、步骤、预期、实际、反证、局限及下一步写进[报告](../AGENT_GUIDE.md)就够了。已有公开代码也可直接给出固定版本链接。若需要随库保留脚本或逐项结果，使用 `checks/<论文编号>/<复核 Issue 号，至少四位>/`。每次贡献只增加自己的目录，引用前人的报告和可确认的署名，不修改前人的材料。已有 PT 档案的正式复核仍按[贡献流程](../CONTRIBUTING.md)归档。
+
+- 放一份 `README.md` 说明要验证什么、原始报告与论文位置、如何重算、需要多少资源、对照结果和下一项待查问题。标明机器辅助和未核实的范围。
+- `bundle.txt` 每行列出一个本目录内允许公开打包的文件名，包含 `README.md`。可包含文本、Markdown、CSV、JSON、Python、JavaScript 或 R 脚本。构建只读取清单中的文件，不执行其中的程序。请先审阅再本地运行。
+- **提交到 Git 的所有文件都会公开**，清单只控制 ZIP 内容。原始下载、缓存、私密日志、凭据、论文副本和不允许再分发的数据留在仓库之外或被忽略的 `.cache/` 目录。不要提交 ZIP 本身。
+- 合入后，静态站点会把资料与对应论文和报告关联。首次复核不需要准备附件或提交代码。
+
 ## 直接从 ICLR 论文 PDF 提取曲线
 
 线索来自 [ETH Zürich SRI](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities) 的[检索表](https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json)。在仓库根目录运行 [iclr_figures.py](iclr_figures.py)，脚本从会议论文集下载五篇 PDF，核对 SHA-256，读取指定页中的矢量折线。下载缓存可选，不执行论文代码。

@@ -19,6 +19,8 @@
 
 ## 新的参与入口
 
+[复核接力](AGENT_GUIDE.md)支持给自己的 AI 一份 [SKILL.md](.agents/skills/papertrail-review/SKILL.md)。站点构建时索引公开报告编号，默认分配跳过已有报告的论文。在[接续入口](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?reviews=1)可查旧报告、下载 Markdown 或让 AI 从待解问题继续。首个附完整复算材料的待核论文示例见 [SHINE #12](checks/L-5cecc1b82ab3/0012/)。报告数量不代表已经核实的论文数量。
+
 [外部 Agent](AGENT_GUIDE.md) 能用参与者自己的 GitHub 账号认领、提交或释放任务。检查在参与者自己的环境中运行，原认领帖更新为可回复的待核报告。结果不会自动写入档案。
 
 [参与复核](https://alfredszhao-art.github.io/cs-paper-trail/participate.html) 从已有待核论文分发任务。认领、评论、结果和作者澄清共用主仓 Issues，无需单独创建数据库。按编号查看讨论，已建档的旧线索继续关联。可按复核报告署名，归档不署名与隐藏发帖账号分开。免登录代发默认关闭，启用条件见[部署说明](anonymous/README.md)。

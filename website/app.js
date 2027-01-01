@@ -698,6 +698,9 @@ function renderList() {
     }
 
     const meta = el("span", undefined, "metadata");
+    if (r.review_issues?.length) {
+      meta.append(el("span", t(`${r.review_issues.length} 份社区复核 · 待核`, `${r.review_issues.length} community checks · unreviewed`)));
+    }
     if (r.reports) {
       meta.append(el("span", vals(r, "origin").join(" · ")));
       if (!en && r.reports[0].topic) meta.append(el("span", r.reports[0].topic));
@@ -813,6 +816,14 @@ function show(row) {
     localAnchor(t("提交复核结果", "Submit a check"), participate + "&action=report"),
     localAnchor(t("作者澄清", "Author response"), participate + "&action=response")
   );
+  if (row.review_issues?.length) {
+    primary.prepend(localAnchor(t("接着查已有复核", "Continue a review"), participate + "#previous"));
+    for (const review of row.review_issues.filter(item => item.bundle)) {
+      const path = "checks/" + (review.paperId || row.id) + "/" + String(review.number).padStart(4, "0");
+      primary.append(anchor(t("复算过程", "Review files") + " #" + review.number + " ↗", repo + "/tree/main/" + path),
+        localAnchor(t("下载复算包", "Download ZIP") + " #" + review.number, path + ".zip"));
+    }
+  }
   if (row.doi) {
     primary.append(anchor("DOI ↗", "https://doi.org/" + row.doi));
     if (row.doi_unconfirmed)
@@ -839,6 +850,9 @@ function show(row) {
     body.append(el("p", row.resolution === "retracted" ? t(
       "下方列出会议版撤稿依据。撤稿不能单独证明具体质疑成立或作者存在不端。",
       "The sources below document a retraction. It does not by itself establish any allegation or misconduct."
+    ) : row.review_issues?.length ? t(
+      "已有社区复核报告，尚未经人工审核。请结合原始材料、复算过程及最新回应判断本次检查的适用范围。",
+      "Community checks are unreviewed. Consult the primary sources, methods and latest replies to assess their scope."
     ) : t(
       "待核线索仅供追溯公开出处。PaperTrail 尚未独立核实相关说法，不能据此认定论文有误或作者不端。",
       "These public reports have not been independently checked by PaperTrail. They establish neither error nor misconduct."
@@ -994,6 +1008,7 @@ async function start() {
     if (row) {
       linked.set(p.id, row.id);
       (row.relatedLeads ??= []).push(...p.reports);
+      if (p.review_issues) (row.review_issues ??= []).push(...p.review_issues.map(r => ({...r, paperId:p.id})));
     } else {
       data.push(p);
     }

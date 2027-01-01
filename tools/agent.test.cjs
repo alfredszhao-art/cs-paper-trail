@@ -217,3 +217,43 @@ test("copied agent steps use only selected filters, a bounded count and unique j
   assert.throws(() => T.agentPrompt({mode:"cpu", venue:'$(echo bad)'}, 1, "012345abcdef"));
   assert.throws(() => T.agentPrompt({mode:"read"}, 99, "012345abcdef"));
 });
+
+test("local drafts use the submission checks, and optional handoff fields survive publishing", t => {
+  const {call,server} = fixture(t,{drop:"GET"});
+  const detailed = {...result, reproduce:"Read pinned table\nCompare two splits", artifacts:"https://example.org/code/v2",
+    next:"Check the original sample log"};
+  const draft = spawnSync(process.execPath,[cli,"draft"],{input:JSON.stringify(detailed),encoding:"utf8",env:{PATH:""}});
+  assert.equal(draft.status,0,draft.stderr);
+  assert.match(draft.stdout,/\n    Read pinned table\n    Compare two splits/);
+  call("draft --publish",detailed,/Read-only/);
+  call("handoff --issue ..",null,/--issue NUMBER/);
+  call("handoff --issue 12 --publish",null,/Read-only/);
+  assert.equal(server().drop,"GET");
+  const f = fixture(t);
+  f.call("claim" + job);
+  for (const invalid of [{artifacts:"file:///tmp/secrets"}, {artifacts:"https://example.org/file?token=private"},
+                         {reproduce:"ghp_" + "x".repeat(25)}, {next:""}, {next:42}])
+    f.call("submit" + job, {...detailed,...invalid}, /field|evidence/i);
+  assert.deepEqual(f.server().writes,["POST"]);
+  f.call("submit" + job, detailed);
+  const post=f.server().issues[0];
+  assert.equal(draft.stdout,"# " + post.title + "\n\n" + post.body + "\n");
+  assert.ok(post.body.includes(detailed.artifacts) && post.body.includes(detailed.next));
+});
+
+test("explicit follow-up claims use the requested paper and never replace a previous report", t => {
+  const old={number:12,state:"open",title:"[PaperTrail report] " + row.id,body:"earlier report",user:{login:"alice",id:5}};
+  const {call,server,write}=fixture(t,{issues:[old]});
+  write("data.json",JSON.stringify([{...row,review_issues:[{number:12,bundle:true}]}]));
+  call("preview --mode read",null,/No matching/);
+  call("claim" + job,null,/No matching/);
+  call("claim" + job + " --id L-111111111111",null,/No matching/);
+  const claim=call("claim" + job + " --id " + row.id);
+  assert.equal(claim.task.previous.length,1);
+  assert.equal(claim.task.previous[0].issue,T.issues + "/12");
+  assert.ok(claim.task.previous[0].zip.endsWith("/0012.zip"));
+  call("claim" + job + " --id L-111111111111",null,/different paper/);
+  assert.equal(call("submit" + job).issue,claim.issue);
+  assert.deepEqual(server().issues[0],old);
+  assert.deepEqual(server().writes,["POST","PATCH"]);
+});

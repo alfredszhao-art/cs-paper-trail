@@ -10,12 +10,15 @@ const T = require("../website/tasks.js");
 
 const help = [
   "node scripts/agent.cjs preview [filters] [-- checker args...]",
+  "node scripts/agent.cjs handoff --issue NUMBER [--en] > review.md",
+  "node scripts/agent.cjs draft [--no-credit] < result.json > review.md",
   "node scripts/agent.cjs claim --job NAME --publish [filters] [--no-credit]",
   "node scripts/agent.cjs submit --job NAME --publish < result.json",
   "node scripts/agent.cjs run --job NAME --publish [filters] [--no-credit] -- checker args...",
   "node scripts/agent.cjs release --job NAME --publish",
   "node scripts/agent.cjs status --job NAME",
-  "Filters: --mode read|cpu|gpu --venue ICML --part 1/4 --data FILE --en",
+  "Filters: --mode read|cpu|gpu --venue ICML --part 1/4 --data FILE --en --id L-0123456789ab",
+  "Default draws skip known reports. Use --id for a specific follow-up, including a previously checked paper.",
   "Use one job name per paper. Retry with the same name from the same directory.",
   "Only --publish writes to GitHub. Your gh account is public even with --no-credit.",
   "Checkers are trusted local executables, not sandboxed. See AGENT_GUIDE.md."
@@ -24,11 +27,17 @@ const fields = {
   scope: "范围 / Scope", method: "方法 / Method", expected: "预期 / Expected",
   observed: "实际 / Observed", limitations: "局限 / Limitations", evidence: "公开依据 / Evidence"
 };
+const optional = {
+  reproduce: "复算步骤 / Reproduction", artifacts: "复核材料 / Materials", next: "下一步 / Next check"
+};
 const resultFormat = {
   id: "exact task id", outcome: Object.keys(T.outcomes).join("|"),
   scope: "version and location", method: "what you checked, including counterevidence",
   expected: "public claim or control", observed: "what you actually found",
-  limitations: "uncertainty and missing materials", evidence: "one public HTTPS URL"
+  limitations: "uncertainty and missing materials", evidence: "one public HTTPS URL",
+  reproduce: "optional: pinned inputs, steps or commands, control and output",
+  artifacts: "optional: existing public HTTPS URL for shareable scripts or results",
+  next: "optional: one outstanding question, evidence needed and how to interpret it"
 };
 
 function report(job, raw) {
@@ -40,15 +49,16 @@ function report(job, raw) {
   const lines = ["Agent 自动提交 · 未经人工核验 / Automated check · unreviewed",
     job.noCredit ? "归档不署名 / No archive credit" : "署名 / Credit · GitHub poster",
     T.outcomes[result.outcome].join(" / ")];
-  for (const [key, label] of Object.entries(fields)) {
+  for (const [key, label] of Object.entries({...fields, ...optional})) {
+    if (Object.hasOwn(optional, key) && !Object.hasOwn(result, key)) continue;
     const text = result[key];
     if (typeof text !== "string" || !text.trim() || text.length > 2000 ||
         /[\u0000-\u0009\u000b-\u001f\u007f\u202a-\u202e\u2066-\u2069]/.test(text) ||
-        /(?:gh[pousr]_|github_pat_|sk-)[\w-]{16,}|-----BEGIN .*PRIVATE KEY-----|https?:\/\/[^\s/]+@/i.test(text))
+        /(?:gh[pousr]_|github_pat_|sk-)[\w-]{16,}|-----BEGIN .*PRIVATE KEY-----|https?:\/\/[^\s/]+@|[?&](?:x-amz-signature|access_token|token|api_key)=/i.test(text))
       throw Error("Missing, oversized or unsafe result field: " + key);
-    if (key === "evidence" && (!/^https:\/\/[^\s]+$/.test(text) || !URL.canParse(text)
+    if ((key === "evidence" || key === "artifacts") && (!/^https:\/\/[^\s]+$/.test(text) || !URL.canParse(text)
         || new URL(text).username || new URL(text).password))
-      throw Error("Supply a public HTTPS evidence URL without credentials");
+      throw Error("Supply a public HTTPS evidence or materials URL without credentials");
     // Indent every untrusted line as literal text, including Markdown, images and mentions.
     lines.push(label + "\n\n    " + text.trim().replaceAll("\n", "\n    "));
   }
@@ -90,17 +100,26 @@ async function waitForListing(matches) {
   return items;
 }
 
-async function choose(opt, items) {
-  const [part, parts] = opt.part.split("/").map(Number);
-  const rows = opt.data ? JSON.parse(fs.readFileSync(opt.data, "utf8")) :
+async function queue(opt) {
+  return opt.data ? JSON.parse(fs.readFileSync(opt.data, "utf8")) :
     await T.get(T.site + "data/participation.json", AbortSignal.timeout(60000)).catch(() => {
       throw Error("Cannot load the published queue. Check Pages or build locally and use --data _site/data/participation.json");
     });
-  const pool = T.eligible(rows, {...opt, part, parts}, T.claimed(items));
-  const reported = new Set(items.filter(i => !i.pull_request && i.title.startsWith("[PaperTrail report] "))
-    .map(i => i.title.split(" ").at(-1)));
-  const [row] = T.pick(pool, 1, reported);
+}
+
+async function choose(opt, items) {
+  const [part, parts] = opt.part.split("/").map(Number);
+  const rows = await queue(opt);
+  const pool = T.eligible(rows, {...opt, part, parts}, T.claimed(items), T.reported(items));
+  const [row] = T.pick(pool, 1);
   if (!row) throw Error("No matching tasks free. Try another venue or partition.");
+  if (opt.id) {
+    row.review_issues ||= [];
+    for (const i of items) {
+      if (T.topic(i, [row.id]) === "report" && !row.review_issues.some(r => r.number === i.number))
+        row.review_issues.push({number:i.number});
+    }
+  }
   return {...T.task(row, opt.mode, opt.en, true), resultFormat,
     output: "Return only one JSON object as specified by resultFormat. Use public facts only. Never include secrets, private data or raw logs."};
 }
@@ -111,6 +130,7 @@ function receipt(job) {
 
 async function work(action, opt, command, file) {
   let job = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
+  if (job && opt.id && opt.id !== job.task.id) throw Error("Job already belongs to a different paper");
   const save = status => {
     job.status = status;
     fs.writeFileSync(file + ".tmp", JSON.stringify(job) + "\n", {mode: 0o600});
@@ -201,11 +221,32 @@ async function main(args) {
   const action = args.shift();
   const {values: opt} = parseArgs({args, options: {
     mode: {type:"string", default:"read"}, venue: {type:"string"}, part: {type:"string", default:"1/1"},
+    id: {type:"string"}, issue: {type:"string"},
     data: {type:"string"}, job: {type:"string"}, publish: {type:"boolean"}, "no-credit": {type:"boolean"},
     en: {type:"boolean"}, help: {type:"boolean"}
   }});
   if (!action || action === "--help" || opt.help) { console.log(help); return; }
   if (!/^[1-9]\d*\/[1-9]\d*$/.test(opt.part)) throw Error("Use --part i/n, starting with 1/1");
+  if (opt.id !== undefined && !/^L-[a-f0-9]{12}$/.test(opt.id)) throw Error("Invalid paper ID");
+  if (opt.issue !== undefined && action !== "handoff") throw Error(help);
+  if (action === "handoff" || action === "draft") {
+    if (opt.publish || opt.job !== undefined || command.length) throw Error("Read-only command. " + help);
+    if (action === "handoff") {
+      if (!/^[1-9]\d{0,14}$/.test(opt.issue)) throw Error("Use --issue NUMBER");
+      const issue = await T.get(T.api + "/" + opt.issue);
+      const row = (await queue(opt)).find(r => T.topic(issue, [r.id]) === "report");
+      if (!row || issue.number !== Number(opt.issue) || (opt.id && opt.id !== row.id))
+        throw Error("Expected a PaperTrail report for a known paper.");
+      process.stdout.write(T.handoff(row, issue, opt.en));
+    } else {
+      const raw = fs.readFileSync(0, "utf8");
+      const id = JSON.parse(raw)?.id;
+      if (typeof id !== "string" || !/^L-[a-f0-9]{12}$/.test(id) || (opt.id && opt.id !== id)) throw Error("Invalid paper ID");
+      const post = report({task:{id}, noCredit:opt["no-credit"]}, raw);
+      process.stdout.write("# " + post.title + "\n\n" + post.body + "\n");
+    }
+    return;
+  }
   if (action === "preview" && !opt.publish) {
     const task = await choose(opt, []);
     return {status: "preview", task, ...(command.length && {draft: report({task, noCredit: opt["no-credit"]}, check(command, task))})};

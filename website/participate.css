@@ -57,6 +57,11 @@
 .how summary { cursor: pointer; color: var(--link); }
 .desk pre { overflow-x: auto; padding: 12px; background: var(--recessed); font-size: 13px; }
 #matches a { display: block; border-bottom: 1px solid var(--border); padding: 10px 0; }
+.lookup { scroll-margin-top: 18px; }
+.review-filter { display: inline-flex; gap: 7px; margin-top: 14px; align-items: center; }
+.desk .review-filter input { accent-color: var(--link); }
+#previous { margin-top: 22px; border-left: 3px solid var(--link); padding: 14px 18px; background: var(--recessed); }
+#previous .actions + .actions { border-top: 1px solid var(--border); padding-top: 10px; }
 #tabs { gap: 4px; margin: 16px 0 10px; }
 #tabs button { font-weight: 520; border-color: transparent; background: none; }
 #tabs button[aria-pressed=true] { background: var(--ink); color: white; }

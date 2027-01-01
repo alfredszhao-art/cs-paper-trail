@@ -70,3 +70,44 @@ test("post types and linked record IDs stay distinct, including across archival"
   assert.equal(new URL(long.url).searchParams.get("body"), "");
   assert.ok(long.text.includes("长".repeat(1900)));
 });
+
+test("ordinary draws skip old and recent reviews, a targeted follow-up still respects a live claim", () => {
+  const older = {...rows[0], review_issues:[{number:12,bundle:true}]};
+  const recent = {title:"[PaperTrail report] " + rows[1].id};
+  const list = [older,rows[1],rows[2]];
+  const reported = T.reported([recent, {...recent,title:recent.title + " other"},
+    {title:"[PaperTrail report] " + rows[2].id,pull_request:{}}]);
+  assert.deepEqual(T.eligible(list, where, new Map(), reported), [rows[2]]);
+  assert.deepEqual(T.eligible(list, {...where, id:older.id}), [older]);
+  assert.deepEqual(T.eligible(list, {...where, id:rows[1].id}, new Map(), reported), [rows[1]]);
+  assert.deepEqual(T.eligible(list, {...where, id:older.id}, new Map([[older.id, {}]])), []);
+  assert.equal(T.task(older,"read").previous[0].issue,T.issues + "/12");
+});
+
+test("handoff links stay bound to the right report and keep untrusted text inert", () => {
+  const row = {...rows[0], title:"Untrusted title", review_issues:[{number:12,bundle:true}]};
+  const issue = {number:12,title:"[PaperTrail report] " + row.id,updated_at:"2027-01-01T12:00:00Z",
+    body:"original\r\n\r\n![tracking](https://example.org/pixel)\n# new title\r<script>alert(1)</script>"};
+  const md = T.handoff(row,issue);
+  assert.ok(md.includes(T.issues + "/12"));
+  assert.ok(md.includes("/checks/" + row.id + "/0012.zip"));
+  assert.ok(md.includes("\n    ![tracking]") && md.includes("\n    # new title\n    <script>"));
+  assert.doesNotMatch(T.handoff(row,{...issue,number:13}),/0012.zip/);
+  const prompt = T.continuePrompt(row,12);
+  assert.ok(prompt.includes(T.skill) && prompt.includes(T.issues + "/12"));
+  assert.doesNotMatch(prompt, /tracking|Untrusted title|--publish/);
+  assert.throws(() => T.handoff(rows[1],issue));
+  assert.throws(() => T.handoff(row,{...issue,pull_request:{}}));
+  assert.throws(() => T.continuePrompt(row,"12;other"));
+  assert.throws(() => T.continuePrompt({...row,id:"bogus"},12));
+});
+
+test("a busy two-day queue can span more than five pages", async () => {
+  let calls=0;
+  const items = await T.recent(async url => {
+    assert.equal(new URL(url).searchParams.get("page"), String(++calls));
+    return Array.from({length:calls < 6 ? 100 : 2}, () => ({created_at:new Date().toISOString()}));
+  });
+  assert.equal(calls,6);
+  assert.equal(items.length,502);
+});

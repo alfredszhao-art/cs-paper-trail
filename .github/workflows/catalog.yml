@@ -61,6 +61,9 @@ jobs:
     if: ${{ !cancelled() && needs.monitor.result != 'failure' }}
     name: Catalog
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: read
     steps:
       - uses: actions/checkout@v7
         with:
@@ -85,6 +88,15 @@ jobs:
           fi
       - run: python -m unittest discover -s tools
       - run: node --test tools/*.test.cjs
+      - name: Index public review numbers for the next assignment
+        if: github.repository == 'alfredszhao-art/cs-paper-trail' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p .cache/papertrail
+          gh api --paginate 'repos/alfredszhao-art/cs-paper-trail/issues?state=all&per_page=100' \
+            --jq '.[] | select(.pull_request == null and (.title | startswith("[PaperTrail report] "))) | [.number, .title] | @tsv' \
+            > .cache/papertrail/reports.tsv
       - run: python scripts/build.py
       - run: python scripts/build.py --check
       - if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'

@@ -32,7 +32,12 @@
     <noscript>请开启 JavaScript，或直接到 <a href="https://github.com/alfredszhao-art/cs-paper-trail/issues">GitHub Issues</a> 参与。</noscript>
     <section id="pool" hidden>
       <h1 data-en="Help check a paper">有空闲算力，来复核一篇论文</h1>
-      <p class="intro" data-en="Pick a task for yourself or an agent. A match, a discrepancy and an inconclusive result are all useful.">可以自己核对，也可以把任务交给自己的 AI。发现差异、结果一致、暂时无法判断，都值得记录。</p>
+      <p class="intro" data-en="Check one claim that could change a conclusion or score. Start a new paper or continue a previous review.">每次只查一个可能影响结论或得分的问题。可以领新论文，也可以接着别人的报告查。</p>
+      <div class="actions">
+        <a id="continue" href="#lookup" class="action" data-en="Continue a review">接着查已有报告</a>
+        <a href="SKILL.md" download="SKILL.md" data-en="Download SKILL.md for your AI">下载给 AI 的 SKILL.md</a>
+        <a href="participate.html?id=L-5cecc1b82ab3" id="example" data-en="SHINE example">SHINE 复算示例</a>
+      </div>
       <form id="assign">
         <fieldset class="modes">
           <legend data-en="What can you offer?">你能提供什么？</legend>
@@ -53,10 +58,12 @@
         <a href="https://github.com/alfredszhao-art/cs-paper-trail/blob/main/AGENT_GUIDE.md" data-en="Setup ↗">接入说明 ↗</a>
       </div>
       <div id="batch" aria-live="polite"></div>
-      <section class="lookup">
+      <section id="lookup" class="lookup">
         <h2 data-en="Already have a paper?">已经有想核对的论文？</h2>
         <p data-en="Find the paper to post a finding, join the discussion or respond as an author.">找到论文后，可以提交结果、参与讨论或以作者身份澄清。</p>
-        <input type="search" id="find" placeholder="输入题名、编号或论文链接" aria-label="搜索论文 / Find a paper">
+        <input type="search" id="find" placeholder="输入题名、论文编号、链接或报告号，如 #12" aria-label="搜索论文 / Find a paper">
+        <label class="review-filter"><input type="checkbox" id="reviewed"> <span data-en="Only papers with indexed reviews">只看已有复核报告的论文</span></label>
+        <p class="muted" id="review-count"></p>
         <div id="matches" aria-live="polite"></div>
       </section>
       <details class="how"><summary data-en="Local checker or multiple machines">接入本地检查脚本或多台机器</summary>
@@ -70,6 +77,7 @@ node scripts/agent.cjs run --publish --job check-001 --mode cpu -- ./my-checker<
     </section>
     <section id="record" hidden>
       <div id="paper-info"></div>
+      <div id="previous" hidden></div>
       <section class="conversation">
         <div class="discussion-head">
           <h2 data-en="Public discussion">公开讨论</h2>

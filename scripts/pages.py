@@ -89,6 +89,8 @@ def html_page(path, content, generated):
 
 
 def publish(rendered):
+    # Preserve the skill's YAML front matter and absolute links for standalone readers.
+    yield "SKILL.md", (ROOT / ".agents/skills/papertrail-review/SKILL.md").read_text(encoding="utf-8")
     files = dict(rendered)
     for name in ("app.js", "style.css", "bylines.js", "bylines.css", "catalog.css", "mark.svg"):
         path = "website/" + name

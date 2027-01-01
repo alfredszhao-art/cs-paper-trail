@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "ordered_block_bytes": [
+    4271511916,
+    4654953108
+  ],
+  "counts": {
+    "all_rows": 55578,
+    "all_answer_same": 55578,
+    "all_doc_same": 55578,
+    "all_length_ok": 54674,
+    "all_joint_ok": 54674,
+    "sample": 543,
+    "sample_doc": 543,
+    "sample_raw": 538,
+    "sample_cap": 543,
+    "sample_pass": 537,
+    "sample_cap_pass": 537,
+    "sample_raw_pass": 532,
+    "sample_multi_answer": 13,
+    "sample_too_long_doc": 3,
+    "sample_too_long_qa": 3,
+    "sample_empty": 0,
+    "sample_any_where_in_slice": 537,
+    "sample_unique_in_slice": 543
+  }
+}

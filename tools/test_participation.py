@@ -2,13 +2,59 @@
 import json
 import tempfile
 import unittest
+from io import BytesIO
 from pathlib import Path
+from zipfile import ZipFile
 
 from scripts.catalog import read, verification
-from scripts.participation import participation, workload
+from scripts.participation import index_reviews, participation, workload
 
 
 class Participation(unittest.TestCase):
+    def test_review_index_joins_numbers_without_publishing_issue_text_or_private_files(self):
+        paper = dict(id="L-111111111111", venue="ICML", year=2026, title="Paper", paper="https://example.org",
+                     reports=[dict(source="source", url="https://example.org/post")])
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root / "checks" / paper["id"] / "0012"
+            folder.mkdir(parents=True)
+            (folder / "bundle.txt").write_text("README.md\ncheck.py\n")
+            (folder / "README.md").write_text("scope")
+            (folder / "check.py").write_text("raise Exception('never execute evidence')")
+            (folder / "local.log").write_text("never bundle this")
+            snapshot = root / ".cache/papertrail/reports.tsv"
+            snapshot.parent.mkdir(parents=True)
+            snapshot.write_text("12\t[PaperTrail report] L-111111111111\n"
+                                "15\t[PaperTrail report] L-111111111111\n"
+                                "16\t[PaperTrail claim] L-111111111111\n"
+                                "17\t[PaperTrail report] L-111111111111 extra\n"
+                                "18\t[PaperTrail report] L-000000000000\n")
+            files = dict(index_reviews([], [paper], root))
+            self.assertEqual(dict(index_reviews([], [paper], root)), files)
+            with ZipFile(BytesIO(files["checks/L-111111111111/0012.zip"])) as archive:
+                self.assertEqual(archive.namelist(), ["README.md", "check.py"])
+                self.assertEqual(archive.read("README.md"), b"scope")
+            row, = json.loads(participation([], [paper]))
+            self.assertEqual(row["review_issues"], [
+                {"number": 15, "bundle": False}, {"number": 12, "bundle": True}])
+            snapshot.unlink()
+            self.assertEqual(dict(index_reviews([], [paper], root)), files)
+            self.assertEqual(paper["review_issues"], [{"number": 12, "bundle": True}])
+
+    def test_review_zip_rejects_local_paths_and_links(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            paper = {"id": "L-111111111111"}
+            folder = root / "checks" / paper["id"] / "0012"
+            folder.mkdir(parents=True)
+            (folder / "README.md").write_text("scope")
+            (root / "private.txt").write_text("private")
+            (folder / "link.txt").symlink_to(root / "private.txt")
+            for item in ("../private.txt", "link.txt", ".env", "README.md", "run.exe"):
+                (folder / "bundle.txt").write_text("README.md\n" + item + "\n")
+                with self.subTest(name=item), self.assertRaises(ValueError):
+                    list(index_reviews([], [paper], root))
+
     def test_only_a_public_link_is_required_for_a_lead(self):
         form = read(".github/ISSUE_TEMPLATE/report.yml")
         inputs = {f["id"]: f.get("validations", {}).get("required", False) for f in form["body"]}

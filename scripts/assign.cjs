@@ -19,8 +19,8 @@ async function main() {
   const data = opt.data || (opt.offline && "_site/data/participation.json");
   const rows = data ? JSON.parse(await readFile(data, "utf8")) :
     await tasks.get(tasks.site + "data/participation.json");
-  const reserved = opt.offline ? new Map() : await tasks.reservations();
-  const pool = tasks.eligible(rows, {...opt, part, parts}, reserved);
+  const recent = opt.offline ? [] : await tasks.recent();
+  const pool = tasks.eligible(rows, {...opt, part, parts}, tasks.claimed(recent), tasks.reported(recent));
   const selected = tasks.pick(pool, Number(opt.count));
   if (!selected.length) throw Error("No matching tasks");
   if (opt.offline) console.error("Offline sample only. Public claims have not been checked.");

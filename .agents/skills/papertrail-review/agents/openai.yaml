@@ -1,0 +1,4 @@
+interface:
+  display_name: "PaperTrail 论文复核"
+  short_description: "领取或接续论文复核，保留公开证据、复算步骤、反证和下一步"
+  default_prompt: "请用 $papertrail-review 接手一篇论文，先看已有复核，给我一份本地可复算的 Markdown 草稿。"

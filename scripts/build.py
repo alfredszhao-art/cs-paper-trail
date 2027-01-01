@@ -19,7 +19,7 @@ from scripts.connection import connection_page
 from scripts.leads import load_leads
 from scripts.monitor_pages import monitor_files, prepare
 from scripts.pages import OUTPUT, publish
-from scripts.participation import participation
+from scripts.participation import index_reviews, participation
 from scripts.progress import substantive
 from scripts.trails import trail_files
 from scripts.validate import NEW_ID, validate
@@ -231,6 +231,7 @@ def lead_index(pending):
 
 
 def render(rows, papers):
+    yield from index_reviews(rows, papers, ROOT)
     pending = [p for p in papers if not p["case_id"]]
     linked = defaultdict(list)
     for paper in papers:
@@ -335,12 +336,13 @@ def main():
         if not dst.resolve().is_relative_to(OUTPUT.resolve()) or OUTPUT.is_symlink():
             sys.exit(f"Invalid output path: {dst}")
         generated.add(dst)
-        if not dst.exists() or dst.read_text(encoding="utf-8") != content:
+        data = content if isinstance(content, bytes) else content.encode("utf-8")
+        if not dst.exists() or dst.read_bytes() != data:
             if args.check:
                 stale.append(path)
                 continue
             dst.parent.mkdir(parents=True, exist_ok=True)
-            dst.write_text(content, encoding="utf-8")
+            dst.write_bytes(data)
     for dst in OUTPUT.rglob("*"):
         if dst.is_file() and dst not in generated:
             if args.check:
