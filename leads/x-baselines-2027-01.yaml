@@ -1,0 +1,313 @@
+defaults:
+  recorded_at: '2027-01-01T05:04:25-08:00'
+papers:
+- title: 'τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b126cc38b8638e07bef37e7b2bb72bf-Abstract-Conference.html
+  source: X · @_lewtun
+  url: https://x.com/_lewtun/status/1962884893718761634
+  topic: 航空订票任务中，不调用工具的基线为何也能得高分
+  note: 据索引，发帖者报告无工具微调基线可能靠迎合用户超过 Qwen3-4B，并提出修改评测以体现工具使用的作用。附两条后续帖，未核对任务版本和判分细节。
+  locator: 社交线索 · X帖 · 评测质疑 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-09-02-anthropic-f/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-09-02-anthropic-f.md?plain=1#L83
+  - label: 后续讨论一
+    url: https://x.com/_lewtun/status/1962884902363255165
+  - label: 后续讨论二
+    url: https://x.com/_lewtun/status/1962884904649146725
+- title: 'Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/444a3737adaee10d86ad2ef5f74468e6-Abstract-Conference.html
+  source: X · @danielhanchen
+  url: https://x.com/danielhanchen/status/2137578441918853318
+  topic: 同一限时任务，生成速度会改变多少通过率
+  note: 据索引，Terminal-Bench 2.1 的一组结果从每秒 50 个 token 时的 30.6% 上升到每秒 200 个时的 49.4%。涉及后续版本，未确认其他运行条件全部一致。
+  locator: 社交线索 · X帖 · 评测对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-12-28-openai-bsd-frontier-releases/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-12-28-openai-bsd-frontier-releases.md?plain=1#L87
+- title: 'Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/444a3737adaee10d86ad2ef5f74468e6-Abstract-Conference.html
+  source: X · @Yuchenj_UW
+  url: https://x.com/Yuchenj_UW/status/2113683866330566766
+  topic: 两种 Terminal-Bench 成本说法用的是同一口径吗
+  note: 索引对照了约三分之一与约一半成本的两种说法，二者对表现是否超过参照模型的描述也不同。框架、设置和计费范围尚待核对。
+  locator: 社交线索 · X帖 · 成本分歧 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-10-23-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-10-23-not-much.md?plain=1#L148
+  - label: Cline 的成本对照
+    url: https://x.com/cline/status/2113687112658882828
+- title: 'Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/444a3737adaee10d86ad2ef5f74468e6-Abstract-Conference.html
+  source: X · @cline
+  url: https://x.com/cline/status/2113687112658882828
+  topic: Cline 对本次成本与性能的描述
+  note: 据同一索引，Cline 给出的说法是接近参照模型表现，费用约为一半。与另一条讨论关联，不把两次转述视作两轮独立试验。
+  locator: 社交线索 · X帖 · 成本对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-10-23-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-10-23-not-much.md?plain=1#L148
+  - label: 另一计费说法
+    url: https://x.com/Yuchenj_UW/status/2113683866330566766
+- title: 'Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/444a3737adaee10d86ad2ef5f74468e6-Abstract-Conference.html
+  source: X · @omarsar0
+  url: https://x.com/omarsar0/status/2049492169887748365
+  topic: 只优化智能体框架，十轮后 pass@1 能提高多少
+  note: 据索引，所引研究报告 Terminal-Bench 2 从 69.7% 到 77.0%，另给出人工设计框架的 71.9%。未核对开发集与留出任务的划分。
+  locator: 社交线索 · X帖 · 实验转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-04-29-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-04-29-not-much.md?plain=1#L67
+- title: 'SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?'
+  venue: ICML
+  year: 2026
+  paper: https://icml.cc/virtual/2026/poster/61047
+  source: X · @joelniklaus
+  url: https://x.com/joelniklaus/status/2085725862142623875
+  topic: 更换智能体框架后，SWE-bench Pro 的模型排序还稳定吗
+  note: 据索引，GLM-5.2 在不同框架下为 23% 至 52%，Gemma 4 26B 为 15% 至 36%，两模型的框架排名相关性很低。未核对样本量与运行预算。
+  locator: 社交线索 · X帖 · 评测对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-08-07-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-08-07-not-much.md?plain=1#L85
+  - label: 不同框架的评估讨论
+    url: https://x.com/omarsar0/status/2092412718573899970
+- title: 'SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?'
+  venue: ICML
+  year: 2026
+  paper: https://icml.cc/virtual/2026/poster/61047
+  source: X · @eliebakouch
+  url: https://x.com/eliebakouch/status/2068939729811468503
+  topic: 多次尝试的编排系统如何与基础模型公平比较
+  note: 发帖者质疑 Fugu 对照中的匿名基线、候选采样成本和 token 预算。涉及外部系统的 SWE-bench Pro 结果，原始配置未复核。
+  locator: 社交线索 · X帖 · 基线质疑 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-06-22-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-06-22-not-much.md?plain=1#L70
+- title: 'SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?'
+  venue: ICML
+  year: 2026
+  paper: https://icml.cc/virtual/2026/poster/61047
+  source: X · @omarsar0
+  url: https://x.com/omarsar0/status/2092246879702769956
+  topic: 利用失败轨迹改写工具配置后，基准分数有多大变化
+  note: 据索引，AutoSaddler 研究报告调整提示、工具配置和控制逻辑后，SWE-bench Pro 提高 9.6 点。训练和评测任务是否完全隔离待查。
+  locator: 社交线索 · X帖 · 实验转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-08-25-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-08-25-not-much.md?plain=1#L65
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @Teknium1
+  url: https://x.com/Teknium1/status/1953502973897978078
+  topic: 发布会图中 52.8% 的位置为何高于 69.1%
+  note: 据索引，发帖者指出展示 SWE-bench 结果的图表纵轴顺序有问题，另有用户重绘。涉及发布会图示，不代表原始成绩或基准计算出错。
+  locator: 社交线索 · X帖 · 图表质疑 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-08-07-gpt-5/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-08-07-gpt-5.md?plain=1#L126
+  - label: 更正图示
+    url: https://x.com/nrehiew_/status/1953516694238114187
+  - label: 同一图表的讨论
+    url: https://x.com/jeremyphoward/status/1953509671446196715
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @nrehiew_
+  url: https://x.com/nrehiew_/status/1967781400528245221
+  topic: SWE-bench 的 500 个任务能否按统一口径比较
+  note: 据索引，发帖者称一项修正使完整 500 题的对照更可比。摘要未说明各旧结果是否重跑，不能据此替换历史分数。
+  locator: 社交线索 · X帖 · 更正跟进 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-09-16-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-09-16-not-much.md?plain=1#L98
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @OfirPress
+  url: https://x.com/OfirPress/status/1993116355059703917
+  topic: 固定 mini-SWE-agent 后，榜单比较控制了哪个变量
+  note: 据索引，相关说明强调 Verified 榜单采用统一的智能体框架。比较其他自选框架分数时需留意区别，不能假设成本与重试配置也一致。
+  locator: 社交线索 · X帖 · 评测说明 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-11-24-opus-45/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-11-24-opus-45.md?plain=1#L87
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @andykonwinski
+  url: https://x.com/andykonwinski/status/1867015050403385674
+  topic: 使用新题的 SWE-bench 版本怎样降低历史题目暴露风险
+  note: 发帖者介绍一项使用新任务的开源模型挑战。降低污染风险是该活动的目标，未据此认定旧题被训练使用。
+  locator: 社交线索 · X帖 · 评测更新 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-12-11-ainews-google-wakes-up-gemini-20-et-al/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-12-11-ainews-google-wakes-up-gemini-20-et-al.md?plain=1#L1823
+- title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @Shahules786
+  url: https://x.com/Shahules786/status/2056773476585816255
+  topic: 扩大智能体题库前，验证器能否准确判断任务完成
+  note: 发帖者以 OSWorld-Verified 等为例讨论验证器质量。索引未列出各任务的误判率或复核清单。
+  locator: 社交线索 · X帖 · 评测质疑 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-05-19-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-05-19-not-much.md?plain=1#L317
+- title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @dair_ai
+  url: https://x.com/dair_ai/status/2112914561590546695
+  topic: 同一 27B 模型在 OSWorld V2 更换工具接口后表现如何
+  note: 据索引，Agent S4 的系统结果为 21.3%，约为使用手写接口时的 3.8 倍。涉及后续版本及完整系统，不能直接归于基础模型。
+  locator: 社交线索 · X帖 · 实验转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-10-21-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-10-21-not-much.md?plain=1#L210
+- title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @reach_vb
+  url: https://x.com/reach_vb/status/2029620416546017491
+  topic: OSWorld-Verified 的 75.0% 和人类基线 72.4% 能否直接比较
+  note: 帖子转述两项成绩。任务范围、时间和操作权限是否一致待核，不能由此推出一般电脑操作能力超过人类。
+  locator: 社交线索 · X帖 · 基线对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-03-05-gpt54/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-03-05-gpt54.md?plain=1#L64
+- title: 'GPQA: A Graduate-Level Google-Proof Q&A Benchmark'
+  venue: COLM
+  year: 2024
+  paper: https://openreview.net/forum?id=Ti67584b98
+  source: X · @ArtificialAnlys
+  url: https://x.com/ArtificialAnlys/status/2096001986110099767
+  topic: 综合指数为何移除 GPQA Diamond
+  note: 据索引，Artificial Analysis 在指数 4.2 版中以成绩趋于饱和为由移除该项，并提高留出任务权重。属于外部指数的变化。
+  locator: 社交线索 · X帖 · 评测更新 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-09-04-collusionwiki/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-09-04-collusionwiki.md?plain=1#L85
+- title: 'LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/94074dd5a072d28ff75a76dabed43767-Abstract-Conference.html
+  source: X · @superalesha
+  url: https://x.com/superalesha/status/2127826341831553100
+  topic: 减少长推理截断后，LiveCodeBench v6 的通过率怎样变化
+  note: 发帖者报告在 64K 限制下，添加适配器后通过率从 77.7% 变为 85.7%，同时推理 token 数与截断减少。未拆分长度和模型改动的贡献。
+  locator: 社交线索 · X帖 · 实验转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-12-02-openai-gpt-6-2-cyber-aws/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-12-02-openai-gpt-6-2-cyber-aws.md?plain=1#L240
+- title: 'LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/94074dd5a072d28ff75a76dabed43767-Abstract-Conference.html
+  source: X · @wandb
+  url: https://x.com/wandb/status/2008946807523692965
+  topic: NousCoder 的 LiveCodeBench 成绩与训练数据何时公开
+  note: 据索引，W&B 介绍强化学习训练后约 7% 的提升，项目方随后补发数据集。未复核评测版本、训练数据交集及提升口径。
+  locator: 社交线索 · X帖 · 复现材料 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-01-07-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-01-07-not-much.md?plain=1#L74
+  - label: 项目方补充数据
+    url: https://x.com/Teknium/status/2008857949524074635
+- title: Measuring Massive Multitask Language Understanding
+  venue: ICLR
+  year: 2021
+  paper: https://openreview.net/forum?id=d7KBjmI3GmQ
+  source: X · @DrJimFan
+  url: https://x.com/DrJimFan/status/1833160432833716715
+  topic: 单看 MMLU 分数能否反映模型实际使用效果
+  note: 据索引，发帖者担心针对公开榜单优化会降低分数的代表性，建议参考其他评估。没有指认特定模型使用了测试题。
+  locator: 社交线索 · X帖 · 评测质疑 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-09-10-ainews-not-much-happened-today-ainews-podcast/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-09-10-ainews-not-much-happened-today-ainews-podcast.md?plain=1#L112
+- title: Measuring Massive Multitask Language Understanding
+  venue: ICLR
+  year: 2021
+  paper: https://openreview.net/forum?id=d7KBjmI3GmQ
+  source: X · @maximelabonne
+  url: https://x.com/maximelabonne/status/1972615048511250647
+  topic: 高分集中以后，MMLU 还能区分哪些模型
+  note: 发帖者讨论分数饱和后需要更新评测。索引未给出题目难度或模型间差异的统计检验。
+  locator: 社交线索 · X帖 · 评测局限 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-09-29-sonnet-45/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-09-29-sonnet-45.md?plain=1#L110
+- title: 'MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/ad236edc564f3e3156e1b2feafb99a24-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @ClementDelangue
+  url: https://x.com/ClementDelangue/status/1805989925080219927
+  topic: 在开放榜单上批量重跑 MMLU-Pro 的硬件成本
+  note: 据索引，榜单方谈到调用 300 张 H100 重新评测，带来成本讨论。无法从设备数量推出单个模型的资源需求。
+  locator: 社交线索 · X帖 · 复测成本 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-06-26-ainews-mozillas-ai-second-act/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-06-26-ainews-mozillas-ai-second-act.md?plain=1#L494
