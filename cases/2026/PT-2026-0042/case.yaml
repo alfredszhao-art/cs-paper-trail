@@ -12,6 +12,19 @@ acceptance:
   label: NeurIPS 2021 · Datasets and Benchmarks
 scope: 评测
 kind: 基准与语料重合
+authors:
+- Dan Hendrycks
+- Steven Basart
+- Saurav Kadavath
+- Mantas Mazeika
+- Akul Arora
+- Ethan Guo
+- Collin Burns
+- Samir Puranik
+- Horace He
+- Dawn Song
+- Jacob Steinhardt
+authors_source: byline
 finding: 研究报告 APPS 样本重合率为 10.8%。在被标记为重合的题上，StarCoder-7B 的 Pass@1 是其余题的 4.9 倍。
 limit: 重合组与非重合组难度可能不同，差距不能直接当作记忆带来的因果效应。
 disciplines:
