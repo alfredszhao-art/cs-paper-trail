@@ -1,0 +1,10 @@
+name: McGill NLP
+aliases:
+- 麦吉尔大学
+- Mila
+home: https://github.com/McGill-NLP
+papers:
+- paper: https://aclanthology.org/2022.acl-long.132/
+  project: https://github.com/McGill-NLP/bias-bench
+- paper: https://openreview.net/forum?id=IW1PR7vEBf
+  project: https://github.com/McGill-NLP/llm2vec

@@ -1,0 +1,14 @@
+name: ETH Visual Intelligence and Systems Group
+aliases:
+- ETH Zurich
+- ETH Zürich
+- 苏黎世联邦理工
+- VIS Group
+home: https://github.com/SysCV
+papers:
+- paper: https://cvpr.thecvf.com/virtual/2023/poster/22861
+  project: https://github.com/SysCV/idisc
+- paper: https://openaccess.thecvf.com/content/CVPR2022/html/Ke_Mask_Transfiner_for_High-Quality_Instance_Segmentation_CVPR_2022_paper.html
+  project: https://github.com/SysCV/transfiner
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/5f828e38160f31935cfe9f67503ad17c-Abstract-Conference.html
+  project: https://github.com/SysCV/sam-hq

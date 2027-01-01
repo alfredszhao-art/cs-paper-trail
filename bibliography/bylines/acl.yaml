@@ -1,0 +1,194 @@
+- paper: https://aclanthology.org/2020.coling-main.580/
+  authors:
+  - Xanh Ho
+  - Anh-Khoa Duong Nguyen
+  - Saku Sugawara
+  - Akiko Aizawa
+- paper: https://aclanthology.org/2020.emnlp-main.438/
+  authors:
+  - Momchil Hardalov
+  - Todor Mihaylov
+  - Dimitrina Zlatkova
+  - Yoan Dinkov
+  - Ivan Koychev
+  - Preslav Nakov
+- paper: https://aclanthology.org/2020.emnlp-main.550/
+  authors:
+  - Vladimir Karpukhin
+  - Barlas Oguz
+  - Sewon Min
+  - Patrick Lewis
+  - Ledell Wu
+  - Sergey Edunov
+  - Danqi Chen
+  - Wen-tau Yih
+- paper: https://aclanthology.org/2020.findings-emnlp.301/
+  authors:
+  - Samuel Gehman
+  - Suchin Gururangan
+  - Maarten Sap
+  - Yejin Choi
+  - Noah A. Smith
+- paper: https://aclanthology.org/2021.acl-long.442/
+  authors:
+  - Junjie Huang
+  - Duyu Tang
+  - Linjun Shou
+  - Ming Gong
+  - Ke Xu
+  - Daxin Jiang
+  - Ming Zhou
+  - Nan Duan
+- paper: https://aclanthology.org/2021.acl-long.556/
+  authors:
+  - Xianbing Zhou
+  - Yang Yong
+  - Xiaochao Fan
+  - Ge Ren
+  - Yunfeng Song
+  - Yufeng Diao
+  - Liang Yang
+  - Hongfei Lin
+- paper: https://aclanthology.org/2021.acl-short.73/
+  authors:
+  - Sara Rajaee
+  - Mohammad Taher Pilehvar
+- paper: https://aclanthology.org/2023.acl-long.546/
+  authors:
+  - Alex Mallen
+  - Akari Asai
+  - Victor Zhong
+  - Rajarshi Das
+  - Daniel Khashabi
+  - Hannaneh Hajishirzi
+- paper: https://aclanthology.org/2023.emnlp-main.489/
+  authors:
+  - Wenhu Chen
+  - Ming Yin
+  - Max Ku
+  - Pan Lu
+  - Yixin Wan
+  - Xueguang Ma
+  - Jianyu Xu
+  - Xinyi Wang
+  - Tony Xia
+- paper: https://aclanthology.org/2023.emnlp-main.760/
+  authors:
+  - Fajri Koto
+  - Nurul Aisyah
+  - Haonan Li
+  - Timothy Baldwin
+- paper: https://aclanthology.org/2024.acl-long.211/
+  authors:
+  - Chaoqun He
+  - Renjie Luo
+  - Yuzhuo Bai
+  - Shengding Hu
+  - Zhen Thai
+  - Junhao Shen
+  - Jinyi Hu
+  - Xu Han
+  - Yujie Huang
+  - Yuxiang Zhang
+  - Jie Liu
+  - Lei Qi
+  - Zhiyuan Liu
+  - Maosong Sun
+- paper: https://aclanthology.org/2024.findings-acl.334/
+  authors:
+  - Fajri Koto
+  - Haonan Li
+  - Sara Shatnawi
+  - Jad Doughman
+  - Abdelrahman Sadallah
+  - Aisha Alraeesi
+  - Khalid Almubarak
+  - Zaid Alyafeai
+  - Neha Sengupta
+  - Shady Shehata
+  - Nizar Habash
+  - Preslav Nakov
+  - Timothy Baldwin
+- paper: https://aclanthology.org/2024.findings-acl.671/
+  authors:
+  - Haonan Li
+  - Yixuan Zhang
+  - Fajri Koto
+  - Yifei Yang
+  - Hai Zhao
+  - Yeyun Gong
+  - Nan Duan
+  - Timothy Baldwin
+- paper: https://aclanthology.org/2024.findings-naacl.149/
+  authors:
+  - Wanjun Zhong
+  - Ruixiang Cui
+  - Yiduo Guo
+  - Yaobo Liang
+  - Shuai Lu
+  - Yanlin Wang
+  - Amin Saied
+  - Weizhu Chen
+  - Nan Duan
+- paper: https://aclanthology.org/2025.acl-long.811/
+  authors:
+  - Xinyu Zhang
+  - Yuxuan Dong
+  - Yanrui Wu
+  - Jiaxing Huang
+  - Chengyou Jia
+  - Basura Fernando
+  - Mike Zheng Shou
+  - Lingling Zhang
+  - Jun Liu
+- paper: https://aclanthology.org/2025.findings-naacl.65/
+  authors:
+  - Jiarui Lu
+  - Thomas Holleis
+  - Yizhe Zhang
+  - Bernhard Aumayer
+  - Feng Nan
+  - Haoping Bai
+  - Shuang Ma
+  - Shen Ma
+  - Mengyu Li
+  - Guoli Yin
+  - Zirui Wang
+  - Ruoming Pang
+- paper: https://aclanthology.org/D18-1259/
+  authors:
+  - Zhilin Yang
+  - Peng Qi
+  - Saizheng Zhang
+  - Yoshua Bengio
+  - William Cohen
+  - Ruslan Salakhutdinov
+  - Christopher D. Manning
+- paper: https://aclanthology.org/D18-1260/
+  authors:
+  - Todor Mihaylov
+  - Peter Clark
+  - Tushar Khot
+  - Ashish Sabharwal
+- paper: https://aclanthology.org/D19-1259/
+  authors:
+  - Qiao Jin
+  - Bhuwan Dhingra
+  - Zhengping Liu
+  - William Cohen
+  - Xinghua Lu
+- paper: https://aclanthology.org/P11-1015/
+  authors:
+  - Andrew L. Maas
+  - Raymond E. Daly
+  - Peter T. Pham
+  - Dan Huang
+  - Andrew Y. Ng
+  - Christopher Potts
+- paper: https://aclanthology.org/P19-1472/
+  authors:
+  - Rowan Zellers
+  - Ari Holtzman
+  - Yonatan Bisk
+  - Ali Farhadi
+  - Yejin Choi

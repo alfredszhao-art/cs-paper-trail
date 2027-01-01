@@ -1,0 +1,14 @@
+name: ARC Lab · 腾讯
+aliases:
+- Tencent ARC
+- 腾讯 ARC
+home: https://github.com/TencentARC
+papers:
+- paper: https://cvpr.thecvf.com/virtual/2025/poster/35003
+  project: https://github.com/TencentARC/Divot
+- paper: https://eccv2024.ecva.net//virtual/2024/poster/1434
+  project: https://github.com/TencentARC/BrushNet
+- paper: https://iccv.thecvf.com/virtual/2025/poster/797
+  project: https://github.com/TencentARC/Moto
+- paper: https://openaccess.thecvf.com/content/ICCV2023/html/Cao_MasaCtrl_Tuning-Free_Mutual_Self-Attention_Control_for_Consistent_Image_Synthesis_and_ICCV_2023_paper.html
+  project: https://github.com/TencentARC/MasaCtrl

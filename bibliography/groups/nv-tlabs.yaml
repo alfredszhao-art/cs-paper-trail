@@ -1,0 +1,10 @@
+name: NVIDIA Spatial Intelligence Lab
+aliases:
+- NVIDIA SIL
+- 英伟达空间智能实验室
+home: https://github.com/nv-tlabs
+papers:
+- paper: https://cvpr.thecvf.com/virtual/2025/poster/33729
+  project: https://github.com/nv-tlabs/3dgrut
+- paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/64986d86a17424eeac96b08a6d519059-Abstract.html
+  project: https://github.com/nv-tlabs/ATISS

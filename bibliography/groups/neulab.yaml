@@ -1,0 +1,12 @@
+name: NeuLab · CMU
+aliases:
+- 卡内基梅隆大学
+- Carnegie Mellon University
+home: https://github.com/neulab
+papers:
+- paper: https://aclanthology.org/2020.acl-main.249/
+  project: https://github.com/neulab/RIPPLe
+- paper: https://icml.cc/virtual/2022/poster/16305
+  project: https://github.com/neulab/knn-transformers
+- paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/e4d2b6e6fdeca3e60e0f1a62fee3d9dd-Abstract.html
+  project: https://github.com/neulab/BARTScore

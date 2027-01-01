@@ -1,0 +1,12 @@
+name: Locus Lab · CMU
+aliases:
+- 卡内基梅隆大学
+- Carnegie Mellon University
+home: https://github.com/locuslab
+papers:
+- paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/14c856c7a41297804de4c4890e846b25-Abstract-Conference.html
+  project: https://github.com/locuslab/wanda
+- paper: https://proceedings.neurips.cc/paper_files/paper/2020/hash/3812f9a59b634c2a9c574610eaba5bed-Abstract.html
+  project: https://github.com/locuslab/mdeq
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3e4a38f228427ab819ba7899003a44b1-Abstract-Datasets_and_Benchmarks_Track.html
+  project: https://github.com/locuslab/open-unlearning

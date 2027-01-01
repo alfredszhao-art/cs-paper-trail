@@ -12,6 +12,8 @@
 
 [SRI 主报告最初录用的论文](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=progress&cohort=sri-iclr-2027-accepted) · [全部 ICLR 2027 档案](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress&venue=ICLR&year=2027)。在案件进展页并排查看疑点、回应和处置，展开可查原文与时间线。可多选状态，每案只计一次。[判定依据](STANDARDS.md#案件进展)
 
+**按作者和课题组查论文**　[首页](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh)可选择多个合著署名，或用课题组简称和中文别名筛选。姓名按文字匹配，课题组关联附论文目录或项目页。同名和共同署名不能确定个人身份或责任。[查询示例及数据来源](bibliography/README.md)
+
 ## 参与
 
 **看到一条帖子，直接贴链接即可。** 在[搜索页](https://alfredszhao-art.github.io/cs-paper-trail/)粘贴公开链接可以先查重。没有结果时可把链接带入投稿表单。维护者也可[直接收录](leads/README.md)，无需预先开 Issue 或复算。[查看 OmniSpatial 示例](https://alfredszhao-art.github.io/cs-paper-trail/?case=L-c62816e9b9ca)

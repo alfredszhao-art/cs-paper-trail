@@ -1,0 +1,2700 @@
+- paper: https://proceedings.neurips.cc/paper/2020/hash/e2ef524fbf3d9fe611d5a8e90fefdc9c-Abstract.html
+  authors:
+  - Allan Jabri
+  - Andrew Owens
+  - Alexei Efros
+  source: https://proceedings.neurips.cc/paper_files/paper/2020/hash/e2ef524fbf3d9fe611d5a8e90fefdc9c-Abstract.html
+- paper: https://proceedings.neurips.cc/paper_files/paper/2020/hash/288cd2567953f06e460a33951f55daaf-Abstract.html
+  authors:
+  - Jordan Ash
+  - Ryan P. Adams
+- paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/05546b0e38ab9175cd905eebcc6ebb76-Abstract.html
+  authors:
+  - Albert Gu
+  - Isys Johnson
+  - Karan Goel
+  - Khaled Saab
+  - Tri Dao
+  - Atri Rudra
+  - Christopher Ré
+- paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/2b6921f2c64dee16ba21ebf17f3c2c92-Abstract.html
+  authors:
+  - Yixin Wang
+  - David M. Blei
+  - John P. Cunningham
+- paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/4079016d940210b4ae9ae7d41c4a2065-Abstract.html
+  authors:
+  - David Abel
+  - Will Dabney
+  - Anna Harutyunyan
+  - Mark K Ho
+  - Michael L. Littman
+  - Doina Precup
+  - Satinder P. Singh
+- paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/8171ac2c5544a5cb54ac0f38bf477af4-Abstract.html
+  authors:
+  - Trenton Bricken
+  - Cengiz Pehlevan
+- paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/84f7e69969dea92a925508f7c1f9579a-Abstract.html
+  authors:
+  - Abhin Shah
+  - Devavrat Shah
+  - Gregory Wornell
+- paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/f6185f0ef02dcaec414a3171cd01c697-Abstract.html
+  authors:
+  - Boris Knyazev
+  - Michal Drozdzal
+  - Graham W. Taylor
+  - Adriana Romero Soriano
+- paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/ffbd6cbb019a1413183c8d08f2929307-Abstract.html
+  authors:
+  - Zhuo Wang
+  - Wei Zhang
+  - Ning Liu
+  - Jianyong Wang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/2f89a23a19d1617e7fb16d4f7a049ce2-Abstract-Conference.html
+  authors:
+  - Wei Lu
+  - Qifeng Wu
+  - Jixian Zhang
+  - Jiahua Rao
+  - Chengtao Li
+  - Shuangjia Zheng
+- paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/a46156bd3579c3b268108ea6aca71d13-Abstract-Conference.html
+  authors:
+  - Yujing Wang
+  - Yingyan Hou
+  - Haonan Wang
+  - Ziming Miao
+  - Shibin Wu
+  - Qi Chen
+  - Yuqing Xia
+  - Chengmin Chi
+  - Guoshuai Zhao
+  - Zheng Liu
+  - Xing Xie
+  - Hao Sun
+  - Weiwei Deng
+  - Qi Zhang
+  - Mao Yang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/aec870a6772336c15dac992c16f2e7c9-Abstract-Datasets_and_Benchmarks.html
+  authors:
+  - Andy Zou
+  - Tristan Xiao
+  - Ryan Jia
+  - Joe Kwon
+  - Mantas Mazeika
+  - Richard Li
+  - Dawn Song
+  - Jacob Steinhardt
+  - Owain Evans
+  - Dan Hendrycks
+- paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/b1e7f61f40d68b2177857bfcb195a507-Abstract-Conference.html
+  authors:
+  - Ravid Shwartz-Ziv
+  - Micah Goldblum
+  - Hossein Souri
+  - Sanyam Kapoor
+  - Chen Zhu
+  - Yann LeCun
+  - Andrew G Wilson
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/3ef61f7e4afacf9a2c5b71c726172b86-Abstract-Conference.html
+  authors:
+  - Xueyan Zou
+  - Jianwei Yang
+  - Hao Zhang
+  - Feng Li
+  - Linjie Li
+  - Jianfeng Wang
+  - Lijuan Wang
+  - Jianfeng Gao
+  - Yong Jae Lee
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/622afc4edf2824a1b6aaf5afe153fa93-Abstract-Conference.html
+  authors:
+  - Heng Wang
+  - Shangbin Feng
+  - Tianxing He
+  - Zhaoxuan Tan
+  - Xiaochuang Han
+  - Yulia Tsvetkov
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/81b8390039b7302c909cb769f8b6cd93-Abstract-Conference.html
+  authors:
+  - Kenneth Li
+  - Oam Patel
+  - Fernanda Viégas
+  - Hanspeter Pfister
+  - Martin Wattenberg
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/83fc8fab1710363050bbd1d4b8cc0021-Abstract-Datasets_and_Benchmarks.html
+  authors:
+  - Jinyang Li
+  - Binyuan Hui
+  - Ge Qu
+  - Jiaxi Yang
+  - Binhua Li
+  - Bowen Li
+  - Bailin Wang
+  - Bowen Qin
+  - Ruiying Geng
+  - Nan Huo
+  - Xuanhe Zhou
+  - Chenhao Ma
+  - Guoliang Li
+  - Kevin Chang
+  - Fei Huang
+  - Reynold Cheng
+  - Yongbin Li
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/9098e2901b4eb54772f83535f89cb8ac-Abstract-Conference.html
+  authors:
+  - Haochen Wang
+  - Junsong Fan
+  - Yuxi Wang
+  - Kaiyou Song
+  - Tong Wang
+  - ZHAO-XIANG ZHANG
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/a8c893712cb7858e49631fb03c941f8d-Abstract-Conference.html
+  authors:
+  - Ke Yi
+  - Yansen Wang
+  - Kan Ren
+  - Dongsheng Li
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/c6ec1844bec96d6d32ae95ae694e23d8-Abstract-Datasets_and_Benchmarks.html
+  authors:
+  - Yuzhen Huang
+  - Yuzhuo Bai
+  - Zhihao Zhu
+  - Junlei Zhang
+  - Jinghan Zhang
+  - Tangjun Su
+  - Junteng Liu
+  - Chuancheng Lv
+  - Yikai Zhang
+  - jiayi lei
+  - Yao Fu
+  - Maosong Sun
+  - Junxian He
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/09887fac6cb071922e870090ce32aeff-Abstract-Conference.html
+  authors:
+  - Reuben Adams
+  - John Shawe-Taylor
+  - Benjamin Guedj
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/0fd489e5e393f61b355be86ed4c24a54-Abstract-Conference.html
+  authors:
+  - Taira Tsuchiya
+  - Shinji Ito
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/12143893d9d37c3569dda800b95cabd9-Abstract-Conference.html
+  authors:
+  - Ke Liang
+  - Yue Liu
+  - Hao Li
+  - Lingyuan Meng
+  - Suyuan Liu
+  - Siwei Wang
+  - Sihang Zhou
+  - Xinwang Liu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/128911cc894d57bcae78074a9551c132-Abstract-Conference.html
+  authors:
+  - Haixiang Sun
+  - Ye Shi
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/15add6732964d5b1f0954058bf3ccc88-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Chu'nan Liu
+  - Lilian Denzler
+  - Yihong Chen
+  - Andrew Martin
+  - Brooks Paige
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/1704ddd0bb89f159dfe609b32c889995-Abstract-Conference.html
+  authors:
+  - Hao Bai
+  - Yifei Zhou
+  - Mert Cemri
+  - Jiayi Pan
+  - Alane Suhr
+  - Sergey Levine
+  - Aviral Kumar
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/170dc3e41f2d03e327e04dbab0fccbfb-Abstract-Conference.html
+  authors:
+  - Miao Lu
+  - Han Zhong
+  - Tong Zhang
+  - Jose Blanchet
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/17d25665bf6f46b7b3d32bd5cad3cbb2-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Boris Repasky
+  - Anthony Dick
+  - Ehsan Abbasnejad
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/17fc467c11997914127c001fdc801bea-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Junyu Lu
+  - Bo Xu
+  - Xiaokun Zhang
+  - Hongbo Wang
+  - Haohao Zhu
+  - Dongyu Zhang
+  - Liang Yang
+  - Hongfei Lin
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/1bf4cad47f5a54c98fbe7d10516ebf77-Abstract-Conference.html
+  authors:
+  - Walter Simoncini
+  - Spyros Gidaris
+  - Andrei Bursuc
+  - Yuki M. Asano
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/1e1cf05517b959c1ce5934734efc421b-Abstract-Conference.html
+  authors:
+  - Hoang Phuc Hau Luu
+  - Hanlin Yu
+  - Bernardo Williams
+  - Petrus Mikkola
+  - Marcelo Hartmann
+  - Kai Puolamäki
+  - Arto Klami
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/1e6dcc16ffa7ced2228d1f2fdc8b5adf-Abstract-Conference.html
+  authors:
+  - Shreyas Chaudhari
+  - Ameet Deshpande
+  - Bruno Castro da Silva
+  - Philip S. Thomas
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/21a7b312c42af86b3cd17a26a8ec499e-Abstract-Conference.html
+  authors:
+  - Jingdi Chen
+  - Hanhan Zhou
+  - Yongsheng Mei
+  - Carlee Joe-Wong
+  - Gina Adam
+  - Nathaniel D. Bastian
+  - Tian Lan
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/2cd36d327f33d47b372d4711edd08de0-Abstract-Conference.html
+  authors:
+  - Benedikt Alkin
+  - Andreas Fürst
+  - Simon Schmid
+  - Lukas Gruber
+  - Markus Holzleitner
+  - Johannes Brandstetter
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/36850592258c8c41cecdaa3dea5ff7de-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Minyang Tian
+  - Luyu Gao
+  - Shizhuo Dylan Zhang
+  - Xinan Chen
+  - Cunwei Fan
+  - Xuefei Guo
+  - Roland Haas
+  - Pan Ji
+  - Kittithat Krongchon
+  - Yao Li
+  - Shengyan Liu
+  - Di Luo
+  - Yutao Ma
+  - Hao Tong
+  - Kha Trinh
+  - Chenyu Tian
+  - Zihan Wang
+  - Bohao Wu
+  - Yanyu Xiong
+  - Shengzhu Yin
+  - Minhui Zhu
+  - Kilian Lieret
+  - Yanxin Lu
+  - Genglin Liu
+  - Yufeng Du
+  - Tianhua Tao
+  - Ofir Press
+  - Jamie Callan
+  - Eliu Huerta
+  - Hao Peng
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/39a746f507dc5087bd85cc39ded8c52f-Abstract-Conference.html
+  authors:
+  - Michael Luo
+  - Justin Wong
+  - Brandon Trabucco
+  - Yanping Huang
+  - Joseph E. Gonzalez
+  - Zhifeng Chen
+  - Ruslan Salakhutdinov
+  - Ion Stoica
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/460e1f983103d38832e6c79cbaa91471-Abstract-Conference.html
+  authors:
+  - Rui Yang
+  - Jie Wang
+  - Guoping Wu
+  - Bin Li
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/49fb58cfd482a33619d48a5c5910cf3c-Abstract-Conference.html
+  authors:
+  - Michal Balcerak
+  - Tamaz Amiranashvili
+  - Andreas Wagner
+  - Jonas Weidner
+  - Petr Karnakov
+  - Johannes C. Paetzold
+  - Ivan Ezhov
+  - Petros Koumoutsakos
+  - Benedikt Wiestler
+  - Bjoern Menze
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/4ae7d78ebbe48f772e31c5c3fcc04c43-Abstract-Conference.html
+  authors:
+  - Shaoqi Wang
+  - Chunjie Yang
+  - Siwei Lou
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/4b06cdddb1cde6624c0be1465c7b800f-Abstract-Conference.html
+  authors:
+  - Xiaoyi Dong
+  - Pan Zhang
+  - Yuhang Zang
+  - Yuhang Cao
+  - Bin Wang
+  - Linke Ouyang
+  - Songyang Zhang
+  - Haodong Duan
+  - Wenwei Zhang
+  - Yining Li
+  - Hang Yan
+  - Yang Gao
+  - Zhe Chen
+  - Xinyue Zhang
+  - Wei Li
+  - Jingwen Li
+  - Wenhai Wang
+  - Kai Chen
+  - Conghui He
+  - Xingcheng Zhang
+  - Jifeng Dai
+  - Yu Qiao
+  - Dahua Lin
+  - Jiaqi Wang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/4dd0a016d7d253d02473e4778414ab0b-Abstract-Conference.html
+  authors:
+  - Michael S. Yao
+  - Yimeng Zeng
+  - Hamsa Bastani
+  - Jacob Gardner
+  - James C. Gee
+  - Osbert Bastani
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/53f2c82c6b165a963b353194113ee71e-Abstract-Conference.html
+  authors:
+  - Timothy Chu
+  - Josh Alman
+  - Gary Miller
+  - Shyam Narayanan
+  - Mark Sellke
+  - Zhao Song
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/54ece32fe923c26b3de15d0da182e008-Abstract-Conference.html
+  authors:
+  - Andong Wang
+  - Yuning Qiu
+  - Mingyuan Bai
+  - Zhong Jin
+  - Guoxu Zhou
+  - Qibin Zhao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/6c49d2ad55e50c5ebc1002fdc50e48e5-Abstract-Conference.html
+  authors:
+  - Benjamin Eysenbach
+  - Vivek Myers
+  - Ruslan Salakhutdinov
+  - Sergey Levine
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/6ed5bf446f59e2c6646d23058c86424b-Abstract-Conference.html
+  authors:
+  - Mingtian Tan
+  - Mike A. Merrill
+  - Vinayak Gupta
+  - Tim Althoff
+  - Thomas Hartvigsen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/71d9a840a7f04339ca271c10a0f4fbd4-Abstract-Conference.html
+  authors:
+  - Alessandro Betti
+  - Marco Gori
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/796076672b00f54fb01d05a2e5fde363-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Haoyu Geng
+  - Hang Ruan
+  - Runzhong Wang
+  - Yang Li
+  - Yang Wang
+  - Lei Chen
+  - Junchi Yan
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/7d60f19a8e5766910fd1798dc953869a-Abstract-Conference.html
+  authors:
+  - Ziquan Wei
+  - Tingting Dan
+  - Jiaqi Ding
+  - Guorong Wu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/8678da90126aa58326b2fc0254b33a8c-Abstract-Conference.html
+  authors:
+  - Terufumi Morishita
+  - Gaku Morio
+  - Atsuki Yamaguchi
+  - Yasuhiro Sogawa
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Edoardo Debenedetti
+  - Jie Zhang
+  - Mislav Balunovic
+  - Luca Beurer-Kellner
+  - Marc Fischer
+  - Florian Tramèr
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/984dd3db213db2d1454a163b65b84d08-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Sahar Abdelnabi
+  - Amr Gomaa
+  - Sarath Sivaprasad
+  - Lea Schönherr
+  - Mario Fritz
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/990488efad2c59c619d2b1006a1986d9-Abstract-Conference.html
+  authors:
+  - Jiahao Lu
+  - Jiacheng Deng
+  - Ruijie Zhu
+  - Yanzhe Liang
+  - Wenfei Yang
+  - Tianzhu Zhang
+  - Xu Zhou
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/ab7e02fd60e47e2a379d567f6b54f04e-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Pengcheng Chen
+  - Jin Ye
+  - Guoan Wang
+  - Yanjun Li
+  - Zhongying Deng
+  - Wei Li
+  - Tianbin Li
+  - Haodong Duan
+  - Ziyan Huang
+  - Yanzhou Su
+  - Benyou Wang
+  - Shaoting Zhang
+  - Bin Fu
+  - Jianfei Cai
+  - Bohan Zhuang
+  - Eric J Seibel
+  - Yu Qiao
+  - Junjun He
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/b3ac808c09f98444090a8f6c2d4bd1dc-Abstract-Conference.html
+  authors:
+  - Zhihai Wang
+  - Jie Wang
+  - Qingyue Yang
+  - Yinqi Bai
+  - Xing Li
+  - Lei Chen
+  - Jianye Hao
+  - Mingxuan Yuan
+  - Bin Li
+  - Yongdong Zhang
+  - Feng Wu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/b736c4b0b38876c9249db9bd900c1a86-Abstract-Conference.html
+  authors:
+  - Giannis Daras
+  - Weili Nie
+  - Karsten Kreis
+  - Alexandros G. Dimakis
+  - Morteza Mardani
+  - Nikola B. Kovachki
+  - Arash Vahdat
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/b8adf038ba1da7a58afa2f88f0f0fb8e-Abstract-Conference.html
+  authors:
+  - Jiachen Lian
+  - Xuanru Zhou
+  - Zoe Ezzes
+  - Jet Vonk
+  - Brittany Morin
+  - David Baquirin
+  - Zachary Miller
+  - Maria Luisa Gorno Tempini
+  - Gopala Anumanchipalli
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/bfa629625fd35bf5b880df464b584a57-Abstract-Conference.html
+  authors:
+  - Rajat Modi
+  - Yogesh Singh Rawat
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/c1ab28d0fe0bfb53067a1af7e578cd7d-Abstract-Conference.html
+  authors:
+  - Hyosoon Jang
+  - Yunhui Jang
+  - Minsu Kim
+  - Jinkyoo Park
+  - Sungsoo Ahn
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/cd4b49379efac6e84186a3ffce108c37-Abstract-Conference.html
+  authors:
+  - Renze Chen
+  - Zhuofeng Wang
+  - Beiquan Cao
+  - Tong Wu
+  - Size Zheng
+  - Xiuhong Li
+  - Xuechao Wei
+  - Shengen Yan
+  - Meng Li
+  - Yun Liang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/d06c529fe328638e6ce420b89999f636-Abstract-Conference.html
+  authors:
+  - Romain Ilbert
+  - Malik Tiomoko
+  - Cosme Louart
+  - Ambroise Odonnat
+  - Vasilii Feofanov
+  - Themis Palpanas
+  - Ievgen Redko
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/d4ab6d24758a0fe33604e1f4224ceea1-Abstract-Conference.html
+  authors:
+  - Yancheng Wang
+  - Rajeev Goel
+  - Utkarsh Nath
+  - Alvin C. Silva
+  - Teresa Wu
+  - Yingzhen Yang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/d5a1f97d2b922da92e880d13b7d2bf02-Abstract-Conference.html
+  authors:
+  - Javier González
+  - Aditya V. Nori
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/d6520fa7f71dc8e09ed5939a60a64218-Abstract-Conference.html
+  authors:
+  - Jianqiao Zhang
+  - Caifeng Shan
+  - Jungong Han
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/d758d7c0a88d741c8ca4637579c9df87-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Polina Turishcheva
+  - Paul G. Fahey
+  - Michaela Vystrčilová
+  - Laura Hansel
+  - Rachel Froebe
+  - Kayla Ponder
+  - Yongrong Qiu
+  - Konstantin F. Willeke
+  - Mohammad Bashiri
+  - Ruslan Baikulov
+  - Yu Zhu
+  - Lei Ma
+  - Shan Yu
+  - Tiejun Huang
+  - Bryan M. Li
+  - Wolf De Wulf
+  - Nina Kudryashova
+  - Matthias H. Hennig
+  - Nathalie L. Rochefort
+  - Arno Onken
+  - Eric Wang
+  - Zhiwei Ding
+  - Andreas S. Tolias
+  - Fabian H. Sinz
+  - Alexander S. Ecker
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/da36187b68fb72c3fe1c0eaec638221c-Abstract-Conference.html
+  authors:
+  - Junfeng Guo
+  - Yiming Li
+  - Ruibo Chen
+  - Yihan Wu
+  - Chenxi Liu
+  - Heng Huang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/de85d3cff8512f72fd50b862979f1731-Abstract-Conference.html
+  authors:
+  - Ashwin De Silva
+  - Rahul Ramesh
+  - Rubing Yang
+  - Siyu Yu
+  - Joshua T. Vogelstein
+  - Pratik Chaudhari
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/eced4a5fbc776e81b45e2f72447f0164-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - M. Maruf
+  - Arka Daw
+  - Kazi Sajeed Mehrab
+  - Harish Babu Manogaran
+  - Abhilash Neog
+  - Medha Sawhney
+  - Mridul Khurana
+  - James P. Balhoff
+  - Yasin Bakış
+  - Bahadir Altintas
+  - Matthew J Thompson
+  - Elizabeth G Campolongo
+  - Josef C. Uyeda
+  - Hilmar Lapp
+  - Henry L. Bart Jr.
+  - Paula M. Mabee
+  - Yu Su
+  - Wei-Lun Chao
+  - Charles Stewart
+  - Tanya Berger-Wolf
+  - Wasila Dahdul
+  - Anuj Karpatne
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/f0430903a14db90e5ce96f101902d6d7-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Arian Prabowo
+  - Xiachong Lin
+  - Imran Razzak
+  - Hao Xue
+  - Emily W. Yap
+  - Matthew Amos
+  - Flora D. Salim
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/f2b86cbc0b3e31dd001aeb516afbe1e2-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Zehui Li
+  - Vallijah Subasri
+  - Guy-Bart Stan
+  - Yiren Zhao
+  - Bo Wang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/fae2e63d2ffd3e67d238b5a372febc9b-Abstract-Conference.html
+  authors:
+  - Zeren Xiong
+  - Zedong Zhang
+  - Zikun Chen
+  - Shuo Chen
+  - Xiang Li
+  - Gan Sun
+  - Jian Yang
+  - Jun Li
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/fb23cf87a9e04d7677b73c47acd060ef-Abstract-Conference.html
+  authors:
+  - Yao Lai
+  - Jinxin Liu
+  - David Z. Pan
+  - Ping Luo
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/fe61e76998bbe3db53a6a48fa58207e9-Abstract-Conference.html
+  authors:
+  - Pengyu Chen
+  - Xu Shi
+  - Rujun Jiang
+  - Jiulin Wang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/007f4927e60699392425f267d43f0940-Abstract-Conference.html
+  authors:
+  - Nianzu Yang
+  - Songlin Jiang
+  - Jian Ma
+  - Huaijin Wu
+  - Shuangjia Zheng
+  - Wengong Jin
+  - Junchi Yan
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/02304777276646a8ae7aebaf7a56e6b0-Abstract-Conference.html
+  authors:
+  - Reza Ramezanpour
+  - Victor Manuel Tenorio Gomez
+  - Antonio G. Marques
+  - Ashutosh Sabharwal
+  - Santiago Segarra
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/027613d38d7a8bc9e42ee862fcced7ea-Abstract-Conference.html
+  authors:
+  - Xiaorui Wu
+  - Fei Li
+  - Xiaofeng Mao
+  - Xin Zhang
+  - Li Zheng
+  - Yuxiang Peng
+  - Chong Teng
+  - Donghong Ji
+  - Zhuang Li
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/02ff2906a49d985808e7ba8798b9f9cd-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Shengyuan Liu
+  - Boyun Zheng
+  - Wenting Chen
+  - Zhihao Peng
+  - Zhenfei Yin
+  - Jing Shao
+  - Jiancong Hu
+  - Yixuan Yuan
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0821a1413339bf79ba01876783d95c53-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Nibir Chandra Mandal
+  - Oishee Bintey Hoque
+  - Mandy Wilson
+  - Samarth Swarup
+  - Sayjro Nouwakpo
+  - Abhijin Adiga
+  - Madhav Marathe
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/09d320a5b92d74bbde3d0c4f52e680a9-Abstract-Conference.html
+  authors:
+  - Thomas Decker
+  - Volker Tresp
+  - Florian Buettner
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0a7872c9d3ce6792d033d3b0d044ba8a-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Youliang Yuan
+  - Wenxiang Jiao
+  - Yuejin Xie
+  - Chihao Shen
+  - Menghan Tian
+  - Wenxuan Wang
+  - Jen-Tse Huang
+  - Pinjia He
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0ba7a9cf188089693eff454ac865c821-Abstract-Conference.html
+  authors:
+  - Jueyu Chen
+  - Wantao Wen
+  - Yeqiang Wang
+  - Erliang Lin
+  - Yemin Wang
+  - Yuheng Jia
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0ca819b3e8126e19a008c38cd0c371ea-Abstract-Conference.html
+  authors:
+  - Quentin Bertrand
+  - Anne Gagneux
+  - Mathurin Massias
+  - Rémi Emonet
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0d1635dfa43efe7477f9b6dab3168fd8-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Anass El Aouni
+  - Quentin Gaudel
+  - J. Emmanuel Johnson
+  - REGNIER Charly
+  - Julien Le Sommer
+  - Simon van Gennip
+  - ronan fablet
+  - Marie Drevillon
+  - Yann DRILLET
+  - Pierre Le Traon
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0d781fa5f639bf2caf728a68e9678362-Abstract-Conference.html
+  authors:
+  - Adrian Łańcucki
+  - Konrad Staniszewski
+  - Piotr Nawrot
+  - Edoardo Maria Ponti
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0dcf291aaf56ec02f9fb9855f7ede57f-Abstract-Conference.html
+  authors:
+  - Shibin Mei
+  - Bingbing Ni
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0e29b70a7836581919add7f8f622dd2c-Abstract-Conference.html
+  authors:
+  - Mae Younes
+  - Adnane Boukhayma
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0ee4999d856dc51b6e97b2853e69e9ea-Abstract-Conference.html
+  authors:
+  - Rishwanth Raghu
+  - Axel Levy
+  - Gordon Wetzstein
+  - Ellen D. Zhong
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1021014b8c5a9008fc245736a1b73d7e-Abstract-Conference.html
+  authors:
+  - Sagnik Bhattacharya
+  - Abhiram Gorle
+  - Ahsan Bilal
+  - Connor Ding
+  - Amit Kumar Singh Yadav
+  - Tsachy Weissman
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/10d7ed715f25deb1f7273184da44ff04-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Zimeng Huang
+  - Jinxin Ke
+  - Xiaoxuan Fan
+  - Yufeng Yang
+  - Yang Liu
+  - Liu Zhonghan
+  - Zedi Wang
+  - Junteng Dai
+  - Haoyi Jiang
+  - Yuyu Zhou
+  - Keze Wang
+  - Ziliang Chen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/124343e4e4097fe8746dc54fb9fb8000-Abstract-Conference.html
+  authors:
+  - Jingwen Cheng
+  - Ruikun Li
+  - Huandong Wang
+  - Yong Li
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1336245d8430ff3e3c8a7b67d1a2fcc4-Abstract-Conference.html
+  authors:
+  - Chaochen Gao
+  - Xing W
+  - Zijia Lin
+  - Debing Zhang
+  - Songlin Hu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/15389039ccef67b6bed9b2df8414400f-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Mucong Ding
+  - Bang An
+  - Tahseen Rabbani
+  - Chenghao Deng
+  - Anirudh Satheesh
+  - Souradip Chakraborty
+  - Mehrdad Saberi
+  - Yuxin Wen
+  - Kyle Sang
+  - Aakriti Agrawal
+  - Xuandong Zhao
+  - Mo Zhou
+  - Mary-Anne Hartley
+  - Lei Li
+  - Yu-Xiang Wang
+  - Vishal M. Patel
+  - Soheil Feizi
+  - Tom Goldstein
+  - Furong Huang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/154743e7e9688cf77db5ee75807bda82-Abstract-Conference.html
+  authors:
+  - Haifan Gong
+  - Xuanye Zhang
+  - Ruifei Zhang
+  - Yun Su
+  - Zhuo Li
+  - Yuhao Du
+  - Anningzhe Gao
+  - Xiang Wan
+  - Haofeng Li
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/15d15045f93b44d933a260b249608d43-Abstract-Conference.html
+  authors:
+  - Nimrod Berman
+  - Ilan Naiman
+  - Moshe Eliasof
+  - Hedi Zisling
+  - Omri Azencot
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/16d7f6d987a1d168eaf060e25fe9801b-Abstract-Conference.html
+  authors:
+  - Andrea Dunn Beltran
+  - Daniel Rho
+  - Marc Niethammer
+  - Roni Sengupta
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1add4b4f8373c64504cfe4a3054700a1-Abstract-Conference.html
+  authors:
+  - Lukas Aichberger
+  - Alasdair Paren
+  - Guohao Li
+  - Philip H.S. Torr
+  - Yarin Gal
+  - Adel Bibi
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1ae5c1db7569a6c2f395020765b119a4-Abstract-Position_Paper_Track.html
+  authors:
+  - Josu Eguíluz
+  - Axel Brando
+  - Migle Laukyte
+  - Marc Serra-Vidal
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b0b960eb7114bc3c53d17ae9c95362d-Abstract-Conference.html
+  authors:
+  - Alexander Long
+  - Chamin P Hewa Koneputugodage
+  - Thalaiyasingam Ajanthan
+  - Yan Zuo
+  - Gil Avraham
+  - Violetta Shevchenko
+  - Hadi Mohaghegh Dolatabadi
+  - Sameera Ramasinghe
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b331c20064e37e204a5bcd12481bfac-Abstract-Conference.html
+  authors:
+  - Ali Gorji
+  - Andisheh Amrollahi
+  - Andreas Krause
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b558190825286a3defcc78d02fa2189-Abstract-Conference.html
+  authors:
+  - Harsh Poonia
+  - Felix Divo
+  - Kristian Kersting
+  - Devendra Singh Dhami
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b71649968436c64a765e469ab6b615c-Abstract-Conference.html
+  authors:
+  - Biswadeep Chakraborty
+  - Saibal Mukhopadhyay
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1c10d0c087c14689628124bbc8fa69f6-Abstract-Conference.html
+  authors:
+  - Dmitriy Shopkhoev
+  - Ammar Ali
+  - Magauiya Zhussip
+  - Valentin Malykh
+  - Stamatios Lefkimmiatis
+  - Nikos Komodakis
+  - Sergey Zagoruyko
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1d9a43752c2819e03967c5c1b708169c-Abstract-Conference.html
+  authors:
+  - Christian Internò
+  - Robert Geirhos
+  - Markus Olhofer
+  - Sunny Liu
+  - Barbara Hammer
+  - David Klindt
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1e4b1dfc7c396205490ac8db2341f3cd-Abstract-Conference.html
+  authors:
+  - WEI-KAI CHANG
+  - Rajiv Khanna
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1f04bedf43be0ee5be9d0d42123069dc-Abstract-Conference.html
+  authors:
+  - Ahmet Berke Gökmen
+  - Yiğit Ekin
+  - Bahri Batuhan Bilecen
+  - Aysegul Dundar
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/209204fee2a0c284d0277fbbec3d58bf-Abstract-Conference.html
+  authors:
+  - Yuhong Luo
+  - Austin Hoag
+  - Xintong Wang
+  - Philip S. Thomas
+  - Przemyslaw Grabowicz
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/20a917f77773ac0fa8bea2bdd6606b66-Abstract-Conference.html
+  authors:
+  - Yassine El Ouahidi
+  - Jonathan Lys
+  - Philipp Thölke
+  - Nicolas Farrugia
+  - Bastien Pasdeloup
+  - Vincent Gripon
+  - Karim Jerbi
+  - Giulia Lioi
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/21d69b221567b8f9c839b3d94c00f16d-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Noah Krever
+  - Jakub Cerny
+  - Moise Blanchard
+  - Christian Kroer
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/21f1c5bbf2519321c1bee9bfa9edcd46-Abstract-Conference.html
+  authors:
+  - Jang Hyun Cho
+  - Andrea Madotto
+  - Effrosyni Mavroudi
+  - Triantafyllos Afouras
+  - Tushar Nagarajan
+  - Muhammad Maaz
+  - Yale Song
+  - Tengyu Ma
+  - Shuming Hu
+  - Suyog Jain
+  - Miguel Martin
+  - Huiyu Wang
+  - Hanoona Bangalath
+  - Peize Sun
+  - Po-Yao Huang
+  - Daniel Bolya
+  - Nikhila Ravi
+  - Shashank Jain
+  - Tammy Stark
+  - Seungwhan Moon
+  - Babak Damavandi
+  - Vivian Lee
+  - Andrew Westbury
+  - Salman H Khan
+  - Philipp Kraehenbuehl
+  - Piotr Dollar
+  - Lorenzo Torresani
+  - Kristen Grauman
+  - Christoph Feichtenhofer
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2200571efe8d04361a0db245b4cdef73-Abstract-Conference.html
+  authors:
+  - Mario Morawski
+  - Anaïs Després
+  - Remi Rehm
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2235a8ce94c2c95ad5620ec1cb4f9990-Abstract-Conference.html
+  authors:
+  - Jiesong Liu
+  - Xipeng Shen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/22bbfc36cb32d0baf7cd1c832da6f5e9-Abstract-Conference.html
+  authors:
+  - Lequan Lin
+  - Dai Shi
+  - Andi Han
+  - Feng Chen
+  - Qiuzheng Chen
+  - Jiawen Li
+  - Zhaoyang Li
+  - Jiyuan Zhang
+  - Zhenbang Sun
+  - Junbin Gao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/236b6a814a1d2c0ff504ca7bf380f7ff-Abstract-Conference.html
+  authors:
+  - Xu Wan
+  - Chao Yang
+  - Cheng Yang
+  - Jie Song
+  - Mingyang Sun
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/237e2ebd57c7a6e868bf713933f899ea-Abstract-Conference.html
+  authors:
+  - Irene Wang
+  - Mostafa Elhoushi
+  - H Ekin Sumbul
+  - Samuel Hsia
+  - Daniel Jiang
+  - Newsha Ardalani
+  - Divya Mahajan
+  - Carole-Jean Wu
+  - Bilge Acun
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/23cf4f3fd33c2fb071fc40aee0ec2884-Abstract-Conference.html
+  authors:
+  - Zinan Zheng
+  - Yang Liu
+  - Jia Li
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2459ff8e62f8be569d91e870139e16dd-Abstract-Conference.html
+  authors:
+  - Qingyue Zhang
+  - Haohao Fu
+  - Guanbo Huang
+  - Yaoyuan Liang
+  - Chang Chu
+  - Tianren Peng
+  - Yanru Wu
+  - Qi Li
+  - Yang Li
+  - Shao-Lun Huang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/24b7e2d0ef3781a363911b9f2b1ba833-Abstract-Conference.html
+  authors:
+  - Yuanchuan Guo
+  - Jun Liu
+  - Huimin Cheng
+  - Ying Ma
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/254009e8d528f98764a060e877a1b01c-Abstract-Conference.html
+  authors:
+  - Yixiu Mao
+  - Yun Qu
+  - Qi Wang
+  - Xiangyang Ji
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/25b4bf80245772ca397cfe7b0d50b1a6-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Ankur Sinha
+  - Shobhit Arora
+  - Dhaval Pujara
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/25c592c5ae46736181075d3f3730709e-Abstract-Conference.html
+  authors:
+  - Baiyuan Chen
+  - Shinji Ito
+  - Masaaki Imaizumi
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/25c61012c845908bff2ea6223cdc6192-Abstract-Conference.html
+  authors:
+  - Yufan Zhuang
+  - Liyuan Liu
+  - Chandan Singh
+  - Jingbo Shang
+  - Jianfeng Gao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/26b29949d018e29dc59053511495ac8c-Abstract-Conference.html
+  authors:
+  - Mehdi Yazdani-Jahromi
+  - Ali Khodabandeh Yalabadi
+  - Ozlem Ozmen Garibay
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/28131b22fafebba500eb7bb02e3d5b59-Abstract-Conference.html
+  authors:
+  - ROBERT MC CARTHY
+  - Joey SKAF
+  - Luis Ibanez-Lissen
+  - Vasil Georgiev
+  - Connor Watts
+  - Hannes Whittingham
+  - Lorena Gonzalez-Manzano
+  - Cameron Tice
+  - Edward Young
+  - Puria Radmard
+  - David Lindner
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2842e92ac08a1e05aad9a90ff5255751-Abstract-Conference.html
+  authors:
+  - Daniel Tschernutter
+  - David Diego Castro
+  - Maciej Kasiński
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2970f58aedea1340b00c315696a36cf2-Abstract-Conference.html
+  authors:
+  - Yuanfan Li
+  - Yunwen Lei
+  - Zheng-Chu Guo
+  - Yiming Ying
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2b11f497dd931bbe14501ff39c48047b-Abstract-Conference.html
+  authors:
+  - Reda Marzouk
+  - Shahaf Bassan
+  - Guy Katz
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2b89783b68cdcfa7c8d7b08c09f47b2a-Abstract-Conference.html
+  authors:
+  - Ben Finkelshtein
+  - Ismail Ilkan Ceylan
+  - Michael Bronstein
+  - Ron Levie
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2dea235ca617af4afe4e1ac50d1d19ba-Abstract-Conference.html
+  authors:
+  - Yingcong Li
+  - Xiangyu Chang
+  - Muti Kara
+  - Xiaofeng Liu
+  - Amit K. Roy-Chowdhury
+  - Samet Oymak
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2e49934cac6cb8604b0c67cfa0828718-Abstract-Conference.html
+  authors:
+  - Ji Won Park
+  - Kyunghyun Cho
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2fed719c7af739e5a8615170629ed7fc-Abstract-Conference.html
+  authors:
+  - Luyang Zhang
+  - Cathy Jiao
+  - Beibei Li
+  - Chenyan Xiong
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/2ff3605c9e442d55156d99fe4f5f228d-Abstract-Conference.html
+  authors:
+  - Nicholas Boffi
+  - Michael Albergo
+  - Eric Vanden-Eijnden
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/30cdb8f140341beda5f7a8767a4b102d-Abstract-Conference.html
+  authors:
+  - Ivan Marisca
+  - Jacob Bamberger
+  - Cesare Alippi
+  - Michael Bronstein
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/30e15e5941ae0cdab7ef58cc8d59a4ca-Abstract-Conference.html
+  authors:
+  - DongJae Lee
+  - Jiwan Hur
+  - Jaehyun Choi
+  - Jaemyung Yu
+  - Junmo Kim
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/30e3b71658f476dfac3b32872cf49597-Abstract-Conference.html
+  authors:
+  - Patrick Lutz
+  - Aditya Gangrade
+  - Hadi Daneshmand
+  - Venkatesh Saligrama
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/368b5802665d8151a0e2e787bc4ccf94-Abstract-Conference.html
+  authors:
+  - Xi Ding
+  - Lei Wang
+  - Piotr Koniusz
+  - Yongsheng Gao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3768bb822e5c024b408dd930c4aafe67-Abstract-Conference.html
+  authors:
+  - Konstantinos Oikonomidis
+  - Jan Quan
+  - Panagiotis Patrinos
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/376b1b131609e764f687afca832e62b3-Abstract-Conference.html
+  authors:
+  - Li-Jun Zhao
+  - Zhen-Duo Chen
+  - Yongxin Wang
+  - Xin Luo
+  - Xin-Shun Xu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Abstract-Conference.html
+  authors:
+  - Jonas Geiping
+  - Sean McLeish
+  - Neel Jain
+  - John Kirchenbauer
+  - Siddharth Singh
+  - Brian Bartoldson
+  - Bhavya Kailkhura
+  - Abhinav Bhatele
+  - Tom Goldstein
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3b13a29a93c85055e82e3b69881ebb37-Abstract-Conference.html
+  authors:
+  - Ye Tian
+  - Angela McCarthy
+  - Gabriel Gomide
+  - Nancy Liddle
+  - Jedrzej Golebka
+  - Royce Chen
+  - Jeff Liebmann
+  - Kaveri Thakoor
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3c129892b4f9c8326aba665425a470c5-Abstract-Conference.html
+  authors:
+  - Shaocong Ma
+  - Heng Huang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3cb18c3c31ff1b77b97f4512abd5e4a6-Abstract-Conference.html
+  authors:
+  - Hao Zheng
+  - Shiyu Liang
+  - Yuting Zheng
+  - Chaofan Sun
+  - LEI BAI
+  - Enhui Liao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3e25d1aff47964c8409fd5c8dc0438d7-Abstract-Conference.html
+  authors:
+  - Xinsong Ma
+  - Jie Wu
+  - Weiwei Liu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3ef61f7e4afacf9a2c5b71c726172b86-Abstract-Conference.html
+  authors:
+  - Yidi Liu
+  - Xueyang Fu
+  - Jie Huang
+  - Jie Xiao
+  - Dong Li
+  - Wenlong Zhang
+  - LEI BAI
+  - Zheng-Jun Zha
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/3f28c4340f6172c94f28ad913e7c92a6-Abstract-Conference.html
+  authors:
+  - Ling Niu
+  - Xiaoji Zheng
+  - han wang
+  - Ziyuan Yang
+  - Chen Zheng
+  - Bokui Chen
+  - Jiangtao Gong
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html
+  authors:
+  - Shen Dong
+  - Shaochen Xu
+  - Pengfei He
+  - Yige Li
+  - Jiliang Tang
+  - Tianming Liu
+  - Hui Liu
+  - Zhen J. Xiang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/4431224d3762aa655f0aee4eaf04ff16-Abstract-Conference.html
+  authors:
+  - Inho Jeong
+  - Sunghyeon Woo
+  - Sol Namkung
+  - Dongsuk Jeon
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/44f9b7b8a39e67eca18600ec6d2c303c-Abstract-Conference.html
+  authors:
+  - Yingtao Zhang
+  - Diego Cerretti
+  - Jialin Zhao
+  - Wenjing Wu
+  - Ziheng Liao
+  - Umberto Michieli
+  - Carlo Vittorio Cannistraci
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/48cf767269db2bc2a0349d42315d2f87-Abstract-Conference.html
+  authors:
+  - Jiahuan Wang
+  - Yuxin Chen
+  - Jun Yu
+  - Guangming Lu
+  - Wenjie Pei
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/4927dd556ff6e49671e3a77ac1f12487-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Rachapun Rotrattanadumrong
+  - Carlo De Donno
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/4a81c1aad3064fb8243b8938a49ecca0-Abstract-Conference.html
+  authors:
+  - Yan Zhuang
+  - Jiawei Ren
+  - Xiaokang Ye
+  - Jianzhi Shen
+  - ruixuan zhang
+  - Tianai Yue
+  - Muhammad Faayez
+  - Xuhong He
+  - Xiyan Zhang
+  - Ziqiao Ma
+  - Lianhui Qin
+  - Zhiting Hu
+  - Tianmin Shu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/4dd1d9b841712bd37b833559f041530c-Abstract-Conference.html
+  authors:
+  - Herbert Woisetschläger
+  - Ryan Zhang
+  - Shiqiang Wang
+  - Hans Arno Jacobsen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/503acf8f49c96341cd5ae8458942a55c-Abstract-Conference.html
+  authors:
+  - Shayan Mohajer Hamidi
+  - Ben Liang
+  - EN-HUI YANG
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/50896572558e01d1c6ad28018210554c-Abstract-Position_Paper_Track.html
+  authors:
+  - Fan LIU
+  - Jindong Han
+  - Tengfei Lyu
+  - Weijia Zhang
+  - Zherui Yang
+  - Lu Dai
+  - Cancheng Liu
+  - Hao Liu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5236f6de5c7f15e76978a5c492966aa7-Abstract-Conference.html
+  authors:
+  - Hossein Adeli
+  - Sun Minni
+  - Nikolaus Kriegeskorte
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/53f1c3ec5df814b5aabe9ae88a29bb49-Abstract-Conference.html
+  authors:
+  - Beitao Chen
+  - Xinyu Lyu
+  - shengming yuan
+  - Jingkuan Song
+  - Hengtao Shen
+  - Lianli Gao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/54c15a3033686e7999aecd2740c5a7c4-Abstract-Conference.html
+  authors:
+  - Oren Neumann
+  - Claudius Gros
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/558da25ef295121e2d79209a95e45436-Abstract-Conference.html
+  authors:
+  - Haotian Luo
+  - Haiying He
+  - Yibo Wang
+  - Jinluan Yang
+  - Rui Liu
+  - Naiqiang Tan
+  - Xiaochun Cao
+  - Dacheng Tao
+  - Li Shen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/564ccf9de3a2a959d3d338889bad9d88-Abstract-Conference.html
+  authors:
+  - Paul Brunzema
+  - Sebastian Trimpe
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5679173c400b332796426e443ab5ea0d-Abstract-Conference.html
+  authors:
+  - Fengmiao Bian
+  - Jinyang ZHENG
+  - Ziyun Liu
+  - Jianzhou Luo
+  - Jian-Feng CAI
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/56e8943ecd44b67bbea2702b9117b858-Abstract-Conference.html
+  authors:
+  - Boyan Gao
+  - Xin Wang
+  - Yibo Yang
+  - David Clifton
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/581e1a06fa20f2c079dc5fb2db236335-Abstract-Conference.html
+  authors:
+  - Divyanshu Mishra
+  - Mohammadreza Salehi
+  - Pramit Saha
+  - Olga Patey
+  - Aris Papageorghiou
+  - Yuki Asano
+  - Alison Noble
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5917b49ca312f8cfcba2fd0c08843922-Abstract-Conference.html
+  authors:
+  - Minh H. Nguyen
+  - Chandrajit Bajaj
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/59b6ba30f798d034a739297e3acbf5ae-Abstract-Conference.html
+  authors:
+  - Ling Li
+  - Yao Zhou
+  - Yuxuan Liang
+  - Fugee Tsung
+  - Jiaheng Wei
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5b5618e7d061748267d74478b7c5b1ab-Abstract-Conference.html
+  authors:
+  - Kang Yang
+  - Gaofeng Dong
+  - Sijie Ji
+  - Wan Du
+  - Mani Srivastava
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5b5c175e4baf14726370604ca6552b0d-Abstract-Conference.html
+  authors:
+  - Xiyue Peng
+  - Hengquan Guo
+  - Jiawei Zhang
+  - Dongqing Zou
+  - Ziyu Shao
+  - Honghao Wei
+  - Xin Liu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5ca2e240108d09e213859ea7ef2324bb-Abstract-Conference.html
+  authors:
+  - Hai Duong
+  - David Shriver
+  - ThanhVu Nguyen
+  - Matthew Dwyer
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fcd540792da599adf1b932624e98f1f-Abstract-Conference.html
+  authors:
+  - Yaniv Nikankin
+  - Dana Arad
+  - Yossi Gandelsman
+  - Yonatan Belinkov
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/6030db5195150ac86d942186f4abdad8-Abstract-Conference.html
+  authors:
+  - jusheng zhang
+  - Yijia Fan
+  - Zimo Wen
+  - Jian Wang
+  - Keze Wang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/608fe7e32f7b773545cc1d656a0fdc98-Abstract-Conference.html
+  authors:
+  - Ruiqi Wang
+  - Hao Helen Zhang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/617ffb01ea5b57769b0d63d5e9fefd3f-Abstract-Conference.html
+  authors:
+  - Mudit Gaur
+  - Utsav Singh
+  - Amrit Singh Bedi
+  - Raghu Pasupathy
+  - Vaneet Aggarwal
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/61f527a737e4ba61f3e10d6c3f0c4b55-Abstract-Conference.html
+  authors:
+  - Wenbo Hu
+  - Yining Hong
+  - Yanjun Wang
+  - Leison Gao
+  - Zibu Wei
+  - Xingcheng Yao
+  - Nanyun Peng
+  - Yonatan Bitton
+  - Idan Szpektor
+  - Kai-Wei Chang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/654a49a2e6e71dfc7a8bbb06e0ed462c-Abstract-Conference.html
+  authors:
+  - Chenghao Liu
+  - Enming Liang
+  - Minghua Chen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/6599417a0b34d6ab7836cf86f8dd138c-Abstract-Conference.html
+  authors:
+  - Bo Wang
+  - Qinyuan Cheng
+  - Runyu Peng
+  - Rong Bao
+  - Peiji Li
+  - Qipeng Guo
+  - Linyang Li
+  - Zhiyuan Zeng
+  - Yunhua Zhou
+  - Xipeng Qiu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/659afd140447b7d50fadf8bde6a2240d-Abstract-Conference.html
+  authors:
+  - Frank Wan
+  - Fengyuan Ran
+  - Ruikang Zhang
+  - Wenke Huang
+  - Xuankun Rong
+  - Guibin Zhang
+  - Yuxin Wu
+  - Bo Du
+  - Mang Ye
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/679fcceef65c3d855aa885bd024542c1-Abstract-Conference.html
+  authors:
+  - Oleksii Furman
+  - Ulvi Movsum-zada
+  - Patryk Marszałek
+  - Maciej Zieba
+  - Marek Śmieja
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/67b87de31003d4f56e3312a2e04b479d-Abstract-Conference.html
+  authors:
+  - Chaehyun Kim
+  - Heeseong Shin
+  - Eunbeen Hong
+  - Heeji Yoon
+  - Anurag Arnab
+  - Paul Hongsuck Seo
+  - Sunghwan Hong
+  - Seungryong Kim
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/68eee66183a4db1ecfb32104402c77ae-Abstract-Conference.html
+  authors:
+  - Yisong Xiao
+  - Aishan Liu
+  - Siyuan Liang
+  - Zonghao Ying
+  - Xianglong Liu
+  - Dacheng Tao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/693e00827fd44bdfca210801fe1e6439-Abstract-Position_Paper_Track.html
+  authors:
+  - Zerui Cheng
+  - Stella Wohnig
+  - Ruchika Gupta
+  - Samiul Alam
+  - Tassallah Abdullahi
+  - João Alves Ribeiro
+  - Christian Nielsen-Garcia
+  - Saif Mir
+  - Siran Li
+  - Jason Orender
+  - Seyed Ali Bahrainian
+  - Daniel Kirste
+  - Aaron Gokaslan
+  - Carsten Eickhoff
+  - Ruben Wolff
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/69413f87e5a34897cd010ca698097d0a-Abstract-Conference.html
+  authors:
+  - Brian Moser
+  - Federico Raue
+  - Sebastian Palacio
+  - Stanislav Frolov
+  - Andreas Dengel
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/699764a822c79fc9e6018fcfa28f3d4c-Abstract-Conference.html
+  authors:
+  - Jasmine Bayrooti
+  - Sattar Vakili
+  - Amanda Prorok
+  - Carl Henrik Ek
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/6a8449c080c3d27e5e16995e82beaade-Abstract-Conference.html
+  authors:
+  - Tingting Dan
+  - Jiaqi Ding
+  - Guorong Wu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/6c5b82193c5d8e6aa5806239676ddc97-Abstract-Conference.html
+  authors:
+  - Mehrdad Noori
+  - David OSOWIECHI
+  - Gustavo Vargas Hakim
+  - Ali Bahri
+  - Moslem Yazdanpanah
+  - Sahar Dastani
+  - Farzad Beizaee
+  - Ismail Ayed
+  - Christian Desrosiers
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/6ce9d51dded7dac82b3b4d3dbb1d73bc-Abstract-Conference.html
+  authors:
+  - Chaoyou Fu
+  - Haojia Lin
+  - Xiong Wang
+  - yifan zhang
+  - Yunhang Shen
+  - Xiaoyu Liu
+  - Haoyu Cao
+  - Zuwei Long
+  - Heting Gao
+  - Ke Li
+  - Long MA
+  - Xiawu Zheng
+  - Rongrong Ji
+  - Xing Sun
+  - Caifeng Shan
+  - Ran He
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/70962e5d6c772e2d32eee3386a3a4d87-Abstract-Conference.html
+  authors:
+  - Chantal Shaib
+  - Vinith Suriyakumar
+  - Byron Wallace
+  - Marzyeh Ghassemi
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/70fb27f33beefef137e09bbd875c28ad-Abstract-Conference.html
+  authors:
+  - Cécile Rousseau
+  - Tobia Boschi
+  - Giandomenico Cornacchia
+  - Dhaval Salwala
+  - Alessandra Pascale
+  - Juan Moreno
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/71c3e197a92b9f31aec4bc9173d68069-Abstract-Position_Paper_Track.html
+  authors:
+  - Ruoxi Jia
+  - Luis Oala
+  - Wenjie Xiong
+  - Suqin Ge
+  - Jiachen (Tianhao) Wang
+  - Feiyang Kang
+  - Dawn Song
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/72295bbd1260b40a0e26952e1531dbfe-Abstract-Conference.html
+  authors:
+  - Cong Wang
+  - Zexuan Deng
+  - Zhiwei Jiang
+  - Yafeng Yin
+  - Fei Shen
+  - Zifeng Cheng
+  - Shiping Ge
+  - Shiwei Gan
+  - Qing Gu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/727855c31df8821fd18d41c23daebf10-Abstract-Conference.html
+  authors:
+  - Manjie Xu
+  - Xinyi Yang
+  - Jiayu Zhan
+  - Wei Liang
+  - Chi Zhang
+  - Yixin Zhu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/746d2254f6892f3badadb07cc9c0f0da-Abstract-Conference.html
+  authors:
+  - Idan Barnea
+  - Tal Lancewicki
+  - Yishay Mansour
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/75a5df8d390c51d6aebfa2accb3f4911-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Yueh-Han Chen
+  - Guy Davidson
+  - Brenden M Lake
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/76486c7eb6056f12e7ce3addced61650-Abstract-Conference.html
+  authors:
+  - H M Sabbir Ahmad
+  - Ehsan Sabouni
+  - Alexander Wasilkoff
+  - Param Budhraja
+  - Zijian Guo
+  - Songyuan Zhang
+  - Chuchu Fan
+  - Christos G Cassandras
+  - Wenchao Li
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/7f2223201858b6ff4cc1832d8856459b-Abstract-Conference.html
+  authors:
+  - Zhong Li
+  - Qi Huang
+  - Yuxuan Zhu
+  - Lincen Yang
+  - Mohammad Mohammadi Amiri
+  - Niki van Stein
+  - Matthijs van Leeuwen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/7f64034009f4a5fa417a57e1a987c5cd-Abstract-Conference.html
+  authors:
+  - Zitao Yang
+  - Amin Ullah
+  - Shuai Li
+  - Fuxin Li
+  - Jun Li
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/7feb98f84ee34f697944333d4faec0bd-Abstract-Conference.html
+  authors:
+  - Christoph Staudt
+  - Mark Blacher
+  - Tim Hoffmann
+  - Lea Kasche
+  - Olaf Beyersdorff
+  - Joachim Giesen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/7ffd1ef4fc66ae446e77af9be997f158-Abstract-Conference.html
+  authors:
+  - Sam Bright-Thonney
+  - Christina Reissel
+  - Gaia Grosso
+  - Nathaniel Woodward
+  - Katya Govorkova
+  - Andrzej Novak
+  - Sangeon Park
+  - Eric Moreno
+  - Philip Harris
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/803485352e61e3ebf41221e4776c9fd4-Abstract-Conference.html
+  authors:
+  - Fares Mehouachi
+  - Saif Eddin Jabari
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/80eecea10dc05e23db2f90c9d4567153-Abstract-Conference.html
+  authors:
+  - Yibo Zhao
+  - Yang Zhao
+  - Hongru Du
+  - Hao Frank Yang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/8196be81e68289d7a9ece21ed7f5750a-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Yaxin Luo
+  - Zhaoyi Li
+  - Jiacheng Liu
+  - Jiacheng Cui
+  - Xiaohan Zhao
+  - Zhiqiang Shen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/819aaee144cb40e887a4aa9e781b1547-Abstract-Conference.html
+  authors:
+  - Wenyuan Zhang
+  - Jimin Tang
+  - Weiqi Zhang
+  - Yi Fang
+  - Yu-Shen Liu
+  - Zhizhong Han
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/81b7f67e6eeb562233f77483780f8f3a-Abstract-Conference.html
+  authors:
+  - Sicheng Zhu
+  - Brandon Amos
+  - Yuandong Tian
+  - Chuan Guo
+  - Ivan Evtimov
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/8337b176767d948275d0b6d17cf4221e-Abstract-Conference.html
+  authors:
+  - Shohei Enomoto
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/83f74821c4b7b35219f463913dedc94d-Abstract-Conference.html
+  authors:
+  - Julia Nakhleh
+  - Robert D. Nowak
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/85de6d4171114a24a083b5cdbc49091f-Abstract-Conference.html
+  authors:
+  - Kai Wang
+  - Dongwen Tang
+  - Wangbo Zhao
+  - Konstantin Schürholt
+  - Zhangyang "Atlas" Wang
+  - Yang You
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/86040ae1ecc64655bdbdfbbf774ead26-Abstract-Conference.html
+  authors:
+  - Ruiyang Lin
+  - Yongyi Guo
+  - Kyra Gan
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/86a4ea51ccac6c830230f281a23e74c8-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Xinzhe Zheng
+  - Hao Du
+  - Fanding Xu
+  - Jinzhe Li
+  - ZHIYUAN LIU
+  - Wenkang Wang
+  - Tao Chen
+  - Wanli Ouyang
+  - Stan Z. Li
+  - Yan Lu
+  - Nanqing Dong
+  - Yang Zhang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/899df516f1a0478f528fb8c1caa74f2c-Abstract-Conference.html
+  authors:
+  - Sungho Koh
+  - SeungJu Cha
+  - Hyunwoo Oh
+  - Kwanyoung Lee
+  - Dong-Jin Kim
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/89ebd3f15652b172085e28732aa6b9ec-Abstract-Conference.html
+  authors:
+  - Parjanya Prashant
+  - Kaustubh Ponkshe
+  - Babak Salimi
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/8a1d8759bfaeaad3946798e65543c07c-Abstract-Conference.html
+  authors:
+  - Heyuan Li
+  - Kenkun Liu
+  - Lingteng Qiu
+  - Qi Zuo
+  - Keru Zheng
+  - Zilong Dong
+  - Xiaoguang Han
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/8b2dd02001e72f65091115fb7f39d8c7-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Christoph Schuhmann
+  - Robert Kaczmarczyk
+  - Gollam Rabby
+  - Maurice Kraus
+  - Felix Friedrich
+  - Huu Nguyen
+  - Kalyan Sai Krishna
+  - Kourosh Nadi
+  - Kristian Kersting
+  - Sören Auer
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/8ce291bd0bcbe06da618ac2f630dbaa3-Abstract-Conference.html
+  authors:
+  - Shohei Ohsawa
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/8dc0769a7c54125160290e016d3a3d9e-Abstract-Conference.html
+  authors:
+  - Henry Pinkard
+  - Leyla Kabuli
+  - Eric Markley
+  - Tiffany Chien
+  - Jiantao Jiao
+  - Laura Waller
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/8dc9b0192713f44f035b8c0bd3f4153a-Abstract-Conference.html
+  authors:
+  - Chi Zuo
+  - Martin Møller
+  - Pablo Martínez-Nuevo
+  - Huayang Huang
+  - Yu Wu
+  - Ye Zhu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/8ff87c96935244b63503f542472462b3-Abstract-Conference.html
+  authors:
+  - L. Elisa Celis
+  - Lingxiao Huang
+  - Milind Sohoni
+  - Nisheeth K. Vishnoi
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/90291c8d685db65a8a1e32fd2b66f8bb-Abstract-Conference.html
+  authors:
+  - Viacheslav Surkov
+  - Chris Wendler
+  - Antonio Mari
+  - Mikhail Terekhov
+  - Justin Deschenaux
+  - Robert West
+  - Caglar Gulcehre
+  - David Bau
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/90b44265b8eceea76a3d1837d1fb9f48-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Zailong Tian
+  - Zhuoheng Han
+  - Houfeng Wang
+  - Lizi Liao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9118ad115831e52cfeec1acd40c6e0f3-Abstract-Position_Paper_Track.html
+  authors:
+  - Rylan Schaeffer
+  - Joshua Kazdan
+  - Yegor Denisov-Blanch
+  - Brando Miranda
+  - Matthias Gerstgrasser
+  - Susan Zhang
+  - Andreas Haupt
+  - Isha Gupta
+  - Elyas Obbad
+  - Jesse Dodge
+  - Jessica Forde
+  - Francesco Orabona
+  - Sanmi Koyejo
+  - David Donoho
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9138f908b3cfe807ee3288dbfd1156d3-Abstract-Conference.html
+  authors:
+  - Pengfei Zhou
+  - Jie Xia
+  - Xiaopeng Peng
+  - Wangbo Zhao
+  - Zilong Ye
+  - Zekai Li
+  - Suorong Yang
+  - Jiadong Pan
+  - Yuanxiang Chen
+  - Ziqiao Wang
+  - Kai Wang
+  - Qian Zheng
+  - Xiaojun Chang
+  - Gang Pan
+  - Shurong Dong
+  - Kaipeng Zhang
+  - Yang You
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/923fd1695eaee59610c2bc033a9e2354-Abstract-Conference.html
+  authors:
+  - Guiqiu Liao
+  - Matjaz Jogan
+  - Eric Eaton
+  - Daniel Hashimoto
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/929814ae1e76ae131a473e3f30609fef-Abstract-Conference.html
+  authors:
+  - Jinyong Jeong
+  - Hyungu Kahng
+  - Seoung Bum Kim
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/92d777fb721936613b6444b07c4ffc18-Abstract-Conference.html
+  authors:
+  - Dravyansh Sharma
+  - Alec Sun
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/942032b61720a3fd64897efe46237c81-Abstract-Conference.html
+  authors:
+  - Dongzhe Zheng
+  - Wenjie Mei
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/944f0b5d4f224f8d2a30e65082b51b76-Abstract-Conference.html
+  authors:
+  - Shun Lei
+  - Yaoxun XU
+  - ZhiweiLin
+  - Huaicheng Zhang
+  - Wei tan
+  - Hangting Chen
+  - Yixuan Zhang
+  - Chenyu Yang
+  - Haina Zhu
+  - Shuai Wang
+  - Zhiyong Wu
+  - Dong Yu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/94688d323a78c2f4979eb742f7050c42-Abstract-Conference.html
+  authors:
+  - Xiaohao Liu
+  - Xiaobo Xia
+  - Weixiang Zhao
+  - Manyi Zhang
+  - Xianzhi Yu
+  - Xiu Su
+  - Shuo Yang
+  - See-Kiong Ng
+  - Tat-Seng Chua
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/946ecab300b0695fe24b53a92e632935-Abstract-Conference.html
+  authors:
+  - Binbin Huang
+  - Luo Luo
+  - Yanghua Xiao
+  - Deqing Yang
+  - Baojian Zhou
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/950a34c7b107111570077078e1b5b8ef-Abstract-Conference.html
+  authors:
+  - JUN WOO PARK
+  - Kyudan Jung
+  - Dohyun Lee
+  - Hyuck Lee
+  - DAEHOON GWAK
+  - ChaeHun Park
+  - Jaegul Choo
+  - Jaewoong Cho
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/953d276d037e701fcd97dbb34ebb2394-Abstract-Conference.html
+  authors:
+  - Phuc Tran
+  - Nisheeth K. Vishnoi
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/96c6f409a374b5c81d2efa4bc5526f27-Abstract-Conference.html
+  authors:
+  - Bailey Trang Nguyen
+  - Parham Saremi
+  - Alan Wang
+  - Fangrui Huang
+  - Zahra TehraniNasab
+  - Amar Kumar
+  - Tal Arbel
+  - Fei-Fei Li
+  - Ehsan Adeli
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9811fe727c94e7ff79f701c94ed1d938-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Yilun Zhao
+  - Kaiyan Zhang
+  - Tiansheng Hu
+  - Sihong Wu
+  - Ronan Le Bras
+  - Yixin Liu
+  - Robert Tang
+  - Joseph Chee Chang
+  - Jesse Dodge
+  - Jonathan Bragg
+  - Chen Zhao
+  - Hanna Hajishirzi
+  - Doug Downey
+  - Arman Cohan
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9bf45b822d99001512149b985511f260-Abstract-Conference.html
+  authors:
+  - Mohammad Saleh Refahi
+  - Mahdi Abavisani
+  - Bahrad Sokhansanj
+  - James R Brown
+  - Gail Rosen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9c84902266de123fccfdf84329905bbd-Abstract-Conference.html
+  authors:
+  - Haoran Li
+  - CHENHAN XIAO
+  - Muhao Guo
+  - Yang Weng
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9e08a1db869a9646418e3371b24c6ae6-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Anastasia Vepreva
+  - Julia Razlivina
+  - Mariia Eremeyeva
+  - Nina Gubina
+  - Anastasia Orlova
+  - Aleksei Dmitrenko
+  - Kapranova Xenia
+  - Susan Jyakhwo
+  - Nikita Vasilev
+  - Arsen Sarkisyan
+  - Ivan Chernyshov
+  - Vladimir Vinogradov
+  - Andrei Dmitrenko
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9ecafb09de180aaad7b7205be7eb24a4-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Atharva Gundawar
+  - Som Sagar
+  - Ransalu Senanayake
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9f3ab522d1abb2d70dc7b6b0dda0eefb-Abstract-Conference.html
+  authors:
+  - Jiawei Gu
+  - Yidi Wang
+  - Qingqiang Sun
+  - Xinming Li
+  - Xiao Luo
+  - Ziyue Qiao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a0183ad2088503d707669e1d222bc8c4-Abstract-Conference.html
+  authors:
+  - Xi Zhang
+  - Xiaolin Wu
+  - Jiamang Wang
+  - Weisi Lin
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a0434f04b6437e875d52d0b0e25c1729-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Ken Gu
+  - Zhihan Zhang
+  - Kate Lin
+  - Yuwei Zhang
+  - Akshay Paruchuri
+  - Hong Yu
+  - Mehran Kazemi
+  - Kumar Ayush
+  - A. Ali Heydari
+  - Max Xu
+  - Yun Liu
+  - Ming-Zher Poh
+  - Yuzhe Yang
+  - Mark Malhotra
+  - Shwetak Patel
+  - Hamid Palangi
+  - Xuhai "Orson" Xu
+  - Daniel McDuff
+  - Tim Althoff
+  - Xin Liu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a30e6fddba28e5064b12b01b66ae0412-Abstract-Conference.html
+  authors:
+  - Gongyu Chen
+  - Ying Cui
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a34308d616e3193199cfc7e82801a19f-Abstract-Conference.html
+  authors:
+  - Danial Samadi Vahdati
+  - Tai D. Nguyen
+  - Ekta Prashnani
+  - Koki Nagano
+  - david luebke
+  - Orazio Gallo
+  - Matthew Stamm
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a540928a972fea5b501b64c51f7829ef-Abstract-Position_Paper_Track.html
+  authors:
+  - Pavel Dolin
+  - Weizhi Li
+  - Gautam Dasarathy
+  - Visar Berisha
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a60567166d738f4c43e563fdf8a2afe4-Abstract-Conference.html
+  authors:
+  - Xinran Qin
+  - Zhixin Wang
+  - Fan Li
+  - Haoyu Chen
+  - Renjing Pei
+  - Wenbo Li
+  - Xiaochun Cao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a627b9468c319c13a70b7c2fb8df65a3-Abstract-Conference.html
+  authors:
+  - Xiaohan Zou
+  - Jian Kang
+  - George Kesidis
+  - Lu Lin
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a654298de44ec95dec28aa37e8d0af51-Abstract-Conference.html
+  authors:
+  - Chaofan Gan
+  - Yuanpeng Tu
+  - Xi Chen
+  - Tieyuan Chen
+  - Yuxi Li
+  - Mehrtash Harandi
+  - Weiyao Lin
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a9531a3e64e6167c7e1e671157082682-Abstract-Conference.html
+  authors:
+  - Marta Gentiloni Silveri
+  - Giovanni Conforti
+  - Alain Durmus
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ac5c2b6e423883cbcacbcccf88491b78-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Yuante Li
+  - Xu Yang
+  - Xiao Yang
+  - Xisen Wang
+  - Weiqing Liu
+  - Jiang Bian
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ad0e5a0e026f1b0ff259140564d18680-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Ahmed Heakl
+  - Yahia Salaheldin Shaaban
+  - Salem Lahlou
+  - Martin Takac
+  - Zangir Iklassov
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/af6c0a1b4a4faf1c9900d2771bafd672-Abstract-Position_Paper_Track.html
+  authors:
+  - Julien Martinelli
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b00efe6d4dbf119e2d0d44186cdfe7c8-Abstract-Conference.html
+  authors:
+  - Minseok Jeong
+  - Giup Seo
+  - Euiseok Hwang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b0c1e8f7b05517b83aa592ae088aa17f-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Kedi Ying
+  - Ruiping Liu
+  - Chongyan Chen
+  - Mingzhe Tao
+  - Hao Shi
+  - Kailun Yang
+  - Jiaming Zhang
+  - Rainer Stiefelhagen
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b0e7cfb911095d0319bffde0a8df4de0-Abstract-Conference.html
+  authors:
+  - Yu Gui
+  - Cong Ma
+  - Zongming Ma
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1f1d31f1eefe02dc1ddb4b3258d1175-Abstract-Conference.html
+  authors:
+  - Tyler Farghly
+  - Peter Potaptchik
+  - Samuel Howard
+  - George Deligiannidis
+  - Jakiw Pidstrigach
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b408053531ce6fd66a96bc3a86527bb9-Abstract-Conference.html
+  authors:
+  - Tianxiao He
+  - Malhar Patel
+  - Chenyi Li
+  - Anna Maslarova
+  - Mihály Vöröslakos
+  - Nalini Ramanathan
+  - Wei-Lun Hung
+  - Gyorgy Buzsaki
+  - Erdem Varol
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b44ae90136013a8d0e2d24f6015b6097-Abstract-Conference.html
+  authors:
+  - Chenxi Xie
+  - Minghan Li
+  - Shuai Li
+  - Yuhui Wu
+  - Qiaosi Yi
+  - Lei Zhang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b610aefa3de4380fd255151ae97511eb-Abstract-Conference.html
+  authors:
+  - Weiming Zhi
+  - Ziyong Ma
+  - Tianyi Zhang
+  - Matthew Johnson-Roberson
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b6ae90f159bb5d2e48bad834e12bf1d8-Abstract-Conference.html
+  authors:
+  - Saghir Alfasly
+  - Wataru Uegami
+  - MD ENAMUL HOQ
+  - Ghazal Alabtah
+  - Hamid Tizhoosh
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b6ca96cdaad328fbee240e6fa8f609b0-Abstract-Position_Paper_Track.html
+  authors:
+  - Hua Shen
+  - Tiffany Knearem
+  - Reshmi Ghosh
+  - Kenan Alkiek
+  - Kundan Krishna
+  - Liu Yachuan
+  - Savvas Petridis
+  - Yi-Hao Peng
+  - Li Qiwei
+  - Chenglei Si
+  - Yutong Xie
+  - Jeffrey Bigham
+  - Frank Bentley
+  - Joyce Chai
+  - Zachary C. Lipton
+  - Qiaozhu Mei
+  - Michael Terry
+  - Diyi Yang
+  - Meredith Morris
+  - Paul Resnick
+  - David Jurgens
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b6fa3ed9624c184bd73e435123bd576a-Abstract-Conference.html
+  authors:
+  - Jie Long Lee
+  - Gim Hee Lee
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b7de1556bc4be01966c6bc56fb2da6e0-Abstract-Conference.html
+  authors:
+  - Ruizhe Zheng
+  - Lingyan Mao
+  - DINGDING HAN
+  - Tian Luo
+  - Yi Wang
+  - Jing Ding
+  - Yuguo Yu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b8358a00e5b870194b974ddf8dd415c3-Abstract-Conference.html
+  authors:
+  - Haoming Ye
+  - Yunxiao Xiao
+  - Cewu Lu
+  - Panpan Cai
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ba3354bcfeae4f166a8bfe75443ac8f7-Abstract-Conference.html
+  authors:
+  - Haitian Zheng
+  - Yuan Yao
+  - yongsheng yu
+  - Yuqian Zhou
+  - Jiebo Luo
+  - Zhe Lin
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/bac4d92b3f6decfe47eab9a5893dd1f6-Abstract-Conference.html
+  authors:
+  - Teodora Reu
+  - Sixtine Dromigny
+  - Michael Bronstein
+  - Francisco Vargas
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/bb9cd22f3d10c9515b697e7ee8b992b9-Abstract-Conference.html
+  authors:
+  - Xin Li
+  - Xiaotao Zheng
+  - Zhihong Xia
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/bbe0acd1ad5cf41bb87a484992a70cbd-Abstract-Conference.html
+  authors:
+  - Zinuo Li
+  - Xian Zhang
+  - Yongxin Guo
+  - Mohammed Bennamoun
+  - Farid Boussaid
+  - Girish Dwivedi
+  - Luqi Gong
+  - Qiuhong Ke
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/be690ea16f005c174f6c4102a5970e67-Abstract-Conference.html
+  authors:
+  - Yuxin Zuo
+  - Kaiyan Zhang
+  - Li Sheng
+  - Shang Qu
+  - Ganqu Cui
+  - Xuekai Zhu
+  - Haozhan Li
+  - yuchen zhang
+  - Xinwei Long
+  - Ermo Hua
+  - Biqing Qi
+  - Youbang Sun
+  - Zhiyuan Ma
+  - Lifan Yuan
+  - Ning Ding
+  - Bowen Zhou
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/be86db1a7a293eec8d291edf9fcaa550-Abstract-Conference.html
+  authors:
+  - Yuanpei Gao
+  - Qi Yan
+  - Yan Leng
+  - Renjie Liao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/be8987a75afeeadfa65007cf7ee25de0-Abstract-Conference.html
+  authors:
+  - Yuancheng Wang
+  - Jiachen Zheng
+  - Junan Zhang
+  - Xueyao Zhang
+  - Huan Liao
+  - Zhizheng Wu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/c04744f625d59b571d8a72811ff7dd72-Abstract-Position_Paper_Track.html
+  authors:
+  - Annette Zimmermann
+  - Andrew Zeppa
+  - Srijan Pandey
+  - Kenneth Diao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/c1501f836c75dd1da19974a38c64ee1e-Abstract-Conference.html
+  authors:
+  - Mohamad Hakam Shams Eddin
+  - Yikui Zhang
+  - Stefan Kollet
+  - Jürgen Gall
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/c4b652b7e228b18e1c65478da3a4a2cf-Abstract-Conference.html
+  authors:
+  - Xiaolei Wang
+  - Tianhong Dai
+  - Huihui Bai
+  - Yao Zhao
+  - Jimin XIAO
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/c7649eeb93d2fad0ced9a3b974260710-Abstract-Conference.html
+  authors:
+  - Liang Yan
+  - Shengzhong Zhang
+  - Bisheng Li
+  - Menglin Yang
+  - Chen Yang
+  - Min Zhou
+  - Weiyang Ding
+  - Yutong Xie
+  - zengfeng Huang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/c7f812431607ac5a17973bbf79733013-Abstract-Conference.html
+  authors:
+  - Anjie Liu
+  - Jianhong Wang
+  - Samuel Kaski
+  - Jun Wang
+  - Mengyue Yang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/c82ad2a73009cbde6da1ce6ba572e687-Abstract-Conference.html
+  authors:
+  - Nikita Karagodin
+  - Shu Ge
+  - Yury Polyanskiy
+  - Philippe Rigollet
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/cbc4ab80cd77aa0eb87da062fbcddb46-Abstract-Conference.html
+  authors:
+  - Siu Lun (Alan) Chau
+  - Michele Caprio
+  - Krikamol Muandet
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/cbd8d60b8720679db1c0c364c606b703-Abstract-Conference.html
+  authors:
+  - Zuhair Hasan Shaik
+  - Abdullah Mazhar
+  - Aseem Srivastava
+  - Md Shad Akhtar
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/cd88d62a2063fdaf7ce6f9068fb15dcd-Abstract-Conference.html
+  authors:
+  - Hyunjin Kim
+  - Kunho Kim
+  - Adam Lee
+  - Wonkwang Lee
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d0251bbbc0288f241b878775ba1735dc-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Chandler Smith
+  - Marwa Abdulhai
+  - Manfred Díaz
+  - Marko Tesic
+  - Rakshit S Trivedi
+  - Sasha Vezhnevets
+  - Lewis Hammond
+  - Jesse Clifton
+  - Minsuk Chang
+  - Edgar Duenez-Guzman
+  - John Agapiou
+  - Jayd Matyas
+  - Danny Karmon
+  - Beining Zhang
+  - Jim Dilkes
+  - Akash Kundu
+  - Hieu Minh Nguyen
+  - Emanuel Tewolde
+  - Jebish Purbey
+  - Ram Mohan Rao Kadiyala
+  - Siddhant Gupta
+  - Aliaksei Korshuk
+  - Buyantuev Alexander
+  - Ilya Makarov
+  - Gang Zhao
+  - Rolando Fernandez
+  - Zhihan Wang
+  - Caroline Wang
+  - Jiaxun Cui
+  - Lingyun Xiao
+  - Di Shi
+  - Yoonchang Sung
+  - Muhammad Arrasy Rahman
+  - Peter Stone
+  - Yipeng Kang
+  - Hyeonggeun Yun
+  - Ananya Ananya
+  - Taehun Cha
+  - Zhiqiang Wu
+  - Elizaveta Tennant
+  - Olivia Macmillan-Scott
+  - Marta Segura
+  - Diana Riazi
+  - Fuyang Cui
+  - Sriram Ganapathi
+  - Toryn Klassen
+  - Nico Schiavone
+  - Mogtaba Alim
+  - Sheila A. McIlraith
+  - Manuel Rios
+  - Oswaldo Peña
+  - Carlos Rojas
+  - Manuela Chacon-Chamorro
+  - Rubén Manrique
+  - Luis Felipe Giraldo
+  - Nicanor Quijano
+  - Yiding Wang
+  - Yuxuan Chen
+  - Fangwei Zhong
+  - Mengmeng Wang
+  - Wenming Tu
+  - Zhaowei Zhang
+  - Ziang Chen
+  - Zixia Jia
+  - Xue Feng
+  - Zilong Zheng
+  - Chichen Lin
+  - Weijian Fan
+  - Chenao Liu
+  - Sneheel Sarangi
+  - Ziyan Wang
+  - shuqing shi
+  - Yali Du
+  - Avinaash Anand Kulandaivel
+  - Yang Liu
+  - Wu Ruiyang
+  - Chetan Talele
+  - Sunjia Lu
+  - Gema Parreno
+  - Shamika Dhuri
+  - Bain McHale
+  - Tim Baarslag
+  - Dylan Hadfield-Menell
+  - Natasha Jaques
+  - José Hernández-Orallo
+  - Joel Z Leibo
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d27af2bebeab8a3e6f3848fc71736235-Abstract-Conference.html
+  authors:
+  - Paul Rosu
+  - Lawrence Carin
+  - Xiang Cheng
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d2d4f6858cc2d21fd0230244fcb34f1d-Abstract-Conference.html
+  authors:
+  - Mahdi Nikdan
+  - Vincent Cohen-Addad
+  - Dan Alistarh
+  - Vahab Mirrokni
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d38512ba4121046784528ad9984af74a-Abstract-Conference.html
+  authors:
+  - jusheng zhang
+  - Yijia Fan
+  - Wenjun Lin
+  - Ruiqi Chen
+  - Haoyi Jiang
+  - Wenhao Chai
+  - Jian Wang
+  - Keze Wang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d3f39e51f5f634fb16cc3e658f8512b9-Abstract-Conference.html
+  authors:
+  - Yunfan Li
+  - Eric Liu
+  - Lin F. Yang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d4ecde5d18d36150c529d1b9c5f0d727-Abstract-Conference.html
+  authors:
+  - Jiazi Bu
+  - Pengyang Ling
+  - Yujie Zhou
+  - Pan Zhang
+  - Tong Wu
+  - Xiaoyi Dong
+  - Yuhang Zang
+  - Yuhang Cao
+  - Dahua Lin
+  - Jiaqi Wang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d59b4ae6646183d3848d7aaa0989cbbd-Abstract-Conference.html
+  authors:
+  - Xiaoyuan Cheng
+  - Xiaohang Tang
+  - Yiming Yang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d5f34e7e70d80f5037ab16a48e2d186e-Abstract-Conference.html
+  authors:
+  - Jinlin Xiang
+  - Minho Choi
+  - Yubo Zhang
+  - Zhihao Zhou
+  - Arka Majumdar
+  - Eli Shlizerman
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d8aaa1eaa23e3d73d5ee802cd5058013-Abstract-Conference.html
+  authors:
+  - Xiangyu Hong
+  - Che Jiang
+  - Kai Tian
+  - Biqing Qi
+  - Youbang Sun
+  - Ning Ding
+  - Bowen Zhou
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d8b69a226ec6bea8f187ca990abb2dae-Abstract-Conference.html
+  authors:
+  - Boaz Lavon
+  - Shahar Katz
+  - Lior Wolf
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/da3f5e8ad41aea0980bcf4f55fb099f4-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Zhiwei Zhang
+  - Zi Ye
+  - Yibin Wen
+  - Shuai Yuan
+  - Haohuan Fu
+  - Huang Jianxi
+  - Juepeng Zheng
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dae77d03bd51a5acfe8519848a3af6c9-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Shenghai Yuan
+  - Xianyi He
+  - Yufan Deng
+  - Yang Ye
+  - Jinfa Huang
+  - lin bin
+  - Chongyang Ma
+  - Jiebo Luo
+  - Li Yuan
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/db2808c312de68420ef20f055b726549-Abstract-Conference.html
+  authors:
+  - Chenxuan Miao
+  - Yutong Feng
+  - Jianshu Zeng
+  - Zixiang Gao
+  - Hantang Liu
+  - Yunfeng Yan
+  - Donglian Qi
+  - Xi Chen
+  - Bin Wang
+  - Hengshuang Zhao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dbb5b038bb6f396ede1da85307a13890-Abstract-Conference.html
+  authors:
+  - Faisal Hamman
+  - Pasan Dissanayake
+  - Yanjun Fu
+  - Sanghamitra Dutta
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dc63026c74191032dff373ed9d2d038a-Abstract-Conference.html
+  authors:
+  - Nadhir Hassen
+  - Zhen Zhang
+  - Johan Verjans
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dd3b8eb80d00d408656d664bed586e5c-Abstract-Conference.html
+  authors:
+  - Susmit Agrawal
+  - Krishn Vishwas Kher
+  - Saksham Mittal
+  - Swarnim Maheshwari
+  - Vineeth N Balasubramanian
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dd4a4bc7a7ba0b197b679c0025cb2df8-Abstract-Position_Paper_Track.html
+  authors:
+  - Gordon Dai
+  - Yunze Xiao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dd96a5717f18a7389bc3d4cbd96a3bef-Abstract-Conference.html
+  authors:
+  - Lee Jung-Mok
+  - Nam Hyeon-Woo
+  - Moon Ye-Bin
+  - Junhyun Nam
+  - Tae-Hyun Oh
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ddbd83ac1ad27304a72b873124c2dac2-Abstract-Conference.html
+  authors:
+  - Gabriel Sarch
+  - Snigdha Saha
+  - Naitik Khandelwal
+  - Ayush Jain
+  - Michael J. Tarr
+  - Aviral Kumar
+  - Katerina Fragkiadaki
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/df2034a516cbd617a96492cc476276c9-Abstract-Conference.html
+  authors:
+  - Yamato Arai
+  - Yuma Ichikawa
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dff464dd9e64c8adc45a23f1b9e9a041-Abstract-Conference.html
+  authors:
+  - Haoqian Liang
+  - Xiaohui Wang
+  - Zhichao Li
+  - Ya Yang
+  - Naiyan Wang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e1a1847e39a7b79b41199176b152f0e6-Abstract-Conference.html
+  authors:
+  - Zihan Wang
+  - Seungjun Lee
+  - Gim Hee Lee
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e2ee3cb9742aa92f2780d9e27649d270-Abstract-Conference.html
+  authors:
+  - Fayi Le
+  - Wenwu He
+  - Chentao Cao
+  - Dong Liang
+  - Zhuo-Xu Cui
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e32310c3acb058d563a6a9e54d0e9000-Abstract-Conference.html
+  authors:
+  - Taiye Chen
+  - Xun Hu
+  - Zihan Ding
+  - Chi Jin
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e530ae20f6433b2a24672fd443d3bd14-Abstract-Conference.html
+  authors:
+  - Mengchen Zhao
+  - Yifan Gao
+  - Yaqing Hou
+  - Xiangyang Li
+  - Pengjie Gu
+  - Zhenhua Dong
+  - Ruiming Tang
+  - Yi Cai
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e6a11b618402617342f38f5b49430937-Abstract-Conference.html
+  authors:
+  - SOHAM BONNERJEE
+  - Sayar Karmakar
+  - Wei Biao Wu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e7e506bc5a94768243083216fe51d98b-Abstract-Conference.html
+  authors:
+  - Sungwoo Park
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e854c805ca6fe0c6672d47d8318f78e8-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Shuo Sun
+  - Yimin Zhao
+  - Christina E. Lee
+  - JIAWEI SUN
+  - Chengran Yuan
+  - Zefan Huang
+  - Dongen Li
+  - Justin Yeoh
+  - Alok Prakash
+  - Thomas Malone
+  - Marcelo Ang Jr
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e933b487df6bdf4e4fa17e079114786d-Abstract-Conference.html
+  authors:
+  - Hao Liang
+  - shuqing shi
+  - Yudi Zhang
+  - Biwei Huang
+  - Yali Du
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e9fa37f81c88c31bdc6c01be72294a1a-Abstract-Conference.html
+  authors:
+  - Kaitao Huang
+  - Yan Yan
+  - Jing-Hao Xue
+  - Hanzi Wang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/eacc8ae341d15d2c13c02fef88189db3-Abstract-Conference.html
+  authors:
+  - Xiaogang Jia
+  - Qian Wang
+  - Anrui Wang
+  - Han Wang
+  - Balázs Gyenes
+  - Emiliyan Gospodinov
+  - Xinkai Jiang
+  - Ge Li
+  - Hongyi Zhou
+  - Weiran Liao
+  - Xi Huang
+  - Maximilian Beck
+  - Moritz Reuss
+  - Rudolf Lioutikov
+  - Gerhard Neumann
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ec2833cda146c277cdaa39066764f25c-Abstract-Conference.html
+  authors:
+  - Yuqian Cheng
+  - Zhuo Chen
+  - Qian Lin
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ec52962a55a83c3d860b5c9b7338422b-Abstract-Conference.html
+  authors:
+  - Chenglin Fan
+  - Dahoon Lee
+  - Euiwoong Lee
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee4bfd01b0b7278aaa8c8127632f4635-Abstract-Conference.html
+  authors:
+  - Zhening Huang
+  - Xiaoyang Wu
+  - Fangcheng Zhong
+  - Hengshuang Zhao
+  - Matthias Niessner
+  - Joan Lasenby
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/eeb273b238606e9186452bed7190a8ab-Abstract-Conference.html
+  authors:
+  - Haozhe Ma
+  - Zhengding Luo
+  - Thanh Vinh Vo
+  - Kuankuan Sima
+  - Tze-Yun Leong
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ef72fa6579401ffff9da246a5014f055-Abstract-Conference.html
+  authors:
+  - Anupam Pani
+  - Yanchao Yang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ef7a500bc90d45e362c82d63a0eff22d-Abstract-Conference.html
+  authors:
+  - Guilin Li
+  - Yun Zhang
+  - Xiuyuan Chen
+  - Chengqi Li
+  - Bo Wang
+  - Linghe Kong
+  - Wenjia Wang
+  - Weiran Huang
+  - Matthias Tan
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f14c87dcab0d2869a28d6400b2c5e084-Abstract-Conference.html
+  authors:
+  - Xiao Han
+  - ZIMO ZHAO
+  - Wanyu Wang
+  - Maolin Wang
+  - Zitao Liu
+  - Yi Chang
+  - Xiangyu Zhao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f1eff44d59d9c66cc6e359d36d80b0b9-Abstract-Conference.html
+  authors:
+  - Xiaokang Ye
+  - Jiawei Ren
+  - Yan Zhuang
+  - Xuhong He
+  - Yiming Liang
+  - Yiqing Yang
+  - Mrinaal Dogra
+  - Xianrui Zhong
+  - Eric Liu
+  - Kevin Benavente
+  - Rajiv Mandya Nagaraju
+  - Dhruv Sharma
+  - Ziqiao Ma
+  - Tianmin Shu
+  - Zhiting Hu
+  - Lianhui Qin
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f2e615059e95926e6a5b8bfb20971e83-Abstract-Conference.html
+  authors:
+  - Azadeh Motamedi
+  - Jae-Mo Kang
+  - Il-Min Kim
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f346824d37ce8d0ab8f5920514934b8f-Abstract-Conference.html
+  authors:
+  - Taha Entesari
+  - Arman Hatami
+  - Rinat Khaziev
+  - Anil Ramakrishna
+  - Mahyar Fazlyab
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f3c812da38d1bc796cb2e8235eee96bf-Abstract-Datasets_and_Benchmarks_Track.html
+  authors:
+  - Han Deng
+  - Yuan Meng
+  - SHIXIANG TANG
+  - Wanli Ouyang
+  - Xinzhu Ma
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f53fd88a4340063ecd258c0ae9948b40-Abstract-Conference.html
+  authors:
+  - Chen Wang
+  - Chuhao Chen
+  - Yiming Huang
+  - Zhiyang Dou
+  - Yuan Liu
+  - Jiatao Gu
+  - Lingjie Liu
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f5ccb3ab757131a93586ef61ec701533-Abstract-Conference.html
+  authors:
+  - Ren Yi
+  - Octavian Suciu
+  - Adrian Gascon
+  - Sarah Meiklejohn
+  - Eugene Bagdasarian
+  - Marco Gruteser
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f76d737782ccf5707aa0d06ec528e291-Abstract-Conference.html
+  authors:
+  - David Bruns-Smith
+  - Zhongming Xie
+  - Avi Feller
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f7bf351cd45a377901780e90a4bc0897-Abstract-Conference.html
+  authors:
+  - Hangoo Kang
+  - Jehyeok Yeon
+  - Gagandeep Singh
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f827f8acffaa3ce6799fbabd10fba1c1-Abstract-Conference.html
+  authors:
+  - Yibo Wang
+  - Tiansheng Huang
+  - Li Shen
+  - Huanjin Yao
+  - Haotian Luo
+  - Rui Liu
+  - Naiqiang Tan
+  - Jiaxing Huang
+  - Dacheng Tao
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/f8792f6177801b9df2a10478682e9017-Abstract-Conference.html
+  authors:
+  - Peter Ochieng
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb3c261cc0a611ec191f3aeb210e2f6f-Abstract-Conference.html
+  authors:
+  - Rajesh Mangannavar
+  - Stefan Lee
+  - Alan Fern
+  - Prasad Tadepalli
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb6279dab0e9282261e4311301b7f822-Abstract-Conference.html
+  authors:
+  - Shih-Hsin Wang
+  - Yuhao Huang
+  - Taos Transue
+  - Justin Baker
+  - Jonathan Forstater
+  - Thomas Strohmer
+  - Bao Wang
+- paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fde7a53da2d95f459331e308e684c9a9-Abstract-Conference.html
+  authors:
+  - Alessandro Marchese
+  - Jeroen Berrevoets
+  - Sam Verboven

@@ -1,0 +1,12 @@
+name: MediaBrain · 上海交通大学
+aliases:
+- 交大
+- SJTU
+- 上海交大
+- Shanghai Jiao Tong
+home: https://github.com/MediaBrain-SJTU
+papers:
+- paper: https://cvpr.thecvf.com/virtual/2023/poster/22407
+  project: https://github.com/MediaBrain-SJTU/LED
+- paper: https://cvpr.thecvf.com/virtual/2024/poster/29250
+  project: https://github.com/MediaBrain-SJTU/MVFA-AD

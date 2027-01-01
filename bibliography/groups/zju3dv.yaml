@@ -1,0 +1,12 @@
+name: ZJU3DV · 浙江大学
+aliases:
+- 浙大
+- Zhejiang University
+home: https://github.com/zju3dv
+papers:
+- paper: https://openaccess.thecvf.com/content/CVPR2021/html/Sun_LoFTR_Detector-Free_Local_Feature_Matching_With_Transformers_CVPR_2021_paper.html
+  project: https://github.com/zju3dv/LoFTR
+- paper: https://openaccess.thecvf.com/content/CVPR2021/html/Sun_NeuralRecon_Real-Time_Coherent_3D_Reconstruction_From_Monocular_Video_CVPR_2021_paper.html
+  project: https://github.com/zju3dv/NeuralRecon
+- paper: https://openreview.net/forum?id=N78I92JIqOJ
+  project: https://github.com/zju3dv/gcasp

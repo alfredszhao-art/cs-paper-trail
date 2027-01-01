@@ -1,0 +1,7 @@
+name: THU-BPM · 清华大学
+aliases:
+- BPM Team of Tsinghua University
+home: https://github.com/THU-BPM
+papers:
+- paper: https://aclanthology.org/2021.emnlp-main.216/
+  project: https://github.com/THU-BPM/GradLRE

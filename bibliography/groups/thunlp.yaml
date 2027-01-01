@@ -1,0 +1,11 @@
+name: THUNLP · 清华大学自然语言处理实验室
+aliases:
+- Tsinghua Natural Language Processing Lab
+home: https://github.com/thunlp
+papers:
+- paper: https://aclanthology.org/2020.acl-main.184/
+  project: https://github.com/thunlp/ConceptFlow
+- paper: https://aclanthology.org/2020.acl-main.466/
+  project: https://github.com/thunlp/CLAIM
+- paper: https://aclanthology.org/2020.emnlp-main.298/
+  project: https://github.com/thunlp/RE-Context-or-Names

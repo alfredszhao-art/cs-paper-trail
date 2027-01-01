@@ -6,6 +6,8 @@ let en = params.has("lang") ? params.get("lang") === "en" : !navigator.language.
 const t = (zh, eng) => (en ? eng : zh);
 
 const captions = {
+  byAuthor: ["作者", "Author"],
+  byGroup: ["课题组", "Research group"],
   progress: ["案件进展", "Case progress"],
   paperVenue: ["论文与会议", "Paper · venue"],
   reportedIssue: ["公开质疑", "Reported issue"],
@@ -341,11 +343,12 @@ function progressDetails(row) {
   const fields = el("dl", undefined, "dossier-meta progress-detail");
   const events = row.progress.current.map(i => row.timeline[i]);
   const unknown = t("未记录", "Not recorded");
+  const authors = row.authors ? bylines.nameLinks(row.authors)
+    : anchor(t("未收录署名 · 查看论文", "Not indexed · Paper"), row.paper);
+  if (row.authors) authors.append(" · ", sourceLink(row, row.authors_source, t("署名出处", "Byline source")));
   fields.append(
     metaField(row.links.length ? t("首篇论文的公开署名", "Byline of the first paper")
-      : t("公开署名", "Published authors"), row.authors
-      ? sourceLink(row, row.authors_source, row.authors.join(", "))
-      : anchor(t("未收录署名 · 查看论文", "Not indexed · Paper"), row.paper)),
+      : t("公开署名", "Published authors"), authors),
     metaField(t("论文版本与疑点", "Paper version and concern"), anchor(t(...row.progress.issue), row.paper)),
     metaField(t("发表状态", "Publication status"), disposition(row)),
     metaField(t("录用依据", "Acceptance record"), anchor(row.venue + " " + row.year, row.acceptance.url))
@@ -454,7 +457,7 @@ function change(key, value) {
 }
 
 function reset() {
-  for (const key of [...Object.keys(axes), "q", "sort", "case", "section", "scope", "cohort", "status"]) params.delete(key);
+  for (const key of [...Object.keys(axes), "author", "group", "q", "sort", "case", "section", "scope", "cohort", "status"]) params.delete(key);
   if (isProgress()) params.set("scope", "cases");
   sync();
   limit = PAGE_SIZE;
@@ -578,7 +581,7 @@ function render() {
   const post = query.match(/^https?:\/\/(?:www\.)?(?:twitter\.com|x\.com)\/[^/]+\/status\/(\d+)/i);
   const terms = (post ? post[1] : query).toLocaleLowerCase().split(/\s+/).filter(Boolean);
 
-  const queryRows = data.filter(r => terms.every(q => searchable.get(r).includes(q)));
+  const queryRows = bylines.filter(data.filter(r => terms.every(q => searchable.get(r).includes(q))));
 
   // Scope tab counts reflect current query + common filters so users can switch tabs knowingly.
   let tabBase = queryRows;
@@ -604,7 +607,7 @@ function render() {
 
   const active = $("active");
   active.replaceChildren();
-  let activeFilterCount = 0;
+  let activeFilterCount = bylines.chips(active);
   if (isProgress()) {
     for (const [key, name] of [["cohort", t("SRI 主报告", "SRI main report")], ["status", t("进展状态", "Progress status")]]) {
       if (!params.has(key)) continue;
@@ -679,6 +682,7 @@ function renderList() {
 
     const colMain = el("span", undefined, "col-main");
     colMain.append(el("span", r.title, "ptitle"));
+    bylines.summary(r, colMain);
 
     if (!r.reports && !en && r.finding) {
       colMain.append(el("span", r.finding, "psummary"));
@@ -742,19 +746,8 @@ function renderList() {
 
 function showPaperInfo(info) {
   const ledger = el("dl", undefined, "dossier-meta paper-info");
-  const authors = el("span");
-  info.authors.forEach((name, i) => {
-    if (i) authors.append(", ");
-    const id = info.profiles?.[name];
-    if (id) {
-      const profile = anchor(name + " ↗", "https://scholar.google.com/citations?user=" + encodeURIComponent(id));
-      profile.title = name + " · Google Scholar";
-      authors.append(profile);
-    } else authors.append(name);
-  });
   const scholar = el("span", info.scholar || t("本批未查主页可见性。", "Profile visibility not checked."));
   scholar.append(" ", anchor(t("按题名检索 ↗", "Search by title ↗"), info.scholar_url));
-  ledger.append(metaField(t("论文署名", "Authors"), authors));
   if (info.publication) {
     const term = [t("会议或出版方", "Conference or publisher"), info.as_of].filter(Boolean).join(" · ");
     ledger.append(metaField(term, info.publication));
@@ -812,6 +805,7 @@ function show(row) {
       metaField(t("会议与年份", "Conference"), [row.venue || "—", row.year || ""].filter(Boolean).join(" "))
     );
     body.append(ledger);
+    bylines.details(row, body);
 
     body.append(el("p", t(
       "待核线索仅供追溯公开出处。PaperTrail 尚未独立核实相关说法，不能据此认定论文有误或作者不端。",
@@ -851,6 +845,7 @@ function show(row) {
     metaField(t("最近更新", "Updated"), (row.updated_at || "").slice(0, 10))
   );
   body.append(ledger);
+  bylines.details(row, body);
 
   if (isProgress()) body.append(progressDetails(row));
 
@@ -958,9 +953,11 @@ async function start() {
   }));
   tax = taxonomy;
   data = [...cases];
+  for (const row of cases) bylines.add(row, row);
   const byId = new Map(cases.map(r => [r.id, r]));
   for (const p of papers) {
     const row = byId.get(p.case_id);
+    bylines.add(row || p, p);
     if (row) {
       linked.set(p.id, row.id);
       (row.relatedLeads ??= []).push(...p.reports);
@@ -979,10 +976,12 @@ async function start() {
     b.onclick = () => change("scope", b.dataset.scope === "all" ? "" : b.dataset.scope);
   });
 
+  bylines.init();
   searchable = new Map(data.map(r => {
+    const extra = bylines.searchText(r);
     const terms = Object.keys(axes).flatMap(k => vals(r, k).flatMap(v => tax[k]?.[v] || []));
     if (r.venue === "NeurIPS") terms.push("NIPS");
-    return [r, (JSON.stringify(r) + " " + terms.join(" ")).toLocaleLowerCase()];
+    return [r, (JSON.stringify(r) + " " + terms.concat(extra).join(" ")).toLocaleLowerCase()];
   }));
 
   $("query").oninput = e => change("q", e.target.value);

@@ -1,0 +1,10 @@
+name: NUSTM · 南京理工大学文本挖掘组
+aliases:
+- Text Mining Group
+- Nanjing University of Science and Technology
+home: https://github.com/NUSTM
+papers:
+- paper: https://aclanthology.org/2022.acl-long.152/
+  project: https://github.com/NUSTM/VLP-MABSA
+- paper: https://aclanthology.org/P19-1096/
+  project: https://github.com/NUSTM/ECPE

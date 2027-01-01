@@ -9,6 +9,8 @@
   <link rel="alternate" type="application/rss+xml" title="PaperTrail" href="feed.xml">
   <link rel="icon" type="image/svg+xml" href="website/mark.svg">
   <link rel="stylesheet" href="website/style.css">
+  <link rel="stylesheet" href="website/bylines.css">
+  <script defer src="website/bylines.js"></script>
   <script defer src="website/app.js"></script>
 </head>
 <body>
@@ -63,6 +65,21 @@
         </label>
         <button id="mobile" type="button" class="util-btn" aria-expanded="false"><span data-i="filters">筛选</span><span id="mobile-n" class="filter-badge" hidden></span></button>
       </form>
+      <div id="byline-controls" hidden>
+        <div class="by-field">
+          <label for="by-author" data-i="byAuthor">作者</label>
+          <input id="by-author" type="text" role="combobox" autocomplete="off" spellcheck="false"
+                 aria-controls="author-list" aria-expanded="false" aria-autocomplete="list">
+          <ul id="author-list" role="listbox" hidden></ul>
+        </div>
+        <div class="by-field">
+          <label for="by-group" data-i="byGroup">课题组</label>
+          <input id="by-group" type="text" role="combobox" autocomplete="off" spellcheck="false"
+                 aria-controls="group-list" aria-expanded="false" aria-autocomplete="list">
+          <ul id="group-list" role="listbox" hidden></ul>
+        </div>
+        <p id="byline-note" hidden></p>
+      </div>
       <div id="progress-controls" role="group" aria-label="Case progress" hidden></div>
     </section>
 

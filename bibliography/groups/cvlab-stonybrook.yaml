@@ -1,0 +1,12 @@
+name: Computer Vision Lab · Stony Brook
+aliases:
+- 石溪大学
+- CVLab
+home: https://github.com/cvlab-stonybrook
+papers:
+- paper: https://cvpr.thecvf.com/virtual/2024/poster/29719
+  project: https://github.com/cvlab-stonybrook/HAT
+- paper: https://eccv2024.ecva.net//virtual/2024/poster/1891
+  project: https://github.com/cvlab-stonybrook/Beyond-Pixels
+- paper: https://openaccess.thecvf.com/content_CVPR_2020/html/Yang_Predicting_Goal-Directed_Human_Attention_Using_Inverse_Reinforcement_Learning_CVPR_2020_paper.html
+  project: https://github.com/cvlab-stonybrook/Scanpath_Prediction

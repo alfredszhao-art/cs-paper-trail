@@ -1,0 +1,22 @@
+name: THUML · 清华大学机器学习组
+aliases:
+- 清华大学软件学院
+- Tsinghua Machine Learning Group
+home: https://github.com/thuml
+papers:
+- paper: https://iclr.cc/virtual/2022/poster/7023
+  project: https://github.com/thuml/Anomaly-Transformer
+- paper: https://icml.cc/virtual/2021/poster/8615
+  project: https://github.com/thuml/Self-Tuning
+- paper: https://icml.cc/virtual/2024/poster/33634
+  project: https://github.com/thuml/Large-Time-Series-Model
+- paper: https://icml.cc/virtual/2024/poster/33689
+  project: https://github.com/thuml/Multi-Embedding
+- paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/2ea18fdc667e0ef2ad82b2b4d65147ad-Abstract-Conference.html
+  project: https://github.com/thuml/iTransformer
+- paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/bcc0d400288793e8bdcd7c19a8ac0c2b-Abstract.html
+  project: https://github.com/thuml/Autoformer
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/0113ef4642264adc2e6924a3cbbdf532-Abstract-Conference.html
+  project: https://github.com/thuml/TimeXer
+- paper: https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Zhangjie_Cao_Partial_Adversarial_Domain_ECCV_2018_paper.php
+  project: https://github.com/thuml/PADA

@@ -1,0 +1,17 @@
+name: Princeton NLP
+aliases:
+- 普林斯顿大学
+- Princeton Natural Language Processing
+home: https://github.com/princeton-nlp
+publications: https://princeton-nlp.github.io/publications/
+papers:
+- paper: https://aclanthology.org/2020.emnlp-main.550/
+- paper: https://aclanthology.org/2021.emnlp-main.552/
+- paper: https://aclanthology.org/2023.emnlp-main.345/
+- paper: https://icml.cc/virtual/2024/poster/34132
+  project: https://github.com/princeton-nlp/LESS
+- paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/160adf2dc118a920e7858484b92a37d8-Abstract-Conference.html
+  project: https://github.com/princeton-nlp/LLM-Shearing
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/271db9922b8d1f4dd7aaef84ed5ac703-Abstract-Conference.html
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/e099c1c9699814af0be873a175361713-Abstract-Conference.html
+  project: https://github.com/princeton-nlp/SimPO

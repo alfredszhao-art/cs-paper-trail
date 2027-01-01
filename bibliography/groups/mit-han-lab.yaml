@@ -1,0 +1,9 @@
+name: MIT HAN Lab
+aliases:
+- 麻省理工学院
+- MIT Han
+home: https://github.com/mit-han-lab
+publications: https://hanlab.mit.edu/publications
+papers:
+- paper: https://ieeexplore.ieee.org/document/10160968/
+- paper: https://openaccess.thecvf.com/content_CVPR_2020/html/Li_GAN_Compression_Efficient_Architectures_for_Interactive_Conditional_GANs_CVPR_2020_paper.html

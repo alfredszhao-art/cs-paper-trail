@@ -12,6 +12,7 @@ if not __package__:
     from pathlib import Path
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from scripts.bibliography import add_bibliography
 from scripts.catalog import (AXES, ISSUE, LEGACY, REPO, ROLES, ROOT, SITE, as_json, by_update,
                              group, label, load_cases, read, taxonomy, timestamp, values)
 from scripts.leads import load_leads
@@ -299,6 +300,7 @@ def main():
     rows = load_cases(T)
     validate(rows, T)
     papers = load_leads(rows)
+    add_bibliography(papers)
     G = {key: group(rows, key) for key in [*AXES, "feature_keys"]}
     generated = set()
     stale = []

@@ -1,0 +1,15 @@
+name: LEAP Lab · 清华大学
+aliases:
+- LeapLab
+- Tsinghua LEAP
+home: https://github.com/LeapLabTHU
+publications: https://www.leaplab.ai/publications
+papers:
+- paper: https://cvpr.thecvf.com/virtual/2023/poster/21912
+- paper: https://cvpr.thecvf.com/virtual/2024/poster/31608
+- paper: https://ojs.aaai.org/index.php/AAAI/article/view/29936
+- paper: https://openaccess.thecvf.com/content/ICCV2023/html/Ni_Deep_Incubation_Training_Large_Models_by_Divide-and-Conquering_ICCV_2023_paper.html
+- paper: https://openaccess.thecvf.com/content/ICCV2023/html/Pu_Adaptive_Rotated_Convolution_for_Rotated_Object_Detection_ICCV_2023_paper.html
+- paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/a7667ee5d545a43d2f0fda98863c260e-Abstract-Conference.html
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/5647763d4245b23e6a1cb0a8947b38c9-Abstract-Conference.html
+- paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/e618724ac897c6cf3fbfb273f8695d67-Abstract-Conference.html

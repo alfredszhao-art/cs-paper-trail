@@ -1,0 +1,10 @@
+name: Stanford SNAP
+aliases:
+- 斯坦福大学
+- Stanford Network Analysis Project
+home: https://snap.stanford.edu/papers.html
+publications: https://snap.stanford.edu/papers.html
+papers:
+- paper: https://iclr.cc/virtual/2019/poster/791
+- paper: https://iclr.cc/virtual/2022/poster/7118
+- paper: https://proceedings.neurips.cc/paper_files/paper/2020/hash/dc36f18a9a0a776671d4879cae69b551-Abstract.html

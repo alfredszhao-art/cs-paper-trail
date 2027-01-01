@@ -1,0 +1,9 @@
+name: Autodesk AI Lab
+aliases:
+- Autodesk
+home: https://github.com/AutodeskAILab
+papers:
+- paper: https://openaccess.thecvf.com/content/CVPR2021/html/Jayaraman_UV-Net_Learning_From_Boundary_Representations_CVPR_2021_paper.html
+  project: https://github.com/AutodeskAILab/UV-Net
+- paper: https://openaccess.thecvf.com/content/CVPR2022/html/Sanghi_CLIP-Forge_Towards_Zero-Shot_Text-To-Shape_Generation_CVPR_2022_paper.html
+  project: https://github.com/AutodeskAILab/Clip-Forge

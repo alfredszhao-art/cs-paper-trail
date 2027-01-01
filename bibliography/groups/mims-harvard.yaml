@@ -1,0 +1,12 @@
+name: Zitnik Lab · Harvard
+aliases:
+- 哈佛大学
+- MIMS Harvard
+home: https://github.com/mims-harvard
+papers:
+- paper: https://openreview.net/forum?id=8nvgnORnoWr
+  project: https://github.com/mims-harvard/TDC
+- paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/194b8dac525581c346e30a2cebe9a369-Abstract-Conference.html
+  project: https://github.com/mims-harvard/TFC-pretraining
+- paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/65ea878cb90b440e8b4cd34fe0959914-Abstract-Conference.html
+  project: https://github.com/mims-harvard/TimeX

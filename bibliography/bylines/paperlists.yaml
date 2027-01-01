@@ -1,0 +1,362 @@
+- paper: https://icml.cc/virtual/2026/poster/62468
+  authors:
+  - Paweł Parys
+  - Sairam Vaidya
+  - Taylor Berg-Kirkpatrick
+  - Loris D'Antoni
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2026.json
+- paper: https://icml.cc/virtual/2026/poster/62593
+  authors:
+  - Patrick Lutz
+  - Themistoklis Haris
+  - Arjun Chandra
+  - Aditya Gangrade
+  - Venkatesh Saligrama
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2026.json
+- paper: https://icml.cc/virtual/2026/poster/62762
+  authors:
+  - Sheshansh Agrawal
+  - Thien Hang Nguyen
+  - Douwe Kiela
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2026.json
+- paper: https://icml.cc/virtual/2026/poster/63449
+  authors:
+  - Hang Yu
+  - Yu-Hu Yan
+  - Peng Zhao
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2026.json
+- paper: https://icml.cc/virtual/2026/poster/64250
+  authors:
+  - Gnankan Landry Regis N'guessan
+  - Bum Jun Kim
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2026.json
+- paper: https://icml.cc/virtual/2026/poster/66784
+  authors:
+  - Alexander David Goldie
+  - Zilin Wang
+  - Adrian Hayler
+  - Deepak Nathani
+  - Edan Toledo
+  - Ken Thampiratwong
+  - Aleksandra Kalisz
+  - Michael Beukman
+  - Alistair Letcher
+  - Shashank Reddy Chirra
+  - Clarisse Wibault
+  - Theo Wolf
+  - Charles O'Neill
+  - Uljad Berdica
+  - Nicholas Roberts
+  - Saeed Rahmani
+  - Roberta Raileanu
+  - Shimon Whiteson
+  - Jakob Nicolaus Foerster
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2026.json
+- paper: https://ieeexplore.ieee.org/document/10203714
+  authors:
+  - Antoine Yang
+  - Arsha Nagrani
+  - Paul Hongsuck Seo
+  - Antoine Miech
+  - Jordi Pont-Tuset
+  - Ivan Laptev
+  - Josef Sivic
+  - Cordelia Schmid
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2023.json
+- paper: https://ieeexplore.ieee.org/document/9710404
+  authors:
+  - Chen-Hsuan Lin
+  - Wei-Chiu Ma
+  - Antonio Torralba
+  - Simon Lucey
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/iccv/iccv2021.json
+- paper: https://ojs.aaai.org/index.php/AAAI/article/view/21331
+  authors:
+  - Lisa Jin
+  - Linfeng Song
+  - Lifeng Jin
+  - Dong Yu
+  - Daniel Gildea
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/aaai/aaai2022.json
+- paper: https://ojs.aaai.org/index.php/AAAI/article/view/28153
+  authors:
+  - Jiaqi Liu
+  - Kai Wu
+  - Qiang Nie
+  - Ying Chen
+  - Bin-Bin Gao
+  - Yong Liu
+  - Jinbao Wang
+  - Chengjie Wang
+  - Feng Zheng
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/aaai/aaai2024.json
+- paper: https://openaccess.thecvf.com/content/CVPR2021/html/Shi_Skeleton_Merger_An_Unsupervised_Aligned_Keypoint_Detector_CVPR_2021_paper.html
+  authors:
+  - Ruoxi Shi
+  - Zhengrong Xue
+  - Yang You
+  - Cewu Lu
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2021.json
+- paper: https://openaccess.thecvf.com/content/CVPR2021/papers/Li_Fully_Convolutional_Networks_for_Panoptic_Segmentation_CVPR_2021_paper.pdf
+  authors:
+  - Yanwei Li
+  - Hengshuang Zhao
+  - Xiaojuan Qi
+  - Liwei Wang
+  - Zeming Li
+  - Jian Sun
+  - Jiaya Jia
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2021.json
+- paper: https://openaccess.thecvf.com/content/CVPR2021/papers/Nie_RfD-Net_Point_Scene_Understanding_by_Semantic_Instance_Reconstruction_CVPR_2021_paper.pdf
+  authors:
+  - Yinyu Nie
+  - Ji Hou
+  - Xiaoguang Han
+  - Matthias Niessner
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2021.json
+- paper: https://openaccess.thecvf.com/content/CVPR2021/papers/Ranjan_Learning_To_Count_Everything_CVPR_2021_paper.pdf
+  authors:
+  - Viresh Ranjan
+  - Udbhav Sharma
+  - Thu Nguyen
+  - Minh Hoai
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2021.json
+- paper: https://openaccess.thecvf.com/content/CVPR2021/papers/Zhu_Cylindrical_and_Asymmetrical_3D_Convolution_Networks_for_LiDAR_Segmentation_CVPR_2021_paper.pdf
+  authors:
+  - Xinge Zhu
+  - Hui Zhou
+  - Tai Wang
+  - Fangzhou Hong
+  - Yuexin Ma
+  - Wei Li
+  - Hongsheng Li
+  - Dahua Lin
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2021.json
+- paper: https://openaccess.thecvf.com/content/CVPR2022/papers/Keswani_Proto2Proto_Can_You_Recognize_the_Car_the_Way_I_Do_CVPR_2022_paper.pdf
+  authors:
+  - Monish Keswani
+  - Sriranjani Ramakrishnan
+  - Nishant Reddy
+  - Vineeth N Balasubramanian
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2022.json
+- paper: https://openaccess.thecvf.com/content/CVPR2022/papers/Lin_Deep_Vanishing_Point_Detection_Geometric_Priors_Make_Dataset_Variations_Vanish_CVPR_2022_paper.pdf
+  authors:
+  - Yancong Lin
+  - Ruben Wiersma
+  - Silvia L. Pintea
+  - Klaus Hildebrandt
+  - Elmar Eisemann
+  - Jan C. van Gemert
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2022.json
+- paper: https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Improved_Baselines_with_Visual_Instruction_Tuning_CVPR_2024_paper.pdf
+  authors:
+  - Haotian Liu
+  - Chunyuan Li
+  - Yuheng Li
+  - Yong Jae Lee
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2024.json
+- paper: https://openaccess.thecvf.com/content/CVPR2025/papers/Ouyang_OmniDocBench_Benchmarking_Diverse_PDF_Document_Parsing_with_Comprehensive_Annotations_CVPR_2025_paper.pdf
+  authors:
+  - Linke Ouyang
+  - Yuan Qu
+  - Hongbin Zhou
+  - Jiawei Zhu
+  - Rui Zhang
+  - Qunshu Lin
+  - Bin Wang
+  - Zhiyuan Zhao
+  - Man Jiang
+  - Xiaomeng Zhao
+  - Jin Shi
+  - Fan Wu
+  - Pei Chu
+  - Minghao Liu
+  - Zhenxiang Li
+  - Chao Xu
+  - Bo Zhang
+  - Botian Shi
+  - Zhongying Tu
+  - Conghui He
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2025.json
+- paper: https://openaccess.thecvf.com/content/ICCV2021/papers/Li_SCOUTER_Slot_Attention-Based_Classifier_for_Explainable_Image_Recognition_ICCV_2021_paper.pdf
+  authors:
+  - Liangzhi Li
+  - Bowen Wang
+  - Manisha Verma
+  - Yuta Nakashima
+  - Ryo Kawasaki
+  - Hajime Nagahara
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/iccv/iccv2021.json
+- paper: https://openaccess.thecvf.com/content/ICCV2021/papers/Shou_Generic_Event_Boundary_Detection_A_Benchmark_for_Event_Segmentation_ICCV_2021_paper.pdf
+  authors:
+  - Mike Zheng Shou
+  - Stan Weixian Lei
+  - Weiyao Wang
+  - Deepti Ghadiyaram
+  - Matt Feiszli
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/iccv/iccv2021.json
+- paper: https://openaccess.thecvf.com/content_ECCV_2018/papers/Yapeng_Tian_Audio-Visual_Event_Localization_ECCV_2018_paper.pdf
+  authors:
+  - Yapeng Tian
+  - Jing Shi
+  - Bochen Li
+  - Zhiyao Duan
+  - Chenliang Xu
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/eccv/eccv2018.json
+- paper: https://openaccess.thecvf.com/content_ICCV_2019/papers/Feichtenhofer_SlowFast_Networks_for_Video_Recognition_ICCV_2019_paper.pdf
+  authors:
+  - Christoph Feichtenhofer
+  - Haoqi Fan
+  - Jitendra Malik
+  - Kaiming He
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/iccv/iccv2019.json
+- paper: https://openaccess.thecvf.com/content_cvpr_2018/papers/Juefei-Xu_Perturbative_Neural_Networks_CVPR_2018_paper.pdf
+  authors:
+  - Felix Juefei-Xu
+  - Vishnu Naresh Boddeti
+  - Marios Savvides
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/cvpr/cvpr2018.json
+- paper: https://openreview.net/forum?id=5k8F6UU39V
+  authors:
+  - Nicola De Cao
+  - Gautier Izacard
+  - Sebastian Riedel
+  - Fabio Petroni
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/iclr/iclr2021.json
+- paper: https://openreview.net/forum?id=XHUxf5aRB3s
+  authors:
+  - Wenhao Li
+  - Xiangfeng Wang
+  - Bo Jin
+  - Junjie Sheng
+  - Hongyuan Zha
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/iclr/iclr2022.json
+- paper: https://openreview.net/forum?id=gEZrGCozdqR
+  authors:
+  - Jason Wei
+  - Maarten Bosma
+  - Vincent Zhao
+  - Kelvin Guu
+  - Adams Wei Yu
+  - Brian Lester
+  - Nan Du
+  - Andrew M. Dai
+  - Quoc V Le
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/iclr/iclr2022.json
+- paper: https://openreview.net/forum?id=nRj0NcmSuxb
+  authors:
+  - Tiago Salvador
+  - Stephanie Cairns
+  - Vikram Voleti
+  - Noah Marshall
+  - Adam M Oberman
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/iclr/iclr2022.json
+- paper: https://proceedings.mlr.press/v119/petrenko20a.html
+  authors:
+  - Aleksei Petrenko
+  - Zhehui Huang
+  - Tushar Kumar
+  - Gaurav Sukhatme
+  - Vladlen Koltun
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2020.json
+- paper: https://proceedings.mlr.press/v119/sablayrolles20a.html
+  authors:
+  - Alexandre Sablayrolles
+  - Matthijs Douze
+  - Cordelia Schmid
+  - Herve Jegou
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2020.json
+- paper: https://proceedings.mlr.press/v139/lee21b.html
+  authors:
+  - Joshua K Lee
+  - Yuheng Bu
+  - Deepta Rajan
+  - Prasanna Sattigeri
+  - Rameswar Panda
+  - Subhro Das
+  - Gregory W Wornell
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2021.json
+- paper: https://proceedings.mlr.press/v139/summers21a.html
+  authors:
+  - Cecilia Summers
+  - Michael J. Dinneen
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2021.json
+- paper: https://proceedings.mlr.press/v162/chen22t/chen22t.pdf
+  authors:
+  - Yanxi Chen
+  - H. Vincent Poor
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2022.json
+- paper: https://proceedings.mlr.press/v162/crabbe22a.html
+  authors:
+  - Jonathan Crabbé
+  - Mihaela van der Schaar
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2022.json
+- paper: https://proceedings.mlr.press/v162/han22c.html
+  authors:
+  - Xiaotian Han
+  - Zhimeng Jiang
+  - Ninghao Liu
+  - Xia Hu
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2022.json
+- paper: https://proceedings.mlr.press/v162/hsu22a/hsu22a.pdf
+  authors:
+  - Chloe Hsu
+  - Robert Verkuil
+  - Jason Liu
+  - Zeming Lin
+  - Brian Hie
+  - Tom Sercu
+  - Adam Lerer
+  - Alexander Rives
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2022.json
+- paper: https://proceedings.mlr.press/v162/lotfi22a/lotfi22a.pdf
+  authors:
+  - Sanae Lotfi
+  - Pavel Izmailov
+  - Gregory Benton
+  - Micah Goldblum
+  - Andrew Gordon Wilson
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2022.json
+- paper: https://proceedings.mlr.press/v202/zhang23ay.html
+  authors:
+  - Tianping Zhang
+  - Zheyu Zhang
+  - Zhiyuan Fan
+  - Haoyan Luo
+  - Fengyuan Liu
+  - Qian Liu
+  - Wei Cao
+  - Jian Li
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2023.json
+- paper: https://proceedings.mlr.press/v97/verma19a.html
+  authors:
+  - Vikas Verma
+  - Alex Lamb
+  - Christopher Beckham
+  - Amir Najafi
+  - Ioannis Mitliagkas
+  - David Lopez-Paz
+  - Yoshua Bengio
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/icml/icml2019.json
+- paper: https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2586_ECCV_2020_paper.php
+  authors:
+  - Duo Li
+  - Qifeng Chen
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/eccv/eccv2020.json
+- paper: https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3540_ECCV_2020_paper.php
+  authors:
+  - Gyeongsik Moon
+  - Shoou-I Yu
+  - He Wen
+  - Takaaki Shiratori
+  - Kyoung Mu Lee
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/eccv/eccv2020.json
+- paper: https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123540341.pdf
+  authors:
+  - Haozhe Xie
+  - Hongxun Yao
+  - Shangchen Zhou
+  - Jiageng Mao
+  - Shengping Zhang
+  - Wenxiu Sun
+  source: https://github.com/papercopilot/paperlists/blob/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9/eccv/eccv2020.json

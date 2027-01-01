@@ -1,0 +1,7 @@
+name: MALL Lab · IISc
+aliases:
+- Indian Institute of Science
+home: https://github.com/malllabiisc
+papers:
+- paper: https://aclanthology.org/2020.acl-main.412/
+  project: https://github.com/malllabiisc/EmbedKGQA

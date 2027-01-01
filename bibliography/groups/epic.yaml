@@ -1,0 +1,9 @@
+name: EPIC Lab
+aliases:
+- PKU-EPIC
+- Embodied Perception and InteraCtion
+- 具身感知与交互
+home: https://pku-epic.github.io/
+publications: https://pku-epic.github.io/#publications
+papers:
+- paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/3c01dea20ce7c2f526beaf05708030e5-Abstract-Conference.html

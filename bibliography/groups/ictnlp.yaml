@@ -1,0 +1,14 @@
+name: ICTNLP · 中科院计算所自然语言处理组
+aliases:
+- 中国科学院计算技术研究所
+- ICT CAS
+home: https://github.com/ictnlp
+papers:
+- paper: https://aclanthology.org/2022.findings-acl.238/
+  project: https://github.com/ictnlp/GMA
+- paper: https://aclanthology.org/2023.findings-acl.485/
+  project: https://github.com/ictnlp/DiSeg
+- paper: https://aclanthology.org/2024.acl-long.483/
+  project: https://github.com/ictnlp/TruthX
+- paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/8400a2ec9ba85bfdb41eb2a584c0876d-Abstract-Conference.html
+  project: https://github.com/ictnlp/LLaVA-Mini

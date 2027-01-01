@@ -89,7 +89,7 @@ def html_page(path, content, generated):
 
 def publish(rendered):
     files = dict(rendered)
-    for name in ("app.js", "style.css", "catalog.css", "mark.svg"):
+    for name in ("app.js", "style.css", "bylines.js", "bylines.css", "catalog.css", "mark.svg"):
         path = "website/" + name
         files[path] = (ROOT / path).read_text(encoding="utf-8")
     for path, content in files.items():

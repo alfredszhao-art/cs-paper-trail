@@ -1,0 +1,14 @@
+name: PKU Yuan Lab · 北京大学深圳研究生院
+aliases:
+- 北大
+- 袁粒课题组
+- PKU-YuanGroup
+- Peking University
+home: https://github.com/PKU-YuanGroup
+papers:
+- paper: https://aclanthology.org/2024.emnlp-main.342/
+  project: https://github.com/PKU-YuanGroup/Video-LLaVA
+- paper: https://iccv.thecvf.com/virtual/2025/poster/927
+  project: https://github.com/PKU-YuanGroup/LLaVA-CoT
+- paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/2862ccf01e3843c81623b246895bcc45-Abstract-Conference.html
+  project: https://github.com/PKU-YuanGroup/LanguageBind

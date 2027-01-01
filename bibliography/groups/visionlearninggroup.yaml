@@ -1,0 +1,9 @@
+name: Vision and Learning Group
+aliases:
+- VisionLearningGroup
+home: https://github.com/VisionLearningGroup
+papers:
+- paper: https://icml.cc/virtual/2019/poster/3571
+  project: https://github.com/VisionLearningGroup/DAL
+- paper: https://openaccess.thecvf.com/content_CVPR_2019/html/Saito_Strong-Weak_Distribution_Alignment_for_Adaptive_Object_Detection_CVPR_2019_paper.html
+  project: https://github.com/VisionLearningGroup/DA_Detection

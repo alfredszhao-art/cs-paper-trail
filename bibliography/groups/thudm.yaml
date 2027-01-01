@@ -1,0 +1,11 @@
+name: THUKEG · THUDM
+aliases:
+- 清华大学知识工程研究室
+home: https://github.com/THUDM
+papers:
+- paper: https://aclanthology.org/2022.acl-long.26/
+  project: https://github.com/THUDM/GLM
+- paper: https://aclanthology.org/2024.findings-acl.471/
+  project: https://github.com/THUDM/NaturalCodeBench
+- paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/eea71dc576381b88f2a0ca4dedc2140d-Abstract-Conference.html
+  project: https://github.com/THUDM/VisualAgentBench

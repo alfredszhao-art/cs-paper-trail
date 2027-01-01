@@ -1,0 +1,11 @@
+name: Websoft · 南京大学
+aliases:
+- NJU Websoft
+- 南大
+- Nanjing University
+home: https://github.com/nju-websoft
+papers:
+- paper: https://aclanthology.org/2025.naacl-long.449/
+  project: https://github.com/nju-websoft/KG2RAG
+- paper: https://icml.cc/virtual/2019/poster/3605
+  project: https://github.com/nju-websoft/RSN

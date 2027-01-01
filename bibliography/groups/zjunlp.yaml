@@ -1,0 +1,9 @@
+name: ZJUNLP · 浙江大学知识引擎实验室
+aliases:
+- 浙大
+- Zhejiang University
+- Knowledge Engine Lab
+home: https://github.com/zjunlp
+papers:
+- paper: https://www.ijcai.org/proceedings/2021/551
+  project: https://github.com/zjunlp/DocuNet

@@ -1,0 +1,10 @@
+name: Mitsubishi Electric Research Laboratories
+aliases:
+- MERL
+- 三菱电机研究实验室
+home: https://github.com/merlresearch
+papers:
+- paper: https://cvpr.thecvf.com/virtual/2023/poster/21997
+  project: https://github.com/merlresearch/SMART
+- paper: https://cvpr.thecvf.com/virtual/2024/poster/30978
+  project: https://github.com/merlresearch/TI2V-Zero

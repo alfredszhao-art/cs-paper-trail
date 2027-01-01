@@ -1,0 +1,10 @@
+name: INK Lab · USC
+aliases:
+- 南加州大学
+- University of Southern California
+home: https://github.com/INK-USC
+papers:
+- paper: https://aclanthology.org/2020.acl-main.752/
+  project: https://github.com/INK-USC/TriggerNER
+- paper: https://aclanthology.org/2020.emnlp-main.541/
+  project: https://github.com/INK-USC/RE-Net

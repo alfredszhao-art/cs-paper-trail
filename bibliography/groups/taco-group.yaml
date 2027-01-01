@@ -1,0 +1,7 @@
+name: TACO Group · Texas A&M
+aliases:
+- TACO Intelligence Group
+home: https://github.com/taco-group
+papers:
+- paper: https://cvpr.thecvf.com/virtual/2025/poster/34096
+  project: https://github.com/taco-group/FaceLock

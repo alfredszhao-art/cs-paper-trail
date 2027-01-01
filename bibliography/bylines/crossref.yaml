@@ -1,0 +1,397 @@
+- paper: https://doi.org/10.1007/978-3-319-10602-1_48
+  authors:
+  - Tsung-Yi Lin
+  - Michael Maire
+  - Serge Belongie
+  - James Hays
+  - Pietro Perona
+  - Deva Ramanan
+  - Piotr Dollár
+  - C. Lawrence Zitnick
+- paper: https://doi.org/10.1145/3539618.3591719
+  authors:
+  - Zhenchao Wu
+  - Xiao Zhou
+- paper: https://doi.org/10.1145/3637528.3671629
+  authors:
+  - Zihan Dong
+  - Xinyu Fan
+  - Zhiyuan Peng
+- paper: https://doi.org/10.1145/3774904.3792099
+  authors:
+  - Hao Liang
+  - Qifeng Cai
+  - Zhaoyang Han
+  - Hejun Dong
+  - Meiyi Qiang
+  - Ruichuan An
+  - Quanqing Xu
+  - Bin Cui
+  - Wentao Zhang
+- paper: https://doi.org/10.1145/3774904.3792103
+  authors:
+  - Shuguang Jiao
+  - Xinyu Xiao
+  - Yunfan Wei
+  - Shuhan Qi
+  - Chengkai Huang
+  - Quan Z. Sheng
+  - Lina Yao
+- paper: https://doi.org/10.1145/3774904.3792130
+  authors:
+  - Yu Xia
+  - Qing Tan
+  - He Chen
+  - Jingyu Chen
+  - Qian Dong
+- paper: https://doi.org/10.1145/3774904.3792148
+  authors:
+  - Xian Mo
+  - Yijun Hu
+  - Jun Pang
+- paper: https://doi.org/10.1145/3774904.3792194
+  authors:
+  - Jiping Zhang
+  - Hua Zhu
+  - Hong Huang
+  - Yongkang Zhou
+  - Kehan Yin
+  - Bang Liu
+- paper: https://doi.org/10.1145/3774904.3792197
+  authors:
+  - Quyu Kong
+  - Yixuan Zhang
+  - Yang Liu
+  - Panrong Tong
+  - Enqi Liu
+  - Feng Zhou
+- paper: https://doi.org/10.1145/3774904.3792205
+  authors:
+  - Haowei Han
+  - Yuxiang Wang
+  - Guojia Wan
+  - Hao Wang
+  - Shanshan Feng
+  - Hao Huang
+  - Jiawei Jiang
+  - Xiao Yan
+- paper: https://doi.org/10.1145/3774904.3792209
+  authors:
+  - Xueyang Feng
+  - Jiakai Tang
+  - Xu Chen
+  - Quanyu Dai
+  - Zhenhua Dong
+- paper: https://doi.org/10.1145/3774904.3792216
+  authors:
+  - Chen Xu
+  - Zhipeng Yi
+  - Ruizi Wang
+  - Wenjie Wang
+  - Jun Xu
+  - Maarten de Rijke
+- paper: https://doi.org/10.1145/3774904.3792227
+  authors:
+  - Rohan Bose
+  - Jinwei Zhao
+  - Tanya Shreedhar
+  - Jianping Pan
+  - Nitinder Mohan
+- paper: https://doi.org/10.1145/3774904.3792230
+  authors:
+  - Yutong Li
+  - Xinyi Zhang
+  - Peijie Sun
+  - Letian Sha
+  - Zhongxuan Han
+- paper: https://doi.org/10.1145/3774904.3792233
+  authors:
+  - Ji Shen
+  - Lixing Chen
+  - Yang Bai
+  - Zhongqi Miao
+  - Zhe Qu
+  - Pan Zhou
+  - Jianhua Li
+- paper: https://doi.org/10.1145/3774904.3792243
+  authors:
+  - Yingpeng Du
+  - Zhu Sun
+  - Tianjun Wei
+  - Jie Zhang
+- paper: https://doi.org/10.1145/3774904.3792273
+  authors:
+  - Manjiang Yu
+  - Hongji Li
+  - Priyanka Singh
+  - Xue Li
+  - Di Wang
+  - Lijie Hu
+- paper: https://doi.org/10.1145/3774904.3792287
+  authors:
+  - Xuri Ge
+  - Chunhao Wang
+  - Xindi Wang
+  - Zheyun Qin
+  - Zhumin Chen
+  - Xin Xin
+- paper: https://doi.org/10.1145/3774904.3792290
+  authors:
+  - Hongxu Ma
+  - Kai Tian
+  - Tao Zhang
+  - Xuefeng Zhang
+  - Han Zhou
+  - Chenghou Jin
+  - Chunjie Chen
+  - Han Li
+  - Jihong Guan
+  - Shuigeng Zhou
+- paper: https://doi.org/10.1145/3774904.3792314
+  authors:
+  - Rongzheng Wang
+  - Shuang Liang
+  - Qizhi Chen
+  - Yihong Huang
+  - Muquan Li
+  - Yizhuo Ma
+  - Dongyang Zhang
+  - Ke Qin
+  - Man-Fai Leung
+- paper: https://doi.org/10.1145/3774904.3792330
+  authors:
+  - Wangmeng Shen
+  - Hongfan Gao
+  - Qingsong Zhong
+  - Dingli Xu
+  - Jilin Hu
+- paper: https://doi.org/10.1145/3774904.3792347
+  authors:
+  - Xiang Li
+  - Jianpeng Qi
+  - Haobing Liu
+  - Yuan Cao
+  - Guoqing Chao
+  - Zhongying Zhao
+  - Junyu Dong
+  - Xinwang Liu
+  - Yanwei Yu
+- paper: https://doi.org/10.1145/3774904.3792354
+  authors:
+  - Yongsheng Yu
+  - Congbo Ma
+  - Zitai Qiu
+  - Shan Xue
+  - Jian Yang
+  - Jia Wu
+- paper: https://doi.org/10.1145/3774904.3792363
+  authors:
+  - Haobing Liu
+  - Yinuo Zhang
+  - Tingting Wang
+  - Ruobing Jiang
+  - Yanwei Yu
+- paper: https://doi.org/10.1145/3774904.3792371
+  authors:
+  - Yanqi Dai
+  - Yong Wang
+  - Zebin You
+  - Dong Jing
+  - Xiangxiang Chu
+  - Zhiwu Lu
+- paper: https://doi.org/10.1145/3774904.3792376
+  authors:
+  - Xiongxiao Xu
+  - Haoran Wang
+  - Yueqing Liang
+  - Philip S. Yu
+  - Yue Zhao
+  - Kai Shu
+- paper: https://doi.org/10.1145/3774904.3792422
+  authors:
+  - Hantong Feng
+  - Yonggang Wu
+  - Duxin Chen
+  - Wenwu Yu
+- paper: https://doi.org/10.1145/3774904.3792440
+  authors:
+  - Qing Wei
+  - Hao Miao
+  - Yan Zhao
+  - Kai Zheng
+  - Bin Yang
+  - Volker Markl
+  - Christian S. Jensen
+- paper: https://doi.org/10.1145/3774904.3792444
+  authors:
+  - Feng Ding
+  - Tingting Wang
+  - Ruolin Li
+  - Ying Jin
+  - Junxiang Zhang
+  - Shan Jin
+  - Yicong Li
+  - Xin Ye
+- paper: https://doi.org/10.1145/3774904.3792460
+  authors:
+  - Xiaoxi Li
+  - Wenxiang Jiao
+  - Jiarui Jin
+  - Guanting Dong
+  - Jiajie Jin
+  - Yinuo Wang
+  - Hao Wang
+  - Yutao Zhu
+  - Ji-Rong Wen
+  - Yuan Lu
+  - Zhicheng Dou
+- paper: https://doi.org/10.1145/3774904.3792487
+  authors:
+  - Jinyao Liu
+  - Si Wu
+  - Haoyuan Ma
+  - Chaoqun Li
+  - Hongjing Yu
+  - Dingyi Jia
+  - Feng Li
+  - Pengfei Hu
+- paper: https://doi.org/10.1145/3774904.3792501
+  authors:
+  - Kun Liang
+  - Jiake Ge
+  - Xin Wang
+  - Yiying Zhang
+- paper: https://doi.org/10.1145/3774904.3792506
+  authors:
+  - Chaowei Zhang
+  - Xiansheng Luo
+  - Zewei Zhang
+  - Yi Zhu
+  - Jipeng Qiang
+  - Longwei Wang
+- paper: https://doi.org/10.1145/3774904.3792535
+  authors:
+  - Liming Liu
+  - Zhidong Jia
+  - Li Jiang
+  - Wei Zhang
+  - Lan Xie
+  - Feng Qian
+  - Leju Yan
+  - Bing Yan
+  - Qiang Ma
+  - Zhou Sha
+  - Wei Yang
+  - Yixuan Ban
+  - Xinggong Zhang
+- paper: https://doi.org/10.1145/3774904.3792538
+  authors:
+  - Xinyan Shi
+  - Renzhi Wang
+  - Haodong Liu
+  - Piji Li
+- paper: https://doi.org/10.1145/3774904.3792584
+  authors:
+  - Changwu Li
+  - Tongjun Shi
+  - Shuhao Zhang
+  - Binbin Chen
+  - Bingsheng He
+  - Xiaofei Liao
+  - Hai Jin
+- paper: https://doi.org/10.1145/3774904.3792721
+  authors:
+  - Zhi Zeng
+  - Yifei Yang
+  - Jiaying Wu
+  - Xulang Zhang
+  - Xiangzheng Kong
+  - Herun Wan
+  - Zihan Ma
+  - Minnan Luo
+- paper: https://doi.org/10.1145/3774904.3792728
+  authors:
+  - Seongchan Park
+  - Jaehong Kim
+  - Hyeonseung Kim
+  - Heejin Bin
+  - Sue Moon
+  - Wonjae Lee
+- paper: https://doi.org/10.1145/3774904.3792734
+  authors:
+  - Xinyi Gao
+  - Jingxi Zhang
+  - Lijian Chen
+  - Tong Chen
+  - Lizhen Cui
+  - Hongzhi Yin
+- paper: https://doi.org/10.1145/3774904.3792740
+  authors:
+  - Ana-Andreea Stoica
+  - Celestine Mendler-Dünner
+  - Moritz Hardt
+- paper: https://doi.org/10.1145/3774904.3792905
+  authors:
+  - Haoxuan Li
+  - He Chang
+  - Yunshan Ma
+  - Yi Bin
+  - Yang Yang
+  - See-Kiong Ng
+  - Tat-Seng Chua
+- paper: https://doi.org/10.1145/3774904.3792912
+  authors:
+  - Zheng Gao
+  - Xiaoyu Li
+  - Zhicheng Bao
+  - Xiaoyan Feng
+  - Jiaojiao Jiang
+- paper: https://doi.org/10.1145/3774904.3792930
+  authors:
+  - Hang Lv
+  - Kaisong Zhang
+  - Yanchao Tan
+  - Xing Chen
+- paper: https://doi.org/10.1145/3774904.3792944
+  authors:
+  - Connor Douglas
+  - Utkucan Balci
+  - Joseph Aylett-Bullock
+- paper: https://doi.org/10.1145/3774904.3792952
+  authors:
+  - Yang Cao
+  - Bicheng Yu
+  - Sikun Yang
+  - Ming Liu
+  - Yujiu Yang
+- paper: https://doi.org/10.1145/3774904.3792976
+  authors:
+  - Weiwei Fang
+  - Lin Li
+  - Kaize Shi
+  - Yu Yang
+  - Jianwei Zhang
+- paper: https://doi.org/10.1145/3774904.3792978
+  authors:
+  - Sai Keerthana Karnam
+  - Abhisek Dash
+  - Krishna Gummadi
+  - Animesh Mukherjee
+  - Ingmar Weber
+  - Savvas Zannettou
+- paper: https://doi.org/10.1145/3774904.3792993
+  authors:
+  - Haorui He
+  - Yupeng Li
+  - Dacheng Wen
+  - Yang Chen
+  - Reynold Cheng
+  - Donglong Chen
+  - Francis C. M. Lau
+- paper: https://doi.org/10.1145/3774904.3793060
+  authors:
+  - Baiyu Chen
+  - Benjamin Tag
+  - Hao Xue
+  - Daniel Angus
+  - Flora Salim

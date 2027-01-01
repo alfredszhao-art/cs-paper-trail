@@ -1,0 +1,252 @@
+- paper: https://www.usenix.org/conference/usenixsecurity21/presentation/lakshmanan
+  authors:
+  - Nitya Lakshmanan
+  - Nishant Budhdev
+  - Min Suk Kang
+  - Mun Choon Chan
+  - Jun Han
+- paper: https://www.usenix.org/conference/usenixsecurity21/presentation/lee-hyunjoo
+  authors:
+  - Hyunjoo Lee
+  - Jiyeon Lee
+  - Daejun Kim
+  - Suman Jana
+  - Insik Shin
+  - Sooel Son
+- paper: https://www.usenix.org/conference/usenixsecurity21/presentation/lee-yoochan
+  authors:
+  - Yoochan Lee
+  - Changwoo Min
+  - Byoungyoung Lee
+- paper: https://www.usenix.org/conference/usenixsecurity21/presentation/lou
+  authors:
+  - Jiadong Lou
+  - Xu Yuan
+  - Ning Zhang
+- paper: https://www.usenix.org/conference/usenixsecurity21/presentation/meijer
+  authors:
+  - Carlo Meijer
+  - Veelasha Moonsamy
+  - Jos Wetzels
+- paper: https://www.usenix.org/conference/usenixsecurity21/presentation/song
+  authors:
+  - Liwei Song
+  - Prateek Mittal
+- paper: https://www.usenix.org/conference/usenixsecurity21/presentation/stute
+  authors:
+  - Milan Stute
+  - Alexander Heinrich
+  - Jannik Lorenz
+  - Matthias Hollick
+- paper: https://www.usenix.org/conference/usenixsecurity21/presentation/vanhoef
+  authors:
+  - Mathy Vanhoef
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/albayaydh
+  authors:
+  - Wael Albayaydh
+  - Ivan Flechais
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/anwar
+  authors:
+  - Raja Hasnain Anwar
+  - Syed Rafiul Hussain
+  - Muhammad Taqi Raza
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/george
+  authors:
+  - Rahul George
+  - Mingming Chen
+  - Kaiming Huang
+  - Zhiyun Qian
+  - Thomas La Porta
+  - Trent Jaeger
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/guo-keyan
+  authors:
+  - Keyan Guo
+  - Ayush Utkarsh
+  - Wenbo Ding
+  - Isabelle Ondracek
+  - Ziming Zhao
+  - Guo Freeman
+  - Nishant Vishwamitra
+  - Hongxin Hu
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/han-seunghun
+  authors:
+  - Seunghun Han
+  - Seong-Joong Kim
+  - Wook Shin
+  - Byung Joon Kim
+  - Jae-Cheol Ryou
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/jia-zian
+  authors:
+  - Zian Jia
+  - Yun Xiong
+  - Yuhong Nan
+  - Yao Zhang
+  - Jinjing Zhao
+  - Mi Wen
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/lassak
+  authors:
+  - Leona Lassak
+  - Elleen Pan
+  - Blase Ur
+  - Maximilian Golla
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/lin-zhenpeng
+  authors:
+  - Zhenpeng Lin
+  - Zheng Yu
+  - Ziyi Guo
+  - Simone Campanoni
+  - Peter Dinda
+  - Xinyu Xing
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/lin-zilong
+  authors:
+  - Zilong Lin
+  - Jian Cui
+  - Xiaojing Liao
+  - XiaoFeng Wang
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/mankali
+  authors:
+  - Lakshmi Likhitha Mankali
+  - Ozgur Sinanoglu
+  - Satwik Patnaik
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/mondal
+  authors:
+  - Priyanka Mondal
+  - Javad Ghareh Chamani
+  - Ioannis Demertzis
+  - Dimitrios Papadopoulos
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/panahi
+  authors:
+  - Kabir Panahi
+  - Shawn Robertson
+  - Yasemin Acar
+  - Alexandru G. Bardas
+  - Tadayoshi Kohno
+  - Lucy Simko
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/schl%C3%BCter
+  authors:
+  - Benedict Schlüter
+  - Supraja Sridhara
+  - Mark Kuhne
+  - Andrin Bertschi
+  - Shweta Shinde
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/song-wei
+  authors:
+  - Wei Song
+  - Cong Cong
+  - Haonan Zhong
+  - Jingling Xue
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/tang
+  authors:
+  - Minxue Tang
+  - Anna Dai
+  - Louis DiValentin
+  - Aolin Ding
+  - Amin Hass
+  - Neil Zhenqiang Gong
+  - Yiran Chen
+  - Hai "Helen" Li
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/thompson
+  authors:
+  - Ronald Thompson
+  - Madline McLaughlin
+  - Carson Powers
+  - Daniel Votipka
+- paper: https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-yunyi-dark
+  authors:
+  - Yunyi Zhang
+  - Mingxuan Liu
+  - Baojun Liu
+  - Yiming Zhang
+  - Haixin Duan
+  - Min Zhang
+  - Hui Jiang
+  - Yanzhe Li
+  - Fan Shi
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/afek
+  authors:
+  - Yehuda Afek
+  - Harel Berger
+  - Anat Bremler-Barr
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/agarwal-sharad
+  authors:
+  - Sharad Agarwal
+  - Emma Harvey
+  - Enrico Mariconti
+  - Guillermo Suarez-Tangil
+  - Marie Vasek
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/he-yu
+  authors:
+  - Yu He
+  - Boheng Li
+  - Liu Liu
+  - Zhongjie Ba
+  - Wei Dong
+  - Yiming Li
+  - Zhan Qin
+  - Kui Ren
+  - Chun Chen
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/imperati
+  authors:
+  - Vincenzo Imperati
+  - Massimo La Morgia
+  - Alessandro Mei
+  - Alberto Maria Mongardini
+  - Francesco Sassi
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/jiang-yuancheng
+  authors:
+  - Yuancheng Jiang
+  - Chuqi Zhang
+  - Bonan Ruan
+  - Jiahao Liu
+  - Manuel Rigger
+  - Roland H. C. Yap
+  - Zhenkai Liang
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/li-ao
+  authors:
+  - Ao Li
+  - Jinwen Wang
+  - Ning Zhang
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/li-weitong
+  authors:
+  - Weitong Li
+  - Yuze Li
+  - Taejoong Chung
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/liu-zhengyu
+  authors:
+  - Zhengyu Liu
+  - Theo Lee
+  - Jianjia Yu
+  - Zifeng Kang
+  - Yinzhi Cao
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/ma-fuchen
+  authors:
+  - Fuchen Ma
+  - Yuanliang Chen
+  - Yuanhang Zhou
+  - Zhen Yan
+  - Hao Sun
+  - Yu Jiang
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/mungara
+  authors:
+  - Deepthi Mungara
+  - Harshini Sri Ramulu
+  - Yasemin Acar
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/singh
+  authors:
+  - Pratap Singh
+  - Joshua Gancher
+  - Bryan Parno
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/tang
+  authors:
+  - Brian Tang
+  - Duc Bui
+  - Kang G. Shin
+- paper: https://www.usenix.org/conference/usenixsecurity25/presentation/ye-attacks
+  authors:
+  - Dayong Ye
+  - Tianqing Zhu
+  - Shang Wang
+  - Bo Liu
+  - Leo Yu Zhang
+  - Wanlei Zhou
+  - Yang Zhang
