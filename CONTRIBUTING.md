@@ -4,6 +4,40 @@
 
 **查到相反证据同样欢迎提交。** [更正或回应](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)请注明编号和出处。若材料涉及隐私，请仅说明公开条目的位置，不要转贴隐私内容。
 
+## 从 Issue 到 PR
+
+1. 先搜主仓 [Issues](https://github.com/alfredszhao-art/cs-paper-trail/issues) 和[已有案例](https://alfredszhao-art.github.io/cs-paper-trail/)，按标题、DOI、OpenReview ID 查重。已有档案直接补证。新线索用表单，评论“我来整理 + 范围”，确认没有重复认领，再 fork 并创建分支。
+2. 新案用**主仓线索 Issue 号**。例如主仓 #42 在 2027 年首次入库，目录为 `cases/2027/PT-2027-I42/`。I 是大写字母，不补零。不得用 fork 的 Issue 号、PR 号或最大编号加一。跨年不迁移旧档。
+3. 从根目录复制模板，填写所有空值。时间戳带时区并保留引号。分类值见 [taxonomy](taxonomy/)，有疑问先在 Issue 中说明。参考[普通案例](cases/2026/PT-2026-0101/)。
+4. 运行 [README 中的构建命令](README.md#本地构建)，只提交自己的目录，向主仓 main 发 PR，正文引用对应 Issue。合并后由维护者关闭已处理的任务。
+
+```sh
+# 仅示范路径，请用真实的归档年和主仓 Issue 号
+year=2027
+issue=42
+dest="cases/$year/PT-$year-I$issue"
+mkdir -p "cases/$year"
+mkdir "$dest" && cp -R templates/case/. "$dest/"
+```
+
+### 只做独立复核
+
+认领一个未被占用的复核 Issue，或为自己的复核[单独开一个 Issue](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=verification.yml)，注明原案与复核范围。每份复核用自己的 Issue 号，左侧补零到至少四位，旧 `001/` 保留。下例假设复核 Issue 为 #73。
+
+```sh
+dest=cases/2026/PT-2026-0028/verifications/0073
+mkdir "$dest" && cp templates/verification/report.md "$dest/"
+```
+
+只添加自己的 `report.md` 和可公开的附件，无需改原案三份 YAML、相邻报告或汇总表。报告第一行写具体标题。生成器自动列出复核。若要修正原案结论，另开更正 PR，追加证据和时间线。
+
+### 队列与审核
+
+- `lead` 表示待分流，`needs-acceptance-proof` 表示缺录用依据，`needs-verification` 表示可独立复核，`correction` 表示回应或更正。维护者根据进展调整标签。暂时无法继续时在原 Issue 留言释放任务。
+- CI 检查目录、字段、来源引用、去重与录用依据的类型及链接格式。新案与新复核还检查主仓 Issue 存在且不是 PR。**链接是否真的证明录用、是否对应这次任务，须由人核对。**
+- [CODEOWNERS](.github/CODEOWNERS) 指定维护者。只要原案或改后证据标记为 `author`、`action`、`finding`，包括降级、删除和补充复核，当前提交须有两名不同的非提交者在 GitHub Review 中批准。机器人不计，推送新提交后重新审核。凑不齐两人时保留待审。
+- 作者或读者可直接提交相反材料。维护者在原 Issue 记录核对结果，沿用编号更正摘要、状态与时间线，保留原始公开出处。涉及隐私时只标位置。
+
 ## 什么会进入索引
 
 - 以计算机领域主要国际会议为范围，按会议届次记录。纳入影响实验有效性、核心论证、数据来源、同行评审或署名归属的具体问题，以及有可追溯记录的正式处理。普通排版错误、缺少仓库、单次没跑通和没有证据的指控不收。

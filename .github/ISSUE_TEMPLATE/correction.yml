@@ -1,4 +1,5 @@
 name: 补证、回应或纠错
+labels: [correction]
 description: 补充原文、发现遗漏、申请更正或说明已经解决的问题。
 title: "[更正] "
 body:

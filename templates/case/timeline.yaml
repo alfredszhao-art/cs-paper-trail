@@ -1,0 +1,5 @@
+- recorded_at: ""  # 首次记录与 added_at 相同，保留引号和时区
+  type: added
+  source: main
+  summary: 收录公开报告
+  # occurred_on: "YYYY-MM-DD"  # 仅在事件日期有明确出处时填

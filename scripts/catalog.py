@@ -1,5 +1,6 @@
 """Read the single editable case tree. No network access or evidence execution."""
 import json
+import re
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
@@ -8,7 +9,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/alfredszhao-art/cs-paper-trail"
-SITE = ""  # Set to the verified static site URL (with trailing slash) after deployment.
+SITE = "https://alfredszhao-art.github.io/cs-paper-trail/"
 ISSUE = REPO + "/issues/new?template="
 ROLES = {"discoverer": "首次发现 / First report", "reporter": "来源署名 / Source",
          "curator": "整理 / Curation", "verifier": "复核 / Verification",
@@ -68,20 +69,31 @@ def feature_labels(case):
 
 def load_cases(tax):
     cases = []
-    for path in sorted((ROOT / "cases").glob("????/PT-*/case.yaml")):
-        r = read(path)
-        folder = path.parent
+    for folder in sorted((ROOT / "cases").glob("*/*")):
+        if not folder.is_dir():
+            raise ValueError(f"Expected a case directory: {folder}")
+        r = read(folder / "case.yaml")
+        if not isinstance(r, dict):
+            raise ValueError(f"Expected case fields: {folder}")
         r["path"] = folder.relative_to(ROOT).as_posix()
         r["sources"] = read(folder / "evidence/sources.yaml")
         r["timeline"] = sorted(read(folder / "timeline.yaml"),
                                key=lambda e: datetime.fromisoformat(e["recorded_at"]))
         r["updated_at"] = r["timeline"][-1]["recorded_at"]
         r["feature_keys"] = list(dict.fromkeys(feature_labels(r)))
-        r["verifications"] = [
-            {"id": p.parent.name, "report": str(p.relative_to(folder)),
-             "title": p.read_text(encoding="utf-8").splitlines()[0].lstrip("# "),
-             "files": sorted(f.name for f in p.parent.iterdir() if f.is_file())}
-            for p in sorted(folder.glob("verifications/*/report.md"))]
+        r["verifications"] = []
+        for directory in sorted((folder / "verifications").glob("*")):
+            if directory.name.startswith("."):
+                continue
+            report = directory / "report.md"
+            if not re.fullmatch(r"[0-9]{3,}", directory.name) or not report.is_file():
+                raise ValueError(f"Expected verifications/NNN/report.md: {directory}")
+            title = report.read_text(encoding="utf-8").split("\n", 1)[0].lstrip("# ").strip()
+            if not title:
+                raise ValueError(f"Missing report title: {report}")
+            r["verifications"].append({
+                "id": directory.name, "report": str(report.relative_to(folder)), "title": title,
+                "files": sorted(f.name for f in directory.iterdir() if f.is_file())})
         # Keep the old export keys available for previous readers.
         r["status"] = LEGACY[r["evidence_level"]][0]
         r["outcome"] = tax["resolution"][r["resolution"]][0]

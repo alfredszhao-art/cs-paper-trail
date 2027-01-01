@@ -24,25 +24,18 @@
 
 ## 数据结构 / Data model
 
-`cases/YYYY/PT-YYYY-NNNN/` 按首次入库的本地年归档。迁移保留原序号和旧锚点，已退役的 C009、C062 至 C100 不复用。
+新档按首次入库年归档到 `cases/YYYY/PT-YYYY-I<主仓 Issue 号>/`。历史档案保留原序号，旧锚点见 Pages 分类页，已退役的 C009、C062 至 C100 不复用。
 
 | 文件 | 内容 |
 |---|---|
 | `case.yaml` | 论文与录用依据、摘要与限制、[分类](taxonomy/)、署名、可关联特征和跨论文关系 |
 | `evidence/sources.yaml` | 带稳定来源 ID 的公开报告、回应、原文、代码与上下文链接 |
 | `timeline.yaml` | `recorded_at` 为数据库记录时间，`occurred_on` 为可确认的公开事件日期，两者分开 |
-| `verifications/NNN/` | 可选的独立复核报告、脚本和结果，见[实际样例](cases/2026/PT-2026-0028/verifications/001/) |
-| `README.md` | 自动生成的单案阅读页 |
+| `verifications/复核编号/` | 可选的独立复核报告、脚本和结果，见[实际样例](cases/2026/PT-2026-0028/verifications/001/) |
+| `_site/cases/…/index.html` | 生成的单案阅读页，不提交 |
 
 `issues` 表示问题类型，`methods` 表示检测方法。`features` 记录有出处的种子、生成器、变换、数据划分或有明确标签的其他特征。`links` 保存相关论文、对照关系及证据来源。共同特征只用于检索。`credits` 区分首次披露、报告来源、整理、复核、反驳，不清楚的署名留空。
 
 ## 本地生成 / Build
 
-Python 3.10+，仓库根目录运行以下命令。
-
-~~~sh
-python3 -m pip install -r requirements.txt
-python3 scripts/build.py
-~~~
-
-一次生成 GitHub 首页、单案页、各维度目录、周报、[JSON](data/cases.json)、网站首页和 [RSS](feed.xml)。`website/` 只使用静态文件，部署目录为仓库根目录。`tools/build.py` 兼容旧命令。生成过程不请求第三方站点，也不执行论文或投稿中的代码。见[来源覆盖](sources/)。
+按 [README](README.md#本地构建) 生成索引、单案页、周报、JSON、RSS 和静态搜索页。仅发布 `_site/`。构建不访问第三方证据站点，也不执行案例中的代码。`tools/build.py` 兼容旧命令。见[来源追踪](sources/GUIDE.md)。

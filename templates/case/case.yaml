@@ -1,0 +1,29 @@
+# 复制到 cases/YYYY/PT-YYYY-I<主仓 Issue 号>/。所有空字符串均须替换。
+id: ""
+added_at: ""  # 带时区的 ISO 8601 字符串，年份与归档目录一致
+title: ""
+venue: ""  # taxonomy/venues.yaml
+year: null  # 会议年份，整数
+paper: ""
+acceptance:
+  kind: ""  # 论文集、会议日程、录用名单、会议书目、录用记录
+  url: ""
+  label: ""  # 标明会议、届次和具体位置
+kind: ""  # 问题短标题
+finding: ""  # 据谁、哪个版本、哪张图表或哪段代码
+limit: ""  # 适用范围、作者解释、相反证据和未核实之处
+disciplines: [cs]
+directions: []  # 以下三个列表分别从 taxonomy/{fields,issues,methods}.yaml 选值
+issues: []
+methods: []
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter: []  # 每项含 name 和 source 或 url
+  curator: []
+  verifier: []
+  rebuttal: []

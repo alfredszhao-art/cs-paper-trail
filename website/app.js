@@ -290,5 +290,5 @@ async function start() {
 }
 start().catch(error=>{
   console.error(error);
-  $("rows").replaceChildren(anchor(t("数据暂不可用，前往 GitHub 目录","Data unavailable. Open the GitHub index."),repo+"/blob/main/INDEX.md"));
+  $("rows").replaceChildren(anchor(t("数据暂不可用，前往 GitHub 目录","Data unavailable. Open the GitHub records."),repo+"/tree/main/cases"));
 });

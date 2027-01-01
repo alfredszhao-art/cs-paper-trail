@@ -1,0 +1,5 @@
+- id: main
+  role: report
+  label: ""  # 公开来源及定位
+  url: ""
+# 补充回应、代码和反证时追加唯一 id，role 可用 response、code、verification、context。

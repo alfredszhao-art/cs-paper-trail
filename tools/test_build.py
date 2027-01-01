@@ -1,14 +1,21 @@
 """Regression tests for the acceptance and deduplication rules."""
 import copy
-import json
 import unittest
 
-from tools.build import ROOT, validate
+from scripts.catalog import load_cases, taxonomy
+from scripts.validate import validate as validate_rows
+
+
+TAX = taxonomy()
+
+
+def validate(rows):
+    validate_rows(rows, TAX)
 
 
 class Eligibility(unittest.TestCase):
     def setUp(self):
-        self.rows = json.loads((ROOT / "data/cases.json").read_text())
+        self.rows = load_cases(TAX)
         self.item = copy.deepcopy(self.rows[0])
 
     def test_all_entries(self):
@@ -26,6 +33,17 @@ class Eligibility(unittest.TestCase):
                        {"outcome": "撤回"}, {"outcome": "未录用"}, {"id": "C062"}):
             with self.subTest(fields=fields), self.assertRaises(ValueError):
                 validate([{**self.item, **fields}])
+
+    def test_issue_number_is_unique_across_years(self):
+        rows = copy.deepcopy(self.rows[:2])
+        for row, year in zip(rows, [2026, 2027]):
+            row.pop("legacy_id", None)
+            row["id"] = f"PT-{year}-I42"
+            row["path"] = f"cases/{year}/{row['id']}"
+            row["added_at"] = str(year) + row["added_at"][4:]
+            validate([row])
+        with self.assertRaisesRegex(ValueError, "#42"):
+            validate(rows)
 
     def test_duplicate(self):
         with self.assertRaises(ValueError):

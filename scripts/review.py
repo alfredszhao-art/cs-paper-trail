@@ -1,0 +1,80 @@
+"""PR policy. Read blobs as data only, never run files from the case tree."""
+import json
+import os
+import re
+import subprocess
+from pathlib import PurePosixPath
+
+import yaml
+
+HIGH = {"author", "action", "finding"}
+
+
+def git(*args):
+    return subprocess.check_output(["git", *args]).decode()
+
+
+def api(path):
+    data = subprocess.check_output(["gh", "api", "--paginate", "--slurp",
+                                    f"repos/{os.environ['GITHUB_REPOSITORY']}/{path}"])
+    pages = json.loads(data)
+    return [row for page in pages for row in page] if isinstance(pages[0], list) else pages[0]
+
+
+def approvals(reviews, head, author):
+    decisions = {}
+    for review in reviews:
+        user = review["user"]
+        if user and user["type"] == "User" and user["login"] != author:
+            if review["state"] in {"APPROVED", "CHANGES_REQUESTED", "DISMISSED"}:
+                decisions[user["login"]] = review
+    return {name for name, r in decisions.items()
+            if r["state"] == "APPROVED" and r["commit_id"] == head}
+
+
+def level(ref, folder):
+    path = f"{ref}:{folder}/case.yaml"
+    if subprocess.run(["git", "cat-file", "-e", path], stderr=subprocess.DEVNULL).returncode:
+        return None
+    return yaml.safe_load(git("show", path))["evidence_level"]
+
+
+def check(base, merged, pr):
+    changed = git("diff", "--no-renames", "--name-only", "-z", base, merged).split("\0")[:-1]
+    folders = {PurePosixPath(*p.parts[:3]) for name in changed
+               if (p := PurePosixPath(name)).parts[0] == "cases"}
+    if not folders:
+        return
+    if len(folders) != 1 or any(not name.startswith("cases/") for name in changed):
+        raise ValueError("案例 PR 仅修改一个案例目录，框架改动请另开 PR。")
+    folder = folders.pop()
+    before, after = level(base, folder), level(merged, folder)
+    tasks = set()
+    if before is None:
+        match = re.fullmatch(r"PT-[0-9]{4}-I([1-9][0-9]*)", folder.name)
+        if not match:
+            raise ValueError("新案须使用主仓 Issue 编号，旧编号不得重用。")
+        tasks.add(int(match[1]))
+    for name in changed:
+        parts = PurePosixPath(name).parts
+        if len(parts) >= 6 and parts[3] == "verifications":
+            number = parts[4]
+            if not git("ls-tree", base, "--", f"{folder}/verifications/{number}"):
+                if not number.isdigit() or int(number) < 1 or number != f"{int(number):04d}":
+                    raise ValueError("新复核目录使用复核 Issue 号，至少补齐四位。")
+                tasks.add(int(number))
+    for number in tasks:
+        if "pull_request" in api(f"issues/{number}"):
+            raise ValueError(f"#{number} 是 PR，请使用主仓 Issue 号。")
+    if HIGH.intersection({before, after}):
+        reviewers = approvals(api(f"pulls/{pr['number']}/reviews?per_page=100"),
+                              pr["head"]["sha"], pr["user"]["login"])
+        if len(reviewers) < 2:
+            raise ValueError(f"此变更涉及作者确认或正式处理，当前提交需要两位不同用户批准 ({len(reviewers)}/2)。")
+        print("Approved by", ", ".join(sorted(reviewers)))
+
+
+if __name__ == "__main__":
+    with open(os.environ["GITHUB_EVENT_PATH"]) as event:
+        pr = json.load(event)["pull_request"]
+    check(pr["base"]["sha"], os.environ["GITHUB_SHA"], pr)

@@ -1,0 +1,19 @@
+name: 独立复核
+description: 为一次复核领取独立目录，可与他人并行。
+title: "[复核] "
+labels: [needs-verification]
+body:
+  - type: input
+    id: case
+    attributes:
+      label: 案例编号
+      placeholder: PT-YYYY-…
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 计划复核的范围
+      description: 写清图表、版本或结论。提交后用本 Issue 的编号建立复核目录，请勿贴隐私信息。
+    validations:
+      required: true

@@ -19,7 +19,7 @@ def main():
             digest.update(block)
     if digest.hexdigest() != SHA256:
         raise SystemExit("文件与所引固定快照不符，请核对版本。")
-    cases = json.loads((ROOT / "data/cases.json").read_text())
+    cases = json.loads((ROOT / "_site/data/cases.json").read_text())
     pending = {str(r["record"]): r for r in cases if "record" in r}
     with path.open(encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
