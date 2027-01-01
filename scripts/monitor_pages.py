@@ -146,8 +146,9 @@ def monitor_files(rows, state, flags, page):
     lines += ["", "每行按标识或网址去重，同一篇可出现在多行。DOI 含期刊与预印本索引，其余三行统计会议主目录。"
               "未读到的记录继续重试。预印本撤回、会议投稿撤回和正式撤稿分别核实。", ""]
     if gaps and seen:
+        by_count = sorted(gaps.items(), key=lambda item: (-item[1], item[0]))
         lines += ["本周未读到的会议记录按来源列出。其他渠道照常检查。", "",
-                  "、".join(f"{host}（{n}）" for host, n in gaps.most_common()), ""]
+                  "、".join(f"{host}（{n}）" for host, n in by_count), ""]
     if channels["openreview"]["reason"] == "pending":
         lines += ["OpenReview 公开讨论待授权，仍可在论文详情打开论坛原页。"
                   "另查 [ETH SRI 检索表](" + SRI_INDEX + ") 中可匹配的 ICLR 投稿状态，单列统计，不含论坛回复。", ""]
