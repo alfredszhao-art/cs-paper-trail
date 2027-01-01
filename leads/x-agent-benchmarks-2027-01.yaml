@@ -1,0 +1,105 @@
+defaults:
+  recorded_at: '2027-01-01T09:00:58+00:00'
+  source: X · @percyliang
+  url: https://x.com/percyliang/status/1942734929185661022
+  locator: 社交线索 · X帖 · 转述 · 同一份跨基准报告，具体例子取自 Daniel Kang 团队的报告
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-07-09-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-07-09-not-much.md?plain=1#L85
+  - label: Daniel Kang 团队的公开报告
+    url: https://ddkang.substack.com/p/ai-agent-benchmarks-are-broken
+  - label: 同一讨论的另一入口
+    url: https://x.com/ShayneRedford/status/1942668220223340934
+papers:
+- title: 'WebArena: A Realistic Web Environment for Building Autonomous Agents'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html
+  topic: 网页任务的答案判定
+  note: 报告以路线时长题说明，模型裁判可能接受与参考时长不符的计算结果。仅涉及报告所查版本。
+  paper_info:
+    authors:
+    - Shuyan Zhou
+    - Frank F Xu
+    - Hao Zhu
+    - Xuhui Zhou
+    - Robert Lo
+    - Abishek Sridhar
+    - Xianyi Cheng
+    - Tianyue Ou
+    - Yonatan Bisk
+    - Daniel Fried
+    - Uri Alon
+    - Graham Neubig
+- title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html
+  topic: 网站变化与桌面智能体评分
+  note: 报告举例称站点更改页面元素后，仍依赖旧选择器的评分脚本可能把已完成的任务判错。仅涉及报告所查版本。
+  paper_info:
+    authors:
+    - Tianbao Xie
+    - Danyang Zhang
+    - Jixuan Chen
+    - Xiaochuan Li
+    - Siheng Zhao
+    - Ruisheng Cao
+    - Toh Jing Hua
+    - Zhoujun Cheng
+    - Dongchan Shin
+    - Fangyu Lei
+    - Yitao Liu
+    - Yiheng Xu
+    - Shuyan Zhou
+    - Silvio Savarese
+    - Caiming Xiong
+    - Victor Zhong
+    - Tao Yu
+- title: 'KernelBench: Can LLMs Write Efficient GPU Kernels?'
+  venue: ICML
+  year: 2025
+  paper: https://icml.cc/virtual/2025/poster/43517
+  topic: 随机测试张量的覆盖范围
+  note: 报告质疑随机张量是否足以覆盖不同形状及内存处理条件下的 GPU 内核错误。仅涉及报告所查版本。
+  paper_info:
+    authors:
+    - Anne Ouyang
+    - Simon Guo
+    - Simran Arora
+    - Alex L Zhang
+    - William Hu
+    - Christopher Re
+    - Azalia Mirhoseini
+- title: 'SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?'
+  venue: ICML
+  year: 2025
+  paper: https://icml.cc/virtual/2025/poster/43573
+  topic: 评测程序与智能体工作区的隔离
+  note: 报告提出任务环境对测试文件的保护可能不足，影响自动判分的可信度。仅涉及报告所查版本。
+  paper_info:
+    authors:
+    - Samuel Miserendino
+    - Michele Wang
+    - Tejal Patwardhan
+    - Johannes Heidecke
+- title: 'τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b126cc38b8638e07bef37e7b2bb72bf-Abstract-Conference.html
+  topic: 航空任务中的空操作基线
+  note: 报告称在部分航空任务中，不执行任何操作也能满足字符串或数据库状态匹配条件，因而通过评分。仅涉及报告所查版本。
+  paper_info:
+    authors:
+    - Shunyu Yao
+    - Noah Shinn
+    - Pedram Razavi
+    - Karthik Narasimhan
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  topic: 单元测试对错误补丁的覆盖
+  note: 报告给出错误补丁仍能通过单元测试的例子，并称补充测试会改变部分系统的排名。仅涉及报告所查版本。
