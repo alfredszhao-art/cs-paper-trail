@@ -1,0 +1,649 @@
+defaults:
+  recorded_at: '2027-01-01T01:40:39-08:00'
+papers:
+- title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @EpochAIResearch
+  url: https://x.com/EpochAIResearch/status/1985441059032478172
+  topic: OSWorld 的任务歧义和时间稳定性
+  note: Epoch AI 讨论任务是否必须使用图形界面、指令歧义和任务随时间变化的问题。只涉及其检查的任务版本。
+  locator: 社交线索 · X帖 · 复核讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-11-03-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-11-03-not-much.md?plain=1#L92
+  - label: 任务问题举例
+    url: https://x.com/EpochAIResearch/status/1985441142343942242
+  - label: 维护者对难度指标的回应
+    url: https://x.com/TianbaoX/status/1985647751468892434
+- title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @xeophon_
+  url: https://x.com/xeophon_/status/1985441764132499883
+  topic: 不同提示词下的 OSWorld 分数是否可比
+  note: 发帖者质疑不同评测使用的提示集合是否一致，提醒比较分数前核对输入条件。
+  locator: 社交线索 · X帖 · 实验对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-11-03-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-11-03-not-much.md?plain=1#L92
+- title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @TianbaoX
+  url: https://x.com/TianbaoX/status/1985647751468892434
+  topic: 用操作步数衡量任务难度的局限
+  note: 维护者指出任务既有简单编辑也有跨应用流程，步数可能低估复杂性。这只针对难度指标。
+  locator: 社交线索 · X帖 · 团队回应 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-11-04-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-11-04-not-much.md?plain=1#L96
+  - label: 外部讨论
+    url: https://x.com/EpochAIResearch/status/1985441059032478172
+- title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @hud_evals
+  url: https://x.com/hud_evals/status/1963321238056796573
+  topic: OSWorld Verified 的可复现评测环境
+  note: 第三方宣布推出 Verified 榜单以提高复现性。与原论文和其他榜单的设置要分开看。
+  locator: 社交线索 · X帖 · 评测更新 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-09-03-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-09-03-not-much.md?plain=1#L87
+- title: A Careful Examination of Large Language Model Performance on Grade School Arithmetic
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/53384f2090c6a5cac952c598fd67992f-Abstract-Datasets_and_Benchmarks_Track.html
+  paper_info:
+    authors:
+    - Hugh Zhang
+    - Jeff Da
+    - Dean Lee
+    - Vaughn Robinson
+    - Catherine Wu
+    - Will Song
+    - Tiffany Zhao
+    - Pranav Raja
+    - Charlotte Zhuang
+    - Dylan Slack
+    - Qin Lyu
+    - Sean Hendryx
+    - Russell Kaplan
+    - Michele (Mike) Lunati
+    - Summer Yue
+  source: X · @DimitrisPapail
+  url: https://x.com/DimitrisPapail/status/1786045418586972208
+  topic: 从两种提示中选择较优结果会怎样影响过拟合判断
+  note: 答主据附录认为，更换提示选择规则后，部分模型在两套算术题上的差距缩小，质疑摘要概括的范围。
+  locator: 社交线索 · X帖 · 实验对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-05-02-ainews-evals-the-next-generation/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-05-02-ainews-evals-the-next-generation.md?plain=1#L1287
+  - label: 研究团队介绍
+    url: https://x.com/hughbzhang/status/1785877026794356858
+- title: A Careful Examination of Large Language Model Performance on Grade School Arithmetic
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/53384f2090c6a5cac952c598fd67992f-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @hughbzhang
+  url: https://x.com/hughbzhang/status/1785877026794356858
+  topic: 重新编写算术题检验 GSM8K 过拟合
+  note: 研究团队介绍构建新题集的动机和部分模型的表现差异。与另一帖对提示选择的讨论一并保留。
+  locator: 社交线索 · X帖 · 团队说明 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-05-02-ainews-evals-the-next-generation/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-05-02-ainews-evals-the-next-generation.md?plain=1#L1469
+  - label: 对提示选择的讨论
+    url: https://x.com/DimitrisPapail/status/1786045418586972208
+- title: A Careful Examination of Large Language Model Performance on Grade School Arithmetic
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/53384f2090c6a5cac952c598fd67992f-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @_akhaliq
+  url: https://x.com/_akhaliq/status/1785866152700211283
+  topic: 在新旧算术题集上比较同一模型
+  note: 转介 GSM1k 研究。索引讨论了不同模型的新旧题集分差。分差本身不足以认定训练数据重合。
+  locator: 社交线索 · X帖 · 转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-05-02-ainews-evals-the-next-generation/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-05-02-ainews-evals-the-next-generation.md?plain=1#L60
+- title: 'SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/07d6332ae36730707fddddba736d7b6c-Abstract-Conference.html
+  paper_info:
+    authors:
+    - John Yang
+    - Carlos E Jimenez
+    - Alex Zhang
+    - Kilian Lieret
+    - Joyce Yang
+    - Xindi Wu
+    - Ori Press
+    - Niklas Muennighoff
+    - Gabriel Synnaeve
+    - Karthik Narasimhan
+    - Diyi Yang
+    - Sida Wang
+    - Ofir Press
+  source: X · @dejavucoder
+  url: https://x.com/dejavucoder/status/2112910513982292256
+  topic: SWE-bench Multimodal v2 是否需要图像输入
+  note: 发帖者介绍去图像测试，质疑后续 v2 任务对视觉信息的依赖程度。没有将这一观察外推到原始版本。
+  locator: 社交线索 · X帖 · 消融实验 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-10-21-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-10-21-not-much.md?plain=1#L206
+- title: 'SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/07d6332ae36730707fddddba736d7b6c-Abstract-Conference.html
+  source: X · @xeophon
+  url: https://x.com/xeophon/status/2112917138738688305
+  topic: 多模态软件任务应否设置纯文本对照
+  note: 讨论在完全移除图像输入后运行同一套任务，检查成功率对图像的敏感性。
+  locator: 社交线索 · X帖 · 研究讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-10-21-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-10-21-not-much.md?plain=1#L206
+- title: An empirical analysis of compute-optimal large language model training
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/c1e2faff6f588870935f114ebe04a3e5-Abstract-Conference.html
+  source: X · @thexeophon
+  url: https://x.com/thexeophon/status/1769449427972858103
+  topic: Chinchilla 的配比能否直接用于 MoE
+  note: 发帖者质疑能否按稠密模型的计算最优配比反推混合专家模型的训练数据量。
+  locator: 社交线索 · X帖 · 研究讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-03-18-ainews-grok-1-in-bio/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-03-18-ainews-grok-1-in-bio.md?plain=1#L2072
+- title: An empirical analysis of compute-optimal large language model training
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/c1e2faff6f588870935f114ebe04a3e5-Abstract-Conference.html
+  source: X · @drjwrae
+  url: https://x.com/drjwrae/status/1780824132692901915
+  topic: 拟合分歧对规模定律意味着什么
+  note: 发帖者给出另一种解读，认为重新分析的结果仍可能支持规模定律存在。未据此判定某组参数正确。
+  locator: 社交线索 · X帖 · 不同解释 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-04-18-ainews-meta-llama-3-8b-70b/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-04-18-ainews-meta-llama-3-8b-70b.md?plain=1#L1942
+- title: An empirical analysis of compute-optimal large language model training
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/c1e2faff6f588870935f114ebe04a3e5-Abstract-Conference.html
+  source: X · @khoomeik
+  url: https://x.com/khoomeik/status/1795477359933706272
+  topic: 数据复杂度能否改变计算最优配比
+  note: 发帖者介绍其研究，认为规模规律与数据复杂度有关。这里关联的是被讨论的 Chinchilla 论文。
+  locator: 社交线索 · X帖 · 补充分析 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-05-28-ainews-somebody-give-andrej-some-h100s-already/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-05-28-ainews-somebody-give-andrej-some-h100s-already.md?plain=1#L2004
+- title: An empirical analysis of compute-optimal large language model training
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/c1e2faff6f588870935f114ebe04a3e5-Abstract-Conference.html
+  source: X · @tomerporian
+  url: https://x.com/tomerporian/status/1808090819808629216
+  topic: Kaplan 与 Chinchilla 的最优规模指数为何不同
+  note: 发帖者介绍解释两项研究所报指数差异的工作，同时提供该后续研究的录用记录。
+  locator: 社交线索 · X帖 · 补充分析 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-07-03-ainews-not-much-happened-today/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-07-03-ainews-not-much-happened-today.md?plain=1#L1413
+  - label: 后续研究 · NeurIPS 2024
+    url: https://proceedings.neurips.cc/paper_files/paper/2024/hash/b6341525cd84f3be0ef203e4d7cd8556-Abstract-Conference.html
+- title: An empirical analysis of compute-optimal large language model training
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/c1e2faff6f588870935f114ebe04a3e5-Abstract-Conference.html
+  source: X · @karpathy
+  url: https://x.com/karpathy/status/2009037707918626874
+  topic: nanochat 小规模实验的指数与配比常数
+  note: 发帖者介绍小规模训练对照。索引称指数相近，但每参数训练词元数不同，不能直接外推至大模型。
+  locator: 社交线索 · X帖 · 补充实验 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-01-07-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-01-07-not-much.md?plain=1#L96
+- title: An empirical analysis of compute-optimal large language model training
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/c1e2faff6f588870935f114ebe04a3e5-Abstract-Conference.html
+  source: X · @charllechen
+  url: https://x.com/charllechen/status/2021239388173213737
+  topic: nanochat 的较低词元配比如何解释
+  note: 发帖者将优化和训练数据质量列为可能因素，尚未分离各因素的贡献。
+  locator: 社交线索 · X帖 · 不同解释 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-02-11-glm-5/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-02-11-glm-5.md?plain=1#L1341
+- title: 'KAN: Kolmogorov–Arnold Networks'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html
+  source: X · @bozavlado
+  url: https://x.com/bozavlado/status/1787376558484709691
+  topic: KAN 能否重排为近似参数规模的 MLP
+  note: 帖子讨论通过重排计算比较 KAN 与 MLP 的表达方式。结构改写不直接决定训练效果。
+  locator: 社交线索 · X帖 · 方法对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-05-07-ainews-kolmogorov-arnold-networks-mlp-killers-or-just-spicy-mlps/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-05-07-ainews-kolmogorov-arnold-networks-mlp-killers-or-just-spicy-mlps.md?plain=1#L64
+- title: 'KAN: Kolmogorov–Arnold Networks'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html
+  source: X · @FreeFooooooood
+  url: https://x.com/FreeFooooooood/status/1787403148442718696
+  topic: 学习样条函数能否保证更好的可解释性
+  note: 索引将这条帖文列为对 KAN 可解释性优势的不同意见，所附研究团队材料说明原有主张。
+  locator: 社交线索 · X帖 · 研究讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-05-07-ainews-kolmogorov-arnold-networks-mlp-killers-or-just-spicy-mlps/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-05-07-ainews-kolmogorov-arnold-networks-mlp-killers-or-just-spicy-mlps.md?plain=1#L68
+  - label: 研究团队介绍
+    url: https://x.com/ZimingLiu11/status/1785483967719981538
+- title: 'KAN: Kolmogorov–Arnold Networks'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html
+  source: X · @thomasahle
+  url: https://x.com/thomasahle/status/1798408687981297844
+  topic: 编译优化对 KAN 和 MLP 的速度比较有多大影响
+  note: 发帖者讨论使用 torch.compile 后的运行表现。编译器、实现和设备条件会影响速度。
+  locator: 社交线索 · X帖 · 补充实验 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-06-06-ainews-qwen-2-beats-llama-3-and-we-dont-know-how/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-06-06-ainews-qwen-2-beats-llama-3-and-we-dont-know-how.md?plain=1#L406
+- title: 'Direct Preference Optimization: Your Language Model is Secretly a Reward Model'
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Rafael Rafailov
+    - Archit Sharma
+    - Eric Mitchell
+    - Christopher D Manning
+    - Stefano Ermon
+    - Chelsea Finn
+  source: X · @rm_rafailov
+  url: https://x.com/rm_rafailov/status/1774653027712139657
+  topic: 偏好优化的回复长度与策略偏移
+  note: 帖子转介大规模 DPO 中的冗长回答问题，涉及回复长度和模型分布变化的关系。
+  locator: 社交线索 · X帖 · 补充分析 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-04-01-ainews-adamw-greater-aarond/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-04-01-ainews-adamw-greater-aarond.md?plain=1#L2462
+- title: 'Direct Preference Optimization: Your Language Model is Secretly a Reward Model'
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html
+  source: X · @_angie_chen
+  url: https://x.com/_angie_chen/status/1796220428345573399
+  topic: 偏好回答是否总会获得更高似然
+  note: 发帖者讨论 DPO 等优化方法是否会让模型更常为优选回答分配更高似然。与成对偏好目标的关系待核。
+  locator: 社交线索 · X帖 · 补充分析 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-05-31-ainews-ways-to-use-anthropics-tool-use-ga/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-05-31-ainews-ways-to-use-anthropics-tool-use-ga.md?plain=1#L1833
+- title: 'DoRA: Weight-Decomposed Low-Rank Adaptation'
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/oral/35576
+  source: X · @rasbt
+  url: https://x.com/rasbt/status/1783480053847736713
+  topic: OpenELM 上 DoRA 与 LoRA 的差异
+  note: 索引转述一组微调比较，称两种方法结果接近。只涉及 OpenELM 的设置，不能外推到全部任务。
+  locator: 社交线索 · X帖 · 实验对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-04-25-ainews-snowflake-arctic-fully-open-10b128x4b-dense-moe-hybrid-llm/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-04-25-ainews-snowflake-arctic-fully-open-10b128x4b-dense-moe-hybrid-llm.md?plain=1#L147
+- title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html
+  paper_info:
+    authors:
+    - Lianmin Zheng
+    - Wei-Lin Chiang
+    - Ying Sheng
+    - Siyuan Zhuang
+    - Zhanghao Wu
+    - Yonghao Zhuang
+    - Zi Lin
+    - Zhuohan Li
+    - Dacheng Li
+    - Eric P. Xing
+    - Hao Zhang
+    - Joseph E Gonzalez
+    - Ion Stoica
+  source: X · @RisingSayak
+  url: https://x.com/RisingSayak/status/2006701355629686842
+  topic: MT-Bench 裁判是否受模型身份提示影响
+  note: 发帖者研究厂商偏好、推理模式和模型身份暗示对裁判选择的影响。使用的是后续模型。
+  locator: 社交线索 · X帖 · 实验对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-01-02-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-01-02-not-much.md?plain=1#L93
+- title: 'Preference Leakage: A Contamination Problem in LLM-as-a-judge'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/6297baf3f5c98146b62dd3a1bffe068e-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Dawei Li
+    - Renliang Sun
+    - Yue Huang
+    - Ming Zhong
+    - Bohan Jiang
+    - Jiawei Han
+    - Xiangliang Zhang
+    - Wei Wang
+    - huan liu
+  source: X · @_philschmid
+  url: https://x.com/_philschmid/status/1886717030218297406
+  topic: 合成数据的生成方与评分方重叠
+  note: 发帖者转述偏好泄漏研究，讨论训练数据生成者和裁判有关联时的评测偏差。
+  locator: 社交线索 · X帖 · 转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-02-04-ainews-how-to-scale-your-model-by-deepmind/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-02-04-ainews-how-to-scale-your-model-by-deepmind.md?plain=1#L112
+  - label: 同一话题的论文链接帖
+    url: https://x.com/_philschmid/status/1886717032378372164
+- title: 'Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference'
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/poster/35068
+  source: X · @Teknium1
+  url: https://x.com/Teknium1/status/1818709594560249922
+  topic: Gemma 在偏好榜和 MMLU 上的相对表现
+  note: 发帖者比较两个模型在用户偏好榜与知识测验上的不同排序。两种测试衡量的能力不同。
+  locator: 社交线索 · X帖 · 实验对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-08-01-ainews-rombach-et-al-flux1-proordevorschnell-dollar31m-seed-for-black-forest-labs/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-08-01-ainews-rombach-et-al-flux1-proordevorschnell-dollar31m-seed-for-black-forest-labs.md?plain=1#L114
+- title: 'Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference'
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/poster/35068
+  source: X · @thexeophon
+  url: https://x.com/thexeophon/status/1908900306580074741
+  topic: 榜单端和公开端的 Llama 4 回复风格
+  note: 发帖者报告自行尝试提示后仍观察到回复风格差异。仅凭这一点不能确定模型或部署配置。
+  locator: 社交线索 · X帖 · 实验对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-04-07-ainews-llama-4s-controversial-weekend-release/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-04-07-ainews-llama-4s-controversial-weekend-release.md?plain=1#L1417
+- title: 'Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference'
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/poster/35068
+  source: X · @arankomatsuzaki
+  url: https://x.com/arankomatsuzaki/status/1917400711882797144
+  topic: 公开榜单前的多个私测版本
+  note: 发帖者转介 The Leaderboard Illusion 对多个私测版本的分析，附平台方面的公开回应。
+  locator: 社交线索 · X帖 · 转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-04-30-glazegate/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-04-30-glazegate.md?plain=1#L80
+  - label: 榜单研究 · NeurIPS 2025
+    url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/70a93f260a51123b3c0e33ecd1b4de97-Abstract-Datasets_and_Benchmarks_Track.html
+  - label: 平台就榜单研究的回应
+    url: https://x.com/lmarena_ai/status/1917668731481907527
+- title: 'Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference'
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/poster/35068
+  source: X · @TheAITimeline
+  url: https://x.com/TheAITimeline/status/1919155704579142047
+  topic: 选择性展示成绩会怎样影响排名
+  note: 帖文转述对私下测试和选择性公开分数的讨论。附平台回应及后续论文。
+  locator: 社交线索 · X帖 · 转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-05-05-cursor-openai-windsurf/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-05-05-cursor-openai-windsurf.md?plain=1#L87
+  - label: 榜单研究 · NeurIPS 2025
+    url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/70a93f260a51123b3c0e33ecd1b4de97-Abstract-Datasets_and_Benchmarks_Track.html
+  - label: 平台就榜单研究的回应
+    url: https://x.com/lmarena_ai/status/1917668731481907527
+- title: 'Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference'
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/poster/35068
+  source: X · @Teknium
+  url: https://x.com/Teknium/status/2008828875355443634
+  topic: 提交机会和针对榜单的优化激励
+  note: 发帖者提出提交机会和评分激励方面的异议。此处记录后续榜单运营讨论，未核实其说法。
+  locator: 社交线索 · X帖 · 研究讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-01-07-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-01-07-not-much.md?plain=1#L80
+  - label: 榜单研究 · NeurIPS 2025
+    url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/70a93f260a51123b3c0e33ecd1b4de97-Abstract-Datasets_and_Benchmarks_Track.html
+  - label: 平台就榜单研究的回应
+    url: https://x.com/lmarena_ai/status/1917668731481907527
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @Alex_Cuadron
+  url: https://x.com/Alex_Cuadron/status/1876017241042587964
+  topic: 同一模型在 Verified 上的分数为何不同
+  note: 发帖者报告 o1 的成绩与先前公布值有差距。提示、运行工具和验证流程是否一致仍待查。
+  locator: 社交线索 · X帖 · 复现实验 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-01-06-ainews-prime-process-reinforcement-through-implicit-rewards/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-01-06-ainews-prime-process-reinforcement-through-implicit-rewards.md?plain=1#L418
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @TacoCohen
+  url: https://x.com/TacoCohen/status/1966421688846778561
+  topic: 评测环境中可以看见后续提交
+  note: 发帖者讨论后续提交可见的问题和修复后的初步复跑。索引称多数模型受影响有限。
+  locator: 社交线索 · X帖 · 复核讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-09-12-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-09-12-not-much.md?plain=1#L66
+  - label: 修复说明
+    url: https://x.com/OfirPress/status/1965978758336163907
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @OfirPress
+  url: https://x.com/OfirPress/status/1965978758336163907
+  topic: 对后续提交可见问题的修复及影响
+  note: 维护团队介绍修复，索引称实际利用这一问题的智能体较少，主要趋势仍在。含同一讨论的跟进帖。
+  locator: 社交线索 · X帖 · 团队更新 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-09-11-qwen3-next/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-09-11-qwen3-next.md?plain=1#L107
+  - label: 维护者跟进
+    url: https://x.com/OfirPress/status/1966227423252595056
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @rohanpaul_ai
+  url: https://x.com/rohanpaul_ai/status/2006813146170929409
+  topic: 评测运行是否读到了已有修复
+  note: 索引将这条帖文与某次 Verified 测试读取仓库历史的讨论关联。只记录该次运行的解释。
+  locator: 社交线索 · X帖 · 转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-01-05-nvidia-vera-rubin/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-01-05-nvidia-vera-rubin.md?plain=1#L479
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @OfirPress
+  url: https://x.com/OfirPress/status/2024177059895877802
+  topic: 更换运行智能体后榜单能否直接纵向比较
+  note: 发帖者介绍榜单迁移到 mini-SWE-agent v2。比较历史成绩时需区分运行工具的改动。
+  locator: 社交线索 · X帖 · 团队更新 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-02-18-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-02-18-not-much.md?plain=1#L79
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @EpochAIResearch
+  url: https://x.com/EpochAIResearch/status/2024924403142910137
+  topic: 第三方更新 Verified 测试方法后的分差
+  note: Epoch AI 说明旧运行设置与其他评测有系统差别，调整后结果更接近开发团队公布值。
+  locator: 社交线索 · X帖 · 评测更新 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-02-20-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-02-20-not-much.md?plain=1#L71
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @MiniMax_AI
+  url: https://x.com/MiniMax_AI/status/2024646767325958285
+  topic: 统一运行设置再比较 MiniMax M2.5
+  note: 团队转介使用相同条件进行的 Verified 比较。与另一条评测机构更新分开记录。
+  locator: 社交线索 · X帖 · 实验对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-02-20-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-02-20-not-much.md?plain=1#L71
+- title: 'SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?'
+  venue: ICML
+  year: 2026
+  paper: https://icml.cc/virtual/2026/poster/61047
+  source: X · @ArtificialAnlys
+  url: https://x.com/ArtificialAnlys/status/2065328920514515037
+  topic: 因仓库历史可见性而调整综合榜单
+  note: Artificial Analysis 解释在自家榜单中替换 SWE-Bench Pro 的原因，涉及部分任务可利用的仓库历史。附同一团队后续说明。
+  locator: 社交线索 · X帖 · 评测更新 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-06-12-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-06-12-not-much.md?plain=1#L68
+  - label: 评测团队补充说明
+    url: https://x.com/ArtificialAnlys/status/2065328924578693514
+- title: 'SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?'
+  venue: ICML
+  year: 2026
+  paper: https://icml.cc/virtual/2026/poster/61047
+  source: X · @TheTuringPost
+  url: https://x.com/TheTuringPost/status/2123092857464422482
+  topic: 运行连接失败后的基线修订
+  note: 转述一组仅含 51 个任务的实验，连接故障影响部分基线运行并导致初始分数修订。更正来自外部实验。
+  locator: 社交线索 · X帖 · 更正转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-11-18-not-much/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-11-18-not-much.md?plain=1#L260
+- title: 'SciCode: A Research Coding Benchmark Curated by Scientists'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/36850592258c8c41cecdaa3dea5ff7de-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @ZhihuFrontier
+  url: https://x.com/ZhihuFrontier/status/2096096559821963385
+  topic: SciCode 缺陷复核与综合指数权重
+  note: 帖子转介包含 SciCode 的多项评测讨论，涉及修订后通过率变化及其在综合指数中的影响。未逐项跟踪题目版本。
+  locator: 社交线索 · X帖 · 转述 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-09-04-collusionwiki/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-09-04-collusionwiki.md?plain=1#L86
+- title: 'The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity'
+  venue: NeurIPS
+  year: 2025
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9b26ad15462c81548c0689188d2e8018-Abstract-Conference.html
+  source: X · @scaling01
+  url: https://x.com/scaling01/status/1931817022926839909
+  topic: 长序列输出偏好对汉诺塔实验的影响
+  note: 索引把这条帖文与模型可能倾向于提前结束长输出的解释关联，讨论能否据此区分解题和逐步输出的难度。
+  locator: 社交线索 · X帖 · 研究讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-06-09-apple-letdown/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-06-09-apple-letdown.md?plain=1#L58
