@@ -86,6 +86,7 @@ let data = [];
 let tax = {};
 let matches = [];
 let searchable = new Map();
+let search;
 let limit = PAGE_SIZE;
 let copyTimer = null;
 const linked = new Map();
@@ -577,11 +578,8 @@ function render() {
   const requestedSort = params.get("sort");
   $("sort").value = (!requestedSort || (requestedSort === "cases" && scope !== "all")) ? defaultSort : requestedSort;
 
-  const query = qVal.trim();
-  const post = query.match(/^https?:\/\/(?:www\.)?(?:twitter\.com|x\.com)\/[^/]+\/status\/(\d+)/i);
-  const terms = (post ? post[1] : query).toLocaleLowerCase().split(/\s+/).filter(Boolean);
-
-  const queryRows = bylines.filter(data.filter(r => terms.every(q => searchable.get(r).includes(q))));
+  search = reportQuery(qVal, params.get("origin"));
+  const queryRows = bylines.filter(data.filter(r => search.matches(searchable.get(r))));
 
   // Scope tab counts reflect current query + common filters so users can switch tabs knowingly.
   let tabBase = queryRows;
@@ -690,15 +688,17 @@ function renderList() {
 
     const meta = el("span", undefined, "metadata");
     if (r.reports) {
-      meta.append(el("span", vals(r, "origin").join(" · ")));
-      if (!en && r.reports[0].topic) meta.append(el("span", r.reports[0].topic));
+      const hit = search.preferred(r.reports);
+      const report = hit || r.reports[0];
+      meta.append(el("span", hit ? hit.source : vals(r, "origin").join(" · ")));
+      if (!en && report.topic) meta.append(el("span", report.topic));
       if (r.reports.length > 1) {
         meta.append(el("span", t(`${r.reports.length} 条公开线索`, `${r.reports.length} reports`)));
       }
       colMain.append(meta);
-      if (r.reports[0].locator) {
-        const loc = el("span", r.reports[0].locator, "plocator");
-        loc.title = r.reports[0].locator;
+      if (report.locator) {
+        const loc = el("span", report.locator, "plocator");
+        loc.title = report.locator;
         colMain.append(loc);
       }
     } else {
@@ -708,6 +708,8 @@ function renderList() {
         meta.append(el("span", t(`${r.verifications.length} 份复核`, `${r.verifications.length} verification${r.verifications.length > 1 ? "s" : ""}`)));
       }
       if (r.relatedLeads?.length) {
+        const hit = search.preferred(r.relatedLeads);
+        if (hit) meta.append(el("span", [hit.source, !en && hit.topic].filter(Boolean).join(" · ")));
         meta.append(el("span", t(`+${r.relatedLeads.length} 条关联线索`, `+${r.relatedLeads.length} linked lead${r.relatedLeads.length > 1 ? "s" : ""}`)));
       }
       colMain.append(meta);
@@ -758,7 +760,9 @@ function showPaperInfo(info) {
 }
 
 function showReports(body, reports) {
-  for (const report of reports) {
+  const hit = search.preferred(reports);
+  const ordered = hit ? [hit, ...reports.filter(r => r !== hit)] : reports;
+  for (const report of ordered) {
     const section = el("section", undefined, "lead-report");
     section.append(el("h3", report.topic || t("公开线索", "Public lead")));
     const links = el("div", undefined, "doc-links");
