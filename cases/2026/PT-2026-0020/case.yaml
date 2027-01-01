@@ -10,6 +10,10 @@ acceptance:
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ifnqPJaf0e
   label: SRI 记录 · 获录用
 kind: 合成实验图
+claim:
+  id: fig3-recovery
+  zh: 图 3 恢复曲线与表 7 的区间不符
+  en: Fig. 3 · Recovery curves and intervals in Table 7
 finding: SRI 用同一随机数生成脚本重现图 3 的 2,604 个点，其中部分四分位区间与表 7 不符。图 3 用于说明两类能力损失的恢复差异。
 limit: 作者将图 1 标作示意图，图 3 没有相同说明。SRI 明确指出摘要的主要指标仍可能正确。
 disciplines:
