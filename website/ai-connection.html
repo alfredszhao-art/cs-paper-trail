@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Connection 1 · 合著图谱与论文出处 · PaperTrail</title>
+  <link rel="icon" type="image/svg+xml" href="website/mark.svg">
+  <link rel="stylesheet" href="website/connection.css">
+  <script defer src="website/connection.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <a href="./?lang=zh" class="brand"><img src="website/mark.svg" alt="" width="25" height="25"><b>PaperTrail</b></a>
+    <span> / AI CONNECTION 01</span>
+    <a href="https://archive.org/details/ai-connection-1-265" target="_blank" rel="noopener">报告存档 ↗</a>
+  </header>
+  <h1>哪些论文有共同署名？</h1>
+  <p class="intro">原报告收录了 265 个条目。<span id="coverage"></span>
+    <a href="./?lang=zh&amp;q=ai-connection-1-265">在主目录检索 ↗</a><br>
+    本页整理公开质疑与回应，未经逐项复核。同名可能对应不同人，共同署名不能用来判断个人责任。</p>
+  <nav id="tabs" aria-label="选择报告合作图"></nav>
+  <div id="layout">
+    <aside id="matrix">
+      <div class="panel">
+        <div class="line">
+          <h2>重复出现的署名</h2>
+          <a id="source" class="hint" target="_blank" rel="noopener"></a>
+        </div>
+        <p class="hint">点选多个姓名查看共同论文。点圆点跳到对应条目。</p>
+      </div>
+      <table aria-label="按报告页码对应论文与署名"><thead id="cols"></thead><tbody id="grid"></tbody></table>
+      <div id="variant" hidden>
+        <label><input id="version" type="checkbox">将第 85 页 DRILL 切换为 arXiv v1 署名</label>
+        <p>红圈标出版本差异。<a id="preprint" target="_blank" rel="noopener">预印本</a>列有 Yingjie He，
+          <a id="program" target="_blank" rel="noopener">NeurIPS 日程</a>未列。切换只影响本图。</p>
+      </div>
+    </aside>
+    <section>
+      <div class="toolbar">
+        <input id="q" type="search" placeholder="搜论文、署名、会议、疑点或页码" aria-label="搜索当前范围">
+        <select id="state" aria-label="收录情况">
+          <option value="">全部记录</option>
+          <option value="新增">新增论文</option>
+          <option value="补充">已有待核</option>
+          <option value="档案">已有档案</option>
+        </select>
+        <button id="clear">清除</button>
+      </div>
+      <div id="result" class="summary" aria-live="polite"></div>
+      <div id="cards"></div>
+      <noscript><a href="leads.html">按会议浏览待核论文</a></noscript>
+    </section>
+  </div>
+  <footer>
+    图号沿用原报告，表中仅列本库收录的会议论文。按书目中的姓名匹配，不推断共同一作。报告与 SRI 等资料可能引用相同的原始材料。<br>
+    <a href="https://github.com/alfredszhao-art/cs-paper-trail/blob/main/leads/README.md#ai-connection-1">来源与收录范围</a> ·
+    <a href="https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml">回应与更正</a>
+  </footer>
+</main>
+<script id="records" type="application/json">__RECORDS__</script>
+</body>
+</html>

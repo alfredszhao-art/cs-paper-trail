@@ -6,6 +6,7 @@ let en = params.has("lang") ? params.get("lang") === "en" : !navigator.language.
 const t = (zh, eng) => (en ? eng : zh);
 
 const captions = {
+  connection: ["合著图谱", "Co-authorship (中文)"],
   participate: ["参与复核", "Contribute"],
   byAuthor: ["作者", "Author"],
   byGroup: ["课题组", "Research group"],

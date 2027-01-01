@@ -15,6 +15,7 @@ if not __package__:
 from scripts.bibliography import add_bibliography
 from scripts.catalog import (AXES, ISSUE, LEGACY, REPO, ROLES, ROOT, SITE, as_json, by_update,
                              group, label, load_cases, read, taxonomy, timestamp, values)
+from scripts.connection import connection_page
 from scripts.leads import load_leads
 from scripts.pages import OUTPUT, publish
 from scripts.participation import participation
@@ -231,10 +232,11 @@ def render(rows, papers):
         if paper["case_id"]:
             linked[paper["case_id"]].append(paper)
     yield "leads.md", lead_index(pending)
+    yield "ai-connection.html", connection_page(rows, papers)
     yield "participate.html", (ROOT / "website/participate.html").read_text(encoding="utf-8")
     yield "data/participation.json", participation(rows, papers)
     yield "data/record-ids.txt", "".join(r["id"] + "\n" for r in [*rows, *papers])
-    for asset in ("tasks.js", "participate.js", "participate.css"):
+    for asset in ("tasks.js", "participate.js", "participate.css", "connection.js", "connection.css"):
         yield "website/" + asset, (ROOT / "website" / asset).read_text(encoding="utf-8")
     yield "data/leads.json", as_json(papers)
     yield "index.html", (ROOT / "website/index.html").read_text().replace('<base href="../">', '<base href="./">')
@@ -263,7 +265,8 @@ def render(rows, papers):
     yield "INDEX.md", page(*intro)
     yield "index/latest.md", page("# 最新收录与进展 / Latest", "", "[首页](../README.md) · [周报](weekly/)", "",
                                    "日期为数据库更新日，不代表原事件发生日期。", "", table(rows, "../", True))
-    relations = ["# 跨论文关联 / Cross-paper links", "", ASSOCIATION, ""]
+    relations = ["# 跨论文关联 / Cross-paper links", "", ASSOCIATION, "",
+                 "[AI Connection 1 · 共同署名与论文出处](../ai-connection.html)", ""]
     for key, subset in sorted(G["feature_keys"].items()):
         if len(subset) > 1:
             relations += ["## " + md(key), "", table(subset, "../"), ""]
