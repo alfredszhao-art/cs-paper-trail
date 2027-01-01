@@ -6,3 +6,7 @@
   role: response
   label: 作者回应或修订 / Response or revision
   url: https://github.com/ZhengGao-30/CSI-Attack/blob/8723e362835a6a61efd11b61f677b3321face3fa/README.md#L347-L351
+- id: byline
+  role: publication
+  label: Crossref · 公开署名 / Byline
+  url: https://api.crossref.org/works/10.1145/3774904.3792912

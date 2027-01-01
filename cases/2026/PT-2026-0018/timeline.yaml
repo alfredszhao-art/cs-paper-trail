@@ -2,3 +2,12 @@
   type: added
   source: main
   summary: 收录公开报告
+- recorded_at: '2026-12-31T22:00:01-08:00'
+  type: response
+  id: response
+  claim: filter-path
+  version: paper
+  source: response
+  summary: 作者说明发表的实验采用默认实现，未同时使用三道过滤。
+  summary_en: The authors state that the published experiments used the default implementation without all three filters.
+  attribution: direct
