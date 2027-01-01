@@ -2,3 +2,7 @@
   role: report
   label: Zhu 等 · Agentic Benchmark Checklist
   url: https://arxiv.org/pdf/2507.02825#page=8
+- id: byline
+  role: publication
+  label: arXiv · 公开署名 / Byline
+  url: https://arxiv.org/abs/2307.13854

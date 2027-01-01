@@ -11,6 +11,20 @@ acceptance:
   label: ICLR 2024 论文集
 scope: 评测
 kind: 匹配规则误判
+authors:
+- Shuyan Zhou
+- Frank F. Xu
+- Hao Zhu
+- Xuhui Zhou
+- Robert Lo
+- Abishek Sridhar
+- Xianyi Cheng
+- Tianyue Ou
+- Yonatan Bisk
+- Daniel Fried
+- Uri Alon
+- Graham Neubig
+authors_source: byline
 finding: 复核发现子串匹配会误收答案，并质疑模型裁判的一致性。研究在所测系统上报告了 1.4% 至 5.2% 的成绩高估。
 limit: 范围限于研究中的版本和系统，不能用该区间统一修正后续榜单。
 disciplines:
