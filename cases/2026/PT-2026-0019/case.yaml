@@ -10,6 +10,10 @@ acceptance:
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RoZ1M00W0a
   label: SRI 记录 · 录用后撤回
 kind: 跨论文复用实验结果
+claim:
+  id: robot-curves
+  zh: 图 3、7 与 TD-MPC2 曲线重合
+  en: Figs. 3 and 7 · Overlap with TD-MPC2 curves
 finding: SRI 指出图 3、7 的两组机器人实验与 TD-MPC2 的曲线相符，八项 DMC 任务仅需将原曲线乘约 0.931，部分演示视频也逐帧对应。
 limit: 据 SRI 记录，第一作者在录用后撤回论文并发布实际结果。复核涉及三组基准中的两组。 SRI 所引外部声明访问受限。
 disciplines:

@@ -3,6 +3,32 @@
   source: main
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
+  type: response
+  id: response
+  claim: robot-curves
+  version: paper
+  source: main
+  summary: 据 SRI，第一作者公布了实际结果。
+  summary_en: SRI reports that the first author released the actual results.
+  attribution: reported
+- recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
   source: main
   summary: 录用后撤回
+  id: publication
+  claim: robot-curves
+  version: paper
+  resolution: withdrawn
+  summary_en: SRI reports withdrawal after acceptance.
+- recorded_at: '2027-01-01T01:09:49-08:00'
+  type: check
+  id: check
+  claim: robot-curves
+  version: paper
+  source: main
+  summary: 按 OpenReview ID 核对 SRI 主报告中的条目和状态标记。
+  summary_en: Checked the entry and status in the SRI main report by OpenReview ID.
+  result: checked
+  records:
+  - main
+  checked_on: '2027-01-01'
