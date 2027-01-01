@@ -10,6 +10,18 @@ acceptance:
   url: https://doi.org/10.1145/3774904.3792290
   label: WWW 2026 论文集
 kind: 测试集选模型
+authors:
+- Hongxu Ma
+- Kai Tian
+- Tao Zhang
+- Xuefeng Zhang
+- Han Zhou
+- Chenghou Jin
+- Chunjie Chen
+- Han Li
+- Jihong Guan
+- Shuigeng Zhou
+authors_source: byline
 finding: 训练脚本以测试 MAE 最低为准保存参数，同时记录这一轮的 XAUC。
 limit: 预处理脚本把同一文件称作测试或验证划分，需核对最终评测使用的日期范围。
 disciplines:
