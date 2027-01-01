@@ -10,3 +10,7 @@
   role: verification
   label: 复算与对照 / Recalculation
   url: https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0027/verifications/001
+- id: byline
+  role: publication
+  label: ICLR · 公开署名 / Byline
+  url: https://proceedings.iclr.cc/paper_files/paper/2024/hash/680b2a8135b9c71278a09cafb605869e-Abstract-Conference.html

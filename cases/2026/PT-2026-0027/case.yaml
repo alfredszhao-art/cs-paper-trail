@@ -10,6 +10,19 @@ acceptance:
   url: https://proceedings.iclr.cc/paper_files/paper/2024/hash/680b2a8135b9c71278a09cafb605869e-Abstract-Conference.html
   label: ICLR 2024 论文集
 kind: 跨论文预测曲线高度相关
+authors:
+- Ming Jin
+- Shiyu Wang
+- Lintao Ma
+- Zhixuan Chu
+- James Zhang
+- Xiaoming Shi
+- Pin-Yu Chen
+- Yuxuan Liang
+- Yuan-Fang Li
+- Shirui Pan
+- Qingsong Wen
+authors_source: byline
 finding: Time-LLM 图 8(a,b) 与 TimeMixer 图 18(a,b) 分别标作 Time-LLM、GPT4TS 和 TimeMixer、SCINet。排除共同输入，仅比较 M4 未来 18 步预测，两对曲线的相关系数均超过 0.999999。
 limit: 两篇为同一对照事件。共同基线 TimesNet 和 Autoformer 的预测也重合。无法由此判断复用方向、原因或总体误差。
 check: checks/iclr_figures.py
