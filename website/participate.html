@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>参与复核 · PaperTrail</title>
+  <link rel="icon" href="website/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="website/style.css">
+  <link rel="stylesheet" href="website/participate.css">
+  <script defer src="website/tasks.js"></script>
+  <script defer src="website/participate.js"></script>
+</head>
+<body class="participate">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><img alt="" src="website/mark.svg" width="22" height="22"><span>PaperTrail</span></a>
+      <nav class="links" aria-label="Navigation">
+        <a id="home" href="./" data-en="Search papers">查论文</a>
+        <a id="queue" href="participate.html" data-en="Get tasks">领取任务</a>
+        <a href="https://github.com/alfredszhao-art/cs-paper-trail/blob/main/CONTRIBUTING.md" data-en="Guide">参与指南</a>
+        <a href="https://github.com/alfredszhao-art/cs-paper-trail/issues" data-en="All discussions ↗">全部讨论 ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a id="lang" href="?lang=en">EN</a>
+        <a class="submit-btn" href="https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml" data-en="New lead ↗">新线索 ↗</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap desk">
+    <p id="loading" role="status" data-en="Loading papers…">正在载入论文…</p>
+    <noscript>请开启 JavaScript，或直接到 <a href="https://github.com/alfredszhao-art/cs-paper-trail/issues">GitHub Issues</a> 参与。</noscript>
+    <section id="pool" hidden>
+      <h1 data-en="Help check a paper">有空闲算力，来复核一篇论文</h1>
+      <p class="intro" data-en="Pick a task for yourself or an agent. A match, a discrepancy and an inconclusive result are all useful.">可以自己核对，也可以把任务交给自己的 AI。发现差异、结果一致、暂时无法判断，都值得记录。</p>
+      <form id="assign">
+        <fieldset class="modes">
+          <legend data-en="What can you offer?">你能提供什么？</legend>
+          <label><input type="radio" value="read" name="mode" checked><span><b data-en="Read & compare">阅读核对</b><small data-en="Paper, original post, response">对照论文、原帖与作者回应</small></span></label>
+          <label><input type="radio" value="cpu" name="mode"><span><b data-en="CPU · check evidence">CPU · 核算</b><small data-en="Citations, figures, code paths">查引文、复算图表或对照代码</small></span></label>
+          <label><input type="radio" value="gpu" name="mode"><span><b data-en="GPU · reproduce">GPU · 复现</b><small data-en="Inspect settings before a small run">从复现记录中选一个小实验</small></span></label>
+        </fieldset>
+        <div class="filters">
+          <label><span data-en="Venue">会议</span><select id="venue"></select></label>
+          <label><span data-en="Batch size">数量</span><select id="count"><option>1</option><option>3</option><option>5</option></select></label>
+          <button id="draw" class="primary" data-en="Pick tasks">分配任务</button>
+        </div>
+        <p class="muted" id="availability"></p>
+      </form>
+      <div class="agent-option">
+        <button id="auto" type="button" data-en="Copy agent instructions">复制自动复核指令</button>
+        <span data-en="Paste into your agent. It will pick papers with the filters above and publicly post checks using your GitHub account.">粘贴给自己的 Agent，按上面的条件另行领题，查完用你的 GitHub 账号公开提交。</span>
+        <a href="https://github.com/alfredszhao-art/cs-paper-trail/blob/main/AGENT_GUIDE.md" data-en="Setup ↗">接入说明 ↗</a>
+      </div>
+      <div id="batch" aria-live="polite"></div>
+      <section class="lookup">
+        <h2 data-en="Already have a paper?">已经有想核对的论文？</h2>
+        <p data-en="Find the paper to post a finding, join the discussion or respond as an author.">找到论文后，可以提交结果、参与讨论或以作者身份澄清。</p>
+        <input type="search" id="find" placeholder="输入题名、编号或论文链接" aria-label="搜索论文 / Find a paper">
+        <div id="matches" aria-live="polite"></div>
+      </section>
+      <details class="how"><summary data-en="Local checker or multiple machines">接入本地检查脚本或多台机器</summary>
+        <p data-en="With Node.js 20+ and gh signed in, replace ./my-checker with your trusted local program. It reads a task and returns a JSON report. One job, one public issue. Use preview first to test without posting.">使用 Node.js 20+ 和已登录的 gh。把 ./my-checker 换成自己信任的检查程序，读入任务，输出一份 JSON 报告。每个任务一个公开帖子。先用 preview 试跑。</p>
+        <pre>node scripts/agent.cjs preview --mode cpu -- ./my-checker
+node scripts/agent.cjs run --publish --job check-001 --mode cpu -- ./my-checker</pre>
+        <p data-en="From a checkout with Node.js 20+, use a different part on each machine. The example writes up to three tasks from partition 1 of 4.">在克隆的仓库中使用 Node.js 20+。示例从四个分区的第一个取最多三篇，其他机器分别使用 2/4、3/4、4/4。</p>
+        <pre>node scripts/assign.cjs --mode cpu --count 3 --part 1/4 &gt; tasks.jsonl</pre>
+        <p data-en="The command prints a claim link to stderr. It does not post, run untrusted code, or start paid jobs.">命令在终端给出公开认领链接。只分配任务，不会发帖、运行论文代码或启动付费任务。</p>
+      </details>
+    </section>
+    <section id="record" hidden>
+      <div id="paper-info"></div>
+      <section class="conversation">
+        <div class="discussion-head">
+          <h2 data-en="Public discussion">公开讨论</h2>
+          <a id="jump" href="#comments" hidden></a>
+        </div>
+        <p data-en="Anyone may comment. Reports and self-identified responses do not change the evidence status. Share public, checkable material only.">任何人都能参与。讨论和自述身份的回应不会自动改变证据状态。只贴公开材料，不贴隐私或人身评价。</p>
+        <div id="tabs" role="group" aria-label="发帖类型 / Post type"></div>
+        <form id="compose">
+          <div id="fields"></div>
+          <div id="anonymous" hidden data-endpoint="" data-sitekey=""></div>
+          <div class="actions" id="send"></div>
+          <div id="feedback" role="status"></div>
+        </form>
+        <div class="section-title"><h3 id="comments" tabindex="-1" data-en="Comments &amp; replies">评论与回复</h3><button id="refresh" type="button" data-en="Refresh">刷新</button></div>
+        <div id="threads" aria-live="polite"></div>
+      </section>
+    </section>
+    <p id="notice" role="status"></p>
+  </main>
+</body>
+</html>

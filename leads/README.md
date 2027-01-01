@@ -10,6 +10,14 @@
 
 一份公开清单用一个文件，`defaults` 填通用信息，`papers` 下逐篇列最少字段。同一篇的补充材料可用 `links` 列出标注与链接，或另建来源文件。保留反例、更正和不同复现结果。不要转贴全文、私信或未公开材料。
 
+## AI Connection 1
+
+[合著图谱](https://alfredszhao-art.github.io/cs-paper-trail/ai-connection.html) · [逐篇线索](survey-ai-connection.yaml) · [原报告](https://archive.org/details/ai-connection-1-265)
+
+按原报告的条目号及 PDF 页码定位。仅选有会议录用记录的论文，保留预印本与会议版的区别。Flash-Unified 和 When LLM Routers Overpay 的录用依据为作者在 arXiv 的明确说明。报告转述 SRI 等材料时，不将同一来源的重复引用视为独立复核。摘要未经 PaperTrail 逐项复算。
+
+图号和原图链接沿用报告，只展示本库收录的论文。每组按姓名字母顺序显示出现于多篇论文的署名。DRILL 的[预印本 v1](https://arxiv.org/abs/2610.30814v1)和[会议日程](https://neurips.cc/virtual/2026/poster/148289)署名不同，可在图 06 临时切换。站内作者筛选沿用会议日程。同名无法确认身份，图中关联不代表个人责任。
+
 ## 公开讨论与复现报告
 
 [知乎](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E7%9F%A5%E4%B9%8E) · [X](https://alfredszhao-art.github.io/cs-paper-trail/?q=X%E5%B8%96) · [GitHub 读者原帖](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96) · [复现差异](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96%20%E5%A4%8D%E7%8E%B0%E5%B7%AE%E5%BC%82) · [数据划分](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96%20%E6%95%B0%E6%8D%AE%E5%88%92%E5%88%86)

@@ -12,9 +12,20 @@
 
 [SRI 主报告最初录用的论文](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=progress&cohort=sri-iclr-2027-accepted) · [全部 ICLR 2027 档案](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress&venue=ICLR&year=2027)。在案件进展页并排查看疑点、回应和处置，展开可查原文与时间线。可多选状态，每案只计一次。[判定依据](STANDARDS.md#案件进展)
 
+[AI Connection 1 · 合著图谱](https://alfredszhao-art.github.io/cs-paper-trail/ai-connection.html) · [按论文看全部线索](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=ai-connection-1-265)。点多个署名查看共同论文，可切换 DRILL 的会议日程和首版预印本署名。[来源与范围](leads/README.md#ai-connection-1)
+
 **按作者和课题组查论文**　[首页](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh)可选择多个合著署名，或用课题组简称和中文别名筛选。姓名按文字匹配，课题组关联附论文目录或项目页。同名和共同署名不能确定个人身份或责任。[查询示例及数据来源](bibliography/README.md)
 
 ## 参与
+
+**[有空闲算力，分配一篇论文](https://alfredszhao-art.github.io/cs-paper-trail/participate.html)** · [试用 OmniSpatial 讨论页](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?id=L-c62816e9b9ca) · [English](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?lang=en)
+
+- **领取任务**。选阅读、CPU 或 GPU，一次分配 1、3 或 5 篇。可以复制给 AI 或下载 JSONL。要避免与别人重复，点「在 GitHub 认领」并确认发帖。
+- **让自己的 Agent 自动做**。选好条件，点「复制自动复核指令」，交给有终端权限的 Agent。授权后它用你的 GitHub 账号逐篇领题、检查，把认领帖更新为待核报告。已有检查程序也能[用一条命令接入](AGENT_GUIDE.md)。
+- **提交结果**。在论文详情点「提交复核结果」。记录版本、方法、预期与实际即可。结果一致、证据不足也欢迎。可署名、用笔名或选择归档不署名。GitHub 公开发帖始终显示账号。需要隐去账号时可导出匿名报告交人代发，免登录通道需[另行启用](anonymous/README.md)。
+- **参与讨论**。任何读者都能发帖和回复。作者可点「作者澄清」说明版本或补充证据。用 GitHub 账号确认发布，不需要 fork 或开 PR。讨论和正式档案分开。
+
+[多机分配、认领与署名说明](CONTRIBUTING.md#参与复核和讨论)
 
 **看到一条帖子，直接贴链接即可。** 在[搜索页](https://alfredszhao-art.github.io/cs-paper-trail/)粘贴公开链接可以先查重。没有结果时可把链接带入投稿表单。维护者也可[直接收录](leads/README.md)，无需预先开 Issue 或复算。[查看 OmniSpatial 示例](https://alfredszhao-art.github.io/cs-paper-trail/?case=L-c62816e9b9ca)
 

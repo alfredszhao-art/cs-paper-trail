@@ -109,7 +109,8 @@ summary:focus-visible {
 .links {
   display: flex;
   align-items: center;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 6px 20px;
   font-size: 13.5px;
 }
 .links a { color: var(--ink-2); }
@@ -1134,14 +1135,11 @@ dialog::backdrop {
   .links {
     order: 3;
     flex-basis: 100%;
-    gap: 16px;
+    gap: 6px 12px;
     padding: 8px 0 9px;
     border-top: 1px solid var(--border);
-    overflow-x: auto;
-    scrollbar-width: none;
     white-space: nowrap;
   }
-  .links::-webkit-scrollbar { display: none; }
   .header-actions {
     border-left: 0;
     padding-left: 0;

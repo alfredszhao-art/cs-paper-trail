@@ -99,6 +99,11 @@ def verification(folder, directory):
         except (KeyError, TypeError, ValueError) as exc:
             raise ValueError(f"{report} 请填写带时区的 recorded_at 并保留引号") from exc
         data.update(recorded_at=meta["recorded_at"], source=f"verification-{number}")
+        credit = meta.get("credit", "")
+        if not isinstance(credit, str) or len(credit) > 80 or len(credit.splitlines()) > 1:
+            raise ValueError(f"{report} 署名需为 80 字符内的单行文本")
+        if credit.strip():
+            data["credit"] = credit.strip()
     heading, _, body = text.lstrip().partition("\n")
     title = heading.removeprefix("# ").strip()
     if not heading.startswith("# ") or not title:

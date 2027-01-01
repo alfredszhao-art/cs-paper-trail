@@ -1,0 +1,1512 @@
+# 2027-01-01 · AI Connection 1。按 PDF 页码排列，条目号与页码不同。
+# 仅选有会议录用记录的论文。保留引文及已知修订，不将报告转述计为独立复核。
+# 合作图号沿用报告，作者检索依据各篇公开书目。版本差异见 DRILL（第 85 页）。
+defaults:
+  recorded_at: '2027-01-01T11:43:17+00:00'
+  source: AI Connection 1 · 顶级AI人才的Connection（1）
+  overview: https://archive.org/details/ai-connection-1-265
+papers:
+- title: 'STEPS: Selective On-Policy Self-Distillation for Reasoning'
+  venue: ICLR
+  year: 2027
+  paper: https://openreview.net/forum?id=1GB4DBIf4p
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=48
+  locator: 报告第 48 页 · 条目 002 · 原图 4，修订版附录 E.4
+  topic: 训练日志缺失与重跑
+  note: 报告引述修订说明，原图 4 用模型生成的点填补了缺失的训练记录。作者公开了重跑结果，称主要基准结论不变。部分 8B 实验未跑满原定步数。
+  links:
+  - label: 公开修订版
+    url: https://arxiv.org/pdf/2605.10194v3
+  - label: 'SRI 检索表 · #1539 · 1GB4DBIf4p'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+  - label: 勘误说明
+    url: https://arxiv.org/pdf/2605.10194v3#page=27
+  - label: 重跑记录
+    url: https://github.com/wyy-1112/STEPS-reruns/tree/0fa230fb5bb9f6a7efc0f3fa33be7a775659fbd1
+- title: 'PRO-MOF: Policy Optimization with Universal Atomistic Models for Controllable MOF Generation'
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=BIzrFlp0hv
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=50
+  locator: 报告第 50 页 · 条目 004 · 第 8 页图 3，第 9 页图 4
+  topic: 训练曲线和能量分布
+  note: 报告转引 SRI 对图 3、4 的记录。第一作者称原稿使用了占位图，后公开代码、日志和替换图。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/f7f47a73d631c0410cbc2748a8015241-Paper-Conference.pdf#page=8
+  - label: 'SRI 检索表 · #10487 · BIzrFlp0hv'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+  - label: 更正材料
+    url: https://github.com/pone7/PRO-MOF/tree/ff3c83f3ff7954448cc6c8ac1bc268c138b26564
+- title: Progressive Agent Skill Generation via Reinforcement Learning
+  venue: ICLR
+  year: 2027
+  paper: https://openreview.net/forum?id=V1zG5WErz2
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=51
+  locator: 报告第 51 页 · 条目 005 · 图 2(a)，投稿存档第 8 页
+  topic: 奖励曲线的数据来源
+  note: 据报告所引勘误，图 2(a) 早期版本的数据与所述实验不符。作者归因于文件标记混淆，称从 v4 起已更正。
+  links:
+  - label: 公开修订版
+    url: https://arxiv.org/pdf/2608.01678v5
+  - label: 'SRI 检索表 · #1431 · V1zG5WErz2'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+  - label: 勘误说明
+    url: https://arxiv.org/abs/2608.01678v5
+- title: 'ET-Agent: Incentivizing Effective Tool-Integrated Reasoning Agent via Behavior Calibration'
+  venue: ACL
+  year: 2026
+  paper: https://aclanthology.org/2026.acl-long.333/
+  paper_info:
+    authors:
+    - Yifei Chen
+    - Guanting Dong
+    - Zhicheng Dou (窦志成)
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=52
+  locator: 报告第 52 页 · 条目 006 · 第 8 页图 8，第 9 页正文 · 合作图 01
+  topic: 奖励与效率的时间对齐
+  note: 报告称图 8 的两条曲线错开一步后，178 对读数几乎一致。需核对指标定义和记录时点。
+  links:
+  - label: 原文定位
+    url: https://aclanthology.org/2026.acl-long.333.pdf#page=8
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.d83ae4ce24f
+  - label: 报告合作图 01
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=33
+- title: 'DemoNSF: A Multi-task Demonstration-based Generative Framework for Noisy Slot Filling Task'
+  venue: EMNLP Findings
+  year: 2023
+  paper: https://aclanthology.org/2023.findings-emnlp.705/
+  paper_info:
+    authors:
+    - Guanting Dong
+    - Tingfeng Hui
+    - Zhuoma GongQue
+    - Jinxu Zhao
+    - Daichi Guo
+    - Gang Zhao
+    - Keqing He
+    - Weiran Xu
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=53
+  locator: 报告第 53 页 · 条目 007 · 本文表 3 与《RevisitNSF》表 2 · 合作图 01
+  topic: 跨论文的扰动评测
+  note: 报告将表 3 与 RevisitNSF 表 2 重排行列后对照，称 18 项中有 15 项相同。两表列名不同，需核对任务对应关系。
+  links:
+  - label: 原文定位
+    url: https://aclanthology.org/2023.findings-emnlp.705.pdf#page=5
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.b37f2d33d74
+  - label: RevisitNSF 表 2
+    url: https://arxiv.org/pdf/2310.06504v1#page=8
+  - label: 报告合作图 01
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=33
+- title: 'ConsiSpace: Learning Geometric Consistency Matters for Video Spatial Reasoning'
+  venue: ECCV
+  year: 2026
+  paper: https://doi.org/10.1007/978-3-032-36984-0_14
+  paper_info:
+    authors:
+    - Ting Huang
+    - Zhenyu Zhang
+    - Wenyuan Huang
+    - Jian Yang
+    - Hao Tang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=54
+  locator: 报告第 54 页 · 条目 008 · 第 11 页表 3，MMSI-Video-Bench
+  topic: 视频推理的基线分差
+  note: 报告称表 3 两种取帧条件下，四种模型在各子任务上的分差固定。问题限于该组比较。
+  links:
+  - label: 原文定位
+    url: https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6027.pdf#page=11
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.1d36735080a
+  - label: X · @loveCDaily
+    url: https://x.com/loveCDaily/status/2136261019735666854
+- title: 'Traffic-R1: Reinforced LLMs Bring Human-Like Reasoning to Traffic Signal Control Systems'
+  venue: ACL
+  year: 2026
+  paper: https://aclanthology.org/2026.acl-long.995/
+  paper_info:
+    authors:
+    - Xingchen Zou
+    - Yuhao Yang
+    - Zheng Chen
+    - Xixuan Hao
+    - Yiqi Chen
+    - Chao Huang
+    - Yuxuan Liang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=55
+  locator: 报告第 55 页 · 条目 009 · 第 7 页表 2，第 14 页表 5
+  topic: 零样本与常规评测
+  note: 报告对照表 2、5，称多项交通控制结果改变了整数部分却保留相同的小数。两种设置本身可能产生性能差异。
+  links:
+  - label: 原文定位
+    url: https://aclanthology.org/2026.acl-long.995.pdf#page=7
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.ab2f573eea8
+  - label: 附录表 5
+    url: https://aclanthology.org/2026.acl-long.995.pdf#page=14
+- title: Learning Global Hypothesis Space for Enhancing Synergistic Reasoning Chain
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/944b457bd8e4cbfff9de9d319dde5386-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Jiaquan Zhang
+    - Chaoning Zhang
+    - Shuxu Chen
+    - Xudong Wang
+    - Zhenzhen Huang
+    - Pengcheng Zheng
+    - Shuai Yuan
+    - Sheng Zheng
+    - Qigan Sun
+    - Jie Zou
+    - Lik-Hang Lee
+    - Yang Yang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=56
+  locator: 报告第 56 页 · 条目 010 · 第 7 页表 1，第 15 页表 8
+  topic: 更换基础模型后的表现
+  note: 报告称表 1、8 中的 40 对分数可按数据集逐列缩放得到。需用各模型的独立输出核对。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/944b457bd8e4cbfff9de9d319dde5386-Paper-Conference.pdf#page=7
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.6459ddc95c9
+  - label: 附录表 8
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/944b457bd8e4cbfff9de9d319dde5386-Paper-Conference.pdf#page=15
+- title: Text summarization via global structure awareness
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/783c5986e1d6112cb4688d9b2105609a-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Jiaquan Zhang
+    - Chaoning Zhang
+    - Shuxu Chen
+    - Yibei Liu
+    - Chenghao Li
+    - Qigan Sun
+    - Shuai Yuan
+    - Fachrina Puspitasari
+    - Dongshen Han
+    - Guoqing Wang
+    - Sung-Ho Bae
+    - Yang Yang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=57
+  locator: 报告第 57 页 · 条目 011 · 本文表 1，对照原始基线论文表 8
+  topic: 摘要生成的基线来源
+  note: 报告称表 1 给两个数据集列出相同的 MemSum 分数。若按被引论文的 GovReport 结果比较，三项 ROUGE 的胜负都会改变。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/783c5986e1d6112cb4688d9b2105609a-Paper-Conference.pdf#page=8
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.299b64219b7
+  - label: MemSum 表 8
+    url: https://aclanthology.org/2022.acl-long.450.pdf#page=11
+- title: How Does Reasoning Flow? Tracing Attention-Induced Information Flow for Targeted RL in LLMs
+  venue: ICML
+  year: 2026
+  paper: https://proceedings.mlr.press/v306/dong26f.html
+  paper_info:
+    authors:
+    - Zhichen Dong
+    - Yang Li
+    - Yuhan Sun
+    - Weixun Wang
+    - Yijia Luo
+    - Zinian Peng
+    - Wenbo Su
+    - Cheng Yu
+    - Bo Zheng
+    - Junchi Yan
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=58
+  locator: 报告第 58 页 · 条目 012 · 第 7 页表 2 和表 4
+  topic: 不同采样策略的得分
+  note: 报告对照表 2、4，指出多组基线跨五项任务整行重合。未据此检验 FlowTracer 的得分。
+  links:
+  - label: 原文定位
+    url: https://raw.githubusercontent.com/mlresearch/v306/main/assets/dong26f/dong26f.pdf#page=7
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.841e8c4d9ac
+- title: Does Reinforcement Fine-Tuning Improve Generalization of LLM Agents? An Empirical Study
+  venue: ICML
+  year: 2026
+  paper: https://proceedings.mlr.press/v306/xi26b.html
+  paper_info:
+    authors:
+    - Zhiheng Xi
+    - Xin Guo
+    - Jiaqi Liu
+    - Jiazheng Zhang
+    - Yutao Fan
+    - Zhihao Zhang
+    - Shichun Liu
+    - Mingxu Chai
+    - Xiaowei Shi
+    - Yitao Zhai
+    - Xunliang Cai
+    - Tao Gui
+    - Qi Zhang
+    - Xuanjing Huang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=59
+  locator: 报告第 59 页 · 条目 013 · 第 4 页表 2，第 14 页表 5 · 合作图 01
+  topic: 分组与整体成功率
+  note: 报告指出表 2 中 ALFWorld 的总体值 92.0 低于两组各自的 97.7 和 97.2。应结合表 5 核对分组与汇总口径。
+  links:
+  - label: 原文定位
+    url: https://raw.githubusercontent.com/mlresearch/v306/main/assets/xi26b/xi26b.pdf#page=4
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.825456f10e6
+  - label: 分组表
+    url: https://raw.githubusercontent.com/mlresearch/v306/main/assets/xi26b/xi26b.pdf#page=14
+  - label: 报告合作图 01
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=33
+- title: Towards High Data Efficiency in Reinforcement Learning with Verifiable Reward
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=sruA4AZmZI
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=60
+  locator: 报告第 60 页 · 条目 014 · 第 7 页图 3，训练动态
+  topic: 样本筛选与训练指标
+  note: 报告沿用 SRI 的页码标记，定位到图 3 对两种训练策略的比较。需查原始熵、奖励和回复长度记录。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/374050dc3f211267bd6bf0ea24eae184-Paper-Conference.pdf#page=7
+  - label: 'SRI 检索表 · #1876 · sruA4AZmZI'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: 'SRFT: A Single-Stage Method with Supervised and Reinforcement Fine-Tuning for Reasoning'
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=n6E0r6kQWQ
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=61
+  locator: 报告第 61 页 · 条目 015 · 第 6 页图 5、第 18 页图 A2
+  topic: 回复长度与收敛
+  note: 报告根据 SRI 标记列出图 5 和 A2，涉及不同训练顺序下的回复长度和收敛情况。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/a79699db176ed0efc04a9da171e52112-Paper-Conference.pdf#page=18
+  - label: 'SRI 检索表 · #1626 · n6E0r6kQWQ'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+  - label: 正文图 5
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/a79699db176ed0efc04a9da171e52112-Paper-Conference.pdf#page=6
+- title: 'OmniPortrait: Fine-Grained Personalized Portrait Synthesis via Pivotal Optimization'
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=DVmR3Ij0ap
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=62
+  locator: 报告第 62 页 · 条目 016 · 第 19 页图 14，超参数消融
+  topic: 人像生成的参数消融
+  note: 报告将 SRI 标记的页面对应到图 14，涉及人脸相似度与文本对齐的取舍。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/64f4014a46a58a23bcfd9988e8204a12-Paper-Conference.pdf#page=19
+  - label: 'SRI 检索表 · #5817 · DVmR3Ij0ap'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: 'MoL: Adaptive Mixture-of-Length Reasoning for Efficient Question Answering with Context'
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=oWWAeLEdE3
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=63
+  locator: 报告第 63 页 · 条目 017 · 附录第 17 页图 6
+  topic: 难度分组与词元数
+  note: 报告称图 6 的千个回答长度可用固定种子的抽样结果分组缩放得到。需对照实际生成记录。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/54c15a3033686e7999aecd2740c5a7c4-Paper-Conference.pdf#page=17
+  - label: 'SRI 检索表 · #12255 · oWWAeLEdE3'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: 'AgentMath: Empowering Mathematical Reasoning for Large Language Models via Tool-Augmented Agent'
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=e2s7YHeVZW
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=64
+  locator: 报告第 64 页 · 条目 018 · 第 9 页图 3，训练过程分析
+  topic: 训练中的工具调用
+  note: 报告引述 SRI 对图 3 所在页的标记，涉及推理长度和工具调用次数的变化。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/5c38f580f7040711b2ccf773e137b539-Paper-Conference.pdf#page=9
+  - label: 'SRI 检索表 · #18148 · e2s7YHeVZW'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: 'Distilling the Thought, Watermarking the Answer: A Principle Semantic Guided Watermark for Reasoning Large Language Models'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e45b0e8c296fa782d997f8a660bac512-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Shuliang Liu
+    - Xingyu Li
+    - Hongyi Liu
+    - Dong Fang
+    - Bingchen Duan
+    - Zheng Qi
+    - Lingfeng Su
+    - Xuming Hu
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=65
+  locator: 报告第 65 页 · 条目 019 · 第 22 页图 5，第 23 页的解释
+  topic: 关键词元嵌入图
+  note: 报告称按组拟合投影后，固定随机序列能对应图 5 的彩色点。灰色背景点不在核对范围内。SRI 另标注报告后撤回，保留论文集链接。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/e45b0e8c296fa782d997f8a660bac512-Paper-Conference.pdf#page=22
+  - label: 'SRI 检索表 · #11379 · T6NVogsXCZ'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+  - label: OpenReview
+    url: https://openreview.net/forum?id=T6NVogsXCZ
+- title: 'Look Carefully: Adaptive Visual Reinforcements in Multimodal Large Language Models for Hallucination Mitigation'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/83749a89d03df30c66af88020e4c7892-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Xingyu Zhu
+    - Kesen Zhao
+    - Liang Yi
+    - Shuo Wang
+    - Zhicai Wang
+    - Beier Zhu
+    - Hanwang Zhang
+    - Xiangnan He
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=66
+  locator: 报告第 66 页 · 条目 020 · 第 2 页图 1，正文引用图 1(b)
+  topic: 解码层与图像区域
+  note: 报告根据 SRI 的页面标记讨论图 1(b) 的相似度曲线。SRI 另标注报告后撤回，保留论文集链接。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/83749a89d03df30c66af88020e4c7892-Paper-Conference.pdf#page=2
+  - label: 'SRI 检索表 · #8553 · KhEjFE1QvQ'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+  - label: OpenReview
+    url: https://openreview.net/forum?id=KhEjFE1QvQ
+- title: Improved Adversarial Diffusion Compression for Real-World Video Super-Resolution
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=U2SJE6W3wT
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=67
+  locator: 报告第 67 页 · 条目 021 · 第 17 页图 6、图 7
+  topic: 学生网络的损失曲线
+  note: 报告将 SRI 标记定位到四种网络的训练对比。页级标记没有逐条指明受影响的曲线。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/f23750c16a2b5e7e4992db4702a0c366-Paper-Conference.pdf#page=17
+  - label: 'SRI 检索表 · #999 · U2SJE6W3wT'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: Reversible Primitive–Composition Alignment for Continual Vision–Language Learning
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=eiTy6AYeQi
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=68
+  locator: 报告第 68 页 · 条目 022 · 第 9 页图 5 和图 6
+  topic: 组件消融与属性交换
+  note: 报告引用 SRI 对第 9 页的标记，涉及组件组合、属性交换和语义多样性。不能据此判定整页数值。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/8f0d446441a938d9de420a8ab8d7fd36-Paper-Conference.pdf#page=9
+  - label: 'SRI 检索表 · #9572 · eiTy6AYeQi'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: 'Taming Hierarchical Image Coding Optimization: A Spectral Regularization Perspective'
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=lO6I66lweK
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=69
+  locator: 报告第 69 页 · 条目 023 · 第 8 页图 7 和图 8
+  topic: 图像压缩训练动态
+  note: 报告引用 SRI 的页码，定位到分析早期波动和分尺度损失的图 7、8。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/e5c558991e2b7ba5ed0bf0a5ba74626c-Paper-Conference.pdf#page=8
+  - label: 'SRI 检索表 · #10905 · lO6I66lweK'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: Learning AND–OR Templates for Compositional Representation in Art and Design
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=cJ4h1FhChe
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=70
+  locator: 报告第 70 页 · 条目 024 · 第 20 页图 15，第 21 页图 16
+  topic: 模板质量与人工判断
+  note: 报告根据 SRI 标记列出分类表现和模板一致性两张图，涉及模型评分与人工判断的比较。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/8e80032abc9e6b6eb96532047978af48-Paper-Conference.pdf#page=20
+  - label: 'SRI 检索表 · #11270 · cJ4h1FhChe'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+  - label: 图 16
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/8e80032abc9e6b6eb96532047978af48-Paper-Conference.pdf#page=21
+- title: Maximizing Incremental Information Entropy for Contrastive Learning
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=XL7ValpExh
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=71
+  locator: 报告第 71 页 · 条目 025 · 第 10 页图 4 和图 5
+  topic: 收敛与增量信息熵
+  note: 报告按 SRI 标记列出图 4、5。PaperTrail 原档的数值复核仅覆盖图 5。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/bc1d640f841f752c689aae20b31198c1-Paper-Conference.pdf#page=10
+  - label: 'SRI 检索表 · #12571 · XL7ValpExh'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: 'SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism'
+  venue: ICLR
+  year: 2026
+  paper: https://openreview.net/forum?id=BrnlCSqO6n
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=72
+  locator: 报告第 72 页 · 条目 026 · 第 10 页图 7、图 8
+  topic: 解码分支与资源占用
+  note: 报告根据 SRI 的页面标记讨论图 7、8。显存轨迹和加速比需分别核对。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/67089958e98b243d5cc1881ad60418b8-Paper-Conference.pdf#page=10
+  - label: 'SRI 检索表 · #12802 · BrnlCSqO6n'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: Neural Exploratory Landscape Analysis for Meta-Black-Box-Optimization
+  venue: ICLR
+  year: 2025
+  paper: https://openreview.net/forum?id=EEI5R89Cmv
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=73
+  locator: 报告第 73 页 · 条目 027 · 第 8 页图 3、图 4
+  topic: 零样本和微调的逐轮表现
+  note: 报告转述 SRI 的页面标记，定位到图 3、4 的任务迁移对照。具体复核范围见原档。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2025/file/27b89ae947228a7195861e3eb307d1a8-Paper-Conference.pdf#page=8
+  - label: 'SRI 检索表 · #5530 · EEI5R89Cmv'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: 'CO2: Efficient Distributed Training with Full Communication-Computation Overlap'
+  venue: ICLR
+  year: 2024
+  paper: https://openreview.net/forum?id=ZO5cn4IfaN
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=74
+  locator: 报告第 74 页 · 条目 028 · 第 7 页图 2，第 16 页图 5 至图 7
+  topic: 分布式训练的稳定性
+  note: 报告引用 SRI 对两页曲线的标记，涉及分类精度及附录中的训练损失等指标。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2024/file/a98846e9d9cc01cfb87eb694d946ce6b-Paper-Conference.pdf#page=7
+  - label: 'SRI 检索表 · #2582 · ZO5cn4IfaN'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+  - label: 附录原图
+    url: https://proceedings.iclr.cc/paper_files/paper/2024/file/a98846e9d9cc01cfb87eb694d946ce6b-Paper-Conference.pdf#page=16
+- title: 'TRIAD: Benchmarking Omni-Modal Ambiguity in Multimodal Large Language Models'
+  venue: NeurIPS
+  year: 2026
+  paper: https://neurips.cc/virtual/2026/poster/139448
+  paper_info:
+    authors:
+    - Zhaolu Kang
+    - Yidi Wang
+    - Yile Li
+    - Siqi Zeng
+    - Yingjie He
+    - Richeng Xuan
+    - Zhichao Hu
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=83
+  locator: 报告第 83 页 · 条目 037 · 第 7、21、25 页，表 1 与表 10 · 合作图 06
+  topic: 整组计分的最小步长
+  note: 报告称按首版附录 E.1 的 86 组计分，表 1 中多项正值不足一组。预印本撤回说明涉及公开授权，会议记录另列。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2610.30841v1#page=7
+  - label: arXiv v1 署名
+    url: https://arxiv.org/abs/2610.30841v1
+  - label: 预印本版本记录
+    url: https://arxiv.org/abs/2610.30841
+  - label: X · @coldsake_
+    url: https://x.com/coldsake_/status/2138250874946465810/photo/6
+  - label: 计分规则
+    url: https://arxiv.org/pdf/2610.30841v1#page=21
+  - label: 报告合作图 06
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=38
+- title: 'RECAP: Looking Once Is Not Enough for Vision-Language Reasoning'
+  venue: NeurIPS
+  year: 2026
+  paper: https://neurips.cc/virtual/2026/poster/152270
+  paper_info:
+    authors:
+    - Zhaolu Kang
+    - Tailong Luo
+    - Chenxin Li
+    - Yingjie He
+    - Zhenyu Yu
+    - Fengyu Zhou
+    - Jiachen Qian
+    - Lei Wei
+    - Shuang Chen
+    - Jiachen Li
+    - Eric Hanchen Jiang
+    - Rongchao Zhang
+    - Zhengtao Yao
+    - Hoi Leong Lee
+    - Guansu Wang
+    - Kaiyue Zhou
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=84
+  locator: 报告第 84 页 · 条目 038 · 附录 G，表 11 和表 13 · 合作图 06
+  topic: 注意力头的归一化坐标
+  note: 报告称按首版附录 G 的编号规则，从表 11 无法得到表 13 的六个中位数。预印本撤回说明涉及公开授权。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2610.30834v1#page=25
+  - label: arXiv v1 署名
+    url: https://arxiv.org/abs/2610.30834v1
+  - label: 预印本版本记录
+    url: https://arxiv.org/abs/2610.30834
+  - label: X · @coldsake_
+    url: https://x.com/coldsake_/status/2138250874946465810/photo/5
+  - label: 报告合作图 06
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=38
+- title: 'DRILL: Training World Models to Improve Policies, Not Predict Pixels'
+  venue: NeurIPS
+  year: 2026
+  paper: https://neurips.cc/virtual/2026/poster/148289
+  paper_info:
+    authors:
+    - Zhaolu Kang
+    - Tailong Luo
+    - Lei Wei
+    - Guangyuan Dong
+    - Sihan Liu
+    - Siheng Wang
+    - Shuaibo Li
+    - Rongchao Zhang
+    - Zhen Tian
+    - Richeng Xuan
+    - Zhichao Hu
+    preprint_byline:
+      source: https://arxiv.org/abs/2610.30814v1
+      authors:
+      - Zhaolu Kang
+      - Tailong Luo
+      - Lei Wei
+      - Guangyuan Dong
+      - Sihan Liu
+      - Yingjie He
+      - Siheng Wang
+      - Shuaibo Li
+      - Rongchao Zhang
+      - Zhen Tian
+      - Richeng Xuan
+      - Zhichao Hu
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=85
+  locator: 报告第 85 页 · 条目 039 · 第 7、8、24、30 页及摘要源码 · 合作图 06
+  topic: 单任务增益与平均增益
+  note: 报告称首版正文把五项平均增益 13.1 写成 LIBERO-Long 的增益，该任务按表 1 相减为 17.1。arXiv v1 列有 Yingjie He，NeurIPS 日程未列，本库按日程检索署名。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2610.30814v1#page=8
+  - label: arXiv v1 署名
+    url: https://arxiv.org/abs/2610.30814v1
+  - label: X · @coldsake_
+    url: https://x.com/coldsake_/status/2138250874946465810/photo/4
+  - label: 表 1
+    url: https://arxiv.org/pdf/2610.30814v1#page=7
+  - label: 表 3
+    url: https://arxiv.org/pdf/2610.30814v1#page=24
+  - label: 报告合作图 06
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=38
+- title: Behavior Pack Optimization for Video MLLM Post-Training
+  venue: NeurIPS
+  year: 2026
+  paper: https://neurips.cc/virtual/2026/poster/150981
+  paper_info:
+    authors:
+    - Zhaolu Kang
+    - Shiyu Liu
+    - Tailong Luo
+    - Wei Zhang
+    - Yingjie He
+    - Guangyuan Dong
+    - Lei Wei
+    - Guansu Wang
+    - Liang He
+    - Siheng Wang
+    - Jiaqi Su
+    - Shuang Chen
+    - Haoyu Ji
+    - Qishi Zhan
+    - Kaiyue Zhou
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=86
+  locator: 报告第 86 页 · 条目 040 · 第 9 页正文，附录 F 图 6(b) · 合作图 06
+  topic: 图示趋势与线性回归
+  note: 报告称首版图 6(b) 的 11 个点拟合出的斜率与图示水平线不符。正文可能另用更密集的训练日志。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2610.03141v1#page=22
+  - label: arXiv v1 署名
+    url: https://arxiv.org/abs/2610.03141v1
+  - label: X · @coldsake_
+    url: https://x.com/coldsake_/status/2138250874946465810/photo/7
+  - label: 预印本源码
+    url: https://arxiv.org/src/2610.03141v1
+  - label: 报告合作图 06
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=38
+- title: 'Modality Fault Lines: Structural Corruptions Reveal Fragile Omni-Modal Reasoning'
+  venue: EMNLP Findings
+  year: 2026
+  paper: https://aclanthology.org/2026.findings-emnlp.791/
+  paper_info:
+    authors:
+    - Zhaolu Kang
+    - Meixin Wu
+    - Yu Xue
+    - Yingjie He
+    - Qiming Shi
+    - Lei Wei
+    - Yidi Wang
+    - Richeng Xuan
+    - Zhichao Hu
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=87
+  locator: 报告第 87 页 · 条目 041 · 第 5 页与第 20 页表 16 · 合作图 06
+  topic: 无效输出与评测覆盖数
+  note: 报告称表 16 多行的有效样本和四类失败数合计不足样本总数。需核对遗漏类别与计数单位。
+  links:
+  - label: 原文定位
+    url: https://aclanthology.org/2026.findings-emnlp.791.pdf#page=20
+  - label: X · @coldsake_
+    url: https://x.com/coldsake_/status/2138250874946465810/photo/8
+  - label: 失败分类
+    url: https://aclanthology.org/2026.findings-emnlp.791.pdf#page=5
+  - label: 报告合作图 06
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=38
+- title: 'Flash-Unified: A Training-Free and Task-Aware Acceleration Framework for Native Unified Models'
+  venue: CVPR Findings
+  year: 2026
+  paper: https://arxiv.org/abs/2603.15271
+  paper_info:
+    authors:
+    - Junlong Ke
+    - Zichen Wen
+    - Boxue Yang
+    - Yantai Yang
+    - Xuyang Liu
+    - Chenfei Liao
+    - Zhaorun Chen
+    - Shaobo Wang
+    - Linfeng Zhang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=88
+  locator: 报告第 88 页 · 条目 042 · 第 6 页图 5，视觉词元剪枝
+  topic: 视觉词元剪枝的散点图
+  note: 报告称用首版图 5 前半部分拟合，再以固定随机序列匹配了后半部分。未检验加速或画质。录用信息据作者在 arXiv 的说明。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2603.15271v1#page=6
+- title: 'EasyCreator: Empowering 4D Creation through Video Inpainting'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e4630f7c0660d944c132455c124e7d90-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Yue Ma
+    - Kunyu Feng
+    - Xinhua Zhang
+    - Hongyu Liu
+    - David Junhao Zhang
+    - Jinbo Xing
+    - Yinhan Zhang
+    - Xiangpeng Yang
+    - Xinyu Wang
+    - Zeyu Wang
+    - Qifeng Chen
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=89
+  locator: 报告第 89 页 · 条目 043 · 附录 D，第 20 页表 1 · 合作图 15
+  topic: 人评名次与跨论文对照
+  note: 报告称若每次完整等权排序，表 1 各列名次和应为 15，实际均超过 15。另与 EffiVMT 对照了部分小数位，需查原始选票。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/e4630f7c0660d944c132455c124e7d90-Paper-Conference.pdf#page=20
+  - label: EffiVMT 原表
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/3d937d5e40a883d5da9fd4aeeeb372b8-Paper-Conference.pdf#page=8
+  - label: EffiVMT 修订表
+    url: https://arxiv.org/pdf/2506.05207v5#page=8
+  - label: 报告合作图 15
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=46
+- title: 'EffiVMT: Video Motion Transfer via Efficient Spatial-Temporal Decoupled Finetuning'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/3d937d5e40a883d5da9fd4aeeeb372b8-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Yue Ma
+    - Yulong Liu
+    - Qiyuan Zhu
+    - Xiangpeng Yang
+    - Kunyu Feng
+    - Xinhua Zhang
+    - Zexuan Yan
+    - Zhifeng Li
+    - Sirui Han
+    - Chenyang Qi
+    - Qifeng Chen
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=90
+  locator: 报告第 90 页 · 条目 044 · 第 8 页表 1 与第 9 页人评说明 · 合作图 15
+  topic: 人评名次与修订表
+  note: 报告称会议版表 1 的名次和不符合七种方法完整等权排序。预印本 v5 更换数值后各列合计为 28，第一名未变。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/3d937d5e40a883d5da9fd4aeeeb372b8-Paper-Conference.pdf#page=8
+  - label: 排名规则
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/3d937d5e40a883d5da9fd4aeeeb372b8-Paper-Conference.pdf#page=9
+  - label: 预印本 v5
+    url: https://arxiv.org/pdf/2506.05207v5#page=8
+  - label: 报告合作图 15
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=46
+- title: 'LLM-Explorer: A Plug-in Reinforcement Learning Policy Exploration Enhancement Driven by Large Language Models'
+  venue: NeurIPS
+  year: 2025
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/869fdb8fb32c561c66e16611e250fee1-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Qianyue Hao
+    - Yiwen Song
+    - Qingmin Liao
+    - Jian Yuan
+    - Yong Li
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=91
+  locator: 报告第 91 页 · 条目 045 · 第 7 页表 1
+  topic: 实际耗时与词元数
+  note: 报告称表 1 的 20 项训练时长均能用同一条词元数换算公式解释，需核对实际计时方式。
+  links:
+  - label: 原文定位
+    url: https://proceedings.neurips.cc/paper_files/paper/2025/file/869fdb8fb32c561c66e16611e250fee1-Paper-Conference.pdf#page=7
+  - label: X · @coldsake_
+    url: https://x.com/coldsake_/status/2138052694472556907/photo/10
+- title: 'SpargeAttention: Accurate and Training-free Sparse Attention Accelerating Any Model Inference'
+  venue: ICML
+  year: 2025
+  paper: https://icml.cc/virtual/2025/poster/46341
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=92
+  locator: 报告第 92 页 · 条目 046 · 第 1 页图 1、第 8 页图 6 · 合作图 08
+  topic: 画质示例与测速
+  note: 报告称图 1、6 中不同方法共用了部分视频帧。作者在 v9 说明了替换示例和重跑设备，画面对照与计时需分开判断。
+  links:
+  - label: 原文定位
+    url: https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25ch/zhang25ch.pdf#page=1
+  - label: 图 6
+    url: https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25ch/zhang25ch.pdf#page=8
+  - label: v9 说明
+    url: https://arxiv.org/abs/2502.18137v9
+  - label: 报告合作图 08
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=40
+- title: 'SageAttention: Accurate 8-Bit Attention for Plug-and-play Inference Acceleration'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/b286c344d38e10d2466c0514b78e2f36-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Jintao Zhang
+    - Jia wei
+    - Pengle Zhang
+    - Jun Zhu
+    - Jianfei Chen
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=93
+  locator: 报告第 93 页 · 条目 047 · 会议版第 8、9 页图 6、7 · 合作图 08
+  topic: 注意力维度与吞吐率
+  note: 报告指出图 6、7 中更改头维度后多项读数相同。作者在 v10 据存档修订，说明部分计时记录缺失。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2025/file/b286c344d38e10d2466c0514b78e2f36-Paper-Conference.pdf#page=8
+  - label: 图 7
+    url: https://proceedings.iclr.cc/paper_files/paper/2025/file/b286c344d38e10d2466c0514b78e2f36-Paper-Conference.pdf#page=9
+  - label: v10 说明
+    url: https://arxiv.org/abs/2410.02367v10
+  - label: 报告合作图 08
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=40
+- title: 'SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse–Linear Attention'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/df77cca99e2785eafb5b2416d688ae24-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Jintao Zhang
+    - Haoxu Wang
+    - Kai Jiang
+    - Shuo Yang
+    - Kaiwen Zheng
+    - Haocheng Xi
+    - Ziteng Wang
+    - Hongzhou Zhu
+    - Min Zhao
+    - Ion Stoica
+    - Joseph E Gonzalez
+    - Jianfei Chen
+    - Jun Zhu
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=94
+  locator: 报告第 94 页 · 条目 048 · 第 9 页图 5、第 15 页图 7 · 合作图 08
+  topic: 不同注意力方法的画面对比
+  note: 报告称图 5、7 在不同条件下复用了部分帧。作者在 v3 说明已更换重复示例，另修订了速度比。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/df77cca99e2785eafb5b2416d688ae24-Paper-Conference.pdf#page=15
+  - label: 图 5
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/df77cca99e2785eafb5b2416d688ae24-Paper-Conference.pdf#page=9
+  - label: v3 说明
+    url: https://arxiv.org/abs/2509.24006v3
+  - label: 报告合作图 08
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=40
+- title: Uncertainty-Driven Trustworthy Multi-modal Information Bottleneck Clustering
+  venue: ICLR
+  year: 2027
+  paper: https://openreview.net/forum?id=n9zG3wmMK9
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=95
+  locator: 报告第 95 页 · 条目 049 · 第 10 页图 3
+  topic: 跨数据集的收敛波动
+  note: 报告转引 SRI 对图 3 的分析，两组准确率曲线去趋势后的波动高度相似。未重建完整训练过程。
+  links:
+  - label: SRI 逐案记录
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-n9zG3wmMK9
+  - label: 公开论文目录
+    url: https://shizhehu.github.io/Selected-Conference-Papers
+- title: 'Beyond Retrieval: Progressive Latent Memory Evolution for Streaming Video Understanding'
+  venue: ICLR
+  year: 2027
+  paper: https://openreview.net/forum?id=hoVTOkIhvt
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=96
+  locator: 报告第 96 页 · 条目 050 · 第 9 页图 5(c)
+  topic: 降维图的部分文本点
+  note: 报告转引 SRI 对图 5(c) 的局部匹配，未覆盖全部文本点及其他类别。不同版本署名有异，未合并。
+  links:
+  - label: SRI 逐案记录
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-hoVTOkIhvt
+  - label: 预印本 v1
+    url: https://arxiv.org/pdf/2609.04131v1#page=1
+  - label: 预印本 v2
+    url: https://arxiv.org/pdf/2609.04131v2#page=1
+- title: 'PINNacle: A Comprehensive Benchmark of Physics-Informed Neural Networks for Solving PDEs'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/8c63299fb2820ef41cb05e2ff11836f5-Abstract-Datasets_and_Benchmarks_Track.html
+  paper_info:
+    authors:
+    - Zhongkai Hao
+    - Jiachen Yao
+    - Chang Su
+    - Hang Su
+    - Ziao Wang
+    - Fanzhi Lu
+    - Zeyu Xia
+    - Yichi Zhang
+    - Songming Liu
+    - Lu Lu
+    - Jun Zhu
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=97
+  locator: 报告第 97 页 · 条目 051 · 第 35、36 页及第 8、46 页 · 合作图 08
+  topic: 误差指标间的约束
+  note: 报告称 HNd 任务表 9、10 的两种误差超出公式 5 所允许的范围。另提示跨表任务列可能错位。
+  links:
+  - label: 原文定位
+    url: https://proceedings.neurips.cc/paper_files/paper/2024/file/8c63299fb2820ef41cb05e2ff11836f5-Paper-Datasets_and_Benchmarks_Track.pdf#page=35
+  - label: 评测代码
+    url: https://github.com/i207M/PINNacle/blob/main/src/utils/callbacks.py#L171-L175
+  - label: 报告合作图 08
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=40
+- title: 'When LLM Routers Overpay: The Cost of Strong-Model Preference'
+  venue: NeurIPS
+  year: 2026
+  paper: https://arxiv.org/abs/2602.03478
+  paper_info:
+    authors:
+    - Guannan Lai
+    - Long Chen
+    - Han-Jia Ye
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=98
+  locator: 报告第 98 页 · 条目 052 · 第二版第 22、23 页，图 A3
+  topic: 成本预测与版本变化
+  note: 报告称 arXiv v2 图 A3 的散点和误差可同时由固定种子生成。v3 同编号图已改为另一项统计。录用信息据作者在 arXiv 的说明。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2602.03478v2#page=23
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.ceba1f9422b
+  - label: v3 对照
+    url: https://arxiv.org/pdf/2602.03478v3#page=26
+- title: A Forget-and-Grow Strategy for Deep Reinforcement Learning Scaling in Continuous Control
+  venue: ICML
+  year: 2025
+  paper: https://proceedings.mlr.press/v267/kang25c.html
+  paper_info:
+    authors:
+    - Zilin Kang
+    - Chenyuan Hu
+    - Yu Luo
+    - Zhecheng Yuan
+    - Ruijie Zheng
+    - Huazhe Xu
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=99
+  locator: 报告第 99 页 · 条目 053 · 第 18 页表 7、第 20 页图 19
+  topic: 曲线终点与表列成功率
+  note: 报告称图 19 中一项任务的终点与表 7 数值差异较大。两处用的检查点、种子和平滑方式仍待核对。
+  links:
+  - label: 原文定位
+    url: https://raw.githubusercontent.com/mlresearch/v267/main/assets/kang25c/kang25c.pdf#page=20
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.b285ccaf130
+  - label: 表 7
+    url: https://raw.githubusercontent.com/mlresearch/v267/main/assets/kang25c/kang25c.pdf#page=18
+- title: 'OASIS: One-Shot Federated Graph Learning via Wasserstein Assisted Knowledge Integration'
+  venue: NeurIPS
+  year: 2025
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/7300dd4d625cb42a438c1b822c77569f-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Frank Wan
+    - Jiaru Qian
+    - Wenke Huang
+    - Qilin Xu
+    - Xianda Guo
+    - Boheng Li
+    - Guibin Zhang
+    - Bo Du
+    - Mang Ye
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=100
+  locator: 报告第 100 页 · 条目 054 · 附录 G 表 4，对照《GHOST》表 6
+  topic: 客户端数量与基线比较
+  note: 报告对照 GHOST 表 6 和本文表 4，指出两项不同的基线值会影响 CiteSeer 上的排序。划分或重跑差异仍可能解释变化。
+  links:
+  - label: 原文定位
+    url: https://proceedings.neurips.cc/paper_files/paper/2025/file/7300dd4d625cb42a438c1b822c77569f-Paper-Conference.pdf#page=19
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.919ed98b48f
+  - label: GHOST 表 6
+    url: https://raw.githubusercontent.com/mlresearch/v267/main/assets/qian25a/qian25a.pdf#page=18
+- title: 'LogiConBench: Benchmarking Logical Consistencies of LLMs'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/01db36a646c07c64dd39a92b4eceb417-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Zheng Chen
+    - Chuan Zhou
+    - Fengxiang Cheng
+    - Tin Po Yip
+    - Fenrong Liu
+    - Yisen Wang
+    - Jiajun Chai
+    - Xiaohan Wang
+    - Guojun Yin
+    - Wei Lin
+    - Bo Li
+    - Haoxuan Li
+    - Zhouchen Lin
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=101
+  locator: 报告第 101 页 · 条目 055 · 附录 I，第 22 页表 9
+  topic: 逻辑一致性准确率与更正
+  note: 报告称表 9 部分准确率超过 100%。项目组已提供修订表，并称困难样本上的总体趋势仍成立。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/01db36a646c07c64dd39a92b4eceb417-Paper-Conference.pdf#page=22
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.f815eb11580
+  - label: 项目说明
+    url: https://github.com/Bellafc/LogiConBench
+  - label: 修订表
+    url: https://github.com/Bellafc/LogiConBench/blob/main/paper_tables_after_removing_wrong_labels.xlsx
+- title: 'DeepAgent: A General Reasoning Agent with Scalable Toolsets'
+  venue: WWW
+  year: 2026
+  paper: https://doi.org/10.1145/3774904.3792460
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=102
+  locator: 报告第 102 页 · 条目 056 · 第 7 页图 4(a) 及第 5.3 节 · 合作图 01
+  topic: 奖励读数的尾数
+  note: 报告讨论 arXiv v3 图 4(a) 前十步读数的尾数。规律来自事后观察，不能据此估计出现概率或判断数据来源。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2510.21618v3#page=7
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.d30d9421aa6
+  - label: 报告合作图 01
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=33
+- title: 'DOMINO: Decomposed Mutual Information Optimization for Generalized Context in Meta-Reinforcement Learning'
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/b0b1cfc8ede53f452cabf8b9cf4eef76-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Yao Mu
+    - Yuzheng Zhuang
+    - Fei Ni
+    - Bin Wang
+    - Jianyu Chen
+    - Jianye Hao
+    - Ping Luo
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=103
+  locator: 报告第 103 页 · 条目 057 · 正文图 3、5 与补充材料图 3
+  topic: 正文与附录的回报曲线
+  note: 报告引用 FakeReview 对正文与补充图的对齐结果，称部分训练均值有固定偏移，部分测试区间宽度不同。
+  links:
+  - label: 补充材料
+    url: https://proceedings.neurips.cc/paper_files/paper/2022/file/b0b1cfc8ede53f452cabf8b9cf4eef76-Supplemental-Conference.pdf#page=9
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.092eed8713a
+  - label: 正文图 3
+    url: https://proceedings.neurips.cc/paper_files/paper/2022/file/b0b1cfc8ede53f452cabf8b9cf4eef76-Paper-Conference.pdf#page=7
+  - label: 正文图 5
+    url: https://proceedings.neurips.cc/paper_files/paper/2022/file/b0b1cfc8ede53f452cabf8b9cf4eef76-Paper-Conference.pdf#page=8
+- title: 'SHINE: A Scalable In-Context Hypernetwork for Mapping Context to LoRA in a Single Pass'
+  venue: ICML
+  year: 2026
+  paper: https://proceedings.mlr.press/v306/liu26ek.html
+  paper_info:
+    authors:
+    - Yewei Liu
+    - Xiyuan Wang
+    - Yansheng Mao
+    - Yoav Gelberg
+    - Haggai Maron
+    - Muhan Zhang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=104
+  locator: 报告第 104 页 · 条目 058 · 第 8 页表 2、第 19 页附录 B.4
+  topic: 训练集与评测题重合
+  note: 报告引述公开比对，称 MS MARCO v2.1 中 543 道评测题有 537 道连同文档出现在训练材料中。未测量对成绩的影响。
+  links:
+  - label: 原文定位
+    url: https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26ek/liu26ek.pdf#page=8
+  - label: X · @loveCDaily
+    url: https://x.com/loveCDaily/status/2138512101597737071
+  - label: 训练数据构建
+    url: https://github.com/MuLabPKU/SHINE/blob/main/generate_data/ift_data_c1qa.ipynb
+  - label: 评测抽样
+    url: https://github.com/MuLabPKU/SHINE/blob/main/test.py#L638-L680
+  - label: 公开数据
+    url: https://huggingface.co/datasets/Yewei-Liu/ift_1qa_collection
+- title: Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling
+  venue: ICML
+  year: 2026
+  paper: https://proceedings.mlr.press/v306/duan26c.html
+  paper_info:
+    authors:
+    - Zhibin Duan
+    - Guowei Rong
+    - Zhuo Li
+    - Bo Chen
+    - Mingyuan Zhou
+    - Dandan Guo
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=105
+  locator: 报告第 105 页 · 条目 059 · 第 7 页表 3
+  topic: 八项任务的平均分
+  note: 报告称表 3 多列基线按所列八项重算后均值更高。讨论中有人称沿用了九项均值，回复者身份待核。
+  links:
+  - label: 原文定位
+    url: https://raw.githubusercontent.com/mlresearch/v306/main/assets/duan26c/duan26c.pdf#page=7
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.54839a6297a
+- title: 'EviRank: Structured Relevance Evidence for Multimodal Image Re-ranking'
+  venue: EMNLP
+  year: 2026
+  paper: https://aclanthology.org/2026.emnlp-main.332/
+  paper_info:
+    authors:
+    - Enjun Du
+    - Siyi Liu
+    - Zirong Chen
+    - Xinyu Zuo
+    - Jinwen Luo
+    - Ruiwen Tao
+    - Lisheng Duan
+    - Haijin Liang
+    - Jin Ma
+    - Junfu Pu
+    - Yongqi Zhang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=106
+  locator: 报告第 106 页 · 条目 060 · 论文集第 7654 页表 14 · 合作图 14
+  topic: 检索指标的上下界
+  note: 报告称按公开脚本，表 14 多行的 MRR@5 与首位和前五位命中率不相容。实际生成表格的代码版本未知。
+  links:
+  - label: 原文定位
+    url: https://aclanthology.org/2026.emnlp-main.332.pdf#page=15
+  - label: X · @ccccssssa
+    url: https://x.com/ccccssssa/status/2138673787679670777
+  - label: 指标计算
+    url: https://github.com/EnjunDu/EviRank/blob/b97888937ba5881de595ede2d0822aecafb8cb03/src/evaluate_benchmark.py#L49-L86
+  - label: 汇总逻辑
+    url: https://github.com/EnjunDu/EviRank/blob/b97888937ba5881de595ede2d0822aecafb8cb03/src/evaluate_benchmark.py#L286-L293
+  - label: 报告合作图 14
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=45
+- title: 'GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics'
+  venue: ICLR
+  year: 2027
+  paper: https://openreview.net/forum?id=0AdawuC1tj
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=119
+  locator: 报告第 119 页 · 条目 073 · 预印本第 18 页图 4，投稿版第 17 页
+  topic: 两版成功率曲线
+  note: 报告对照署名预印本与投稿版图 4，称图形一致。有关生成方式的说法来自 SRI，报告未另行重建序列。
+  links:
+  - label: 预印本图 4
+    url: https://arxiv.org/pdf/2612.32310v1#page=18
+  - label: 'SRI 检索表 · #23429 · 0AdawuC1tj'
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#sub-q
+- title: Mixture of Length and Pruning Experts for Knowledge Graphs Reasoning
+  venue: EMNLP
+  year: 2025
+  paper: https://aclanthology.org/2025.emnlp-main.23/
+  paper_info:
+    authors:
+    - Enjun Du
+    - Siyi Liu
+    - Yongqi Zhang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=124
+  locator: 报告第 124 页 · 条目 078 · 图 3a，附录式（34） · 合作图 14
+  topic: 知识图谱推理的逐轮指标
+  note: 报告称图 3a 两对方法在连续多轮中保持固定的 MRR 差值。需对照训练日志。
+  links:
+  - label: 原文定位
+    url: https://aclanthology.org/2025.emnlp-main.23.pdf#page=7
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.6f1ef850264
+  - label: X · @paperpaper886
+    url: https://x.com/paperpaper886/status/2138475209024053546
+  - label: 报告合作图 14
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=45
+- title: 'EasyVFX: Frequency-Driven Decoupling for Resource-Efficient VFX Generation'
+  venue: SIGGRAPH
+  year: 2026
+  paper: https://doi.org/10.1145/3799902.3811109
+  paper_info:
+    authors:
+    - Yue Ma
+    - Xu Ye
+    - Qinghe Wang
+    - Yucheng Wang
+    - Hongyu Liu
+    - Yinhan Zhang
+    - Xinyu Wang
+    - Yuanpeng Chen
+    - Shanhui Mo
+    - Paul Liang
+    - Fangneng Zhan
+    - Qifeng Chen
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=125
+  locator: 报告第 125 页 · 条目 079 · 首版正文表 1、补充表 2 · 合作图 15
+  topic: 两组测试视频的四项指标
+  note: 报告称 arXiv v1 正文表 1 与补充表 2 使用不同视频，所提方法的四项分数相同。v2 删去分布外对照。需核对逐视频结果。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2605.22051v1#page=8
+  - label: 补充表 2
+    url: https://arxiv.org/pdf/2605.22051v1#page=10
+  - label: v2 对照
+    url: https://arxiv.org/pdf/2605.22051v2#page=10
+  - label: 报告合作图 15
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=46
+- title: 'GraphOracle: Efficient Fully-Inductive Knowledge Graph Reasoning via Relation-Dependency Graphs'
+  venue: AAAI
+  year: 2026
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/38978
+  paper_info:
+    authors:
+    - Enjun Du
+    - Siyi Liu
+    - Yongqi Zhang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=127
+  locator: 报告第 127 页 · 条目 081 · 预印本第 2 版，第 21 页表 17、第 13 页表 8 · 合作图 14
+  topic: 增强前后的图推理分数
+  note: 报告称 arXiv v2 表 17 中 21 项增强值可按统一比例换算得到。AAAI 会议版未列报告所查的两张表。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2505.11125v2#page=21
+  - label: X · @NFT_Chen
+    url: https://x.com/NFT_Chen/status/2138282420969652510
+  - label: X · @ccccssssa
+    url: https://x.com/ccccssssa/status/2138673787679670777
+  - label: v2 表 8
+    url: https://arxiv.org/pdf/2505.11125v2#page=13
+  - label: 报告合作图 14
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=45
+- title: 'GraphMaster: Automated Graph Synthesis via LLM Agents in Data-Limited Environments'
+  venue: NeurIPS
+  year: 2025
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/95afdae06ae8d4ef6f82406ca5b4972d-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Enjun Du
+    - Xunkai Li
+    - Tian Jin
+    - Zhihan Zhang
+    - Rong-Hua Li
+    - Guoren Wang
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=128
+  locator: 报告第 128 页 · 条目 082 · 表 1、表 4 的 GCN 和 JKNet 成绩 · 合作图 14
+  topic: 跨表的图网络均值
+  note: 报告称表 1、4 中 GCN 和 JKNet 有 124 对均值重复。另一项关于固定比例的说法未获该报告支持。
+  links:
+  - label: 原文定位
+    url: https://proceedings.neurips.cc/paper_files/paper/2025/file/95afdae06ae8d4ef6f82406ca5b4972d-Paper-Conference.pdf#page=28
+  - label: X · @NFT_Chen
+    url: https://x.com/NFT_Chen/status/2138282420969652510
+  - label: 表 1
+    url: https://proceedings.neurips.cc/paper_files/paper/2025/file/95afdae06ae8d4ef6f82406ca5b4972d-Paper-Conference.pdf#page=7
+  - label: 报告合作图 14
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=45
+- title: 'Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors'
+  venue: ECCV
+  year: 2026
+  paper: https://arxiv.org/abs/2606.06891
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=129
+  locator: 报告第 129 页 · 条目 083 · Stream3D-Bench 的 Forward 测试子集，公开的 4B 权重
+  topic: 公开权重与测试集重合
+  note: 报告汇总了 Forward 子集的对照和作者回复。作者确认公开的 4B 权重训练使用了该子集，并表示已申请撤稿。会议最终处理待核。
+  links:
+  - label: 复现讨论
+    url: https://github.com/hanxunyu/Stream3D-VLM/issues/11
+  - label: 作者回复
+    url: https://github.com/hanxunyu/Stream3D-VLM/issues/11#issuecomment-8142784466
+  - label: v2 声明
+    url: https://arxiv.org/abs/2606.06891v2
+  - label: 出版记录
+    url: https://link.springer.com/chapter/10.1007/978-3-032-37211-6_8
+- title: Model-Based Reinforcement Learning via Imagination with Derived Memory
+  venue: NeurIPS
+  year: 2021
+  paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/4ebccfb3e317c7789f04f7a558df4537-Abstract.html
+  paper_info:
+    authors:
+    - Yao Mu
+    - Yuzheng Zhuang
+    - Bin Wang
+    - Guangxiang Zhu
+    - Wulong Liu
+    - Jianyu Chen
+    - Ping Luo
+    - Shengbo Li
+    - Chongjie Zhang
+    - Jianye Hao
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=130
+  locator: 报告第 130 页 · 条目 084 · 图 3 和图 5 的回报曲线
+  topic: 回报曲线的固定差值
+  note: 报告对照图 3、5，称部分任务的多处读数保持固定间距。公开讨论有不同解释，未查原始数据。
+  links:
+  - label: 原文定位
+    url: https://proceedings.neurips.cc/paper_files/paper/2021/file/4ebccfb3e317c7789f04f7a558df4537-Paper.pdf#page=8
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.9312aee04ef
+  - label: X · @paperpaper886
+    url: https://x.com/paperpaper886/status/2136026604665213436
+  - label: X · @loveCDaily
+    url: https://x.com/loveCDaily/status/2136674524380946669
+  - label: X · @NFT_Chen
+    url: https://x.com/NFT_Chen/status/2136333994656764383
+- title: 'Order within Chaos: Capturing Intrinsic Energy Anomalies for AI-Manipulated Image Forgery Localization'
+  venue: ICML
+  year: 2026
+  paper: https://icml.cc/virtual/2026/poster/66704
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=131
+  locator: 报告第 131 页 · 条目 085 · 表 2，SAFIRE、SparseViT 两行
+  topic: 图像定位基线的取值
+  note: 报告称表 2 中两个基线的 28 项数值与连续均匀抽样吻合，未涉及其余方法。
+  links:
+  - label: 原文定位
+    url: https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26iy/wang26iy.pdf#page=7
+  - label: X · @loveCDaily
+    url: https://x.com/loveCDaily/status/2136386467295588773
+  - label: Science Audit
+    url: https://scienceaudit.ai/paper/paper-28e1aeacbc8bbf92
+- title: Dual-Latent Memory Routing for Vision-Language Reasoning
+  venue: ICML
+  year: 2026
+  paper: https://proceedings.mlr.press/v306/ma26ac.html
+  paper_info:
+    authors:
+    - Hao-Xuan Ma
+    - Jin-Fei Qi
+    - Yicheng Xiao
+    - Han-Jia Ye
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=133
+  locator: 报告第 133 页 · 条目 087 · 图 1 · Visual recall 及同一绘图文件
+  topic: 视觉回忆图的中间数据
+  note: 报告引述 FakeReview 对图 1 的质疑，涉及绘图前的数据改动及两个峰值。撤回说法来自转述，报告同时列有论文集记录。
+  links:
+  - label: 原文定位
+    url: https://raw.githubusercontent.com/mlresearch/v306/main/assets/ma26ac/ma26ac.pdf#page=1
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.030cdcc2815
+  - label: 绘图数据
+    url: https://github.com/Hunter-Wrynn/DLMR/blob/0717646bbd5eff52c8eeeaee6e03e00b7d04952b/Paper/Introduction/10.csv
+  - label: 绘图代码
+    url: https://github.com/Hunter-Wrynn/DLMR/blob/0717646bbd5eff52c8eeeaee6e03e00b7d04952b/Paper/Introduction/plot_rollmean_vs_dlmr.py#L32-L189
+- title: 'HeteroTac-Lift: Empirical Lift Admission via Heterogeneous Bilateral Tactile Servoing and Risk-Budgeted Compliance'
+  venue: IROS
+  year: 2026
+  paper: https://doi.org/10.1109/iros61738.2026.11776155
+  paper_info:
+    authors:
+    - Xingwei Chen
+    - Shuaijun Liu
+    - Feiyang You
+    - Ningxin Su
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=134
+  locator: 报告第 134 页 · 条目 088 · IROS 2026 第 6 页图 3b
+  topic: 触觉实验的轨迹图
+  note: 报告引述 FakeReview 对图 3b 的分析，称分段趋势加固定随机扰动可匹配图中的 795 个顶点。需核对传感器记录。
+  links:
+  - label: 原文定位
+    url: https://rasevents.org/uploads/documents/pdfviewer/94/76/234338-4524.pdf#page=6
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.7910b3f3d42
+- title: 'GEAR: Generative Efficient Gap Amplification for Goal-Conditioned Reinforcement Learning'
+  venue: ICLR
+  year: 2027
+  paper: https://openreview.net/forum?id=RoZ1M00W0a
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=137
+  locator: 报告第 137 页 · 条目 091 · 正文图 3、附录图 7、视频
+  topic: 控制任务的曲线对照
+  note: 报告引述 SRI 对八项 DMC 任务与早期曲线的缩放对照。原档另载撤回和作者发布实验结果的记录。
+  links:
+  - label: SRI 图示
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/RoZ1M00W0a/t2_overlay.webp
+  - label: SRI 逐案记录
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RoZ1M00W0a
+- title: Towards Accurate Model Selection in Deep Unsupervised Domain Adaptation
+  venue: ICML
+  year: 2019
+  paper: https://proceedings.mlr.press/v97/you19a.html
+  paper_info:
+    authors:
+    - Kaichao You
+    - Ximei Wang
+    - Mingsheng Long
+    - Michael Jordan
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=138
+  locator: 报告第 138 页 · 条目 092 · 表 2、表 3 的分类准确率
+  topic: 域适应方法的分类分差
+  note: 报告称表 2 各类别中两种方法的差值都为三个百分点。表 3 未呈现相同的逐列关系。
+  links:
+  - label: 原文定位
+    url: https://proceedings.mlr.press/v97/you19a/you19a.pdf#page=7
+  - label: X · @coldsake_
+    url: https://x.com/coldsake_/status/2138052694472556907/photo/9
+  - label: X · @yuyang10809762
+    url: https://x.com/yuyang10809762/status/2138101009721479281
+- title: Large-Scale Graph Neural Architecture Search
+  venue: ICML
+  year: 2022
+  paper: https://proceedings.mlr.press/v162/guan22d.html
+  paper_info:
+    authors:
+    - Chaoyu Guan
+    - Xin Wang
+    - Hong Chen
+    - Ziwei Zhang
+    - Wenwu Zhu
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=139
+  locator: 报告第 139 页 · 条目 093 · 表 2 中各图架构的验证与测试结果
+  topic: 架构搜索的重复读数
+  note: 报告称表 2 不同架构有多组相同的验证和测试数值。需区分共用实验结果和制表重复。
+  links:
+  - label: 原文定位
+    url: https://proceedings.mlr.press/v162/guan22d/guan22d.pdf#page=7
+  - label: X · @coldsake_
+    url: https://x.com/coldsake_/status/2138052694472556907/photo/14
+- title: 'Reflect-R1: Evidence-Driven Reflection for Self-Correction in Long Video Understanding'
+  venue: ECCV
+  year: 2026
+  paper: https://eccv.ecva.net/virtual/2026/poster/4235
+  paper_info:
+    authors:
+    - Shuimu Chen
+    - Yuteng Chen
+    - Yuanshen Guan
+    - Zebang Cheng
+    - Zeyu Zhang
+    - Shengqian Qin
+    - Bin Xia
+    - Jiaran Li
+    - Wenming Yang
+    - Fei Ma
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=168
+  locator: 报告第 168 页 · 条目 122 · 会议版图 3、图 5
+  topic: 长视频理解的训练轨迹
+  note: 报告引述 FakeReview 对图 3、5 的重建，涉及曲线中的局部下降。图中顶点数量不等于训练轮数。
+  links:
+  - label: 原文定位
+    url: https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5029.pdf#page=7
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.aa356e5c93c
+- title: 'From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck for Long-Horizon Video Agents'
+  venue: ACL
+  year: 2026
+  paper: https://aclanthology.org/2026.acl-long.533/
+  paper_info:
+    authors:
+    - Niu Lian
+    - Yuting Wang
+    - Hanshu Yao
+    - Jinpeng Wang
+    - Bin Chen
+    - Yaowei Wang
+    - Min Zhang
+    - Shu-Tao Xia
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=169
+  locator: 报告第 169 页 · 条目 123 · ACL 会议版第 11608 页图 3c
+  topic: 记忆向量的可视化
+  note: 报告引述 FakeReview 的图 3c 对照，称按六个类别抽样可复现散点。需与实际嵌入及降维输出对应。
+  links:
+  - label: 原文定位
+    url: https://aclanthology.org/2026.acl-long.533.pdf#page=8
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.7fef857388d
+- title: 'Unison: Harmonizing Motion, Speech, and Sound for Human-Centric Audio-Video Generation'
+  venue: ECCV
+  year: 2026
+  paper: https://eccv.ecva.net/virtual/2026/poster/4601
+  paper_info:
+    authors:
+    - Shihao Cheng
+    - Jiaxu Zhang
+    - Quanyue Song
+    - Shansong Liu
+    - Guo Zhi
+    - Xiao-Lei Zhang
+    - Chi Zhang
+    - Xuelong Li
+    - Zhigang Tu
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=170
+  locator: 报告第 170 页 · 条目 124 · 会议版第 14 页图 8a 和 8b
+  topic: 门控权重与去噪过程
+  note: 报告引述 FakeReview 对图 8 的重建，涉及六条曲线。论坛提及申请撤回，出版方处理待核。
+  links:
+  - label: 原文定位
+    url: https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6636.pdf#page=14
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.47ea31a5588
+- title: 'Agent-Reflex: Teaching Language Agents to Act Reflectively'
+  venue: ICLR
+  year: 2027
+  paper: https://openreview.net/forum?id=pIJ0FMoWhq
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=186
+  locator: 报告第 186 页 · 条目 140 · 接收稿第 9 页图 4b · 合作图 01
+  topic: 训练稳定性与占位图
+  note: 报告复述 SRI 对图 4(b) 的曲线重建。第一作者称排版时误留占位图，后公开实验材料。原档记录录用后撤回。
+  links:
+  - label: SRI 图示
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/pIJ0FMoWhq/t1_overlay.webp
+  - label: SRI 逐案记录
+    url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq
+  - label: FakeReview 讨论
+    url: https://fakereview.net/forum?id=2612.e789cb257fa
+  - label: 作者说明
+    url: https://github.com/RUC-NLPIR/Agent-Reflex/issues/9
+  - label: 预印本撤回记录
+    url: https://arxiv.org/abs/2610.17953v2
+  - label: 报告合作图 01
+    url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=33
+- title: Can Vision–Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective.
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/844a3c3b8d9bccf0c24dfe07ea59517b-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Ruichuan An
+    - Shizhao Sun
+    - Danqing Huang
+    - Mingxi Cheng
+    - Yan Gao
+    - Ji Li
+    - Yu Qiao
+    - Jiang Bian
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=198
+  locator: 报告第 198 页 · 条目 152 · 第 7、8 页表 3 和表 5，另见表 6
+  topic: 跨任务的定位得分
+  note: 报告称表 3 与表 5 的两行得分逐项相差 0.1。表 6 的汇总还需核对权重和样本口径。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/844a3c3b8d9bccf0c24dfe07ea59517b-Paper-Conference.pdf#page=7
+  - label: X · @loveCDaily
+    url: https://x.com/loveCDaily/status/2138458872427765826
