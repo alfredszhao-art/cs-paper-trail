@@ -10,6 +10,13 @@ acceptance:
   url: https://www.ijcai.org/proceedings/2018/509
   label: IJCAI 2018 论文集
 kind: 数据划分与测试集选轮次
+authors:
+- Quangui Zhang
+- Longbing Cao
+- Chengzhang Zhu
+- Zhiqiang Li
+- Jinguang Sun
+authors_source: byline
 finding: 提供的数据划分与论文所述流程不一致，并用测试集选训练轮数。复核中两套数据各有传统方法占优。
 limit: 部分对照使用默认超参数，也可能影响比较。
 disciplines:
