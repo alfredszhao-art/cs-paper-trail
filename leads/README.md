@@ -10,6 +10,20 @@
 
 一份公开清单用一个文件，`defaults` 填通用信息，`papers` 下逐篇列最少字段。同一篇的补充材料可用 `links` 列出标注与链接，或另建来源文件。保留反例、更正和不同复现结果。不要转贴全文、私信或未公开材料。
 
+## 公开讨论与复现报告
+
+[社区讨论和题库勘误](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E7%A4%BE%E5%8C%BA%E8%AE%A8%E8%AE%BA) · [独立复现报告](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E5%A4%8D%E7%8E%B0%E6%8A%A5%E5%91%8A) · [评测方法讨论](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E8%AF%84%E6%B5%8B%E8%AE%A8%E8%AE%BA) · [引文检查](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=RefChecker)
+
+一篇论文可能同时出现在多个来源中。论文链接优先使用正式论文集和会议日程。录用后撤回、会议材料只剩幻灯片等情况在条目中说明。Findings 按实际发表渠道单列。原帖、早期代码和终稿可能描述不同版本。
+
+| 来源 | 记录了什么 | 如何解读 |
+|---|---|---|
+| [社区帖子与公开报道](community-2027-01.yaml) | GitHub Issues、Reddit、知乎、X、Hacker News、Medium 等平台的具体讨论。部分出处为转述，附上已找到的回应。 | [GEBD](https://github.com/StanLei52/GEBD/issues/2) 有维护者重算的结果。[M2EU](https://github.com/zhenchaowu/M2EU/issues/1) 的提问者后来撤回了部分质疑。 |
+| [Benchmark Errata](https://huggingface.co/datasets/jonnynadeau/benchmark-errata) · [收录条目](benchmark-errata.yaml) | 取能对应会议论文的题库，逐项链接整理者报告给维护者的 Issue，附一道待查题目的编号。 | 数量来自 jonnynadeau 发布的 [CSV](https://huggingface.co/datasets/jonnynadeau/benchmark-errata/blob/main/benchmark_errata.csv) 汇总，可能与最初帖文不同。条目用中文概述，原数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布。 |
+| [ML Reproducibility Challenge](https://github.com/ReScience/MLRC) · [收录条目](ml-reproduction-challenge.yaml) | 从复现报告中选取结果差异、设置缺失或适用范围存疑的部分，链接 OpenReview 和报告原稿。 | 复现团队也可能支持部分或大部分主张。扩展实验与原设置分开看。 |
+| [评测讨论](benchmark-discussions.yaml) | 通过 [Benchmark Almanac](https://www.benchmarkalmanac.com/audits/) 查找原始研究、公开博客及更正，记录具体涉及的基准。 | 有些问题只涉及后来的数据版本、使用方式或外部打分服务，不能归到原论文作者身上。 |
+| [RefChecker](https://github.com/markrussinovich/refchecker-iclr2026/tree/0d097918df6dce3d3a8ea4a534df23e0085217da/reports) · [扫描清单](refchecker-scan.yaml) · [复查记录](refchecker-review.yaml) | 收入各会议清单列出的至少三条引文被标记的论文。按会议、年份、题名或论文网址关联，合并重复扫描。另收录获奖论文复查表中被保留的引文疑问。 | 对[复查表](https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md)覆盖的论文只采用复查后保留的疑问。其他扫描没有逐条复查，标记可能源于解析、译名或索引缺失。 |
+
 ## 首次导入的来源
 
 | 来源 | 收入范围与局限 |

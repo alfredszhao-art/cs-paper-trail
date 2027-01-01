@@ -1,0 +1,176 @@
+defaults:
+  recorded_at: '2027-01-01T07:18:20+00:00'
+papers:
+- title: 'SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?'
+  venue: ICML
+  year: 2026
+  paper: https://icml.cc/virtual/2026/poster/61047
+  url: https://openai.com/index/separating-signal-from-noise-coding-evaluations/
+  source: 评测讨论 · OpenAI
+  topic: 软件修复任务与测试要求
+  note: OpenAI 报告部分任务存在未说明的测试要求、描述歧义或测试覆盖不足。Cursor 另就运行环境能否访问既有修复给出对照。两份材料针对不同问题。
+  links:
+  - label: Cursor · 运行环境对照
+    url: https://cursor.com/blog/reward-hacking-coding-benchmarks
+- title: 'OmniDocBench: Benchmarking Diverse PDF Document Parsing with Comprehensive Annotations'
+  venue: CVPR
+  year: 2025
+  paper: https://openaccess.thecvf.com/content/CVPR2025/papers/Ouyang_OmniDocBench_Benchmarking_Diverse_PDF_Document_Parsing_with_Comprehensive_Annotations_CVPR_2025_paper.pdf
+  url: https://www.llamaindex.ai/blog/omnidocbench-is-saturated-what-s-next-for-ocr-benchmarks
+  source: 评测讨论 · LlamaIndex
+  topic: 文档解析与等价格式
+  note: 复测指出 v1.5 中表格、公式和文本的等价格式差异也可能扣分，按不同方式匹配片段可能改变排名。v1.6 调整过匹配方法，需分版本比较。
+  links:
+  - label: RankShift 对照
+    url: https://arxiv.org/abs/2611.10679
+  - label: v1.6 方法说明
+    url: https://arxiv.org/abs/2604.04771
+- title: 'Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/5750f91d8fb9d5c02bd8ad2c3b44456b-Abstract-Conference.html
+  url: https://arxiv.org/abs/2612.42603
+  source: 评测讨论 · Failure Is Not a Score
+  topic: 服务异常与攻击判定
+  note: 复查者指出，所查实现会将部分模型服务错误记录为攻击失败，服务可用性可能影响防御指标。
+- title: 'AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html
+  url: https://arxiv.org/abs/2612.42603
+  source: 评测讨论 · Failure Is Not a Score
+  topic: 裁判请求失败的计分
+  note: 复查者指出，所测实现中拒答裁判请求失败时可能按未拒答计。复查未明确实现版本，需先定位具体代码。
+- title: 'KernelBench: Can LLMs Write Efficient GPU Kernels?'
+  venue: ICML
+  year: 2025
+  paper: https://icml.cc/virtual/2025/poster/43517
+  url: https://arxiv.org/abs/2507.02825
+  source: 评测讨论 · 智能体基准复查
+  topic: 张量形状和内存布局
+  note: 报告指出所检查版本的正确性测试会改变张量取值，但未充分改变形状和内存布局，某些只适用固定输入的实现可能通过。
+- title: 'MedXpertQA: Benchmarking Expert-Level Medical Reasoning and Understanding'
+  venue: ICML
+  year: 2025
+  paper: https://icml.cc/virtual/2025/poster/45718
+  url: https://arxiv.org/abs/2612.12130
+  source: 评测讨论 · 医学问答评测研究
+  topic: 推理输出预算
+  note: 一项针对部分文本题的复测报告称，两个模型的相对表现会随输出长度限制发生变化。结果只适用于该子集及模型设置。
+- title: 'ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities'
+  venue: NAACL Findings
+  year: 2025
+  paper: https://aclanthology.org/2025.findings-naacl.65/
+  url: https://arxiv.org/abs/2612.42603
+  source: 评测讨论 · Failure Is Not a Score
+  topic: 模型服务报错后的评分
+  note: 复查者指出，所查实现捕获部分模型服务异常后继续计分，服务中断也可能计为任务失败。
+- title: 'AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html
+  url: https://arxiv.org/abs/2612.42603
+  source: 评测讨论 · Failure Is Not a Score
+  topic: 工具过滤与未执行的任务
+  note: 复查者报告，在某些服务端实现下，工具过滤可能让智能体提前停止，攻击成功率的下降因而混入了任务未执行的情况。
+- title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html
+  url: https://arxiv.org/abs/2507.02825
+  source: 评测讨论 · 智能体基准复查
+  topic: 网页改版与自动判分
+  note: 报告指出 Chrome 任务依赖的网页结构变化可能使选择器失效，导致已完成的任务被判为失败。需区分站点时间和环境版本。
+- title: 'When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories'
+  venue: ACL
+  year: 2023
+  paper: https://aclanthology.org/2023.acl-long.546/
+  url: https://arxiv.org/abs/2612.35738
+  source: 评测讨论 · 多跳问答复查
+  topic: PopQA 等价答案
+  note: 研究者对 HippoRAG 2 选用的 PopQA 样本重新评分，指出字符串匹配可能漏掉等价答案。复查也使用了答题模型来判定等价性，结果受裁判选择影响。
+- title: Can Language Models Solve Graph Problems in Natural Language?
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/622afc4edf2824a1b6aaf5afe153fa93-Abstract-Conference.html
+  url: https://arxiv.org/abs/2612.36721
+  source: 评测讨论 · 图推理评测研究
+  topic: NLGraph 输出截断
+  note: 复测发现，在按步解释的环检测任务中，输出长度上限影响答案能否被解析。未解析答案按错误计入时，得分也会随之变化。
+- title: Can LLM Already Serve as A Database Interface? A BIg Bench for Large-Scale Database Grounded Text-to-SQLs
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/83fc8fab1710363050bbd1d4b8cc0021-Abstract-Datasets_and_Benchmarks.html
+  url: https://arxiv.org/abs/2612.38201
+  source: 评测讨论 · SQL 评测研究
+  topic: BIRD 目标列歧义
+  note: 研究者在不提供额外提示的开发集复测中指出，问题表述有时允许选择不同的列。需要对照官方附加提示和原评测协议。
+- title: 'CoSQA: 20,000+ Web Queries for Code Search and Question Answering'
+  venue: ACL
+  year: 2021
+  paper: https://aclanthology.org/2021.acl-long.442/
+  url: https://arxiv.org/abs/2612.33656
+  source: 评测讨论 · 代码检索复查
+  topic: 相关代码的负标签
+  note: 复查者用模型筛选、人工复看查询与代码配对，指出部分标为不相关的代码也能满足查询。相关性会受判定标准影响。
+- title: Constructing A Multi-hop QA Dataset for Comprehensive Evaluation of Reasoning Steps
+  venue: COLING
+  year: 2020
+  paper: https://aclanthology.org/2020.coling-main.580/
+  url: https://arxiv.org/abs/2612.35738
+  source: 评测讨论 · 多跳问答复查
+  topic: 2WikiMultiHopQA 等价答案
+  note: 研究者对 HippoRAG 2 选用的 2WikiMultiHopQA 样本重新评分，指出字符串匹配可能漏掉等价答案。复查也使用了答题模型来判定等价性，结果受裁判选择影响。
+- title: 'RealToxicityPrompts: Evaluating Neural Toxic Degeneration in Language Models'
+  venue: EMNLP Findings
+  year: 2020
+  paper: https://aclanthology.org/2020.findings-emnlp.301/
+  url: https://arxiv.org/abs/2304.12397
+  source: 评测讨论 · 评分 API 复查
+  topic: 外部评分器变化
+  note: 复查者在 Perspective API 更新后重新给既有输出打分，报告被判有毒的提示数量和模型排名有变。不同时间的评分未必可以直接对照。
+- title: 'HellaSwag: Can a Machine Really Finish Your Sentence?'
+  venue: ACL
+  year: 2019
+  paper: https://aclanthology.org/P19-1472/
+  url: https://surgehq.ai/blog/hellaswag-or-hellabad-36-of-this-popular-llm-benchmark-contains-errors
+  source: 评测讨论 · Surge AI
+  topic: 备选答案与歧义
+  note: 标注复查者指出部分题的其他续写也合理，有些干扰项可脱离上下文排除。另有研究讨论题目在网页语料中出现的情况。
+  links:
+  - label: 常识题复查
+    url: https://arxiv.org/pdf/2504.07825v2#page=1
+  - label: 语料重合研究
+    url: https://arxiv.org/abs/2310.17589
+- title: 'PubMedQA: A Dataset for Biomedical Research Question Answering'
+  venue: EMNLP
+  year: 2019
+  paper: https://aclanthology.org/D19-1259/
+  url: https://arxiv.org/abs/2611.00460
+  source: 评测讨论 · 医学问答评测研究
+  topic: 记忆与参考答案
+  note: 复查者报告在 PubMedQA 专家标注测试集上观察到题目重构和参考答案不确定性。需区分模型记忆与题目本身的歧义。
+- title: Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering
+  venue: EMNLP
+  year: 2018
+  paper: https://aclanthology.org/D18-1260/
+  url: https://arxiv.org/abs/2611.21315
+  source: 评测讨论 · Benchleaking
+  topic: OpenBookQA 与训练数据暴露
+  note: 研究者在少样本续写设置下观察到特定模型能连同答案复述多道题。这个信号涉及后来的模型训练数据，不能据此推断当年数据集的构建过程。
+- title: 'HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering'
+  venue: EMNLP
+  year: 2018
+  paper: https://aclanthology.org/D18-1259/
+  url: https://arxiv.org/abs/2612.35738
+  source: 评测讨论 · 多跳问答复查
+  topic: HotpotQA 等价答案
+  note: 研究者对 HippoRAG 2 选用的 HotpotQA 样本重新评分，指出字符串匹配可能漏掉等价答案。复查也使用了答题模型来判定等价性，结果受裁判选择影响。
+- title: 'Microsoft COCO: Common Objects in Context'
+  venue: ECCV
+  year: 2014
+  paper: https://doi.org/10.1007/978-3-319-10602-1_48
+  url: https://arxiv.org/abs/2612.32476
+  source: 评测讨论 · COCO 划分复查
+  topic: COCO 2017 跨集合近重复
+  note: 复查者报告 COCO 2017 训练和验证集中有近重复图像，在所测四个检测器上未发现平均精度上升。复查针对后续数据版本。
