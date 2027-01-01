@@ -10,6 +10,10 @@ acceptance:
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-6vvzb6nMSe
   label: SRI 记录 · 获录用
 kind: 基线成绩差异
+claim:
+  id: table1-baselines
+  zh: 表 1 基线分数与原文不同
+  en: Table 1 · Baseline scores differ from original papers
 finding: SRI 比对表 1 与三篇原文的 108 个基线数值，25 项不同，其中 13 项使基线跌至 HiKGR 以下。KnowFormer 在同一划分的三个指标均低了 0.100。
 limit: 附录 C.1 称使用官方实现重评基线。是否由重跑造成差异仍需原始运行记录，不据此判断意图。
 disciplines:
