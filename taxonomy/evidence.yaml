@@ -1,0 +1,24 @@
+# Categories are descriptive, not an ordinal severity scale.
+levels:
+  report: [公开报告待核, Unverified report]
+  replication: [独立复核, Independent check]
+  author: [作者确认, Author confirmation]
+  action: [正式处理记录, Formal action]
+  finding: [正式调查认定, Formal finding]
+outcomes:
+  unconfirmed: [未核实处置, No verified disposition]
+  investigation: [调查中, Under investigation]
+  corrected: [已更正, Corrected]
+  clarified: [已澄清, Clarified]
+  withdrawal-announced: [宣布撤回, Withdrawal announced]
+  withdrawal-requested: [已申请撤回, Withdrawal requested]
+  withdrawn: [录用后撤回, Withdrawn after acceptance]
+  preprint-withdrawn: [预印本撤回, Preprint withdrawn]
+  retracted: [撤稿, Retracted]
+  rebutted: [质疑被推翻, Rebutted]
+impact:
+  central: [核心结论, Core claim]
+  experimental: [主要实验, Main experiment]
+  local: [局部结果, Specific result]
+  publication: [发表与评审, Publication process]
+  uncertain: [影响待核, Impact not established]

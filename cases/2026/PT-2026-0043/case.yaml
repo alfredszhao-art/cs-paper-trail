@@ -1,0 +1,41 @@
+id: PT-2026-0043
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C043
+title: Temporal Graph Benchmark for Machine Learning on Temporal Graphs
+venue: NeurIPS
+year: 2023
+track: 数据集与基准
+paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/066b98e63313162f6562b35962671288-Abstract.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.neurips.cc/paper_files/paper/2023/hash/066b98e63313162f6562b35962671288-Abstract.html
+  label: NeurIPS 2023 论文集
+scope: 评测
+kind: 未来信息进入评测
+finding: 研究者按预测时点限制标签可见性后，使用标签的受测方法 NDCG@10 相对下降 3% 至 17%，只用边的方法基本不受这一改动影响。
+limit: 仅限节点亲和力任务。边信息本身在部分数据集上的时间泄漏由研究另行分析。
+disciplines:
+- cs
+directions:
+- graph
+- evaluation
+issues:
+- leakage
+methods:
+- split-audit
+- rerun
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Wang 等 · TGB 时间审计
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

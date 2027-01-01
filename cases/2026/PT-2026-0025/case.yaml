@@ -1,0 +1,41 @@
+id: PT-2026-0025
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C025
+title: 'Beyond Retrieval: Progressive Latent Memory Evolution for Streaming Video Understanding'
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=hoVTOkIhvt
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-hoVTOkIhvt
+  label: SRI 记录 · 录用后撤回
+kind: 可视化数据异常
+finding: SRI 报告图 5(c) 中标作 t-SNE 的 45 个文本点有 40 个与种子 42 的随机序列经变换后的距离小于 3 个排版点。该图用于论证表征分离。
+limit: 仅部分匹配，图像点和潜变量点没有相同证据。SRI 标注论文在录用后撤回，未注明撤回原因。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- rng
+- plot-comparison
+evidence_level: replication
+resolution: withdrawn
+impact: local
+features:
+- type: rng
+  seed: 42
+  source: main
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

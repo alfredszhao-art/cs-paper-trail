@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: ReproCheck W878
+  url: https://reprocheck.com/paper?id=www26-w878
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/Social-AI-Studio/StreamSense/blob/4f585b54fda4683981fb748051ec006f750f612f/model/Encoder/main.py#L95-L120

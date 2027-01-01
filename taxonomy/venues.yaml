@@ -1,0 +1,8 @@
+# Only venues with accepted papers are shown on the homepage.
+Machine Learning: [ICLR, ICML, NeurIPS, AAAI, IJCAI]
+Computer Vision: [CVPR, ICCV, ECCV, SIGGRAPH]
+Natural Language Processing: [ACL, EMNLP, NAACL]
+Data Mining and Retrieval: [KDD, WWW, SIGIR, RecSys, SIGMOD, VLDB]
+Systems: [ISCA, SOSP, OSDI, NSDI, ASPLOS]
+Software Engineering: [ISSTA, ICSE, FSE, ASE]
+Algorithms and Theory: [STOC, FOCS, SODA, COLT]

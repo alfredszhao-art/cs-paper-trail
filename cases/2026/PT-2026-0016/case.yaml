@@ -1,0 +1,37 @@
+id: PT-2026-0016
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C016
+title: 'Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining'
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=XQ4fu2Go1z
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  label: 'SRI 检索表 · #28544 标为 Accepted'
+kind: 模拟重复实验
+finding: SRI 的检索表记录第 18 页图 8 的第二个随机种子曲线由第一个种子的结果模拟而来，不能作为第二次独立运行的证据。
+limit: 据 SRI 转述，作者确认这是编程助手生成的模拟曲线。未见直接公开的作者声明。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- source-comparison
+evidence_level: author
+resolution: unconfirmed
+impact: local
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'ETH Zürich SRI Lab · 检索表 notes #28544（XQ4fu2Go1z）'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

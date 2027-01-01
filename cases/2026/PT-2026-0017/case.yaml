@@ -1,0 +1,37 @@
+id: PT-2026-0017
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C017
+title: 'PRO-MOF: Policy Optimization with Universal Atomistic Models for Controllable MOF Generation'
+venue: ICLR
+year: 2026
+paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7f47a73d631c0410cbc2748a8015241-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7f47a73d631c0410cbc2748a8015241-Abstract-Conference.html
+  label: ICLR 2026 论文集
+kind: 占位数据
+finding: SRI 记录第一作者确认第 8、9 页图 3、4 使用了占位图，原图无法直接支撑对应的实验走势。
+limit: 作者已发布更正图、代码和日志。此处保留原版本记录，未复跑更正后的实验。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- source-comparison
+evidence_level: author
+resolution: corrected
+impact: local
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'ETH Zürich SRI Lab · 检索表 notes #10487（BIzrFlp0hv）'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

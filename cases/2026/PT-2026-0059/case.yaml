@@ -1,0 +1,37 @@
+id: PT-2026-0059
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C059
+title: 'Acting Flatterers via LLMs Sycophancy: Combating Clickbait with LLMs Opposing-Stance Reasoning'
+venue: WWW
+year: 2026
+paper: https://doi.org/10.1145/3774904.3792506
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3774904.3792506
+  label: WWW 2026 论文集
+kind: 测试集选模型
+finding: 公开训练脚本根据检测测试准确率和测试损失的组合决定是否更新最佳模型。
+limit: 疑点限于该检测任务的公开脚本。需核对主表所用版本和实际数据文件。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- test-selection
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ReproCheck W439
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

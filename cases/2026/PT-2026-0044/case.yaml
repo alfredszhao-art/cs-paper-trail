@@ -1,0 +1,39 @@
+id: PT-2026-0044
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C044
+title: 'WebArena: A Realistic Web Environment for Building Autonomous Agents'
+venue: ICLR
+year: 2024
+paper: https://arxiv.org/abs/2307.13854
+acceptance:
+  kind: 论文集
+  url: https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html
+  label: ICLR 2024 论文集
+scope: 评测
+kind: 匹配规则误判
+finding: 复核发现子串匹配会误收答案，并质疑模型裁判的一致性。研究在所测系统上报告了 1.4% 至 5.2% 的成绩高估。
+limit: 范围限于研究中的版本和系统，不能用该区间统一修正后续榜单。
+disciplines:
+- cs
+directions:
+- agents
+- evaluation
+issues:
+- evaluation
+methods:
+- manual-review
+evidence_level: replication
+resolution: unconfirmed
+impact: local
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Zhu 等 · Agentic Benchmark Checklist
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

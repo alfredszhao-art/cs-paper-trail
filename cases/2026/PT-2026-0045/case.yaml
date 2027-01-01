@@ -1,0 +1,38 @@
+id: PT-2026-0045
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C045
+title: A Differential and Pointwise Control Approach to Reinforcement Learning
+venue: NeurIPS
+year: 2025
+paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5917b49ca312f8cfcba2fd0c08843922-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5917b49ca312f8cfcba2fd0c08843922-Abstract-Conference.html
+  label: NeurIPS 2025 论文集
+kind: 统计检验样本
+finding: 公开笔记本将均值、标准差写入程序，每组重新抽取 10 个高斯样本再作 t 检验。请核对附录 C.2 和表 4 的显著性依据。
+limit: 该计算无法代替逐次运行的实测检验。尚未确定论文最终使用的脚本及原始样本。
+disciplines:
+- cs
+directions:
+- rl
+issues:
+- statistics
+- synthetic-data
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'AuditOwl #1867'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

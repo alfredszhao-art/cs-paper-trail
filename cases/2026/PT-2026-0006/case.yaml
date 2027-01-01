@@ -1,0 +1,39 @@
+id: PT-2026-0006
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C006
+title: Pan-Sharpening with Customized Transformer and Invertible Neural Network
+venue: AAAI
+year: 2022
+paper: https://doi.org/10.1609/aaai.v36i3.20267
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1609/aaai.v36i3.20267
+  label: AAAI 2022 论文集
+kind: 实验与结论错误
+finding: 撤稿记录涉及数据、方法以及结果或结论错误。
+limit: 记录未确认错误的主观原因。
+record: 71095
+check: checks/retractions.py
+disciplines:
+- cs
+directions:
+- vision
+issues:
+- reporting
+methods:
+- record-review
+evidence_level: action
+resolution: retracted
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'Retraction Watch #71095'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

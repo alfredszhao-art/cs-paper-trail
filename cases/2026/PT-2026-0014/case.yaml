@@ -1,0 +1,38 @@
+id: PT-2026-0014
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C014
+title: 'BRIDGE: Robustness as Dynamic Generalization without Parameter Updates'
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=t09qJcvW7h
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-t09qJcvW7h
+  label: SRI 记录 · 录用后撤回
+kind: 占位数据
+finding: SRI 用平滑趋势叠加随机噪声重现图 4(c) 的四条在线适应曲线和图 4(d) 的两条曲线，涉及与基线的性能比较。
+limit: 据 SRI 记录，作者解释为 AI 生成的占位数据，论文录用后已撤回。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- rng
+- plot-comparison
+evidence_level: author
+resolution: withdrawn
+impact: local
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

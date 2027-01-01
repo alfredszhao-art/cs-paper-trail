@@ -1,0 +1,8 @@
+- recorded_at: '2026-12-31T22:00:01-08:00'
+  type: added
+  source: main
+  summary: 收录公开报告
+- recorded_at: '2026-12-31T22:00:01-08:00'
+  type: disposition
+  source: response
+  summary: 录用后撤回

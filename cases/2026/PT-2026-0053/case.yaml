@@ -1,0 +1,37 @@
+id: PT-2026-0053
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C053
+title: 'EVOREFUSE: Evolutionary Prompt Optimization for Evaluation and Mitigation of LLM Over-Refusal to Pseudo-Malicious Instructions'
+venue: NeurIPS
+year: 2025
+paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/027613d38d7a8bc9e42ee862fcced7ea-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/027613d38d7a8bc9e42ee862fcced7ea-Abstract-Conference.html
+  label: NeurIPS 2025 论文集
+kind: 判定结果复用
+finding: 重组流程创建了新的判定请求，但紧接着按先前的判定结果决定是否收录新样本。
+limit: 需核对第 3.3 节实验是否走该路径，以及后续是否有独立复审。
+disciplines:
+- cs
+directions:
+- nlp
+issues:
+- evaluation
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'AuditOwl #54'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

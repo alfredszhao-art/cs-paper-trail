@@ -1,0 +1,39 @@
+id: PT-2026-0003
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C003
+title: Optimization of Hierarchical Regression Model with Application to Optimizing Multi-Response Regression K-ary Trees
+venue: AAAI
+year: 2019
+paper: https://doi.org/10.1609/aaai.v33i01.33015133
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1609/aaai.v33i01.33015133
+  label: AAAI 2019 论文集
+kind: 抄袭
+finding: 撤稿记录列有机构调查、正式不端调查或认定和论文抄袭。
+limit: 以出版方通知和数据库分类为限，未核定具体重合比例。
+record: 33715
+check: checks/retractions.py
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- attribution
+methods:
+- record-review
+evidence_level: action
+resolution: retracted
+impact: publication
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'Retraction Watch #33715'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

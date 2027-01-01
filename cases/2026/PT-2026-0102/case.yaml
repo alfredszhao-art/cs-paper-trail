@@ -1,0 +1,39 @@
+id: PT-2026-0102
+added_at: '2026-12-31T22:19:42-08:00'
+title: Attention's forward pass and Frank-Wolfe
+venue: ICML
+year: 2026
+paper: https://arxiv.org/abs/2508.09628v1
+acceptance:
+  kind: 会议日程
+  url: https://icml.cc/virtual/2026/poster/60480
+  label: ICML 2026 · 海报 60480
+kind: 收敛定理缺少条件
+finding: 初版定理 3.1 只要求初始凸包包含原点。复核团队用精确有理数构造三点反例，在第 224 步违反给出的能量上界。
+limit: 据复核方记录，作者确认了问题。v2 起要求每一步的凸包均含原点，原反例未推翻这一修订版。
+disciplines:
+- cs
+directions:
+- ml
+- theory
+issues:
+- theory
+methods:
+- counterexample
+- proof
+- version-comparison
+evidence_level: author
+resolution: corrected
+impact: central
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Hugging Face · ICML 复核挑战
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

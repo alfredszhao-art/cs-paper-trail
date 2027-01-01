@@ -1,0 +1,46 @@
+id: PT-2026-0029
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C029
+title: Simplicial Embeddings Improve Sample Efficiency in Actor–Critic Agents
+venue: ICLR
+year: 2026
+paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bffac03a2830d04dc69c6d26c15cd2e4-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bffac03a2830d04dc69c6d26c15cd2e4-Abstract-Conference.html
+  label: ICLR 2026 论文集
+kind: 学习曲线异常
+finding: 图 38 称汇总 18 款游戏各三次运行的结果。两条曲线的二阶差分与 NumPy default_rng(0) 连续两段、每段 120 个标准正态数的二阶差分相关系数均超过 0.9999。
+limit: 未复核误差带和原始运行。仅核对图 38 中 PQN 与加入 SEM 后的学习曲线，不外推至其他任务。
+check: checks/iclr_figures.py
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- rng
+- correlation
+evidence_level: replication
+resolution: unconfirmed
+impact: local
+features:
+- type: rng
+  seed: 0
+  source: verification-001
+  generator: numpy.default_rng
+  transform: Δ² standard_normal
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'ETH Zürich SRI Lab 线索 · 本库复算 #18504'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0029/verifications/001
+  rebuttal: []

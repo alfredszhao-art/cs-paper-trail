@@ -1,0 +1,40 @@
+id: PT-2026-0042
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C042
+title: Measuring Coding Challenge Competence With APPS
+venue: NeurIPS
+year: 2021
+track: 数据集与基准
+paper: https://arxiv.org/abs/2105.09938
+acceptance:
+  kind: 论文集
+  url: https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/c24cd76e1ce41366a4bbe8a49b02a028-Abstract-round2.html
+  label: NeurIPS 2021 · Datasets and Benchmarks
+scope: 评测
+kind: 基准与语料重合
+finding: 研究报告 APPS 样本重合率为 10.8%。在被标记为重合的题上，StarCoder-7B 的 Pass@1 是其余题的 4.9 倍。
+limit: 重合组与非重合组难度可能不同，差距不能直接当作记忆带来的因果效应。
+disciplines:
+- cs
+directions:
+- programming
+- evaluation
+issues:
+- leakage
+methods:
+- split-audit
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Zhou 等 · LessLeak-Bench
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

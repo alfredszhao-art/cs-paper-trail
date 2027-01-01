@@ -1,0 +1,39 @@
+id: PT-2026-0005
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C005
+title: 'McOmet: Multimodal Fusion Transformer for Physical Audiovisual Commonsense Reasoning'
+venue: AAAI
+year: 2023
+paper: https://doi.org/10.1609/aaai.v37i5.25813
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1609/aaai.v37i5.25813
+  label: AAAI 2023 论文集
+kind: 抄袭
+finding: 出版方另发撤稿通知，数据库将论文抄袭列入原因。
+limit: 论文与撤稿通知使用不同 DOI，分别列出。
+record: 71096
+check: checks/retractions.py
+disciplines:
+- cs
+directions:
+- multimodal
+issues:
+- attribution
+methods:
+- record-review
+evidence_level: action
+resolution: retracted
+impact: publication
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'Retraction Watch #71096'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

@@ -1,0 +1,16 @@
+- id: main
+  role: report
+  label: Hugging Face 复核及作者更正
+  url: https://huggingface.co/blog/icml-2026-open-reproductions
+- id: response
+  role: response
+  label: 作者回应或修订 / Response or revision
+  url: https://github.com/idanshen/Self-Distillation/blob/d77573212fa0a3ae2eeb64b9b44db1c251f75e3e/README.md#L7-L11
+- id: ref1
+  role: context
+  label: v2 第 4 页
+  url: https://arxiv.org/pdf/2601.19897v2#page=4
+- id: ref2
+  role: context
+  label: 复核日志
+  url: https://huggingface.co/spaces/codemaivanngu/repro-self-distillation-enables-continual-learning

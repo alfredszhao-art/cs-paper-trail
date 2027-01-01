@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: ReproCheck W081
+  url: https://reprocheck.com/paper?id=www26-w081
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/HCoder-PY/SEDIRec_WWW2026/blob/3066e060a667acffbe6f77ce6916cefdd15de164/train.py#L126-L157

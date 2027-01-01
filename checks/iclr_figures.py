@@ -73,15 +73,16 @@ def correlations(a, b):
     return np.array([np.corrcoef(x, y)[0, 1] for x, y in zip(a, b, strict=True)])
 
 
-def check(pdfs):
-    # 只取最后 18 步，排除两篇文章共有的 36 步输入和真实标签。
-    a = extract(pdfs["Unb5CVPtae"], 24, [503, 600, 697, 794], 54)[:, -18:]
-    b = extract(pdfs["7oLshfEIC2"], 27, [1360, 1457, 1554, 1748], 54)[:, -18:]
-    matches = correlations(a, b)
-    print("Time-LLM 图 8(a,b,c,d) 对 TimeMixer 图 18(a,b,c,e)，18 步预测的 r", matches)
-    print("交叉对照 (a,b) 对 (b,a) 的 r", correlations(a[:2], b[1::-1]))
-    if not np.all(matches > 0.999999):
-        raise ValueError("M4 对照数值与复核记录不一致")
+def check(pdfs, case=None):
+    if case in (None, 27):
+        # 只取最后 18 步，排除两篇文章共有的 36 步输入和真实标签。
+        a = extract(pdfs["Unb5CVPtae"], 24, [503, 600, 697, 794], 54)[:, -18:]
+        b = extract(pdfs["7oLshfEIC2"], 27, [1360, 1457, 1554, 1748], 54)[:, -18:]
+        matches = correlations(a, b)
+        print("Time-LLM 图 8(a,b,c,d) 对 TimeMixer 图 18(a,b,c,e)，18 步预测的 r", matches)
+        print("交叉对照 (a,b) 对 (b,a) 的 r", correlations(a[:2], b[1::-1]))
+        if not np.all(matches > 0.999999):
+            raise ValueError("M4 对照数值与复核记录不一致")
 
     # 选用 SRI 检索表所列页面。用纵坐标二阶差分削弱平滑趋势。
     # 生成器、种子和位移由探索性搜索确定，所列的相邻种子仅为对照。
@@ -94,6 +95,8 @@ def check(pdfs):
         ("mCpq1GCKxA", "SEM 图 38", 45, [24, 40],
          120, np.random.default_rng, 0, 0.9999),
     ]:
+        if key not in pdfs:
+            continue
         curves = extract(pdfs[key], page, paths, length)
         for s in (seed, seed + 1):
             random = rng(s).standard_normal(curves.shape)
@@ -103,8 +106,14 @@ def check(pdfs):
                 raise ValueError(f"{fig} 与复核记录不一致")
 
 
-if __name__ == "__main__":
+def main(case=None):
+    keys = {27: ("Unb5CVPtae", "7oLshfEIC2"), 28: ("EEI5R89Cmv",),
+            29: ("mCpq1GCKxA",), 30: ("XL7ValpExh",)}
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache", type=Path, help="以 OpenReview ID 命名的 PDF 缓存目录")
     args = parser.parse_args()
-    check({key: download(key, args.cache) for key in PAPERS})
+    check({key: download(key, args.cache) for key in keys.get(case, PAPERS)}, case)
+
+
+if __name__ == "__main__":
+    main()

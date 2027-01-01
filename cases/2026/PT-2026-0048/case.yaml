@@ -1,0 +1,37 @@
+id: PT-2026-0048
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C048
+title: 'Exploring Neural Granger Causality with xLSTMs: Unveiling Temporal Dependencies in Complex Data'
+venue: NeurIPS
+year: 2025
+paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b558190825286a3defcc78d02fa2189-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b558190825286a3defcc78d02fa2189-Abstract-Conference.html
+  label: NeurIPS 2025 论文集
+kind: 真值参与选模型
+finding: 训练代码将预测图与真实因果图逐项比较，并保留准确率最高的模型。
+limit: 代码另有按损失选择的路径。需确认各表使用哪个返回值、调参图与评分图是否分开。
+disciplines:
+- cs
+directions:
+- graph
+issues:
+- test-selection
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'AuditOwl #570'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

@@ -1,0 +1,38 @@
+id: PT-2026-0031
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C031
+title: Neural Collaborative Filtering
+venue: WWW
+year: 2017
+paper: https://doi.org/10.1145/3038912.3052569
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3038912.3052569
+  label: WWW 2017 论文集
+kind: 测试集选轮次
+finding: 复核在原代码中发现训练轮数通过测试数据选择。重新调优基线后，所提方法未稳定超过非神经网络方法。
+limit: 基线调优和选轮次都发生了变化，无法把差额单独归于某一项。
+disciplines:
+- cs
+directions:
+- recommendation
+issues:
+- test-selection
+methods:
+- code
+- rerun
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Ferrari Dacrema 等 §4.3
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

@@ -1,0 +1,16 @@
+- id: main
+  role: report
+  label: ETH Zürich SRI Lab
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq
+- id: response
+  role: response
+  label: 作者回应或修订 / Response or revision
+  url: https://arxiv.org/abs/2610.17953v2
+- id: ref1
+  role: context
+  label: 更正材料
+  url: https://github.com/RUC-NLPIR/Agent-Reflex/blob/f494557d7d66adc333771b071a9721f5fc21c142/experiment_results_bundle.zip
+- id: ref2
+  role: context
+  label: 后续讨论
+  url: https://github.com/RUC-NLPIR/Agent-Reflex/issues/9

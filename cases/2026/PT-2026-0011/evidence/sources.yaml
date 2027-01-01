@@ -1,0 +1,12 @@
+- id: main
+  role: report
+  label: 'SGEthan · GitHub #11'
+  url: https://github.com/hanxunyu/Stream3D-VLM/issues/11
+- id: response
+  role: response
+  label: 作者回应或修订 / Response or revision
+  url: https://github.com/hanxunyu/Stream3D-VLM/issues/11#issuecomment-8142784466
+- id: ref1
+  role: context
+  label: 会议海报
+  url: https://eccv.ecva.net/virtual/2026/poster/3538

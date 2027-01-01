@@ -1,0 +1,37 @@
+id: PT-2026-0051
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C051
+title: A Principle of Targeted Intervention for Multi-Agent Reinforcement Learning
+venue: NeurIPS
+year: 2025
+paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/c7f812431607ac5a17973bbf79733013-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/c7f812431607ac5a17973bbf79733013-Abstract-Conference.html
+  label: NeurIPS 2025 论文集
+kind: 基线配置差异
+finding: 论文称超参数一致，公开 IQL 配置中方法组与基础组学习率分别为 0.0035 和 0.005，梯度裁剪和探索设置也有差异。
+limit: 需核对运行时覆盖项、双方调参预算以及实际日志。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- baselines
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'AuditOwl #4140'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

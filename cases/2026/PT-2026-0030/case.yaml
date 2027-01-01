@@ -1,0 +1,46 @@
+id: PT-2026-0030
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C030
+title: Maximizing Incremental Information Entropy for Contrastive Learning
+venue: ICLR
+year: 2026
+paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bc1d640f841f752c689aae20b31198c1-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bc1d640f841f752c689aae20b31198c1-Abstract-Conference.html
+  label: ICLR 2026 论文集
+kind: 训练曲线异常
+finding: 图 5 用增量熵与 InfoNCE 损失解释训练收敛。两条曲线的二阶差分与 NumPy RandomState(42) 连续两段、每段 100 个标准正态数的二阶差分相关系数分别为 0.974、0.980。
+limit: 第 9 页正文将图 4、5 用作收敛加快的证据。此处仅检验图 5，不能据此判断图 4 的准确率。
+check: checks/iclr_figures.py
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- rng
+- correlation
+evidence_level: replication
+resolution: unconfirmed
+impact: local
+features:
+- type: rng
+  seed: 42
+  source: verification-001
+  generator: numpy.RandomState
+  transform: Δ² standard_normal
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'ETH Zürich SRI Lab 线索 · 本库复算 #12571'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0030/verifications/001
+  rebuttal: []

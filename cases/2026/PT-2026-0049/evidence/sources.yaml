@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: 'AuditOwl #2006'
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1327-L1335
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/technion-cs-nlp/vlm-circuits-analysis/blob/8bb62188acbb580386d9701ba0df54ed0e84bb41/script_backpatching_experiment.py#L379-L391

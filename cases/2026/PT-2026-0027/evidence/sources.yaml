@@ -1,0 +1,12 @@
+- id: main
+  role: report
+  label: ETH Zürich SRI Lab 线索 · 本库复算 TimeMixer 图 18
+  url: https://proceedings.iclr.cc/paper_files/paper/2024/file/a7ac8a21e5a27e7ab31a5f42a0117bdb-Paper-Conference.pdf#page=27
+- id: ref1
+  role: context
+  label: SRI 线索表
+  url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- id: verification-001
+  role: verification
+  label: 复算与对照 / Recalculation
+  url: https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0027/verifications/001

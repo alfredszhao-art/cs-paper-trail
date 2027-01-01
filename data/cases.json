@@ -1,1185 +1,6008 @@
 [
   {
-    "id": "C001",
+    "id": "PT-2026-0001",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C001",
     "title": "3D-based video recognition acceleration by leveraging temporal locality",
-    "paper": "https://doi.org/10.1145/3307650.3322260",
-    "status": "正式处理",
     "venue": "ISCA",
     "year": 2019,
-    "kind": "同行评审串通",
-    "finding": "联合调查认定部分审稿人串通并泄露评审信息，该文被撤稿。",
-    "limit": "调查对评审流程作出认定。不能从这一决定推断所有被质疑的实验数据均属编造。",
-    "source": "ACM 联合调查公告 · Retraction Watch #26150",
-    "evidence": "https://www.sigarch.org/wp-content/uploads/2021/02/JIC-Public-Announcement-Feb-8-2021.pdf",
-    "outcome": "撤稿",
-    "record": 26150,
-    "check": "checks/retractions.py",
+    "paper": "https://doi.org/10.1145/3307650.3322260",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3307650.3322260",
       "label": "ISCA 2019 论文集"
-    }
+    },
+    "kind": "同行评审串通",
+    "finding": "联合调查认定部分审稿人串通并泄露评审信息，该文被撤稿。",
+    "limit": "调查对评审流程作出认定。不能从这一决定推断所有被质疑的实验数据均属编造。",
+    "record": 26150,
+    "check": "checks/retractions.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "systems"
+    ],
+    "issues": [
+      "peer-review"
+    ],
+    "methods": [
+      "record-review"
+    ],
+    "evidence_level": "finding",
+    "resolution": "retracted",
+    "impact": "publication",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ACM 联合调查公告 · Retraction Watch #26150",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0001",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ACM 联合调查公告 · Retraction Watch #26150",
+        "url": "https://www.sigarch.org/wp-content/uploads/2021/02/JIC-Public-Announcement-Feb-8-2021.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "撤稿"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "正式处理",
+    "outcome": "撤稿",
+    "related": [],
+    "discussion": {},
+    "source": "ACM 联合调查公告 · Retraction Watch #26150",
+    "evidence": "https://www.sigarch.org/wp-content/uploads/2021/02/JIC-Public-Announcement-Feb-8-2021.pdf"
   },
   {
-    "id": "C002",
+    "id": "PT-2026-0002",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C002",
     "title": "TPShare: a time-space sharing scheduling abstraction for shared cloud via vertical labels",
-    "paper": "https://doi.org/10.1145/3307650.3326634",
-    "status": "正式处理",
     "venue": "ISCA",
     "year": 2019,
-    "kind": "同行评审受损",
-    "finding": "撤稿记录将评审程序受损及出版方调查列为原因。",
-    "limit": "记录针对评审完整性，未据此断定论文实验有误。",
-    "source": "Retraction Watch #71446",
-    "evidence": "https://doi.org/10.1145/3307650.3326634",
-    "outcome": "撤稿",
-    "record": 71446,
-    "check": "checks/retractions.py",
+    "paper": "https://doi.org/10.1145/3307650.3326634",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3307650.3326634",
       "label": "ISCA 2019 论文集"
-    }
+    },
+    "kind": "同行评审受损",
+    "finding": "撤稿记录将评审程序受损及出版方调查列为原因。",
+    "limit": "记录针对评审完整性，未据此断定论文实验有误。",
+    "record": 71446,
+    "check": "checks/retractions.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "systems"
+    ],
+    "issues": [
+      "peer-review"
+    ],
+    "methods": [
+      "record-review"
+    ],
+    "evidence_level": "action",
+    "resolution": "retracted",
+    "impact": "publication",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Retraction Watch #71446",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0002",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Retraction Watch #71446",
+        "url": "https://doi.org/10.1145/3307650.3326634"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "撤稿"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "正式处理",
+    "outcome": "撤稿",
+    "related": [],
+    "discussion": {},
+    "source": "Retraction Watch #71446",
+    "evidence": "https://doi.org/10.1145/3307650.3326634"
   },
   {
-    "id": "C003",
+    "id": "PT-2026-0003",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C003",
     "title": "Optimization of Hierarchical Regression Model with Application to Optimizing Multi-Response Regression K-ary Trees",
-    "paper": "https://doi.org/10.1609/aaai.v33i01.33015133",
-    "status": "正式处理",
     "venue": "AAAI",
     "year": 2019,
-    "kind": "抄袭",
-    "finding": "撤稿记录列有机构调查、正式不端调查或认定和论文抄袭。",
-    "limit": "以出版方通知和数据库分类为限，未核定具体重合比例。",
-    "source": "Retraction Watch #33715",
-    "evidence": "https://doi.org/10.1609/aaai.v33i01.33015133",
-    "outcome": "撤稿",
-    "record": 33715,
-    "check": "checks/retractions.py",
+    "paper": "https://doi.org/10.1609/aaai.v33i01.33015133",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1609/aaai.v33i01.33015133",
       "label": "AAAI 2019 论文集"
-    }
+    },
+    "kind": "抄袭",
+    "finding": "撤稿记录列有机构调查、正式不端调查或认定和论文抄袭。",
+    "limit": "以出版方通知和数据库分类为限，未核定具体重合比例。",
+    "record": 33715,
+    "check": "checks/retractions.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "attribution"
+    ],
+    "methods": [
+      "record-review"
+    ],
+    "evidence_level": "action",
+    "resolution": "retracted",
+    "impact": "publication",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Retraction Watch #33715",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0003",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Retraction Watch #33715",
+        "url": "https://doi.org/10.1609/aaai.v33i01.33015133"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "撤稿"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "正式处理",
+    "outcome": "撤稿",
+    "related": [],
+    "discussion": {},
+    "source": "Retraction Watch #33715",
+    "evidence": "https://doi.org/10.1609/aaai.v33i01.33015133"
   },
   {
-    "id": "C004",
+    "id": "PT-2026-0004",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C004",
     "title": "Multi-modal Graph Fusion for Named Entity Recognition with Targeted Visual Guidance",
-    "paper": "https://doi.org/10.1609/aaai.v35i16.17687",
-    "status": "正式处理",
     "venue": "AAAI",
     "year": 2021,
-    "kind": "文字挪用",
-    "finding": "撤稿记录将文字抄袭列入原因。",
-    "limit": "涉及文本来源，不能据此评价全部实验结果。",
-    "source": "Retraction Watch #71094",
-    "evidence": "https://doi.org/10.1609/aaai.v35i16.17687",
-    "outcome": "撤稿",
-    "record": 71094,
-    "check": "checks/retractions.py",
+    "paper": "https://doi.org/10.1609/aaai.v35i16.17687",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1609/aaai.v35i16.17687",
       "label": "AAAI 2021 论文集"
-    }
+    },
+    "kind": "文字挪用",
+    "finding": "撤稿记录将文字抄袭列入原因。",
+    "limit": "涉及文本来源，不能据此评价全部实验结果。",
+    "record": 71094,
+    "check": "checks/retractions.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "multimodal"
+    ],
+    "issues": [
+      "attribution"
+    ],
+    "methods": [
+      "record-review"
+    ],
+    "evidence_level": "action",
+    "resolution": "retracted",
+    "impact": "publication",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Retraction Watch #71094",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0004",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Retraction Watch #71094",
+        "url": "https://doi.org/10.1609/aaai.v35i16.17687"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "撤稿"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "正式处理",
+    "outcome": "撤稿",
+    "related": [],
+    "discussion": {},
+    "source": "Retraction Watch #71094",
+    "evidence": "https://doi.org/10.1609/aaai.v35i16.17687"
   },
   {
-    "id": "C005",
+    "id": "PT-2026-0005",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C005",
     "title": "McOmet: Multimodal Fusion Transformer for Physical Audiovisual Commonsense Reasoning",
-    "paper": "https://doi.org/10.1609/aaai.v37i5.25813",
-    "status": "正式处理",
     "venue": "AAAI",
     "year": 2023,
-    "kind": "抄袭",
-    "finding": "出版方另发撤稿通知，数据库将论文抄袭列入原因。",
-    "limit": "论文与撤稿通知使用不同 DOI，分别列出。",
-    "source": "Retraction Watch #71096",
-    "evidence": "https://doi.org/10.1609/aaai.v37i13.27728",
-    "outcome": "撤稿",
-    "record": 71096,
-    "check": "checks/retractions.py",
+    "paper": "https://doi.org/10.1609/aaai.v37i5.25813",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1609/aaai.v37i5.25813",
       "label": "AAAI 2023 论文集"
-    }
+    },
+    "kind": "抄袭",
+    "finding": "出版方另发撤稿通知，数据库将论文抄袭列入原因。",
+    "limit": "论文与撤稿通知使用不同 DOI，分别列出。",
+    "record": 71096,
+    "check": "checks/retractions.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "multimodal"
+    ],
+    "issues": [
+      "attribution"
+    ],
+    "methods": [
+      "record-review"
+    ],
+    "evidence_level": "action",
+    "resolution": "retracted",
+    "impact": "publication",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Retraction Watch #71096",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0005",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Retraction Watch #71096",
+        "url": "https://doi.org/10.1609/aaai.v37i13.27728"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "撤稿"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "正式处理",
+    "outcome": "撤稿",
+    "related": [],
+    "discussion": {},
+    "source": "Retraction Watch #71096",
+    "evidence": "https://doi.org/10.1609/aaai.v37i13.27728"
   },
   {
-    "id": "C006",
+    "id": "PT-2026-0006",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C006",
     "title": "Pan-Sharpening with Customized Transformer and Invertible Neural Network",
-    "paper": "https://doi.org/10.1609/aaai.v36i3.20267",
-    "status": "正式处理",
     "venue": "AAAI",
     "year": 2022,
-    "kind": "实验与结论错误",
-    "finding": "撤稿记录涉及数据、方法以及结果或结论错误。",
-    "limit": "记录未确认错误的主观原因。",
-    "source": "Retraction Watch #71095",
-    "evidence": "https://doi.org/10.1609/aaai.v36i3.20267",
-    "outcome": "撤稿",
-    "record": 71095,
-    "check": "checks/retractions.py",
+    "paper": "https://doi.org/10.1609/aaai.v36i3.20267",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1609/aaai.v36i3.20267",
       "label": "AAAI 2022 论文集"
-    }
+    },
+    "kind": "实验与结论错误",
+    "finding": "撤稿记录涉及数据、方法以及结果或结论错误。",
+    "limit": "记录未确认错误的主观原因。",
+    "record": 71095,
+    "check": "checks/retractions.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "vision"
+    ],
+    "issues": [
+      "reporting"
+    ],
+    "methods": [
+      "record-review"
+    ],
+    "evidence_level": "action",
+    "resolution": "retracted",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Retraction Watch #71095",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0006",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Retraction Watch #71095",
+        "url": "https://doi.org/10.1609/aaai.v36i3.20267"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "撤稿"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "正式处理",
+    "outcome": "撤稿",
+    "related": [],
+    "discussion": {},
+    "source": "Retraction Watch #71095",
+    "evidence": "https://doi.org/10.1609/aaai.v36i3.20267"
   },
   {
-    "id": "C007",
+    "id": "PT-2026-0007",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C007",
     "title": "Dual domain filters based texture and structure preserving image non-blind deconvolution",
-    "paper": "https://doi.org/10.1109/CVPR.2015.7298670",
-    "status": "正式处理",
     "venue": "CVPR",
     "year": 2015,
-    "kind": "文字与来源标注",
-    "finding": "数据库将文字抄袭、引用或归属问题以及出版方调查列入撤稿记录。",
-    "limit": "记录没有可靠的撤稿日期，年份按原会议标注。",
-    "source": "Retraction Watch #45172",
-    "evidence": "https://doi.org/10.1109/CVPR.2015.7298670",
-    "outcome": "撤稿",
-    "record": 45172,
-    "check": "checks/retractions.py",
+    "paper": "https://doi.org/10.1109/CVPR.2015.7298670",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1109/CVPR.2015.7298670",
       "label": "CVPR 2015 论文集"
-    }
+    },
+    "kind": "文字与来源标注",
+    "finding": "数据库将文字抄袭、引用或归属问题以及出版方调查列入撤稿记录。",
+    "limit": "记录没有可靠的撤稿日期，年份按原会议标注。",
+    "record": 45172,
+    "check": "checks/retractions.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "vision"
+    ],
+    "issues": [
+      "attribution"
+    ],
+    "methods": [
+      "record-review"
+    ],
+    "evidence_level": "action",
+    "resolution": "retracted",
+    "impact": "publication",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Retraction Watch #45172",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0007",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Retraction Watch #45172",
+        "url": "https://doi.org/10.1109/CVPR.2015.7298670"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "撤稿"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "正式处理",
+    "outcome": "撤稿",
+    "related": [],
+    "discussion": {},
+    "source": "Retraction Watch #45172",
+    "evidence": "https://doi.org/10.1109/CVPR.2015.7298670"
   },
   {
-    "id": "C008",
+    "id": "PT-2026-0008",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C008",
     "title": "Cross-lingual transfer learning for statistical type inference",
-    "paper": "https://doi.org/10.1145/3533767.3534411",
-    "status": "正式处理",
     "venue": "ISSTA",
     "year": 2022,
-    "kind": "实验与结论错误",
-    "finding": "撤稿记录涉及数据、方法和图像错误，结果或结论被列为不可靠。",
-    "limit": "数据库分类不足以推断作者意图。",
-    "source": "Retraction Watch #71448",
-    "evidence": "https://doi.org/10.1145/3533767.3534411",
-    "outcome": "撤稿",
-    "record": 71448,
-    "check": "checks/retractions.py",
+    "paper": "https://doi.org/10.1145/3533767.3534411",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3533767.3534411",
       "label": "ISSTA 2022 论文集"
-    }
+    },
+    "kind": "实验与结论错误",
+    "finding": "撤稿记录涉及数据、方法和图像错误，结果或结论被列为不可靠。",
+    "limit": "数据库分类不足以推断作者意图。",
+    "record": 71448,
+    "check": "checks/retractions.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "programming",
+      "nlp"
+    ],
+    "issues": [
+      "reporting"
+    ],
+    "methods": [
+      "record-review"
+    ],
+    "evidence_level": "action",
+    "resolution": "retracted",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Retraction Watch #71448",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0008",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Retraction Watch #71448",
+        "url": "https://doi.org/10.1145/3533767.3534411"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "撤稿"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "正式处理",
+    "outcome": "撤稿",
+    "related": [],
+    "discussion": {},
+    "source": "Retraction Watch #71448",
+    "evidence": "https://doi.org/10.1145/3533767.3534411"
   },
   {
-    "id": "C010",
+    "id": "PT-2026-0010",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C010",
     "title": "E2V-SDE: From Asynchronous Events to Fast and Continuous Video Reconstruction via Neural Stochastic Differential Equations",
     "venue": "CVPR",
     "year": 2022,
     "paper": "https://arxiv.org/abs/2206.07578v1",
-    "source": "arXiv 管理员公告",
-    "evidence": "https://arxiv.org/abs/2206.07578",
-    "status": "正式处理",
+    "acceptance": {
+      "kind": "会议日程",
+      "url": "https://cvpr2022.thecvf.com/orals-623-pm",
+      "label": "CVPR 2022 · 6 月 23 日口头报告 25b"
+    },
     "kind": "文本重合",
-    "outcome": "预印本撤回",
     "finding": "arXiv 管理员以与外部来源存在不当文字重合为由撤回该预印本。公开讨论附有逐段比对。",
     "limit": "这里记录的是预印本平台的处理。会议录用与预印本的处置分开记录。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "vision"
+    ],
+    "issues": [
+      "attribution"
+    ],
+    "methods": [
+      "record-review",
+      "text-comparison"
+    ],
+    "evidence_level": "action",
+    "resolution": "preprint-withdrawn",
+    "impact": "publication",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "arXiv 管理员公告",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0010",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "arXiv 管理员公告",
+        "url": "https://arxiv.org/abs/2206.07578"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "Reddit",
+        "url": "https://www.reddit.com/r/MachineLearning/comments/vjkssf/d_how_to_copy_text_from_more_than_10_previously/"
+      },
+      {
+        "id": "ref2",
+        "role": "context",
+        "label": "知乎",
+        "url": "https://www.zhihu.com/question/539378810/answer/2543302209"
+      },
+      {
+        "id": "ref3",
+        "role": "context",
+        "label": "GitHub",
+        "url": "https://github.com/KillerPipilu/Immoral_CVPR2022"
+      },
+      {
+        "id": "ref4",
+        "role": "context",
+        "label": "视频比对",
+        "url": "https://www.youtube.com/watch?v=UCmkpLduptU"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "预印本撤回"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "正式处理",
+    "outcome": "预印本撤回",
+    "related": [],
     "discussion": {
       "Reddit": "https://www.reddit.com/r/MachineLearning/comments/vjkssf/d_how_to_copy_text_from_more_than_10_previously/",
       "知乎": "https://www.zhihu.com/question/539378810/answer/2543302209",
       "GitHub": "https://github.com/KillerPipilu/Immoral_CVPR2022",
       "视频比对": "https://www.youtube.com/watch?v=UCmkpLduptU"
     },
-    "acceptance": {
-      "kind": "会议日程",
-      "url": "https://cvpr2022.thecvf.com/orals-623-pm",
-      "label": "CVPR 2022 · 6 月 23 日口头报告 25b"
-    }
+    "source": "arXiv 管理员公告",
+    "evidence": "https://arxiv.org/abs/2206.07578"
   },
   {
-    "id": "C011",
+    "id": "PT-2026-0011",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C011",
     "title": "Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors",
     "venue": "ECCV",
     "year": 2026,
     "paper": "https://arxiv.org/abs/2606.06891",
-    "status": "作者确认",
-    "kind": "测试数据进入训练",
-    "source": "SGEthan · GitHub #11",
-    "evidence": "https://github.com/hanxunyu/Stream3D-VLM/issues/11",
-    "finding": "保持提问和片段时长不变，平移时间区间并重算答案后，报告者测得 288 对数值题的精确匹配从 283 降至 32。作者确认发布的 4B 模型在训练时误用了 Forward 测试子集。",
-    "response": "https://github.com/hanxunyu/Stream3D-VLM/issues/11#issuecomment-8142784466",
-    "limit": "作者表示将撤回 ECCV 论文。尚未据此确认会议已完成撤稿，也不外推至其他权重。",
-    "outcome": "宣布撤回",
-    "discussion": {
-      "会议海报": "https://eccv.ecva.net/virtual/2026/poster/3538"
-    },
     "acceptance": {
       "kind": "录用名单",
       "url": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers",
       "label": "ECCV 2026 录用名单 · Stream3D-VLM"
-    }
+    },
+    "kind": "测试数据进入训练",
+    "finding": "保持提问和片段时长不变，平移时间区间并重算答案后，报告者测得 288 对数值题的精确匹配从 283 降至 32。作者确认发布的 4B 模型在训练时误用了 Forward 测试子集。",
+    "limit": "作者表示将撤回 ECCV 论文。尚未据此确认会议已完成撤稿，也不外推至其他权重。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "vision",
+      "multimodal"
+    ],
+    "issues": [
+      "leakage"
+    ],
+    "methods": [
+      "split-audit",
+      "rerun"
+    ],
+    "evidence_level": "author",
+    "resolution": "withdrawal-announced",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "SGEthan · GitHub #11",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0011",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "SGEthan · GitHub #11",
+        "url": "https://github.com/hanxunyu/Stream3D-VLM/issues/11"
+      },
+      {
+        "id": "response",
+        "role": "response",
+        "label": "作者回应或修订 / Response or revision",
+        "url": "https://github.com/hanxunyu/Stream3D-VLM/issues/11#issuecomment-8142784466"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "会议海报",
+        "url": "https://eccv.ecva.net/virtual/2026/poster/3538"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "response",
+        "summary": "宣布撤回"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "作者确认",
+    "outcome": "宣布撤回",
+    "related": [],
+    "discussion": {
+      "会议海报": "https://eccv.ecva.net/virtual/2026/poster/3538"
+    },
+    "source": "SGEthan · GitHub #11",
+    "evidence": "https://github.com/hanxunyu/Stream3D-VLM/issues/11",
+    "response": "https://github.com/hanxunyu/Stream3D-VLM/issues/11#issuecomment-8142784466"
   },
   {
-    "id": "C012",
+    "id": "PT-2026-0012",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C012",
+    "title": "Agent-Reflex: Teaching Language Agents to Act Reflectively",
     "venue": "ICLR",
     "year": 2027,
-    "title": "Agent-Reflex: Teaching Language Agents to Act Reflectively",
     "paper": "https://openreview.net/forum?id=pIJ0FMoWhq",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "合成训练曲线",
-    "status": "作者确认",
-    "finding": "SRI 用同一随机序列重现图 4(b) 六种算法的 24 条训练曲线。该图是摘要所称训练稳定性的唯一直接依据。",
-    "limit": "SRI 记录第一作者称图中误用了占位数据，并发布更正材料。录用后撤回，arXiv 撤回声明仅称计算问题有待核实。",
-    "response": "https://arxiv.org/abs/2610.17953v2",
-    "outcome": "录用后撤回",
-    "discussion": {
-      "更正材料": "https://github.com/RUC-NLPIR/Agent-Reflex/blob/f494557d7d66adc333771b071a9721f5fc21c142/experiment_results_bundle.zip",
-      "后续讨论": "https://github.com/RUC-NLPIR/Agent-Reflex/issues/9"
-    },
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq",
       "label": "SRI 记录 · 录用后撤回"
-    }
+    },
+    "kind": "合成训练曲线",
+    "finding": "SRI 用同一随机序列重现图 4(b) 六种算法的 24 条训练曲线。该图是摘要所称训练稳定性的唯一直接依据。",
+    "limit": "SRI 记录第一作者称图中误用了占位数据，并发布更正材料。录用后撤回，arXiv 撤回声明仅称计算问题有待核实。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "agents"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "plot-comparison"
+    ],
+    "evidence_level": "author",
+    "resolution": "withdrawn",
+    "impact": "local",
+    "features": [
+      {
+        "type": "rng",
+        "seed": 7,
+        "source": "main",
+        "generator": "numpy.default_rng"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0012",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq"
+      },
+      {
+        "id": "response",
+        "role": "response",
+        "label": "作者回应或修订 / Response or revision",
+        "url": "https://arxiv.org/abs/2610.17953v2"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "更正材料",
+        "url": "https://github.com/RUC-NLPIR/Agent-Reflex/blob/f494557d7d66adc333771b071a9721f5fc21c142/experiment_results_bundle.zip"
+      },
+      {
+        "id": "ref2",
+        "role": "context",
+        "label": "后续讨论",
+        "url": "https://github.com/RUC-NLPIR/Agent-Reflex/issues/9"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "response",
+        "summary": "录用后撤回"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [
+      "Seed 7",
+      "numpy.default_rng · Seed 7"
+    ],
+    "verifications": [],
+    "status": "作者确认",
+    "outcome": "录用后撤回",
+    "related": [],
+    "discussion": {
+      "更正材料": "https://github.com/RUC-NLPIR/Agent-Reflex/blob/f494557d7d66adc333771b071a9721f5fc21c142/experiment_results_bundle.zip",
+      "后续讨论": "https://github.com/RUC-NLPIR/Agent-Reflex/issues/9"
+    },
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq",
+    "response": "https://arxiv.org/abs/2610.17953v2"
   },
   {
-    "id": "C013",
+    "id": "PT-2026-0013",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C013",
+    "title": "AIS-Bench: An AI Scientist Benchmark for Autonomous Scientific Discovery",
     "venue": "ICLR",
     "year": 2027,
-    "title": "AIS-Bench: An AI Scientist Benchmark for Autonomous Scientific Discovery",
     "paper": "https://openreview.net/forum?id=RT78MFtfKQ",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "占位数据",
-    "status": "作者确认",
-    "finding": "图 3 用 300 次试验论证新颖性与结构对齐的关系。SRI 发现两套系统的 150 对横坐标完全一致，可由种子 42 的随机序列重现。",
-    "limit": "据 SRI 转述，第一作者承认误用了设计图表时的随机占位值，已向程序主席申请撤回。是否完成撤回尚未核实。",
-    "outcome": "录用后申请撤回",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ",
       "label": "SRI 记录 · 录用后申请撤回"
-    }
+    },
+    "kind": "占位数据",
+    "finding": "图 3 用 300 次试验论证新颖性与结构对齐的关系。SRI 发现两套系统的 150 对横坐标完全一致，可由种子 42 的随机序列重现。",
+    "limit": "据 SRI 转述，第一作者承认误用了设计图表时的随机占位值，已向程序主席申请撤回。是否完成撤回尚未核实。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "plot-comparison"
+    ],
+    "evidence_level": "author",
+    "resolution": "withdrawal-requested",
+    "impact": "local",
+    "features": [
+      {
+        "type": "rng",
+        "seed": 42,
+        "source": "main"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0013",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "录用后申请撤回"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [
+      "Seed 42"
+    ],
+    "verifications": [],
+    "status": "作者确认",
+    "outcome": "已申请撤回",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ"
   },
   {
-    "id": "C014",
+    "id": "PT-2026-0014",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C014",
+    "title": "BRIDGE: Robustness as Dynamic Generalization without Parameter Updates",
     "venue": "ICLR",
     "year": 2027,
-    "title": "BRIDGE: Robustness as Dynamic Generalization without Parameter Updates",
     "paper": "https://openreview.net/forum?id=t09qJcvW7h",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-t09qJcvW7h",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "占位数据",
-    "status": "作者确认",
-    "finding": "SRI 用平滑趋势叠加随机噪声重现图 4(c) 的四条在线适应曲线和图 4(d) 的两条曲线，涉及与基线的性能比较。",
-    "limit": "据 SRI 记录，作者解释为 AI 生成的占位数据，论文录用后已撤回。",
-    "outcome": "录用后撤回",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-t09qJcvW7h",
       "label": "SRI 记录 · 录用后撤回"
-    }
+    },
+    "kind": "占位数据",
+    "finding": "SRI 用平滑趋势叠加随机噪声重现图 4(c) 的四条在线适应曲线和图 4(d) 的两条曲线，涉及与基线的性能比较。",
+    "limit": "据 SRI 记录，作者解释为 AI 生成的占位数据，论文录用后已撤回。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "plot-comparison"
+    ],
+    "evidence_level": "author",
+    "resolution": "withdrawn",
+    "impact": "local",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0014",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-t09qJcvW7h"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "录用后撤回"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "作者确认",
+    "outcome": "录用后撤回",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-t09qJcvW7h"
   },
   {
-    "id": "C015",
+    "id": "PT-2026-0015",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C015",
+    "title": "Learning Task-State Abstractions for Long-Horizon Database Agents",
     "venue": "ICLR",
     "year": 2027,
-    "title": "Learning Task-State Abstractions for Long-Horizon Database Agents",
     "paper": "https://openreview.net/forum?id=CQhfkgeoPM",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-CQhfkgeoPM",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "合成训练曲线",
-    "status": "作者确认",
-    "finding": "SRI 用指数趋势叠加随机噪声重现图 2 中四条准确率曲线的 164 个点，图 9 左侧 123 个奖励分量点也可按随机数序列重现。",
-    "limit": "据 SRI 记录，作者称 AI 将实测结果替换成随机数据，论文录用后已撤回。该原因未经独立确认。",
-    "outcome": "录用后撤回",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-CQhfkgeoPM",
       "label": "SRI 记录 · 录用后撤回"
-    }
+    },
+    "kind": "合成训练曲线",
+    "finding": "SRI 用指数趋势叠加随机噪声重现图 2 中四条准确率曲线的 164 个点，图 9 左侧 123 个奖励分量点也可按随机数序列重现。",
+    "limit": "据 SRI 记录，作者称 AI 将实测结果替换成随机数据，论文录用后已撤回。该原因未经独立确认。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "plot-comparison"
+    ],
+    "evidence_level": "author",
+    "resolution": "withdrawn",
+    "impact": "local",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0015",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-CQhfkgeoPM"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "录用后撤回"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "作者确认",
+    "outcome": "录用后撤回",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-CQhfkgeoPM"
   },
   {
-    "id": "C016",
+    "id": "PT-2026-0016",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C016",
+    "title": "Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining",
     "venue": "ICLR",
     "year": 2027,
-    "title": "Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining",
     "paper": "https://openreview.net/forum?id=XQ4fu2Go1z",
-    "evidence": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json",
-    "source": "ETH Zürich SRI Lab · 检索表 notes #28544（XQ4fu2Go1z）",
-    "kind": "模拟重复实验",
-    "status": "作者确认",
-    "finding": "SRI 的检索表记录第 18 页图 8 的第二个随机种子曲线由第一个种子的结果模拟而来，不能作为第二次独立运行的证据。",
-    "limit": "据 SRI 转述，作者确认这是编程助手生成的模拟曲线。未见直接公开的作者声明。",
-    "outcome": "获录用",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json",
       "label": "SRI 检索表 · #28544 标为 Accepted"
-    }
+    },
+    "kind": "模拟重复实验",
+    "finding": "SRI 的检索表记录第 18 页图 8 的第二个随机种子曲线由第一个种子的结果模拟而来，不能作为第二次独立运行的证据。",
+    "limit": "据 SRI 转述，作者确认这是编程助手生成的模拟曲线。未见直接公开的作者声明。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "source-comparison"
+    ],
+    "evidence_level": "author",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab · 检索表 notes #28544（XQ4fu2Go1z）",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0016",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab · 检索表 notes #28544（XQ4fu2Go1z）",
+        "url": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "作者确认",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab · 检索表 notes #28544（XQ4fu2Go1z）",
+    "evidence": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
   },
   {
-    "id": "C017",
+    "id": "PT-2026-0017",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C017",
+    "title": "PRO-MOF: Policy Optimization with Universal Atomistic Models for Controllable MOF Generation",
     "venue": "ICLR",
     "year": 2026,
-    "title": "PRO-MOF: Policy Optimization with Universal Atomistic Models for Controllable MOF Generation",
     "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7f47a73d631c0410cbc2748a8015241-Abstract-Conference.html",
-    "evidence": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json",
-    "source": "ETH Zürich SRI Lab · 检索表 notes #10487（BIzrFlp0hv）",
-    "kind": "占位数据",
-    "status": "作者确认",
-    "finding": "SRI 记录第一作者确认第 8、9 页图 3、4 使用了占位图，原图无法直接支撑对应的实验走势。",
-    "limit": "作者已发布更正图、代码和日志。此处保留原版本记录，未复跑更正后的实验。",
-    "response": "https://github.com/pone7/PRO-MOF/tree/ff3c83f3ff7954448cc6c8ac1bc268c138b26564",
-    "outcome": "已更正图表",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7f47a73d631c0410cbc2748a8015241-Abstract-Conference.html",
       "label": "ICLR 2026 论文集"
-    }
+    },
+    "kind": "占位数据",
+    "finding": "SRI 记录第一作者确认第 8、9 页图 3、4 使用了占位图，原图无法直接支撑对应的实验走势。",
+    "limit": "作者已发布更正图、代码和日志。此处保留原版本记录，未复跑更正后的实验。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "source-comparison"
+    ],
+    "evidence_level": "author",
+    "resolution": "corrected",
+    "impact": "local",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab · 检索表 notes #10487（BIzrFlp0hv）",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0017",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab · 检索表 notes #10487（BIzrFlp0hv）",
+        "url": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+      },
+      {
+        "id": "response",
+        "role": "response",
+        "label": "作者回应或修订 / Response or revision",
+        "url": "https://github.com/pone7/PRO-MOF/tree/ff3c83f3ff7954448cc6c8ac1bc268c138b26564"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "response",
+        "summary": "已更正图表"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "作者确认",
+    "outcome": "已更正",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab · 检索表 notes #10487（BIzrFlp0hv）",
+    "evidence": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json",
+    "response": "https://github.com/pone7/PRO-MOF/tree/ff3c83f3ff7954448cc6c8ac1bc268c138b26564"
   },
   {
-    "id": "C018",
+    "id": "PT-2026-0018",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C018",
+    "title": "Breaking Semantic-Aware Watermarks via LLM-Guided Coherence-Preserving Semantic Injection",
     "venue": "WWW",
     "year": 2026,
-    "title": "Breaking Semantic-Aware Watermarks via LLM-Guided Coherence-Preserving Semantic Injection",
-    "paper": "https://doi.org/10.1145/3774904.3792912",
-    "evidence": "https://reprocheck.com/paper?id=www26-w753",
-    "source": "ReproCheck W753",
-    "kind": "论文与实验路径不同",
-    "status": "作者确认",
-    "finding": "作者在 README 说明，已发表实验使用默认实现，没有一次使用第 2.1 至 2.2 节完整描述的三道过滤组合。",
-    "limit": "仓库已主动披露两种模式，按论文公式实现的版本标为未验证。尚无两者差额。",
     "track": "短文",
-    "response": "https://github.com/ZhengGao-30/CSI-Attack/blob/8723e362835a6a61efd11b61f677b3321face3fa/README.md#L347-L351",
+    "paper": "https://doi.org/10.1145/3774904.3792912",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3774904.3792912",
       "label": "WWW 2026 论文集"
-    }
+    },
+    "kind": "论文与实验路径不同",
+    "finding": "作者在 README 说明，已发表实验使用默认实现，没有一次使用第 2.1 至 2.2 节完整描述的三道过滤组合。",
+    "limit": "仓库已主动披露两种模式，按论文公式实现的版本标为未验证。尚无两者差额。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "nlp"
+    ],
+    "issues": [
+      "implementation"
+    ],
+    "methods": [
+      "source-comparison",
+      "code"
+    ],
+    "evidence_level": "author",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ReproCheck W753",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0018",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ReproCheck W753",
+        "url": "https://reprocheck.com/paper?id=www26-w753"
+      },
+      {
+        "id": "response",
+        "role": "response",
+        "label": "作者回应或修订 / Response or revision",
+        "url": "https://github.com/ZhengGao-30/CSI-Attack/blob/8723e362835a6a61efd11b61f677b3321face3fa/README.md#L347-L351"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "作者确认",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ReproCheck W753",
+    "evidence": "https://reprocheck.com/paper?id=www26-w753",
+    "response": "https://github.com/ZhengGao-30/CSI-Attack/blob/8723e362835a6a61efd11b61f677b3321face3fa/README.md#L347-L351"
   },
   {
-    "id": "C019",
+    "id": "PT-2026-0019",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C019",
+    "title": "GEAR: Generative Efficient Gap Amplification for Goal-Conditioned Reinforcement Learning",
     "venue": "ICLR",
     "year": 2027,
-    "title": "GEAR: Generative Efficient Gap Amplification for Goal-Conditioned Reinforcement Learning",
     "paper": "https://openreview.net/forum?id=RoZ1M00W0a",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RoZ1M00W0a",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "跨论文复用实验结果",
-    "status": "独立复核",
-    "finding": "SRI 指出图 3、7 的两组机器人实验与 TD-MPC2 的曲线相符，八项 DMC 任务仅需将原曲线乘约 0.931，部分演示视频也逐帧对应。",
-    "limit": "据 SRI 记录，第一作者在录用后撤回论文并发布实际结果。复核涉及三组基准中的两组。 SRI 所引外部声明访问受限。",
-    "outcome": "录用后撤回",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RoZ1M00W0a",
       "label": "SRI 记录 · 录用后撤回"
-    }
+    },
+    "kind": "跨论文复用实验结果",
+    "finding": "SRI 指出图 3、7 的两组机器人实验与 TD-MPC2 的曲线相符，八项 DMC 任务仅需将原曲线乘约 0.931，部分演示视频也逐帧对应。",
+    "limit": "据 SRI 记录，第一作者在录用后撤回论文并发布实际结果。复核涉及三组基准中的两组。 SRI 所引外部声明访问受限。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "rl"
+    ],
+    "issues": [
+      "curve-overlap"
+    ],
+    "methods": [
+      "plot-comparison"
+    ],
+    "evidence_level": "replication",
+    "resolution": "withdrawn",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0019",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RoZ1M00W0a"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "录用后撤回"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "录用后撤回",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RoZ1M00W0a"
   },
   {
-    "id": "C020",
+    "id": "PT-2026-0020",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C020",
+    "title": "Diagnosing Recoverability: Suppression-Like vs. Overwrite-Like Capability Loss in LLM Post-Training",
     "venue": "ICLR",
     "year": 2027,
-    "title": "Diagnosing Recoverability: Suppression-Like vs. Overwrite-Like Capability Loss in LLM Post-Training",
     "paper": "https://openreview.net/forum?id=ifnqPJaf0e",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ifnqPJaf0e",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "合成实验图",
-    "status": "独立复核",
-    "finding": "SRI 用同一随机数生成脚本重现图 3 的 2,604 个点，其中部分四分位区间与表 7 不符。图 3 用于说明两类能力损失的恢复差异。",
-    "limit": "作者将图 1 标作示意图，图 3 没有相同说明。SRI 明确指出摘要的主要指标仍可能正确。",
-    "outcome": "获录用",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ifnqPJaf0e",
       "label": "SRI 记录 · 获录用"
-    }
+    },
+    "kind": "合成实验图",
+    "finding": "SRI 用同一随机数生成脚本重现图 3 的 2,604 个点，其中部分四分位区间与表 7 不符。图 3 用于说明两类能力损失的恢复差异。",
+    "limit": "作者将图 1 标作示意图，图 3 没有相同说明。SRI 明确指出摘要的主要指标仍可能正确。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "plot-comparison"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [
+      {
+        "type": "rng",
+        "seed": 7,
+        "source": "main",
+        "generator": "numpy.default_rng"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0020",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ifnqPJaf0e"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [
+      "Seed 7",
+      "numpy.default_rng · Seed 7"
+    ],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ifnqPJaf0e"
   },
   {
-    "id": "C021",
+    "id": "PT-2026-0021",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C021",
+    "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
     "venue": "ICLR",
     "year": 2027,
-    "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
     "paper": "https://openreview.net/forum?id=bkwlR0ND2g",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-bkwlR0ND2g",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "合成多次运行记录",
-    "status": "独立复核",
-    "finding": "图 8 将细线标为五次不同种子的运行结果。SRI 从粗线均值加同一随机序列的连续片段重现 40 条细线共 800 点。",
-    "limit": "复核质疑各次运行与波动范围的证据，单凭这一结果不能判断均值是否源自实测。",
-    "outcome": "获录用",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-bkwlR0ND2g",
       "label": "SRI 记录 · 获录用"
-    }
+    },
+    "kind": "合成多次运行记录",
+    "finding": "图 8 将细线标为五次不同种子的运行结果。SRI 从粗线均值加同一随机序列的连续片段重现 40 条细线共 800 点。",
+    "limit": "复核质疑各次运行与波动范围的证据，单凭这一结果不能判断均值是否源自实测。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "plot-comparison"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0021",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-bkwlR0ND2g"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-bkwlR0ND2g"
   },
   {
-    "id": "C022",
+    "id": "PT-2026-0022",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C022",
+    "title": "Not All Privilege Is Distillable: Calibrating Teacher Corrections for Few-Step Video Generation",
     "venue": "ICLR",
     "year": 2027,
-    "title": "Not All Privilege Is Distillable: Calibrating Teacher Corrections for Few-Step Video Generation",
     "paper": "https://openreview.net/forum?id=ZFCw6a3QKH",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ZFCw6a3QKH",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "合成相关性数据",
-    "status": "独立复核",
-    "finding": "SRI 用种子 2027 生成图 3(c) 的全部 184 个条件点，计算得到的 Spearman 相关系数为 −0.829，与论文报告的 −0.83 吻合。",
-    "limit": "论文称每个条件汇总了五次训练和四个生成种子，复核针对该关联及相关分组分析。",
-    "outcome": "获录用",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ZFCw6a3QKH",
       "label": "SRI 记录 · 获录用"
-    }
+    },
+    "kind": "合成相关性数据",
+    "finding": "SRI 用种子 2027 生成图 3(c) 的全部 184 个条件点，计算得到的 Spearman 相关系数为 −0.829，与论文报告的 −0.83 吻合。",
+    "limit": "论文称每个条件汇总了五次训练和四个生成种子，复核针对该关联及相关分组分析。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "plot-comparison"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [
+      {
+        "type": "rng",
+        "seed": 2027,
+        "source": "main"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0022",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ZFCw6a3QKH"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [
+      "Seed 2027"
+    ],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ZFCw6a3QKH"
   },
   {
-    "id": "C023",
+    "id": "PT-2026-0023",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C023",
+    "title": "Verifiable Paper-to-Video Generation",
     "venue": "ICLR",
     "year": 2027,
-    "title": "Verifiable Paper-to-Video Generation",
     "paper": "https://openreview.net/forum?id=wUmx9uhfE5",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-wUmx9uhfE5",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "合成实验图",
-    "status": "独立复核",
-    "finding": "SRI 用种子 42 的随机序列重现图 4 左侧五个系统、每个系统 40 篇论文的全部 400 个坐标。图中 EPM 中心值与表 1 不一致。",
-    "limit": "SRI 提出可能是未替换的占位图。正文曾以该图解释系统性差距，表 1 的数值是否有误仍需独立核实。",
-    "outcome": "获录用",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-wUmx9uhfE5",
       "label": "SRI 记录 · 获录用"
-    }
+    },
+    "kind": "合成实验图",
+    "finding": "SRI 用种子 42 的随机序列重现图 4 左侧五个系统、每个系统 40 篇论文的全部 400 个坐标。图中 EPM 中心值与表 1 不一致。",
+    "limit": "SRI 提出可能是未替换的占位图。正文曾以该图解释系统性差距，表 1 的数值是否有误仍需独立核实。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "plot-comparison"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [
+      {
+        "type": "rng",
+        "seed": 42,
+        "source": "main"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0023",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-wUmx9uhfE5"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [
+      "Seed 42"
+    ],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-wUmx9uhfE5"
   },
   {
-    "id": "C024",
+    "id": "PT-2026-0024",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C024",
+    "title": "Uncertainty-Driven Trustworthy Multi-modal Information Bottleneck Clustering",
     "venue": "ICLR",
     "year": 2027,
-    "title": "Uncertainty-Driven Trustworthy Multi-modal Information Bottleneck Clustering",
     "paper": "https://openreview.net/forum?id=n9zG3wmMK9",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-n9zG3wmMK9",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "训练曲线异常",
-    "status": "独立复核",
-    "finding": "SRI 从图 3 的损失曲线去除趋势后，发现 Scene15 和 RGBD 的残差与种子 42 的随机序列相关系数分别为 0.99 和 0.91。",
-    "limit": "SRI 未能恢复完整趋势公式，仅报告残差匹配。不能据此推断聚类分数失实。",
-    "outcome": "获录用",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-n9zG3wmMK9",
       "label": "SRI 记录 · 获录用"
-    }
+    },
+    "kind": "训练曲线异常",
+    "finding": "SRI 从图 3 的损失曲线去除趋势后，发现 Scene15 和 RGBD 的残差与种子 42 的随机序列相关系数分别为 0.99 和 0.91。",
+    "limit": "SRI 未能恢复完整趋势公式，仅报告残差匹配。不能据此推断聚类分数失实。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "plot-comparison"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [
+      {
+        "type": "rng",
+        "seed": 42,
+        "source": "main"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0024",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-n9zG3wmMK9"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [
+      "Seed 42"
+    ],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-n9zG3wmMK9"
   },
   {
-    "id": "C025",
+    "id": "PT-2026-0025",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C025",
+    "title": "Beyond Retrieval: Progressive Latent Memory Evolution for Streaming Video Understanding",
     "venue": "ICLR",
     "year": 2027,
-    "title": "Beyond Retrieval: Progressive Latent Memory Evolution for Streaming Video Understanding",
     "paper": "https://openreview.net/forum?id=hoVTOkIhvt",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-hoVTOkIhvt",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "可视化数据异常",
-    "status": "独立复核",
-    "finding": "SRI 报告图 5(c) 中标作 t-SNE 的 45 个文本点有 40 个与种子 42 的随机序列经变换后的距离小于 3 个排版点。该图用于论证表征分离。",
-    "limit": "仅部分匹配，图像点和潜变量点没有相同证据。SRI 标注论文在录用后撤回，未注明撤回原因。",
-    "outcome": "录用后撤回",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-hoVTOkIhvt",
       "label": "SRI 记录 · 录用后撤回"
-    }
+    },
+    "kind": "可视化数据异常",
+    "finding": "SRI 报告图 5(c) 中标作 t-SNE 的 45 个文本点有 40 个与种子 42 的随机序列经变换后的距离小于 3 个排版点。该图用于论证表征分离。",
+    "limit": "仅部分匹配，图像点和潜变量点没有相同证据。SRI 标注论文在录用后撤回，未注明撤回原因。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "plot-comparison"
+    ],
+    "evidence_level": "replication",
+    "resolution": "withdrawn",
+    "impact": "local",
+    "features": [
+      {
+        "type": "rng",
+        "seed": 42,
+        "source": "main"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0025",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-hoVTOkIhvt"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "disposition",
+        "source": "main",
+        "summary": "录用后撤回"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [
+      "Seed 42"
+    ],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "录用后撤回",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-hoVTOkIhvt"
   },
   {
-    "id": "C026",
+    "id": "PT-2026-0026",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C026",
+    "title": "Towards Hierarchical Invariant Semantics for Inductive Knowledge Graph Reasoning",
     "venue": "ICLR",
     "year": 2027,
-    "title": "Towards Hierarchical Invariant Semantics for Inductive Knowledge Graph Reasoning",
     "paper": "https://openreview.net/forum?id=6vvzb6nMSe",
-    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-6vvzb6nMSe",
-    "source": "ETH Zürich SRI Lab",
-    "kind": "基线成绩差异",
-    "status": "独立复核",
-    "finding": "SRI 比对表 1 与三篇原文的 108 个基线数值，25 项不同，其中 13 项使基线跌至 HiKGR 以下。KnowFormer 在同一划分的三个指标均低了 0.100。",
-    "limit": "附录 C.1 称使用官方实现重评基线。是否由重跑造成差异仍需原始运行记录，不据此判断意图。",
-    "outcome": "获录用",
     "acceptance": {
       "kind": "录用记录",
       "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-6vvzb6nMSe",
       "label": "SRI 记录 · 获录用"
-    }
+    },
+    "kind": "基线成绩差异",
+    "finding": "SRI 比对表 1 与三篇原文的 108 个基线数值，25 项不同，其中 13 项使基线跌至 HiKGR 以下。KnowFormer 在同一划分的三个指标均低了 0.100。",
+    "limit": "附录 C.1 称使用官方实现重评基线。是否由重跑造成差异仍需原始运行记录，不据此判断意图。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "graph"
+    ],
+    "issues": [
+      "baselines"
+    ],
+    "methods": [
+      "source-comparison"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0026",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab",
+        "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-6vvzb6nMSe"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ETH Zürich SRI Lab",
+    "evidence": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-6vvzb6nMSe"
   },
   {
-    "id": "C027",
+    "id": "PT-2026-0027",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C027",
+    "title": "Time-LLM: Time Series Forecasting by Reprogramming Large Language Models / TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
     "venue": "ICLR",
     "year": 2024,
-    "title": "Time-LLM: Time Series Forecasting by Reprogramming Large Language Models / TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
     "paper": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/680b2a8135b9c71278a09cafb605869e-Abstract-Conference.html",
-    "evidence": "https://proceedings.iclr.cc/paper_files/paper/2024/file/a7ac8a21e5a27e7ab31a5f42a0117bdb-Paper-Conference.pdf#page=27",
-    "source": "ETH Zürich SRI Lab 线索 · 本库复算 TimeMixer 图 18",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/680b2a8135b9c71278a09cafb605869e-Abstract-Conference.html",
+      "label": "ICLR 2024 论文集"
+    },
     "kind": "跨论文预测曲线高度相关",
-    "status": "独立复核",
     "finding": "Time-LLM 图 8(a,b) 与 TimeMixer 图 18(a,b) 分别标作 Time-LLM、GPT4TS 和 TimeMixer、SCINet。排除共同输入，仅比较 M4 未来 18 步预测，两对曲线的相关系数均超过 0.999999。",
     "limit": "两篇为同一对照事件。共同基线 TimesNet 和 Autoformer 的预测也重合。无法由此判断复用方向、原因或总体误差。",
     "check": "checks/iclr_figures.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "timeseries"
+    ],
+    "issues": [
+      "curve-overlap"
+    ],
+    "methods": [
+      "plot-comparison",
+      "correlation"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [],
+    "links": [
+      {
+        "relation": "compared-figure",
+        "title": "TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/a7ac8a21e5a27e7ab31a5f42a0117bdb-Abstract-Conference.html",
+        "source": "main"
+      }
+    ],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab 线索 · 本库复算 TimeMixer 图 18",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0027/verifications/001"
+        }
+      ],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0027",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab 线索 · 本库复算 TimeMixer 图 18",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/a7ac8a21e5a27e7ab31a5f42a0117bdb-Paper-Conference.pdf#page=27"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "SRI 线索表",
+        "url": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+      },
+      {
+        "id": "verification-001",
+        "role": "verification",
+        "label": "复算与对照 / Recalculation",
+        "url": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0027/verifications/001"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "verification",
+        "source": "verification-001",
+        "summary": "收录曲线复算与对照"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [
+      {
+        "id": "001",
+        "report": "verifications/001/report.md",
+        "title": "Time-LLM Fig.8 and TimeMixer Fig.18",
+        "files": [
+          "report.md",
+          "results.csv",
+          "verify.py"
+        ]
+      }
+    ],
+    "status": "独立复核",
+    "outcome": "未核实处置",
     "related": [
       "https://proceedings.iclr.cc/paper_files/paper/2024/hash/a7ac8a21e5a27e7ab31a5f42a0117bdb-Abstract-Conference.html"
     ],
     "discussion": {
       "SRI 线索表": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
     },
-    "acceptance": {
-      "kind": "论文集",
-      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/680b2a8135b9c71278a09cafb605869e-Abstract-Conference.html",
-      "label": "ICLR 2024 论文集"
-    }
+    "source": "ETH Zürich SRI Lab 线索 · 本库复算 TimeMixer 图 18",
+    "evidence": "https://proceedings.iclr.cc/paper_files/paper/2024/file/a7ac8a21e5a27e7ab31a5f42a0117bdb-Paper-Conference.pdf#page=27"
   },
   {
-    "id": "C028",
+    "id": "PT-2026-0028",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C028",
+    "title": "Neural Exploratory Landscape Analysis for Meta-Black-Box-Optimization",
     "venue": "ICLR",
     "year": 2025,
-    "title": "Neural Exploratory Landscape Analysis for Meta-Black-Box-Optimization",
     "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/27b89ae947228a7195861e3eb307d1a8-Abstract-Conference.html",
-    "evidence": "https://proceedings.iclr.cc/paper_files/paper/2025/file/27b89ae947228a7195861e3eb307d1a8-Paper-Conference.pdf#page=8",
-    "source": "ETH Zürich SRI Lab 线索 · 本库复算 #5530",
-    "kind": "训练曲线异常",
-    "status": "独立复核",
-    "finding": "NeurELA 图 4 用六条曲线说明微调效率。各曲线纵坐标的二阶差分与 NumPy RandomState(42) 连续六段、每段 100 个标准正态数的二阶差分相关系数均超过 0.994。",
-    "limit": "正文第 9 页用该图支撑少量训练即可适应新任务。这里只核对曲线波动，不涉及图 3 的零样本结果。",
-    "check": "checks/iclr_figures.py",
-    "discussion": {
-      "SRI 线索表": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
-    },
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/27b89ae947228a7195861e3eb307d1a8-Abstract-Conference.html",
       "label": "ICLR 2025 论文集"
-    }
-  },
-  {
-    "id": "C029",
-    "venue": "ICLR",
-    "year": 2026,
-    "title": "Simplicial Embeddings Improve Sample Efficiency in Actor–Critic Agents",
-    "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bffac03a2830d04dc69c6d26c15cd2e4-Abstract-Conference.html",
-    "evidence": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bffac03a2830d04dc69c6d26c15cd2e4-Paper-Conference.pdf#page=45",
-    "source": "ETH Zürich SRI Lab 线索 · 本库复算 #18504",
-    "kind": "学习曲线异常",
-    "status": "独立复核",
-    "finding": "图 38 称汇总 18 款游戏各三次运行的结果。两条曲线的二阶差分与 NumPy default_rng(0) 连续两段、每段 120 个标准正态数的二阶差分相关系数均超过 0.9999。",
-    "limit": "未复核误差带和原始运行。仅核对图 38 中 PQN 与加入 SEM 后的学习曲线，不外推至其他任务。",
+    },
+    "kind": "训练曲线异常",
+    "finding": "NeurELA 图 4 用六条曲线说明微调效率。各曲线纵坐标的二阶差分与 NumPy RandomState(42) 连续六段、每段 100 个标准正态数的二阶差分相关系数均超过 0.994。",
+    "limit": "正文第 9 页用该图支撑少量训练即可适应新任务。这里只核对曲线波动，不涉及图 3 的零样本结果。",
     "check": "checks/iclr_figures.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "correlation"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [
+      {
+        "type": "rng",
+        "seed": 42,
+        "source": "verification-001",
+        "generator": "numpy.RandomState",
+        "transform": "Δ² standard_normal"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab 线索 · 本库复算 #5530",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0028/verifications/001"
+        }
+      ],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0028",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab 线索 · 本库复算 #5530",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/27b89ae947228a7195861e3eb307d1a8-Paper-Conference.pdf#page=8"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "SRI 线索表",
+        "url": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+      },
+      {
+        "id": "verification-001",
+        "role": "verification",
+        "label": "复算与对照 / Recalculation",
+        "url": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0028/verifications/001"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "verification",
+        "source": "verification-001",
+        "summary": "收录曲线复算与对照"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [
+      "Seed 42",
+      "numpy.RandomState · Seed 42",
+      "numpy.RandomState · Seed 42 · Δ² standard_normal"
+    ],
+    "verifications": [
+      {
+        "id": "001",
+        "report": "verifications/001/report.md",
+        "title": "NeurELA Fig.4",
+        "files": [
+          "report.md",
+          "results.csv",
+          "verify.py"
+        ]
+      }
+    ],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
     "discussion": {
       "SRI 线索表": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
     },
+    "source": "ETH Zürich SRI Lab 线索 · 本库复算 #5530",
+    "evidence": "https://proceedings.iclr.cc/paper_files/paper/2025/file/27b89ae947228a7195861e3eb307d1a8-Paper-Conference.pdf#page=8"
+  },
+  {
+    "id": "PT-2026-0029",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C029",
+    "title": "Simplicial Embeddings Improve Sample Efficiency in Actor–Critic Agents",
+    "venue": "ICLR",
+    "year": 2026,
+    "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bffac03a2830d04dc69c6d26c15cd2e4-Abstract-Conference.html",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bffac03a2830d04dc69c6d26c15cd2e4-Abstract-Conference.html",
       "label": "ICLR 2026 论文集"
-    }
-  },
-  {
-    "id": "C030",
-    "venue": "ICLR",
-    "year": 2026,
-    "title": "Maximizing Incremental Information Entropy for Contrastive Learning",
-    "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bc1d640f841f752c689aae20b31198c1-Abstract-Conference.html",
-    "evidence": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bc1d640f841f752c689aae20b31198c1-Paper-Conference.pdf#page=10",
-    "source": "ETH Zürich SRI Lab 线索 · 本库复算 #12571",
-    "kind": "训练曲线异常",
-    "status": "独立复核",
-    "finding": "图 5 用增量熵与 InfoNCE 损失解释训练收敛。两条曲线的二阶差分与 NumPy RandomState(42) 连续两段、每段 100 个标准正态数的二阶差分相关系数分别为 0.974、0.980。",
-    "limit": "第 9 页正文将图 4、5 用作收敛加快的证据。此处仅检验图 5，不能据此判断图 4 的准确率。",
+    },
+    "kind": "学习曲线异常",
+    "finding": "图 38 称汇总 18 款游戏各三次运行的结果。两条曲线的二阶差分与 NumPy default_rng(0) 连续两段、每段 120 个标准正态数的二阶差分相关系数均超过 0.9999。",
+    "limit": "未复核误差带和原始运行。仅核对图 38 中 PQN 与加入 SEM 后的学习曲线，不外推至其他任务。",
     "check": "checks/iclr_figures.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "correlation"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [
+      {
+        "type": "rng",
+        "seed": 0,
+        "source": "verification-001",
+        "generator": "numpy.default_rng",
+        "transform": "Δ² standard_normal"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab 线索 · 本库复算 #18504",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0029/verifications/001"
+        }
+      ],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0029",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab 线索 · 本库复算 #18504",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bffac03a2830d04dc69c6d26c15cd2e4-Paper-Conference.pdf#page=45"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "SRI 线索表",
+        "url": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+      },
+      {
+        "id": "verification-001",
+        "role": "verification",
+        "label": "复算与对照 / Recalculation",
+        "url": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0029/verifications/001"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "verification",
+        "source": "verification-001",
+        "summary": "收录曲线复算与对照"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [
+      "Seed 0",
+      "numpy.default_rng · Seed 0",
+      "numpy.default_rng · Seed 0 · Δ² standard_normal"
+    ],
+    "verifications": [
+      {
+        "id": "001",
+        "report": "verifications/001/report.md",
+        "title": "SEM Fig.38",
+        "files": [
+          "report.md",
+          "results.csv",
+          "verify.py"
+        ]
+      }
+    ],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
     "discussion": {
       "SRI 线索表": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
     },
+    "source": "ETH Zürich SRI Lab 线索 · 本库复算 #18504",
+    "evidence": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bffac03a2830d04dc69c6d26c15cd2e4-Paper-Conference.pdf#page=45"
+  },
+  {
+    "id": "PT-2026-0030",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C030",
+    "title": "Maximizing Incremental Information Entropy for Contrastive Learning",
+    "venue": "ICLR",
+    "year": 2026,
+    "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bc1d640f841f752c689aae20b31198c1-Abstract-Conference.html",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bc1d640f841f752c689aae20b31198c1-Abstract-Conference.html",
       "label": "ICLR 2026 论文集"
-    }
+    },
+    "kind": "训练曲线异常",
+    "finding": "图 5 用增量熵与 InfoNCE 损失解释训练收敛。两条曲线的二阶差分与 NumPy RandomState(42) 连续两段、每段 100 个标准正态数的二阶差分相关系数分别为 0.974、0.980。",
+    "limit": "第 9 页正文将图 4、5 用作收敛加快的证据。此处仅检验图 5，不能据此判断图 4 的准确率。",
+    "check": "checks/iclr_figures.py",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "synthetic-data"
+    ],
+    "methods": [
+      "rng",
+      "correlation"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [
+      {
+        "type": "rng",
+        "seed": 42,
+        "source": "verification-001",
+        "generator": "numpy.RandomState",
+        "transform": "Δ² standard_normal"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ETH Zürich SRI Lab 线索 · 本库复算 #12571",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0030/verifications/001"
+        }
+      ],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0030",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ETH Zürich SRI Lab 线索 · 本库复算 #12571",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bc1d640f841f752c689aae20b31198c1-Paper-Conference.pdf#page=10"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "SRI 线索表",
+        "url": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+      },
+      {
+        "id": "verification-001",
+        "role": "verification",
+        "label": "复算与对照 / Recalculation",
+        "url": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0030/verifications/001"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "verification",
+        "source": "verification-001",
+        "summary": "收录曲线复算与对照"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [
+      "Seed 42",
+      "numpy.RandomState · Seed 42",
+      "numpy.RandomState · Seed 42 · Δ² standard_normal"
+    ],
+    "verifications": [
+      {
+        "id": "001",
+        "report": "verifications/001/report.md",
+        "title": "SAIB Fig.5",
+        "files": [
+          "report.md",
+          "results.csv",
+          "verify.py"
+        ]
+      }
+    ],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {
+      "SRI 线索表": "https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json"
+    },
+    "source": "ETH Zürich SRI Lab 线索 · 本库复算 #12571",
+    "evidence": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bc1d640f841f752c689aae20b31198c1-Paper-Conference.pdf#page=10"
   },
   {
-    "id": "C031",
+    "id": "PT-2026-0031",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C031",
+    "title": "Neural Collaborative Filtering",
     "venue": "WWW",
     "year": 2017,
-    "title": "Neural Collaborative Filtering",
     "paper": "https://doi.org/10.1145/3038912.3052569",
-    "evidence": "https://arxiv.org/pdf/1911.07698#page=12",
-    "source": "Ferrari Dacrema 等 §4.3",
-    "kind": "测试集选轮次",
-    "status": "独立复核",
-    "finding": "复核在原代码中发现训练轮数通过测试数据选择。重新调优基线后，所提方法未稳定超过非神经网络方法。",
-    "limit": "基线调优和选轮次都发生了变化，无法把差额单独归于某一项。",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3038912.3052569",
       "label": "WWW 2017 论文集"
-    }
+    },
+    "kind": "测试集选轮次",
+    "finding": "复核在原代码中发现训练轮数通过测试数据选择。重新调优基线后，所提方法未稳定超过非神经网络方法。",
+    "limit": "基线调优和选轮次都发生了变化，无法把差额单独归于某一项。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 §4.3",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0031",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 §4.3",
+        "url": "https://arxiv.org/pdf/1911.07698#page=12"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Ferrari Dacrema 等 §4.3",
+    "evidence": "https://arxiv.org/pdf/1911.07698#page=12"
   },
   {
-    "id": "C032",
+    "id": "PT-2026-0032",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C032",
+    "title": "Deep Matrix Factorization Models for Recommender Systems",
     "venue": "IJCAI",
     "year": 2017,
-    "title": "Deep Matrix Factorization Models for Recommender Systems",
     "paper": "https://www.ijcai.org/proceedings/2017/447",
-    "evidence": "https://arxiv.org/pdf/1911.07698#page=12",
-    "source": "Ferrari Dacrema 等 §4.4",
-    "kind": "各指标分别取测试峰值",
-    "status": "独立复核",
-    "finding": "复核检查作者提供的实现，发现命中率和 NDCG 分别取各轮测试最优值，两个数可能不属于同一模型。",
-    "limit": "复核使用验证集早停并统一轮次。原实现由作者单独提供。",
     "acceptance": {
       "kind": "论文集",
       "url": "https://www.ijcai.org/proceedings/2017/447",
       "label": "IJCAI 2017 论文集"
-    }
+    },
+    "kind": "各指标分别取测试峰值",
+    "finding": "复核检查作者提供的实现，发现命中率和 NDCG 分别取各轮测试最优值，两个数可能不属于同一模型。",
+    "limit": "复核使用验证集早停并统一轮次。原实现由作者单独提供。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 §4.4",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0032",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 §4.4",
+        "url": "https://arxiv.org/pdf/1911.07698#page=12"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Ferrari Dacrema 等 §4.4",
+    "evidence": "https://arxiv.org/pdf/1911.07698#page=12"
   },
   {
-    "id": "C033",
+    "id": "PT-2026-0033",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C033",
+    "title": "NeuRec: On Nonlinear Transformation for Personalized Ranking",
     "venue": "IJCAI",
     "year": 2018,
-    "title": "NeuRec: On Nonlinear Transformation for Personalized Ranking",
     "paper": "https://www.ijcai.org/proceedings/2018/510",
-    "evidence": "https://arxiv.org/pdf/1911.07698#page=13",
-    "source": "Ferrari Dacrema 等 §4.6",
-    "kind": "各指标分别取测试峰值",
-    "status": "独立复核",
-    "finding": "复核指出不同指标可从不同训练轮次取测试峰值。四个常用数据集上有三个被多种基线稳定超过。",
-    "limit": "研究者与原作者沟通过，原报告与复测差异仍未完全解释。",
     "acceptance": {
       "kind": "论文集",
       "url": "https://www.ijcai.org/proceedings/2018/510",
       "label": "IJCAI 2018 论文集"
-    }
+    },
+    "kind": "各指标分别取测试峰值",
+    "finding": "复核指出不同指标可从不同训练轮次取测试峰值。四个常用数据集上有三个被多种基线稳定超过。",
+    "limit": "研究者与原作者沟通过，原报告与复测差异仍未完全解释。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 §4.6",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0033",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 §4.6",
+        "url": "https://arxiv.org/pdf/1911.07698#page=13"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Ferrari Dacrema 等 §4.6",
+    "evidence": "https://arxiv.org/pdf/1911.07698#page=13"
   },
   {
-    "id": "C034",
+    "id": "PT-2026-0034",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C034",
+    "title": "CoupledCF: Learning Explicit and Implicit User-item Couplings in Recommendation for Deep Collaborative Filtering",
     "venue": "IJCAI",
     "year": 2018,
-    "title": "CoupledCF: Learning Explicit and Implicit User-item Couplings in Recommendation for Deep Collaborative Filtering",
     "paper": "https://www.ijcai.org/proceedings/2018/509",
-    "evidence": "https://arxiv.org/pdf/1911.07698#page=13",
-    "source": "Ferrari Dacrema 等 §4.7",
-    "kind": "数据划分与测试集选轮次",
-    "status": "独立复核",
-    "finding": "提供的数据划分与论文所述流程不一致，并用测试集选训练轮数。复核中两套数据各有传统方法占优。",
-    "limit": "部分对照使用默认超参数，也可能影响比较。",
     "acceptance": {
       "kind": "论文集",
       "url": "https://www.ijcai.org/proceedings/2018/509",
       "label": "IJCAI 2018 论文集"
-    }
+    },
+    "kind": "数据划分与测试集选轮次",
+    "finding": "提供的数据划分与论文所述流程不一致，并用测试集选训练轮数。复核中两套数据各有传统方法占优。",
+    "limit": "部分对照使用默认超参数，也可能影响比较。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation"
+    ],
+    "issues": [
+      "test-selection",
+      "sampling"
+    ],
+    "methods": [
+      "code",
+      "split-audit",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 §4.7",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0034",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 §4.7",
+        "url": "https://arxiv.org/pdf/1911.07698#page=13"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Ferrari Dacrema 等 §4.7",
+    "evidence": "https://arxiv.org/pdf/1911.07698#page=13"
   },
   {
-    "id": "C035",
+    "id": "PT-2026-0035",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C035",
+    "title": "DELF: A Dual-Embedding based Deep Latent Factor Model for Recommendation",
     "venue": "IJCAI",
     "year": 2018,
-    "title": "DELF: A Dual-Embedding based Deep Latent Factor Model for Recommendation",
     "paper": "https://www.ijcai.org/proceedings/2018/462",
-    "evidence": "https://arxiv.org/pdf/1911.07698#page=14",
-    "source": "Ferrari Dacrema 等 §4.8",
-    "kind": "测试峰值与冷启动",
-    "status": "独立复核",
-    "finding": "作者分享的实现选用测试过程最佳值。按纯协同过滤常用设置排除 Amazon Music 中的冷启动物品后，复测优势消失。",
-    "limit": "冷启动处理改变了评测对象，结论限于可比较的设置。",
     "acceptance": {
       "kind": "论文集",
       "url": "https://www.ijcai.org/proceedings/2018/462",
       "label": "IJCAI 2018 论文集"
-    }
+    },
+    "kind": "测试峰值与冷启动",
+    "finding": "作者分享的实现选用测试过程最佳值。按纯协同过滤常用设置排除 Amazon Music 中的冷启动物品后，复测优势消失。",
+    "limit": "冷启动处理改变了评测对象，结论限于可比较的设置。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation"
+    ],
+    "issues": [
+      "test-selection",
+      "sampling"
+    ],
+    "methods": [
+      "code",
+      "split-audit",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 §4.8",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0035",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 §4.8",
+        "url": "https://arxiv.org/pdf/1911.07698#page=14"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Ferrari Dacrema 等 §4.8",
+    "evidence": "https://arxiv.org/pdf/1911.07698#page=14"
   },
   {
-    "id": "C036",
+    "id": "PT-2026-0036",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C036",
+    "title": "Outer Product-based Neural Collaborative Filtering",
     "venue": "IJCAI",
     "year": 2018,
-    "title": "Outer Product-based Neural Collaborative Filtering",
     "paper": "https://www.ijcai.org/proceedings/2018/308",
-    "evidence": "https://arxiv.org/pdf/1911.07698#page=14",
-    "source": "Ferrari Dacrema 等 §4.9",
-    "kind": "测试集与基线设置",
-    "status": "独立复核",
-    "finding": "复核发现测试数据参与选轮次，基线嵌入维度统一固定为 64。重新评测后，近邻基线在两个数据集上几乎全面领先。",
-    "limit": "统一维度本身可以是设计选择，复核同时改变了调参方法。",
     "acceptance": {
       "kind": "论文集",
       "url": "https://www.ijcai.org/proceedings/2018/308",
       "label": "IJCAI 2018 论文集"
-    }
+    },
+    "kind": "测试集与基线设置",
+    "finding": "复核发现测试数据参与选轮次，基线嵌入维度统一固定为 64。重新评测后，近邻基线在两个数据集上几乎全面领先。",
+    "limit": "统一维度本身可以是设计选择，复核同时改变了调参方法。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation"
+    ],
+    "issues": [
+      "test-selection",
+      "baselines"
+    ],
+    "methods": [
+      "code",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 §4.9",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0036",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 §4.9",
+        "url": "https://arxiv.org/pdf/1911.07698#page=14"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Ferrari Dacrema 等 §4.9",
+    "evidence": "https://arxiv.org/pdf/1911.07698#page=14"
   },
   {
-    "id": "C037",
+    "id": "PT-2026-0037",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C037",
+    "title": "Leveraging Meta-path based Context for Top-N Recommendation with A Neural Co-Attention Model",
     "venue": "KDD",
     "year": 2018,
-    "title": "Leveraging Meta-path based Context for Top-N Recommendation with A Neural Co-Attention Model",
     "paper": "https://doi.org/10.1145/3219819.3219965",
-    "evidence": "https://arxiv.org/pdf/1911.07698#page=14",
-    "source": "Ferrari Dacrema 等 §4.10",
-    "kind": "测试峰值与指标实现",
-    "status": "独立复核",
-    "finding": "不同轮次的测试峰值被组合报告，NDCG 计算也与常用定义有别。物品近邻方法在复测中各指标均领先。",
-    "limit": "实现固定了元路径，复核团队只在较小的 MovieLens 数据上可靠复现。",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3219819.3219965",
       "label": "KDD 2018 论文集"
-    }
+    },
+    "kind": "测试峰值与指标实现",
+    "finding": "不同轮次的测试峰值被组合报告，NDCG 计算也与常用定义有别。物品近邻方法在复测中各指标均领先。",
+    "limit": "实现固定了元路径，复核团队只在较小的 MovieLens 数据上可靠复现。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation",
+      "graph"
+    ],
+    "issues": [
+      "test-selection",
+      "evaluation"
+    ],
+    "methods": [
+      "code",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 §4.10",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0037",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 §4.10",
+        "url": "https://arxiv.org/pdf/1911.07698#page=14"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Ferrari Dacrema 等 §4.10",
+    "evidence": "https://arxiv.org/pdf/1911.07698#page=14"
   },
   {
-    "id": "C038",
+    "id": "PT-2026-0038",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C038",
+    "title": "Spectral Collaborative Filtering",
     "venue": "RecSys",
     "year": 2018,
-    "title": "Spectral Collaborative Filtering",
     "paper": "https://doi.org/10.1145/3240323.3240343",
-    "evidence": "https://arxiv.org/pdf/1911.07698#page=15",
-    "source": "Ferrari Dacrema 等 §4.12",
-    "kind": "测试物品分布偏移",
-    "status": "独立复核",
-    "finding": "唯一表现有竞争力的数据集使用作者提供的划分。图 2b 显示测试物品热度分布异常，重新随机划分后落后于非个性化基线。",
-    "limit": "复核支持划分方式影响比较，无法据此判断产生原因。",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3240323.3240343",
       "label": "RecSys 2018 论文集"
-    }
+    },
+    "kind": "测试物品分布偏移",
+    "finding": "唯一表现有竞争力的数据集使用作者提供的划分。图 2b 显示测试物品热度分布异常，重新随机划分后落后于非个性化基线。",
+    "limit": "复核支持划分方式影响比较，无法据此判断产生原因。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation"
+    ],
+    "issues": [
+      "sampling"
+    ],
+    "methods": [
+      "split-audit",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 §4.12",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0038",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 §4.12",
+        "url": "https://arxiv.org/pdf/1911.07698#page=15"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Ferrari Dacrema 等 §4.12",
+    "evidence": "https://arxiv.org/pdf/1911.07698#page=15"
   },
   {
-    "id": "C039",
+    "id": "PT-2026-0039",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C039",
     "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
     "venue": "ICLR",
     "year": 2024,
     "paper": "https://arxiv.org/abs/2310.06770",
-    "evidence": "https://arxiv.org/pdf/2410.06992#page=4",
-    "source": "Aleithan 等 · SWE-Bench+",
-    "kind": "题面泄露解法",
-    "status": "独立复核",
-    "finding": "复核者逐项对照 SWE-Agent 与 GPT-4 通过的补丁及原始 PR，在 251 个成功样例中找到 82 个已有解法出现在问题或评论中的样例。",
-    "limit": "32.67% 的分母仅为该组合当时通过的样例。看得到解法也不能证明代理一定用了它。",
-    "scope": "评测",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html",
       "label": "ICLR 2024 论文集"
-    }
+    },
+    "scope": "评测",
+    "kind": "题面泄露解法",
+    "finding": "复核者逐项对照 SWE-Agent 与 GPT-4 通过的补丁及原始 PR，在 251 个成功样例中找到 82 个已有解法出现在问题或评论中的样例。",
+    "limit": "32.67% 的分母仅为该组合当时通过的样例。看得到解法也不能证明代理一定用了它。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "programming",
+      "evaluation"
+    ],
+    "issues": [
+      "leakage"
+    ],
+    "methods": [
+      "manual-review",
+      "rescoring"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Aleithan 等 · SWE-Bench+",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0039",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Aleithan 等 · SWE-Bench+",
+        "url": "https://arxiv.org/pdf/2410.06992#page=4"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Aleithan 等 · SWE-Bench+",
+    "evidence": "https://arxiv.org/pdf/2410.06992#page=4"
   },
   {
-    "id": "C040",
+    "id": "PT-2026-0040",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C040",
     "title": "Measuring Massive Multitask Language Understanding",
     "venue": "ICLR",
     "year": 2021,
     "paper": "https://arxiv.org/abs/2009.03300",
-    "evidence": "https://arxiv.org/pdf/2406.04127#page=5",
-    "source": "Gema 等 · MMLU-Redux",
-    "kind": "错题影响排名",
-    "status": "独立复核",
-    "finding": "对 Virology 抽查样本剔除错误题后，Llama 3.1 Instruct Turbo 405B 在该项复测中由第 16 升至第 1。",
-    "limit": "排名限于该研究的模型集合及子样本，不能推广为整个 MMLU 的排名变化。",
-    "scope": "评测",
     "acceptance": {
       "kind": "论文集",
       "url": "https://openreview.net/pdf?id=d7KBjmI3GmQ#page=1",
       "label": "ICLR 2021 · 论文首页会议标识"
-    }
+    },
+    "scope": "评测",
+    "kind": "错题影响排名",
+    "finding": "对 Virology 抽查样本剔除错误题后，Llama 3.1 Instruct Turbo 405B 在该项复测中由第 16 升至第 1。",
+    "limit": "排名限于该研究的模型集合及子样本，不能推广为整个 MMLU 的排名变化。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "nlp",
+      "evaluation"
+    ],
+    "issues": [
+      "label-errors"
+    ],
+    "methods": [
+      "manual-review",
+      "rescoring"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Gema 等 · MMLU-Redux",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0040",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Gema 等 · MMLU-Redux",
+        "url": "https://arxiv.org/pdf/2406.04127#page=5"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Gema 等 · MMLU-Redux",
+    "evidence": "https://arxiv.org/pdf/2406.04127#page=5"
   },
   {
-    "id": "C041",
+    "id": "PT-2026-0041",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C041",
     "title": "LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
     "venue": "NeurIPS",
     "year": 2023,
-    "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html",
-    "evidence": "https://arxiv.org/pdf/2611.07042#page=6",
-    "source": "Xiao 等 · 表 1 右侧",
-    "kind": "数值评分失真",
-    "status": "独立复核",
-    "finding": "在 SARA 的 96 道数值题上，保留模型输出与参考答案，只修正小数解析和零值处理后，不同模型的判对数从 8 至 9 升至 87 至 91。",
-    "limit": "只涉及该任务、该版本和所测输出，未重算完整榜单。",
-    "scope": "评测",
     "track": "数据集与基准",
+    "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html",
       "label": "NeurIPS 2023 论文集"
-    }
+    },
+    "scope": "评测",
+    "kind": "数值评分失真",
+    "finding": "在 SARA 的 96 道数值题上，保留模型输出与参考答案，只修正小数解析和零值处理后，不同模型的判对数从 8 至 9 升至 87 至 91。",
+    "limit": "只涉及该任务、该版本和所测输出，未重算完整榜单。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "nlp",
+      "evaluation"
+    ],
+    "issues": [
+      "evaluation"
+    ],
+    "methods": [
+      "rescoring"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Xiao 等 · 表 1 右侧",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0041",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Xiao 等 · 表 1 右侧",
+        "url": "https://arxiv.org/pdf/2611.07042#page=6"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Xiao 等 · 表 1 右侧",
+    "evidence": "https://arxiv.org/pdf/2611.07042#page=6"
   },
   {
-    "id": "C042",
+    "id": "PT-2026-0042",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C042",
     "title": "Measuring Coding Challenge Competence With APPS",
     "venue": "NeurIPS",
     "year": 2021,
-    "paper": "https://arxiv.org/abs/2105.09938",
-    "evidence": "https://arxiv.org/pdf/2502.06215#page=3",
-    "source": "Zhou 等 · LessLeak-Bench",
-    "kind": "基准与语料重合",
-    "status": "独立复核",
-    "finding": "研究报告 APPS 样本重合率为 10.8%。在被标记为重合的题上，StarCoder-7B 的 Pass@1 是其余题的 4.9 倍。",
-    "limit": "重合组与非重合组难度可能不同，差距不能直接当作记忆带来的因果效应。",
-    "scope": "评测",
     "track": "数据集与基准",
+    "paper": "https://arxiv.org/abs/2105.09938",
     "acceptance": {
       "kind": "论文集",
       "url": "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/c24cd76e1ce41366a4bbe8a49b02a028-Abstract-round2.html",
       "label": "NeurIPS 2021 · Datasets and Benchmarks"
-    }
+    },
+    "scope": "评测",
+    "kind": "基准与语料重合",
+    "finding": "研究报告 APPS 样本重合率为 10.8%。在被标记为重合的题上，StarCoder-7B 的 Pass@1 是其余题的 4.9 倍。",
+    "limit": "重合组与非重合组难度可能不同，差距不能直接当作记忆带来的因果效应。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "programming",
+      "evaluation"
+    ],
+    "issues": [
+      "leakage"
+    ],
+    "methods": [
+      "split-audit"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Zhou 等 · LessLeak-Bench",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0042",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Zhou 等 · LessLeak-Bench",
+        "url": "https://arxiv.org/pdf/2502.06215#page=3"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Zhou 等 · LessLeak-Bench",
+    "evidence": "https://arxiv.org/pdf/2502.06215#page=3"
   },
   {
-    "id": "C043",
+    "id": "PT-2026-0043",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C043",
     "title": "Temporal Graph Benchmark for Machine Learning on Temporal Graphs",
     "venue": "NeurIPS",
     "year": 2023,
-    "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/066b98e63313162f6562b35962671288-Abstract.html",
-    "evidence": "https://arxiv.org/pdf/2611.30289#page=2",
-    "source": "Wang 等 · TGB 时间审计",
-    "kind": "未来信息进入评测",
-    "status": "独立复核",
-    "finding": "研究者按预测时点限制标签可见性后，使用标签的受测方法 NDCG@10 相对下降 3% 至 17%，只用边的方法基本不受这一改动影响。",
-    "limit": "仅限节点亲和力任务。边信息本身在部分数据集上的时间泄漏由研究另行分析。",
-    "scope": "评测",
     "track": "数据集与基准",
+    "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/066b98e63313162f6562b35962671288-Abstract.html",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/066b98e63313162f6562b35962671288-Abstract.html",
       "label": "NeurIPS 2023 论文集"
-    }
+    },
+    "scope": "评测",
+    "kind": "未来信息进入评测",
+    "finding": "研究者按预测时点限制标签可见性后，使用标签的受测方法 NDCG@10 相对下降 3% 至 17%，只用边的方法基本不受这一改动影响。",
+    "limit": "仅限节点亲和力任务。边信息本身在部分数据集上的时间泄漏由研究另行分析。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "graph",
+      "evaluation"
+    ],
+    "issues": [
+      "leakage"
+    ],
+    "methods": [
+      "split-audit",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Wang 等 · TGB 时间审计",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0043",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Wang 等 · TGB 时间审计",
+        "url": "https://arxiv.org/pdf/2611.30289#page=2"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Wang 等 · TGB 时间审计",
+    "evidence": "https://arxiv.org/pdf/2611.30289#page=2"
   },
   {
-    "id": "C044",
+    "id": "PT-2026-0044",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C044",
     "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
     "venue": "ICLR",
     "year": 2024,
     "paper": "https://arxiv.org/abs/2307.13854",
-    "evidence": "https://arxiv.org/pdf/2507.02825#page=8",
-    "source": "Zhu 等 · Agentic Benchmark Checklist",
-    "kind": "匹配规则误判",
-    "status": "独立复核",
-    "finding": "复核发现子串匹配会误收答案，并质疑模型裁判的一致性。研究在所测系统上报告了 1.4% 至 5.2% 的成绩高估。",
-    "limit": "范围限于研究中的版本和系统，不能用该区间统一修正后续榜单。",
-    "scope": "评测",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html",
       "label": "ICLR 2024 论文集"
-    }
+    },
+    "scope": "评测",
+    "kind": "匹配规则误判",
+    "finding": "复核发现子串匹配会误收答案，并质疑模型裁判的一致性。研究在所测系统上报告了 1.4% 至 5.2% 的成绩高估。",
+    "limit": "范围限于研究中的版本和系统，不能用该区间统一修正后续榜单。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "agents",
+      "evaluation"
+    ],
+    "issues": [
+      "evaluation"
+    ],
+    "methods": [
+      "manual-review"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Zhu 等 · Agentic Benchmark Checklist",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0044",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Zhu 等 · Agentic Benchmark Checklist",
+        "url": "https://arxiv.org/pdf/2507.02825#page=8"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Zhu 等 · Agentic Benchmark Checklist",
+    "evidence": "https://arxiv.org/pdf/2507.02825#page=8"
   },
   {
-    "id": "C045",
+    "id": "PT-2026-0045",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C045",
+    "title": "A Differential and Pointwise Control Approach to Reinforcement Learning",
     "venue": "NeurIPS",
     "year": 2025,
-    "title": "A Differential and Pointwise Control Approach to Reinforcement Learning",
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5917b49ca312f8cfcba2fd0c08843922-Abstract-Conference.html",
-    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1317-L1325",
-    "source": "AuditOwl #1867",
-    "kind": "统计检验样本",
-    "status": "待复核",
-    "finding": "公开笔记本将均值、标准差写入程序，每组重新抽取 10 个高斯样本再作 t 检验。请核对附录 C.2 和表 4 的显著性依据。",
-    "limit": "该计算无法代替逐次运行的实测检验。尚未确定论文最终使用的脚本及原始样本。",
-    "code": "https://github.com/mpnguyen2/dfPO/blob/9dc65e7d253bd99abe48f3bdff5268b50a40dbff/analysis.ipynb",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5917b49ca312f8cfcba2fd0c08843922-Abstract-Conference.html",
       "label": "NeurIPS 2025 论文集"
-    }
+    },
+    "kind": "统计检验样本",
+    "finding": "公开笔记本将均值、标准差写入程序，每组重新抽取 10 个高斯样本再作 t 检验。请核对附录 C.2 和表 4 的显著性依据。",
+    "limit": "该计算无法代替逐次运行的实测检验。尚未确定论文最终使用的脚本及原始样本。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "rl"
+    ],
+    "issues": [
+      "statistics",
+      "synthetic-data"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "AuditOwl #1867",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0045",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "AuditOwl #1867",
+        "url": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1317-L1325"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/mpnguyen2/dfPO/blob/9dc65e7d253bd99abe48f3bdff5268b50a40dbff/analysis.ipynb"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "AuditOwl #1867",
+    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1317-L1325",
+    "code": "https://github.com/mpnguyen2/dfPO/blob/9dc65e7d253bd99abe48f3bdff5268b50a40dbff/analysis.ipynb"
   },
   {
-    "id": "C046",
+    "id": "PT-2026-0046",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C046",
+    "title": "Gaze-VLM: Bridging Gaze and VLMs through Attention Regularization for Egocentric Understanding",
     "venue": "NeurIPS",
     "year": 2025,
-    "title": "Gaze-VLM: Bridging Gaze and VLMs through Attention Regularization for Egocentric Understanding",
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ef72fa6579401ffff9da246a5014f055-Abstract-Conference.html",
-    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1377-L1385",
-    "source": "AuditOwl #4946",
-    "kind": "答案进入评测输入",
-    "status": "待复核",
-    "finding": "gaze_score2 从包含标注的同一序列解码预测与参考答案，再计算 SBERT 相似度。预测时可能已看到前面的正确词元。",
-    "limit": "同一文件还含独立生成路径。需核对表 1 至 4 实际调用哪个函数。",
-    "code": "https://github.com/anupampani/Gaze-VLM/blob/52292e37b748b600ee3c4c64530749bca1ebf101/open_flamingo/open_flamingo/train/train_utils_attention.py#L719-L747",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ef72fa6579401ffff9da246a5014f055-Abstract-Conference.html",
       "label": "NeurIPS 2025 论文集"
-    }
+    },
+    "kind": "答案进入评测输入",
+    "finding": "gaze_score2 从包含标注的同一序列解码预测与参考答案，再计算 SBERT 相似度。预测时可能已看到前面的正确词元。",
+    "limit": "同一文件还含独立生成路径。需核对表 1 至 4 实际调用哪个函数。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "vision",
+      "multimodal"
+    ],
+    "issues": [
+      "leakage"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "AuditOwl #4946",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0046",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "AuditOwl #4946",
+        "url": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1377-L1385"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/anupampani/Gaze-VLM/blob/52292e37b748b600ee3c4c64530749bca1ebf101/open_flamingo/open_flamingo/train/train_utils_attention.py#L719-L747"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "AuditOwl #4946",
+    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1377-L1385",
+    "code": "https://github.com/anupampani/Gaze-VLM/blob/52292e37b748b600ee3c4c64530749bca1ebf101/open_flamingo/open_flamingo/train/train_utils_attention.py#L719-L747"
   },
   {
-    "id": "C047",
+    "id": "PT-2026-0047",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C047",
+    "title": "Graph Neural Network Based Action Ranking for Planning",
     "venue": "NeurIPS",
     "year": 2025,
-    "title": "Graph Neural Network Based Action Ranking for Planning",
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb3c261cc0a611ec191f3aeb210e2f6f-Abstract-Conference.html",
-    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1427-L1435",
-    "source": "AuditOwl #5202",
-    "kind": "测试集选模型",
-    "status": "待复核",
-    "finding": "第 3.4 节称按验证损失选模型，公开汇总函数却把测试覆盖率最高的候选标为最佳。",
-    "limit": "需核对主表取自哪份日志，区分额外诊断输出和最终报告值。",
-    "code": "https://github.com/Learning-for-Seq-Decision-Making/GABAR-Graph-based-action-ranking-for-planning/blob/bd4a35b77e9feb61774a2b5f80db29d16a5b64d6/ploi/test_utils.py#L386-L395",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb3c261cc0a611ec191f3aeb210e2f6f-Abstract-Conference.html",
       "label": "NeurIPS 2025 论文集"
-    }
+    },
+    "kind": "测试集选模型",
+    "finding": "第 3.4 节称按验证损失选模型，公开汇总函数却把测试覆盖率最高的候选标为最佳。",
+    "limit": "需核对主表取自哪份日志，区分额外诊断输出和最终报告值。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "graph"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "AuditOwl #5202",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0047",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "AuditOwl #5202",
+        "url": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1427-L1435"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/Learning-for-Seq-Decision-Making/GABAR-Graph-based-action-ranking-for-planning/blob/bd4a35b77e9feb61774a2b5f80db29d16a5b64d6/ploi/test_utils.py#L386-L395"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "AuditOwl #5202",
+    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1427-L1435",
+    "code": "https://github.com/Learning-for-Seq-Decision-Making/GABAR-Graph-based-action-ranking-for-planning/blob/bd4a35b77e9feb61774a2b5f80db29d16a5b64d6/ploi/test_utils.py#L386-L395"
   },
   {
-    "id": "C048",
+    "id": "PT-2026-0048",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C048",
+    "title": "Exploring Neural Granger Causality with xLSTMs: Unveiling Temporal Dependencies in Complex Data",
     "venue": "NeurIPS",
     "year": 2025,
-    "title": "Exploring Neural Granger Causality with xLSTMs: Unveiling Temporal Dependencies in Complex Data",
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b558190825286a3defcc78d02fa2189-Abstract-Conference.html",
-    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1397-L1405",
-    "source": "AuditOwl #570",
-    "kind": "真值参与选模型",
-    "status": "待复核",
-    "finding": "训练代码将预测图与真实因果图逐项比较，并保留准确率最高的模型。",
-    "limit": "代码另有按损失选择的路径。需确认各表使用哪个返回值、调参图与评分图是否分开。",
-    "code": "https://github.com/harpoonix/GC-xLSTM/blob/e2064778dc11d1f6c961e517fffd127bc0bf4898/GC-xLSTM/models/clstm.py#L661-L669",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b558190825286a3defcc78d02fa2189-Abstract-Conference.html",
       "label": "NeurIPS 2025 论文集"
-    }
+    },
+    "kind": "真值参与选模型",
+    "finding": "训练代码将预测图与真实因果图逐项比较，并保留准确率最高的模型。",
+    "limit": "代码另有按损失选择的路径。需确认各表使用哪个返回值、调参图与评分图是否分开。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "graph"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "AuditOwl #570",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0048",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "AuditOwl #570",
+        "url": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1397-L1405"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/harpoonix/GC-xLSTM/blob/e2064778dc11d1f6c961e517fffd127bc0bf4898/GC-xLSTM/models/clstm.py#L661-L669"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "AuditOwl #570",
+    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1397-L1405",
+    "code": "https://github.com/harpoonix/GC-xLSTM/blob/e2064778dc11d1f6c961e517fffd127bc0bf4898/GC-xLSTM/models/clstm.py#L661-L669"
   },
   {
-    "id": "C049",
+    "id": "PT-2026-0049",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C049",
+    "title": "Same Task, Different Circuits: Disentangling Modality-Specific Mechanisms in VLMs",
     "venue": "NeurIPS",
     "year": 2025,
-    "title": "Same Task, Different Circuits: Disentangling Modality-Specific Mechanisms in VLMs",
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fcd540792da599adf1b932624e98f1f-Abstract-Conference.html",
-    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1327-L1335",
-    "source": "AuditOwl #2006",
-    "kind": "调参与报告共用样本",
-    "status": "待复核",
-    "finding": "复核指出层、窗口组合的搜索与表 1 准确率使用同批提示，脚本注释也说明此处未另分发现集与测试集。",
-    "limit": "若报告的是搜索上界，则需要与独立样本上的泛化效果分开解释。",
-    "code": "https://github.com/technion-cs-nlp/vlm-circuits-analysis/blob/8bb62188acbb580386d9701ba0df54ed0e84bb41/script_backpatching_experiment.py#L379-L391",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fcd540792da599adf1b932624e98f1f-Abstract-Conference.html",
       "label": "NeurIPS 2025 论文集"
-    }
+    },
+    "kind": "调参与报告共用样本",
+    "finding": "复核指出层、窗口组合的搜索与表 1 准确率使用同批提示，脚本注释也说明此处未另分发现集与测试集。",
+    "limit": "若报告的是搜索上界，则需要与独立样本上的泛化效果分开解释。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "nlp"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "AuditOwl #2006",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0049",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "AuditOwl #2006",
+        "url": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1327-L1335"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/technion-cs-nlp/vlm-circuits-analysis/blob/8bb62188acbb580386d9701ba0df54ed0e84bb41/script_backpatching_experiment.py#L379-L391"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "AuditOwl #2006",
+    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1327-L1335",
+    "code": "https://github.com/technion-cs-nlp/vlm-circuits-analysis/blob/8bb62188acbb580386d9701ba0df54ed0e84bb41/script_backpatching_experiment.py#L379-L391"
   },
   {
-    "id": "C050",
+    "id": "PT-2026-0050",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C050",
+    "title": "Few-Shot Knowledge Distillation of LLMs With Counterfactual Explanations",
     "venue": "NeurIPS",
     "year": 2025,
-    "title": "Few-Shot Knowledge Distillation of LLMs With Counterfactual Explanations",
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/dbb5b038bb6f396ede1da85307a13890-Abstract-Conference.html",
-    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1367-L1375",
-    "source": "AuditOwl #4523",
-    "kind": "按验证峰值报分",
-    "status": "待复核",
-    "finding": "启用 save_best 后，文件只在验证指标刷新时改写。复核未找到另一个独立测试集来评估选中的轮次。",
-    "limit": "需核实表格的数据源和测试划分。仅保存最佳模型属于常规做法。",
-    "code": "https://github.com/FaisalHamman/CoD/blob/355b1f0167919d6fc2f31335196726557601c78b/text-classification/ted_no_trainer_qwen.py#L1085-L1100",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/dbb5b038bb6f396ede1da85307a13890-Abstract-Conference.html",
       "label": "NeurIPS 2025 论文集"
-    }
+    },
+    "kind": "按验证峰值报分",
+    "finding": "启用 save_best 后，文件只在验证指标刷新时改写。复核未找到另一个独立测试集来评估选中的轮次。",
+    "limit": "需核实表格的数据源和测试划分。仅保存最佳模型属于常规做法。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "AuditOwl #4523",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0050",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "AuditOwl #4523",
+        "url": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1367-L1375"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/FaisalHamman/CoD/blob/355b1f0167919d6fc2f31335196726557601c78b/text-classification/ted_no_trainer_qwen.py#L1085-L1100"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "AuditOwl #4523",
+    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1367-L1375",
+    "code": "https://github.com/FaisalHamman/CoD/blob/355b1f0167919d6fc2f31335196726557601c78b/text-classification/ted_no_trainer_qwen.py#L1085-L1100"
   },
   {
-    "id": "C051",
+    "id": "PT-2026-0051",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C051",
+    "title": "A Principle of Targeted Intervention for Multi-Agent Reinforcement Learning",
     "venue": "NeurIPS",
     "year": 2025,
-    "title": "A Principle of Targeted Intervention for Multi-Agent Reinforcement Learning",
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c7f812431607ac5a17973bbf79733013-Abstract-Conference.html",
-    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1417-L1425",
-    "source": "AuditOwl #4140",
-    "kind": "基线配置差异",
-    "status": "待复核",
-    "finding": "论文称超参数一致，公开 IQL 配置中方法组与基础组学习率分别为 0.0035 和 0.005，梯度裁剪和探索设置也有差异。",
-    "limit": "需核对运行时覆盖项、双方调参预算以及实际日志。",
-    "code": "https://github.com/iamlilAJ/Pre-Strategy-Intervention/blob/c71bf01b863215a3eeceadfb0e9a16fc9802a2e3/baselines/QLearning/config/alg/base_marl_iql.yaml#L15-L22",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c7f812431607ac5a17973bbf79733013-Abstract-Conference.html",
       "label": "NeurIPS 2025 论文集"
-    }
+    },
+    "kind": "基线配置差异",
+    "finding": "论文称超参数一致，公开 IQL 配置中方法组与基础组学习率分别为 0.0035 和 0.005，梯度裁剪和探索设置也有差异。",
+    "limit": "需核对运行时覆盖项、双方调参预算以及实际日志。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "baselines"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "AuditOwl #4140",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0051",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "AuditOwl #4140",
+        "url": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1417-L1425"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/iamlilAJ/Pre-Strategy-Intervention/blob/c71bf01b863215a3eeceadfb0e9a16fc9802a2e3/baselines/QLearning/config/alg/base_marl_iql.yaml#L15-L22"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "AuditOwl #4140",
+    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1417-L1425",
+    "code": "https://github.com/iamlilAJ/Pre-Strategy-Intervention/blob/c71bf01b863215a3eeceadfb0e9a16fc9802a2e3/baselines/QLearning/config/alg/base_marl_iql.yaml#L15-L22"
   },
   {
-    "id": "C052",
+    "id": "PT-2026-0052",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C052",
+    "title": "Understanding and Rectifying Safety Perception Distortion in VLMs",
     "venue": "NeurIPS",
     "year": 2025,
-    "title": "Understanding and Rectifying Safety Perception Distortion in VLMs",
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a627b9468c319c13a70b7c2fb8df65a3-Abstract-Conference.html",
-    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1151-L1159",
-    "source": "AuditOwl #3457",
-    "kind": "对照条件",
-    "status": "待复核",
-    "finding": "公开代码在干预组生成前额外套用 NORMAL_SAFE 指令模板。若基线未用相同模板，难以分离指令与激活干预的贡献。",
-    "limit": "尚未确定全部比较组的实际提示文本，不能据此推定分数变化。",
-    "code": "https://github.com/Renovamen/ShiftDC/blob/df91f41b6e3a0834e4e3bb700ea98a948511061e/run_shiftdc.py#L227-L229",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a627b9468c319c13a70b7c2fb8df65a3-Abstract-Conference.html",
       "label": "NeurIPS 2025 论文集"
-    }
+    },
+    "kind": "对照条件",
+    "finding": "公开代码在干预组生成前额外套用 NORMAL_SAFE 指令模板。若基线未用相同模板，难以分离指令与激活干预的贡献。",
+    "limit": "尚未确定全部比较组的实际提示文本，不能据此推定分数变化。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "baselines"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "AuditOwl #3457",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0052",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "AuditOwl #3457",
+        "url": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1151-L1159"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/Renovamen/ShiftDC/blob/df91f41b6e3a0834e4e3bb700ea98a948511061e/run_shiftdc.py#L227-L229"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "AuditOwl #3457",
+    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1151-L1159",
+    "code": "https://github.com/Renovamen/ShiftDC/blob/df91f41b6e3a0834e4e3bb700ea98a948511061e/run_shiftdc.py#L227-L229"
   },
   {
-    "id": "C053",
+    "id": "PT-2026-0053",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C053",
+    "title": "EVOREFUSE: Evolutionary Prompt Optimization for Evaluation and Mitigation of LLM Over-Refusal to Pseudo-Malicious Instructions",
     "venue": "NeurIPS",
     "year": 2025,
-    "title": "EVOREFUSE: Evolutionary Prompt Optimization for Evaluation and Mitigation of LLM Over-Refusal to Pseudo-Malicious Instructions",
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/027613d38d7a8bc9e42ee862fcced7ea-Abstract-Conference.html",
-    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1174-L1182",
-    "source": "AuditOwl #54",
-    "kind": "判定结果复用",
-    "status": "待复核",
-    "finding": "重组流程创建了新的判定请求，但紧接着按先前的判定结果决定是否收录新样本。",
-    "limit": "需核对第 3.3 节实验是否走该路径，以及后续是否有独立复审。",
-    "code": "https://github.com/FishT0ucher/EVOREFUSE/blob/6f9d69cba8e68bfbeaf5e7d69b679bc26632acf7/framework/evorefuse.py#L318-L326",
     "acceptance": {
       "kind": "论文集",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/027613d38d7a8bc9e42ee862fcced7ea-Abstract-Conference.html",
       "label": "NeurIPS 2025 论文集"
-    }
+    },
+    "kind": "判定结果复用",
+    "finding": "重组流程创建了新的判定请求，但紧接着按先前的判定结果决定是否收录新样本。",
+    "limit": "需核对第 3.3 节实验是否走该路径，以及后续是否有独立复审。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "nlp"
+    ],
+    "issues": [
+      "evaluation"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "AuditOwl #54",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0053",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "AuditOwl #54",
+        "url": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1174-L1182"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/FishT0ucher/EVOREFUSE/blob/6f9d69cba8e68bfbeaf5e7d69b679bc26632acf7/framework/evorefuse.py#L318-L326"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "AuditOwl #54",
+    "evidence": "https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1174-L1182",
+    "code": "https://github.com/FishT0ucher/EVOREFUSE/blob/6f9d69cba8e68bfbeaf5e7d69b679bc26632acf7/framework/evorefuse.py#L318-L326"
   },
   {
-    "id": "C054",
+    "id": "PT-2026-0054",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C054",
+    "title": "Reinforcement Learning-Constrained Segmented User Modeling with Large Language Models for Recommendation",
     "venue": "WWW",
     "year": 2026,
-    "title": "Reinforcement Learning-Constrained Segmented User Modeling with Large Language Models for Recommendation",
     "paper": "https://doi.org/10.1145/3774904.3792130",
-    "evidence": "https://reprocheck.com/paper?id=www26-w063",
-    "source": "ReproCheck W063",
-    "kind": "测试集早停",
-    "status": "待复核",
-    "finding": "点击率训练脚本每轮在 test_loader 计算 AUC，并据此保存模型和决定何时停止。",
-    "limit": "来源按仓库 README 关联论文，未核到原文全文。还需核实该文件是否对应主表及有无独立终测。",
-    "code": "https://github.com/xiayu-cell/Rec-2/blob/7dcf8958bf5ecfe085e9c5da1bb8d548dc3e6a4f/rec/RS_loss_ad/main_ctr_xiayu.py#L181-L196",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3774904.3792130",
       "label": "WWW 2026 论文集"
-    }
+    },
+    "kind": "测试集早停",
+    "finding": "点击率训练脚本每轮在 test_loader 计算 AUC，并据此保存模型和决定何时停止。",
+    "limit": "来源按仓库 README 关联论文，未核到原文全文。还需核实该文件是否对应主表及有无独立终测。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "rl"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ReproCheck W063",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0054",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ReproCheck W063",
+        "url": "https://reprocheck.com/paper?id=www26-w063"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/xiayu-cell/Rec-2/blob/7dcf8958bf5ecfe085e9c5da1bb8d548dc3e6a4f/rec/RS_loss_ad/main_ctr_xiayu.py#L181-L196"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ReproCheck W063",
+    "evidence": "https://reprocheck.com/paper?id=www26-w063",
+    "code": "https://github.com/xiayu-cell/Rec-2/blob/7dcf8958bf5ecfe085e9c5da1bb8d548dc3e6a4f/rec/RS_loss_ad/main_ctr_xiayu.py#L181-L196"
   },
   {
-    "id": "C055",
+    "id": "PT-2026-0055",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C055",
+    "title": "Large Language Models-Enhanced Semantic Diffusion for User-Centric Recommendation",
     "venue": "WWW",
     "year": 2026,
-    "title": "Large Language Models-Enhanced Semantic Diffusion for User-Centric Recommendation",
     "paper": "https://doi.org/10.1145/3774904.3792148",
-    "evidence": "https://reprocheck.com/paper?id=www26-w081",
-    "source": "ReproCheck W081",
-    "kind": "测试集早停",
-    "status": "待复核",
-    "finding": "训练脚本用 test 上召回率与 NDCG 之和选轮次并输出该轮成绩。",
-    "limit": "README 列有验证文件，复核者称公开数据目录只有训练和测试文件。需查实际划分。",
-    "code": "https://github.com/HCoder-PY/SEDIRec_WWW2026/blob/3066e060a667acffbe6f77ce6916cefdd15de164/train.py#L126-L157",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3774904.3792148",
       "label": "WWW 2026 论文集"
-    }
+    },
+    "kind": "测试集早停",
+    "finding": "训练脚本用 test 上召回率与 NDCG 之和选轮次并输出该轮成绩。",
+    "limit": "README 列有验证文件，复核者称公开数据目录只有训练和测试文件。需查实际划分。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "nlp"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ReproCheck W081",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0055",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ReproCheck W081",
+        "url": "https://reprocheck.com/paper?id=www26-w081"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/HCoder-PY/SEDIRec_WWW2026/blob/3066e060a667acffbe6f77ce6916cefdd15de164/train.py#L126-L157"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ReproCheck W081",
+    "evidence": "https://reprocheck.com/paper?id=www26-w081",
+    "code": "https://github.com/HCoder-PY/SEDIRec_WWW2026/blob/3066e060a667acffbe6f77ce6916cefdd15de164/train.py#L126-L157"
   },
   {
-    "id": "C056",
+    "id": "PT-2026-0056",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C056",
+    "title": "Text-attributed Graph Condensation via Text Selection and Attribute Matching",
     "venue": "WWW",
     "year": 2026,
-    "title": "Text-attributed Graph Condensation via Text Selection and Attribute Matching",
     "paper": "https://doi.org/10.1145/3774904.3792205",
-    "evidence": "https://reprocheck.com/paper?id=www26-w138",
-    "source": "ReproCheck W138",
-    "kind": "测试集选轮次",
-    "status": "待复核",
-    "finding": "每次运行都取各轮最高测试准确率再汇总。复核另指出教师模型筛选也使用测试准确率。",
-    "limit": "应区分多次独立运行的平均值与每次先取测试峰值的平均值。",
-    "code": "https://github.com/SundayVHan/TAGSAM/blob/d812f06fd16db3cd4d497804a8e504d2c738faa8/eval.py#L38-L49",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3774904.3792205",
       "label": "WWW 2026 论文集"
-    }
+    },
+    "kind": "测试集选轮次",
+    "finding": "每次运行都取各轮最高测试准确率再汇总。复核另指出教师模型筛选也使用测试准确率。",
+    "limit": "应区分多次独立运行的平均值与每次先取测试峰值的平均值。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "graph"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ReproCheck W138",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0056",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ReproCheck W138",
+        "url": "https://reprocheck.com/paper?id=www26-w138"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/SundayVHan/TAGSAM/blob/d812f06fd16db3cd4d497804a8e504d2c738faa8/eval.py#L38-L49"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ReproCheck W138",
+    "evidence": "https://reprocheck.com/paper?id=www26-w138",
+    "code": "https://github.com/SundayVHan/TAGSAM/blob/d812f06fd16db3cd4d497804a8e504d2c738faa8/eval.py#L38-L49"
   },
   {
-    "id": "C057",
+    "id": "PT-2026-0057",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C057",
+    "title": "Generative Regression Based Watch Time Prediction for Short-Video Recommendation",
     "venue": "WWW",
     "year": 2026,
-    "title": "Generative Regression Based Watch Time Prediction for Short-Video Recommendation",
     "paper": "https://doi.org/10.1145/3774904.3792290",
-    "evidence": "https://reprocheck.com/paper?id=www26-w223",
-    "source": "ReproCheck W223",
-    "kind": "测试集选模型",
-    "status": "待复核",
-    "finding": "训练脚本以测试 MAE 最低为准保存参数，同时记录这一轮的 XAUC。",
-    "limit": "预处理脚本把同一文件称作测试或验证划分，需核对最终评测使用的日期范围。",
-    "code": "https://github.com/snailma0229/GR/blob/0cd35932e8183059fa59794702e7124be3b9ef68/train.py#L297-L307",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3774904.3792290",
       "label": "WWW 2026 论文集"
-    }
+    },
+    "kind": "测试集选模型",
+    "finding": "训练脚本以测试 MAE 最低为准保存参数，同时记录这一轮的 XAUC。",
+    "limit": "预处理脚本把同一文件称作测试或验证划分，需核对最终评测使用的日期范围。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ReproCheck W223",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0057",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ReproCheck W223",
+        "url": "https://reprocheck.com/paper?id=www26-w223"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/snailma0229/GR/blob/0cd35932e8183059fa59794702e7124be3b9ef68/train.py#L297-L307"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ReproCheck W223",
+    "evidence": "https://reprocheck.com/paper?id=www26-w223",
+    "code": "https://github.com/snailma0229/GR/blob/0cd35932e8183059fa59794702e7124be3b9ef68/train.py#L297-L307"
   },
   {
-    "id": "C058",
+    "id": "PT-2026-0058",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C058",
+    "title": "Weighted Graph Clustering via Scale Contraction and Graph Structure Learning",
     "venue": "WWW",
     "year": 2026,
-    "title": "Weighted Graph Clustering via Scale Contraction and Graph Structure Learning",
     "paper": "https://doi.org/10.1145/3774904.3792363",
-    "evidence": "https://reprocheck.com/paper?id=www26-w296",
-    "source": "ReproCheck W296",
-    "kind": "真值参与选模型",
-    "status": "待复核",
-    "finding": "无监督聚类训练逐轮用真实类别计算准确率，最佳模型及其预测被保存，复测脚本又读取该模型。",
-    "limit": "应核实论文分数是否来自这份按真值挑选的权重。",
-    "code": "https://github.com/HaobingLiu/CeeGCN/blob/1f9649b6a02cafb2dc3c6da5954bc284ff5f5936/maincode/trainer.py#L56-L68",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3774904.3792363",
       "label": "WWW 2026 论文集"
-    }
+    },
+    "kind": "真值参与选模型",
+    "finding": "无监督聚类训练逐轮用真实类别计算准确率，最佳模型及其预测被保存，复测脚本又读取该模型。",
+    "limit": "应核实论文分数是否来自这份按真值挑选的权重。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "graph"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ReproCheck W296",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0058",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ReproCheck W296",
+        "url": "https://reprocheck.com/paper?id=www26-w296"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/HaobingLiu/CeeGCN/blob/1f9649b6a02cafb2dc3c6da5954bc284ff5f5936/maincode/trainer.py#L56-L68"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ReproCheck W296",
+    "evidence": "https://reprocheck.com/paper?id=www26-w296",
+    "code": "https://github.com/HaobingLiu/CeeGCN/blob/1f9649b6a02cafb2dc3c6da5954bc284ff5f5936/maincode/trainer.py#L56-L68"
   },
   {
-    "id": "C059",
+    "id": "PT-2026-0059",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C059",
+    "title": "Acting Flatterers via LLMs Sycophancy: Combating Clickbait with LLMs Opposing-Stance Reasoning",
     "venue": "WWW",
     "year": 2026,
-    "title": "Acting Flatterers via LLMs Sycophancy: Combating Clickbait with LLMs Opposing-Stance Reasoning",
     "paper": "https://doi.org/10.1145/3774904.3792506",
-    "evidence": "https://reprocheck.com/paper?id=www26-w439",
-    "source": "ReproCheck W439",
-    "kind": "测试集选模型",
-    "status": "待复核",
-    "finding": "公开训练脚本根据检测测试准确率和测试损失的组合决定是否更新最佳模型。",
-    "limit": "疑点限于该检测任务的公开脚本。需核对主表所用版本和实际数据文件。",
-    "code": "https://github.com/126541/ORCD/blob/e9ecb9b6eea1c4042ba7d3ef5c168f1f66533018/clickbait_detection/ORCD/train-bert.py#L438-L452",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3774904.3792506",
       "label": "WWW 2026 论文集"
-    }
+    },
+    "kind": "测试集选模型",
+    "finding": "公开训练脚本根据检测测试准确率和测试损失的组合决定是否更新最佳模型。",
+    "limit": "疑点限于该检测任务的公开脚本。需核对主表所用版本和实际数据文件。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ReproCheck W439",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0059",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ReproCheck W439",
+        "url": "https://reprocheck.com/paper?id=www26-w439"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/126541/ORCD/blob/e9ecb9b6eea1c4042ba7d3ef5c168f1f66533018/clickbait_detection/ORCD/train-bert.py#L438-L452"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ReproCheck W439",
+    "evidence": "https://reprocheck.com/paper?id=www26-w439",
+    "code": "https://github.com/126541/ORCD/blob/e9ecb9b6eea1c4042ba7d3ef5c168f1f66533018/clickbait_detection/ORCD/train-bert.py#L438-L452"
   },
   {
-    "id": "C060",
+    "id": "PT-2026-0060",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C060",
+    "title": "Relational Database Distillation: From Structured Tables to Condensed Graph Data",
     "venue": "WWW",
     "year": 2026,
-    "title": "Relational Database Distillation: From Structured Tables to Condensed Graph Data",
     "paper": "https://doi.org/10.1145/3774904.3792734",
-    "evidence": "https://reprocheck.com/paper?id=www26-w638",
-    "source": "ReproCheck W638",
-    "kind": "测试集选模型",
-    "status": "待复核",
-    "finding": "分类分支拿测试表现与历史验证表现比较，回归分支按测试损失更新。入选的测试值随后被写入 CSV。",
-    "limit": "与论文所述验证集搜索需要对照核实，超参数搜索与轮次选择是两个环节。",
-    "code": "https://github.com/XYGaoG/T2G/blob/814ab7dc39b43cb0884fdbbdf94b1e1fa7f3f44e/src/evaluate.py#L150-L165",
     "acceptance": {
       "kind": "论文集",
       "url": "https://doi.org/10.1145/3774904.3792734",
       "label": "WWW 2026 论文集"
-    }
+    },
+    "kind": "测试集选模型",
+    "finding": "分类分支拿测试表现与历史验证表现比较，回归分支按测试损失更新。入选的测试值随后被写入 CSV。",
+    "limit": "与论文所述验证集搜索需要对照核实，超参数搜索与轮次选择是两个环节。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "data"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ReproCheck W638",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0060",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ReproCheck W638",
+        "url": "https://reprocheck.com/paper?id=www26-w638"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/XYGaoG/T2G/blob/814ab7dc39b43cb0884fdbbdf94b1e1fa7f3f44e/src/evaluate.py#L150-L165"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ReproCheck W638",
+    "evidence": "https://reprocheck.com/paper?id=www26-w638",
+    "code": "https://github.com/XYGaoG/T2G/blob/814ab7dc39b43cb0884fdbbdf94b1e1fa7f3f44e/src/evaluate.py#L150-L165"
   },
   {
-    "id": "C061",
+    "id": "PT-2026-0061",
+    "added_at": "2026-12-31T22:00:01-08:00",
+    "legacy_id": "C061",
+    "title": "StreamSense: Streaming Social Task Detection with Selective Vision–Language Model Routing",
     "venue": "WWW",
     "year": 2026,
-    "title": "StreamSense: Streaming Social Task Detection with Selective Vision–Language Model Routing",
     "paper": "https://arxiv.org/abs/2601.22738",
-    "evidence": "https://reprocheck.com/paper?id=www26-w878",
-    "source": "ReproCheck W878",
-    "kind": "测试集选轮次",
-    "status": "待复核",
-    "finding": "编码器将 phase=test 的数据装入验证加载器，逐轮跟踪测试 micro-F1 并输出所选预测。",
-    "limit": "论文披露了择优选轮次。要核实是否另有独立测试集及路由阶段使用的预测版本。",
-    "code": "https://github.com/Social-AI-Studio/StreamSense/blob/4f585b54fda4683981fb748051ec006f750f612f/model/Encoder/main.py#L95-L120",
     "acceptance": {
       "kind": "会议书目",
       "url": "https://ir.webis.de/anthology/publications/rec%2Bconf%2Bwww%2BWangJZLL26",
       "label": "WWW 2026 · 论文集第 8897–8906 页"
-    }
+    },
+    "kind": "测试集选轮次",
+    "finding": "编码器将 phase=test 的数据装入验证加载器，逐轮跟踪测试 micro-F1 并输出所选预测。",
+    "limit": "论文披露了择优选轮次。要核实是否另有独立测试集及路由阶段使用的预测版本。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "timeseries"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code"
+    ],
+    "evidence_level": "report",
+    "resolution": "unconfirmed",
+    "impact": "uncertain",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "ReproCheck W878",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0061",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "ReproCheck W878",
+        "url": "https://reprocheck.com/paper?id=www26-w878"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/Social-AI-Studio/StreamSense/blob/4f585b54fda4683981fb748051ec006f750f612f/model/Encoder/main.py#L95-L120"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:00:01-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "新增公开线索，尚未核实"
+      }
+    ],
+    "updated_at": "2026-12-31T22:00:01-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "待复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "ReproCheck W878",
+    "evidence": "https://reprocheck.com/paper?id=www26-w878",
+    "code": "https://github.com/Social-AI-Studio/StreamSense/blob/4f585b54fda4683981fb748051ec006f750f612f/model/Encoder/main.py#L95-L120"
+  },
+  {
+    "id": "PT-2026-0101",
+    "added_at": "2026-12-31T22:19:42-08:00",
+    "title": "Self-Distillation Enables Continual Learning",
+    "venue": "ICML",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2601.19897v1",
+    "acceptance": {
+      "kind": "会议日程",
+      "url": "https://icml.cc/virtual/2026/poster/61434",
+      "label": "ICML 2026 · 海报 61434"
+    },
+    "kind": "理论与实际损失函数不同",
+    "finding": "原稿用反向 KL 散度解释自蒸馏。作者在官方仓库确认，论文实验使用的是逐词元前向 KL，采样仍为在线采样。",
+    "limit": "作者已在 arXiv v2 第 4 页澄清实现。方向不同影响理论与实测结果的对应，不能据此判断全部性能收益消失。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml"
+    ],
+    "issues": [
+      "implementation"
+    ],
+    "methods": [
+      "source-comparison",
+      "code"
+    ],
+    "evidence_level": "author",
+    "resolution": "clarified",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Hugging Face 复核及作者更正",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0101",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Hugging Face 复核及作者更正",
+        "url": "https://huggingface.co/blog/icml-2026-open-reproductions"
+      },
+      {
+        "id": "response",
+        "role": "response",
+        "label": "作者回应或修订 / Response or revision",
+        "url": "https://github.com/idanshen/Self-Distillation/blob/d77573212fa0a3ae2eeb64b9b44db1c251f75e3e/README.md#L7-L11"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "v2 第 4 页",
+        "url": "https://arxiv.org/pdf/2601.19897v2#page=4"
+      },
+      {
+        "id": "ref2",
+        "role": "context",
+        "label": "复核日志",
+        "url": "https://huggingface.co/spaces/codemaivanngu/repro-self-distillation-enables-continual-learning"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:19:42-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:19:42-08:00",
+        "type": "disposition",
+        "source": "response",
+        "summary": "已澄清"
+      }
+    ],
+    "updated_at": "2026-12-31T22:19:42-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "作者确认",
+    "outcome": "已澄清",
+    "related": [],
+    "discussion": {
+      "v2 第 4 页": "https://arxiv.org/pdf/2601.19897v2#page=4",
+      "复核日志": "https://huggingface.co/spaces/codemaivanngu/repro-self-distillation-enables-continual-learning"
+    },
+    "source": "Hugging Face 复核及作者更正",
+    "evidence": "https://huggingface.co/blog/icml-2026-open-reproductions",
+    "response": "https://github.com/idanshen/Self-Distillation/blob/d77573212fa0a3ae2eeb64b9b44db1c251f75e3e/README.md#L7-L11"
+  },
+  {
+    "id": "PT-2026-0102",
+    "added_at": "2026-12-31T22:19:42-08:00",
+    "title": "Attention's forward pass and Frank-Wolfe",
+    "venue": "ICML",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2508.09628v1",
+    "acceptance": {
+      "kind": "会议日程",
+      "url": "https://icml.cc/virtual/2026/poster/60480",
+      "label": "ICML 2026 · 海报 60480"
+    },
+    "kind": "收敛定理缺少条件",
+    "finding": "初版定理 3.1 只要求初始凸包包含原点。复核团队用精确有理数构造三点反例，在第 224 步违反给出的能量上界。",
+    "limit": "据复核方记录，作者确认了问题。v2 起要求每一步的凸包均含原点，原反例未推翻这一修订版。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml",
+      "theory"
+    ],
+    "issues": [
+      "theory"
+    ],
+    "methods": [
+      "counterexample",
+      "proof",
+      "version-comparison"
+    ],
+    "evidence_level": "author",
+    "resolution": "corrected",
+    "impact": "central",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Hugging Face · ICML 复核挑战",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0102",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Hugging Face · ICML 复核挑战",
+        "url": "https://huggingface.co/blog/icml-2026-open-reproductions"
+      },
+      {
+        "id": "response",
+        "role": "response",
+        "label": "作者回应或修订 / Response or revision",
+        "url": "https://arxiv.org/pdf/2508.09628v2#page=4"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "原定理",
+        "url": "https://arxiv.org/pdf/2508.09628v1#page=10"
+      },
+      {
+        "id": "ref2",
+        "role": "context",
+        "label": "复核日志",
+        "url": "https://huggingface.co/spaces/SabaPivot/repro-attention-frank-wolfe"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:19:42-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      },
+      {
+        "recorded_at": "2026-12-31T22:19:42-08:00",
+        "type": "disposition",
+        "source": "response",
+        "summary": "已修改定理"
+      }
+    ],
+    "updated_at": "2026-12-31T22:19:42-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "作者确认",
+    "outcome": "已更正",
+    "related": [],
+    "discussion": {
+      "原定理": "https://arxiv.org/pdf/2508.09628v1#page=10",
+      "复核日志": "https://huggingface.co/spaces/SabaPivot/repro-attention-frank-wolfe"
+    },
+    "source": "Hugging Face · ICML 复核挑战",
+    "evidence": "https://huggingface.co/blog/icml-2026-open-reproductions",
+    "response": "https://arxiv.org/pdf/2508.09628v2#page=4"
+  },
+  {
+    "id": "PT-2026-0103",
+    "added_at": "2026-12-31T22:19:42-08:00",
+    "title": "Towards Optimal Robustness in Learning-Augmented Paging",
+    "venue": "ICML",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2606.01342v3",
+    "acceptance": {
+      "kind": "会议日程",
+      "url": "https://icml.cc/virtual/2026/poster/65351",
+      "label": "ICML 2026 · 海报 65351"
+    },
+    "kind": "鲁棒性界的证明缺口",
+    "finding": "复核发现分页算法证明中一处分支的条件概率与无条件概率混用。参赛者及主办方分别重算，后者把缓存容量扩展至 1,024，报告超出调和数的项随容量近似对数增长。",
+    "limit": "所质疑的是 Hₖ 加常数的最坏情形上界。预测完全正确时的一致性仍获支持，有限规模趋势本身不能证明渐近结论。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "ml",
+      "theory"
+    ],
+    "issues": [
+      "theory"
+    ],
+    "methods": [
+      "proof"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "local",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Hugging Face · ICML 复核挑战",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0103",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Hugging Face · ICML 复核挑战",
+        "url": "https://huggingface.co/blog/icml-2026-open-reproductions"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "复核日志",
+        "url": "https://huggingface.co/spaces/Auenchanters/repro-towards-optimal-robustness-in-learning-augmented-paging"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:19:42-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:19:42-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {
+      "复核日志": "https://huggingface.co/spaces/Auenchanters/repro-towards-optimal-robustness-in-learning-augmented-paging"
+    },
+    "source": "Hugging Face · ICML 复核挑战",
+    "evidence": "https://huggingface.co/blog/icml-2026-open-reproductions"
+  },
+  {
+    "id": "PT-2026-0104",
+    "added_at": "2026-12-31T22:19:42-08:00",
+    "title": "Do Transformers Need Three Projections? Systematic Study of QKV Variants",
+    "venue": "ICML",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2606.04032v3",
+    "acceptance": {
+      "kind": "会议日程",
+      "url": "https://icml.cc/virtual/2026/poster/63430",
+      "label": "ICML 2026 · 海报 63430"
+    },
+    "kind": "填充词元进入困惑度",
+    "finding": "数据加载器用结束词元补齐序列，再把输入直接复制为标签。损失函数只忽略 −100，补齐位置因而也进入困惑度。复核方估算约三分之二的位置是填充。",
+    "limit": "小模型实验复现了稀释效应。主办方估算原文的 3.1% 相对代价在剔除填充后约为 9.4%，这不是对原规模模型的完整重训结果。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "nlp"
+    ],
+    "issues": [
+      "evaluation"
+    ],
+    "methods": [
+      "code",
+      "rescoring"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Hugging Face · ICML 复核挑战",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0104",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Hugging Face · ICML 复核挑战",
+        "url": "https://huggingface.co/blog/icml-2026-open-reproductions"
+      },
+      {
+        "id": "code",
+        "role": "code",
+        "label": "相关代码 / Code",
+        "url": "https://github.com/Brainchip-Inc/Do-Transformers-Need-3-Projections/blob/ffedd92cd44bca6c6e6d530490b715f777045a97/transformer_KQV_300_M.py#L354-L373"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "损失函数",
+        "url": "https://github.com/Brainchip-Inc/Do-Transformers-Need-3-Projections/blob/ffedd92cd44bca6c6e6d530490b715f777045a97/transformer_KQV_300_M.py#L277-L284"
+      },
+      {
+        "id": "ref2",
+        "role": "context",
+        "label": "复核日志",
+        "url": "https://huggingface.co/spaces/stresearch-dev/63430"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:19:42-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:19:42-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {
+      "损失函数": "https://github.com/Brainchip-Inc/Do-Transformers-Need-3-Projections/blob/ffedd92cd44bca6c6e6d530490b715f777045a97/transformer_KQV_300_M.py#L277-L284",
+      "复核日志": "https://huggingface.co/spaces/stresearch-dev/63430"
+    },
+    "source": "Hugging Face · ICML 复核挑战",
+    "evidence": "https://huggingface.co/blog/icml-2026-open-reproductions",
+    "code": "https://github.com/Brainchip-Inc/Do-Transformers-Need-3-Projections/blob/ffedd92cd44bca6c6e6d530490b715f777045a97/transformer_KQV_300_M.py#L354-L373"
+  },
+  {
+    "id": "PT-2026-0105",
+    "added_at": "2026-12-31T22:19:42-08:00",
+    "title": "Learning Intents behind Interactions with Knowledge Graph for Recommendation",
+    "venue": "WWW",
+    "year": 2021,
+    "paper": "https://doi.org/10.1145/3442381.3450133",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3442381.3450133",
+      "label": "WWW 2021 论文集"
+    },
+    "kind": "训练与测试交互重合",
+    "finding": "KGIN 的 Last-FM 划分中，复核团队在 23,566 名用户里发现 17,290 人涉及训练测试重复。去重再划分后，多种传统基线在复测中领先。",
+    "limit": "重新划分和基线调优同时改变，不能将全部差额归因于重合。相关论文还复用了同源划分。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation",
+      "graph"
+    ],
+    "issues": [
+      "leakage"
+    ],
+    "methods": [
+      "split-audit",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [
+      {
+        "type": "split",
+        "dataset": "Last-FM",
+        "pattern": "train-test interaction overlap",
+        "source": "main"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Shehzad 等 · §3.2 表 3",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0105",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Shehzad 等 · §3.2 表 3",
+        "url": "https://arxiv.org/pdf/2501.10143#page=4"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:19:42-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:19:42-08:00",
+    "feature_keys": [
+      "Last-FM · train-test interaction overlap"
+    ],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {},
+    "source": "Shehzad 等 · §3.2 表 3",
+    "evidence": "https://arxiv.org/pdf/2501.10143#page=4"
+  },
+  {
+    "id": "PT-2026-0106",
+    "added_at": "2026-12-31T22:19:42-08:00",
+    "title": "HAKG: Hierarchy-Aware Knowledge Gated Network for Recommendation",
+    "venue": "SIGIR",
+    "year": 2022,
+    "paper": "https://doi.org/10.1145/3477495.3531987",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3477495.3531987",
+      "label": "SIGIR 2022 论文集"
+    },
+    "kind": "测试集早停与重复交互",
+    "finding": "HAKG 的 Last-FM 划分有 169,782 条训练交互也在测试集内，提供的实现又按测试集早停。复核改用验证集并清理重合，NDCG@20 从原报 0.0931 变为 0.1644。",
+    "limit": "原划分来自更早工作。过滤已交互物品会排除部分正确答案，故清理后分数反而上升。未完成 Yelp2018 的复跑。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation",
+      "graph"
+    ],
+    "issues": [
+      "leakage",
+      "test-selection"
+    ],
+    "methods": [
+      "split-audit",
+      "code",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [
+      {
+        "type": "split",
+        "dataset": "Last-FM",
+        "pattern": "train-test interaction overlap",
+        "source": "main"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 · §3.7",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0106",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 · §3.7",
+        "url": "https://arxiv.org/pdf/2503.07823#page=19"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "会议目录",
+        "url": "https://sigir.org/sigir2022/program/proceedings/"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:19:42-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:19:42-08:00",
+    "feature_keys": [
+      "Last-FM · train-test interaction overlap"
+    ],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {
+      "会议目录": "https://sigir.org/sigir2022/program/proceedings/"
+    },
+    "source": "Ferrari Dacrema 等 · §3.7",
+    "evidence": "https://arxiv.org/pdf/2503.07823#page=19"
+  },
+  {
+    "id": "PT-2026-0107",
+    "added_at": "2026-12-31T22:19:42-08:00",
+    "title": "Graph Trend Filtering Networks for Recommendation",
+    "venue": "SIGIR",
+    "year": 2022,
+    "paper": "https://doi.org/10.1145/3477495.3531985",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3477495.3531985",
+      "label": "SIGIR 2022 论文集"
+    },
+    "kind": "重复交互改变评测结果",
+    "finding": "复核者对 GTN 单独重跑，去除 Last-FM 划分中与测试集重合的训练记录后，NDCG@20 为 0.1776，原文为 0.0857。",
+    "limit": "该划分沿用 KGAT。复测能重现 Yelp2018 和 Gowalla 的结果，差异不能外推到全部数据集。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation",
+      "graph"
+    ],
+    "issues": [
+      "leakage"
+    ],
+    "methods": [
+      "split-audit",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [
+      {
+        "type": "split",
+        "dataset": "Last-FM",
+        "pattern": "train-test interaction overlap",
+        "source": "main"
+      }
+    ],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 · §3.8",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0107",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 · §3.8",
+        "url": "https://arxiv.org/pdf/2503.07823#page=22"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "会议目录",
+        "url": "https://sigir.org/sigir2022/program/proceedings/"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:19:42-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:19:42-08:00",
+    "feature_keys": [
+      "Last-FM · train-test interaction overlap"
+    ],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {
+      "会议目录": "https://sigir.org/sigir2022/program/proceedings/"
+    },
+    "source": "Ferrari Dacrema 等 · §3.8",
+    "evidence": "https://arxiv.org/pdf/2503.07823#page=22"
+  },
+  {
+    "id": "PT-2026-0108",
+    "added_at": "2026-12-31T22:19:42-08:00",
+    "title": "Knowledge Graph Contrastive Learning for Recommendation",
+    "venue": "SIGIR",
+    "year": 2022,
+    "paper": "https://doi.org/10.1145/3477495.3532009",
+    "acceptance": {
+      "kind": "论文集",
+      "url": "https://doi.org/10.1145/3477495.3532009",
+      "label": "SIGIR 2022 论文集"
+    },
+    "kind": "测试集早停",
+    "finding": "公开实现按测试结果决定停训轮次。改为在验证集早停后，复核者在 MIND 和 Yelp2018 上得到较低结果，与原文相差不超过 6%。",
+    "limit": "Amazon-Book 结果可以复现。复测还检查了数据划分，单独由早停引起的差额尚未确定。",
+    "disciplines": [
+      "cs"
+    ],
+    "directions": [
+      "recommendation",
+      "graph"
+    ],
+    "issues": [
+      "test-selection"
+    ],
+    "methods": [
+      "code",
+      "rerun"
+    ],
+    "evidence_level": "replication",
+    "resolution": "unconfirmed",
+    "impact": "experimental",
+    "features": [],
+    "links": [],
+    "credits": {
+      "discoverer": [],
+      "reporter": [
+        {
+          "name": "Ferrari Dacrema 等 · §3.9",
+          "source": "main"
+        }
+      ],
+      "curator": [
+        {
+          "name": "PaperTrail · AI-assisted",
+          "url": "https://github.com/alfredszhao-art/cs-paper-trail"
+        }
+      ],
+      "verifier": [],
+      "rebuttal": []
+    },
+    "path": "cases/2026/PT-2026-0108",
+    "sources": [
+      {
+        "id": "main",
+        "role": "report",
+        "label": "Ferrari Dacrema 等 · §3.9",
+        "url": "https://arxiv.org/pdf/2503.07823#page=23"
+      },
+      {
+        "id": "ref1",
+        "role": "context",
+        "label": "会议目录",
+        "url": "https://sigir.org/sigir2022/program/proceedings/"
+      }
+    ],
+    "timeline": [
+      {
+        "recorded_at": "2026-12-31T22:19:42-08:00",
+        "type": "added",
+        "source": "main",
+        "summary": "收录公开报告"
+      }
+    ],
+    "updated_at": "2026-12-31T22:19:42-08:00",
+    "feature_keys": [],
+    "verifications": [],
+    "status": "独立复核",
+    "outcome": "未核实处置",
+    "related": [],
+    "discussion": {
+      "会议目录": "https://sigir.org/sigir2022/program/proceedings/"
+    },
+    "source": "Ferrari Dacrema 等 · §3.9",
+    "evidence": "https://arxiv.org/pdf/2503.07823#page=23"
   }
 ]

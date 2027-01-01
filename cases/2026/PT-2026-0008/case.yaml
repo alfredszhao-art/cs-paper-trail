@@ -1,0 +1,40 @@
+id: PT-2026-0008
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C008
+title: Cross-lingual transfer learning for statistical type inference
+venue: ISSTA
+year: 2022
+paper: https://doi.org/10.1145/3533767.3534411
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3533767.3534411
+  label: ISSTA 2022 论文集
+kind: 实验与结论错误
+finding: 撤稿记录涉及数据、方法和图像错误，结果或结论被列为不可靠。
+limit: 数据库分类不足以推断作者意图。
+record: 71448
+check: checks/retractions.py
+disciplines:
+- cs
+directions:
+- programming
+- nlp
+issues:
+- reporting
+methods:
+- record-review
+evidence_level: action
+resolution: retracted
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'Retraction Watch #71448'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

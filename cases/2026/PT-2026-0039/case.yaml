@@ -1,0 +1,40 @@
+id: PT-2026-0039
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C039
+title: 'SWE-bench: Can Language Models Resolve Real-World GitHub Issues?'
+venue: ICLR
+year: 2024
+paper: https://arxiv.org/abs/2310.06770
+acceptance:
+  kind: 论文集
+  url: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  label: ICLR 2024 论文集
+scope: 评测
+kind: 题面泄露解法
+finding: 复核者逐项对照 SWE-Agent 与 GPT-4 通过的补丁及原始 PR，在 251 个成功样例中找到 82 个已有解法出现在问题或评论中的样例。
+limit: 32.67% 的分母仅为该组合当时通过的样例。看得到解法也不能证明代理一定用了它。
+disciplines:
+- cs
+directions:
+- programming
+- evaluation
+issues:
+- leakage
+methods:
+- manual-review
+- rescoring
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Aleithan 等 · SWE-Bench+
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

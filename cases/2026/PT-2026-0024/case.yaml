@@ -1,0 +1,41 @@
+id: PT-2026-0024
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C024
+title: Uncertainty-Driven Trustworthy Multi-modal Information Bottleneck Clustering
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=n9zG3wmMK9
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-n9zG3wmMK9
+  label: SRI 记录 · 获录用
+kind: 训练曲线异常
+finding: SRI 从图 3 的损失曲线去除趋势后，发现 Scene15 和 RGBD 的残差与种子 42 的随机序列相关系数分别为 0.99 和 0.91。
+limit: SRI 未能恢复完整趋势公式，仅报告残差匹配。不能据此推断聚类分数失实。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- rng
+- plot-comparison
+evidence_level: replication
+resolution: unconfirmed
+impact: local
+features:
+- type: rng
+  seed: 42
+  source: main
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

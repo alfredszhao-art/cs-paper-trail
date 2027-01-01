@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: ReproCheck W138
+  url: https://reprocheck.com/paper?id=www26-w138
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/SundayVHan/TAGSAM/blob/d812f06fd16db3cd4d497804a8e504d2c738faa8/eval.py#L38-L49

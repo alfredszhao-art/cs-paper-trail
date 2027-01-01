@@ -1,0 +1,37 @@
+id: PT-2026-0101
+added_at: '2026-12-31T22:19:42-08:00'
+title: Self-Distillation Enables Continual Learning
+venue: ICML
+year: 2026
+paper: https://arxiv.org/abs/2601.19897v1
+acceptance:
+  kind: 会议日程
+  url: https://icml.cc/virtual/2026/poster/61434
+  label: ICML 2026 · 海报 61434
+kind: 理论与实际损失函数不同
+finding: 原稿用反向 KL 散度解释自蒸馏。作者在官方仓库确认，论文实验使用的是逐词元前向 KL，采样仍为在线采样。
+limit: 作者已在 arXiv v2 第 4 页澄清实现。方向不同影响理论与实测结果的对应，不能据此判断全部性能收益消失。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- implementation
+methods:
+- source-comparison
+- code
+evidence_level: author
+resolution: clarified
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Hugging Face 复核及作者更正
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

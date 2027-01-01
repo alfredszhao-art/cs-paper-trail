@@ -1,0 +1,37 @@
+id: PT-2026-0019
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C019
+title: 'GEAR: Generative Efficient Gap Amplification for Goal-Conditioned Reinforcement Learning'
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=RoZ1M00W0a
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RoZ1M00W0a
+  label: SRI 记录 · 录用后撤回
+kind: 跨论文复用实验结果
+finding: SRI 指出图 3、7 的两组机器人实验与 TD-MPC2 的曲线相符，八项 DMC 任务仅需将原曲线乘约 0.931，部分演示视频也逐帧对应。
+limit: 据 SRI 记录，第一作者在录用后撤回论文并发布实际结果。复核涉及三组基准中的两组。 SRI 所引外部声明访问受限。
+disciplines:
+- cs
+directions:
+- rl
+issues:
+- curve-overlap
+methods:
+- plot-comparison
+evidence_level: replication
+resolution: withdrawn
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

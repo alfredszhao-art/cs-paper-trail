@@ -1,0 +1,38 @@
+id: PT-2026-0108
+added_at: '2026-12-31T22:19:42-08:00'
+title: Knowledge Graph Contrastive Learning for Recommendation
+venue: SIGIR
+year: 2022
+paper: https://doi.org/10.1145/3477495.3532009
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3477495.3532009
+  label: SIGIR 2022 论文集
+kind: 测试集早停
+finding: 公开实现按测试结果决定停训轮次。改为在验证集早停后，复核者在 MIND 和 Yelp2018 上得到较低结果，与原文相差不超过 6%。
+limit: Amazon-Book 结果可以复现。复测还检查了数据划分，单独由早停引起的差额尚未确定。
+disciplines:
+- cs
+directions:
+- recommendation
+- graph
+issues:
+- test-selection
+methods:
+- code
+- rerun
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Ferrari Dacrema 等 · §3.9
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

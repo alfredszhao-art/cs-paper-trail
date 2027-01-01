@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: ReproCheck W063
+  url: https://reprocheck.com/paper?id=www26-w063
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/xiayu-cell/Rec-2/blob/7dcf8958bf5ecfe085e9c5da1bb8d548dc3e6a4f/rec/RS_loss_ad/main_ctr_xiayu.py#L181-L196

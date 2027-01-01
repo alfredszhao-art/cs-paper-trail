@@ -1,0 +1,37 @@
+id: PT-2026-0026
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C026
+title: Towards Hierarchical Invariant Semantics for Inductive Knowledge Graph Reasoning
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=6vvzb6nMSe
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-6vvzb6nMSe
+  label: SRI 记录 · 获录用
+kind: 基线成绩差异
+finding: SRI 比对表 1 与三篇原文的 108 个基线数值，25 项不同，其中 13 项使基线跌至 HiKGR 以下。KnowFormer 在同一划分的三个指标均低了 0.100。
+limit: 附录 C.1 称使用官方实现重评基线。是否由重跑造成差异仍需原始运行记录，不据此判断意图。
+disciplines:
+- cs
+directions:
+- graph
+issues:
+- baselines
+methods:
+- source-comparison
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

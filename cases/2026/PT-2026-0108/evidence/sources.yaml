@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: Ferrari Dacrema 等 · §3.9
+  url: https://arxiv.org/pdf/2503.07823#page=23
+- id: ref1
+  role: context
+  label: 会议目录
+  url: https://sigir.org/sigir2022/program/proceedings/

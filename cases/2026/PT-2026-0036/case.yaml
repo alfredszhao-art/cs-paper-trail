@@ -1,0 +1,39 @@
+id: PT-2026-0036
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C036
+title: Outer Product-based Neural Collaborative Filtering
+venue: IJCAI
+year: 2018
+paper: https://www.ijcai.org/proceedings/2018/308
+acceptance:
+  kind: 论文集
+  url: https://www.ijcai.org/proceedings/2018/308
+  label: IJCAI 2018 论文集
+kind: 测试集与基线设置
+finding: 复核发现测试数据参与选轮次，基线嵌入维度统一固定为 64。重新评测后，近邻基线在两个数据集上几乎全面领先。
+limit: 统一维度本身可以是设计选择，复核同时改变了调参方法。
+disciplines:
+- cs
+directions:
+- recommendation
+issues:
+- test-selection
+- baselines
+methods:
+- code
+- rerun
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Ferrari Dacrema 等 §4.9
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

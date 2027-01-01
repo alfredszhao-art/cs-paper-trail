@@ -28,15 +28,6 @@
 
 首批资料核对截至 2026 年 12 月 31 日（太平洋时间）。公开网页会更新，部分出版商和 OpenReview 限制自动访问。请优先核对对应日期、版本和图表。
 
-## 直接改数据
+## 数据入口
 
-维护 [data/cases.json](data/cases.json)，使用未占用的新编号。已退出统计的 C009 和 C062–C100 保留空号，新增从 C101 起。每条必须提供 acceptance 对象，含 kind（论文集、会议日程、录用名单、会议书目或录用记录）、url 和 label（简短定位）。正文用中文概括，保留原论文英文名。将证据、影响范围和反证分别写入 `evidence`、`finding` 和 `limit`，可另附 `response`、`code`、`discussion` 和 `related`。不得上传整篇论文、截图合集、原仓库或个人资料。
-
-在仓库根目录使用 Python 3.10 或更高版本。
-
-```sh
-python3 tools/build.py
-python3 tools/build.py --check
-```
-
-脚本检查字段、重复记录、网址格式及生成页面的一致性。它不会判定学术问题，也不会对远程网站发起请求。
+案例已迁移到 [cases/](cases/)，[字段与生成说明](STANDARDS.md)以当前格式为准。JSON 和目录均为派生文件。

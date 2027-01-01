@@ -1,0 +1,39 @@
+id: PT-2026-0004
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C004
+title: Multi-modal Graph Fusion for Named Entity Recognition with Targeted Visual Guidance
+venue: AAAI
+year: 2021
+paper: https://doi.org/10.1609/aaai.v35i16.17687
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1609/aaai.v35i16.17687
+  label: AAAI 2021 论文集
+kind: 文字挪用
+finding: 撤稿记录将文字抄袭列入原因。
+limit: 涉及文本来源，不能据此评价全部实验结果。
+record: 71094
+check: checks/retractions.py
+disciplines:
+- cs
+directions:
+- multimodal
+issues:
+- attribution
+methods:
+- record-review
+evidence_level: action
+resolution: retracted
+impact: publication
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'Retraction Watch #71094'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

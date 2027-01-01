@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: Hugging Face · ICML 复核挑战
+  url: https://huggingface.co/blog/icml-2026-open-reproductions
+- id: ref1
+  role: context
+  label: 复核日志
+  url: https://huggingface.co/spaces/Auenchanters/repro-towards-optimal-robustness-in-learning-augmented-paging

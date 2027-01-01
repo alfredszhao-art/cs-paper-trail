@@ -1,0 +1,20 @@
+- id: main
+  role: report
+  label: arXiv 管理员公告
+  url: https://arxiv.org/abs/2206.07578
+- id: ref1
+  role: context
+  label: Reddit
+  url: https://www.reddit.com/r/MachineLearning/comments/vjkssf/d_how_to_copy_text_from_more_than_10_previously/
+- id: ref2
+  role: context
+  label: 知乎
+  url: https://www.zhihu.com/question/539378810/answer/2543302209
+- id: ref3
+  role: context
+  label: GitHub
+  url: https://github.com/KillerPipilu/Immoral_CVPR2022
+- id: ref4
+  role: context
+  label: 视频比对
+  url: https://www.youtube.com/watch?v=UCmkpLduptU

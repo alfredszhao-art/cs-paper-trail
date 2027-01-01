@@ -1,0 +1,38 @@
+id: PT-2026-0015
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C015
+title: Learning Task-State Abstractions for Long-Horizon Database Agents
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=CQhfkgeoPM
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-CQhfkgeoPM
+  label: SRI 记录 · 录用后撤回
+kind: 合成训练曲线
+finding: SRI 用指数趋势叠加随机噪声重现图 2 中四条准确率曲线的 164 个点，图 9 左侧 123 个奖励分量点也可按随机数序列重现。
+limit: 据 SRI 记录，作者称 AI 将实测结果替换成随机数据，论文录用后已撤回。该原因未经独立确认。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- rng
+- plot-comparison
+evidence_level: author
+resolution: withdrawn
+impact: local
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: ReproCheck W638
+  url: https://reprocheck.com/paper?id=www26-w638
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/XYGaoG/T2G/blob/814ab7dc39b43cb0884fdbbdf94b1e1fa7f3f44e/src/evaluate.py#L150-L165

@@ -1,0 +1,16 @@
+- id: main
+  role: report
+  label: Hugging Face · ICML 复核挑战
+  url: https://huggingface.co/blog/icml-2026-open-reproductions
+- id: response
+  role: response
+  label: 作者回应或修订 / Response or revision
+  url: https://arxiv.org/pdf/2508.09628v2#page=4
+- id: ref1
+  role: context
+  label: 原定理
+  url: https://arxiv.org/pdf/2508.09628v1#page=10
+- id: ref2
+  role: context
+  label: 复核日志
+  url: https://huggingface.co/spaces/SabaPivot/repro-attention-frank-wolfe

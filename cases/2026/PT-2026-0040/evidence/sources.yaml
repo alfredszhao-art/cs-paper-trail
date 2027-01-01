@@ -1,0 +1,4 @@
+- id: main
+  role: report
+  label: Gema 等 · MMLU-Redux
+  url: https://arxiv.org/pdf/2406.04127#page=5

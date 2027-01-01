@@ -1,0 +1,38 @@
+id: PT-2026-0033
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C033
+title: 'NeuRec: On Nonlinear Transformation for Personalized Ranking'
+venue: IJCAI
+year: 2018
+paper: https://www.ijcai.org/proceedings/2018/510
+acceptance:
+  kind: 论文集
+  url: https://www.ijcai.org/proceedings/2018/510
+  label: IJCAI 2018 论文集
+kind: 各指标分别取测试峰值
+finding: 复核指出不同指标可从不同训练轮次取测试峰值。四个常用数据集上有三个被多种基线稳定超过。
+limit: 研究者与原作者沟通过，原报告与复测差异仍未完全解释。
+disciplines:
+- cs
+directions:
+- recommendation
+issues:
+- test-selection
+methods:
+- code
+- rerun
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Ferrari Dacrema 等 §4.6
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

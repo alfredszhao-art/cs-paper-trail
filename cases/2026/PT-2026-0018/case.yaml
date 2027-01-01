@@ -1,0 +1,39 @@
+id: PT-2026-0018
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C018
+title: Breaking Semantic-Aware Watermarks via LLM-Guided Coherence-Preserving Semantic Injection
+venue: WWW
+year: 2026
+track: 短文
+paper: https://doi.org/10.1145/3774904.3792912
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3774904.3792912
+  label: WWW 2026 论文集
+kind: 论文与实验路径不同
+finding: 作者在 README 说明，已发表实验使用默认实现，没有一次使用第 2.1 至 2.2 节完整描述的三道过滤组合。
+limit: 仓库已主动披露两种模式，按论文公式实现的版本标为未验证。尚无两者差额。
+disciplines:
+- cs
+directions:
+- nlp
+issues:
+- implementation
+methods:
+- source-comparison
+- code
+evidence_level: author
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ReproCheck W753
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

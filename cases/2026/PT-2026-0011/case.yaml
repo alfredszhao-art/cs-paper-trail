@@ -1,0 +1,39 @@
+id: PT-2026-0011
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C011
+title: 'Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors'
+venue: ECCV
+year: 2026
+paper: https://arxiv.org/abs/2606.06891
+acceptance:
+  kind: 录用名单
+  url: https://eccv.ecva.net/Conferences/2026/AcceptedPapers
+  label: ECCV 2026 录用名单 · Stream3D-VLM
+kind: 测试数据进入训练
+finding: 保持提问和片段时长不变，平移时间区间并重算答案后，报告者测得 288 对数值题的精确匹配从 283 降至 32。作者确认发布的 4B 模型在训练时误用了 Forward 测试子集。
+limit: 作者表示将撤回 ECCV 论文。尚未据此确认会议已完成撤稿，也不外推至其他权重。
+disciplines:
+- cs
+directions:
+- vision
+- multimodal
+issues:
+- leakage
+methods:
+- split-audit
+- rerun
+evidence_level: author
+resolution: withdrawal-announced
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'SGEthan · GitHub #11'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

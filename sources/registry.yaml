@@ -1,0 +1,50 @@
+issues:
+  name: PaperTrail Issues
+  url: https://github.com/alfredszhao-art/cs-paper-trail/issues
+  hours: 2
+  mode: GitHub API
+repositories:
+  name: 论文代码仓库 / Linked paper repositories
+  url: https://github.com/
+  hours: 6
+  mode: GitHub API
+openreview:
+  name: OpenReview
+  url: https://openreview.net/
+  hours: 12
+  mode: API
+arxiv:
+  name: arXiv
+  url: https://arxiv.org/
+  hours: 12
+  mode: Atom API
+crossref:
+  name: Crossref
+  url: https://www.crossref.org/
+  hours: 24
+  mode: REST API
+retractions:
+  name: Retraction Watch via Crossref
+  url: https://gitlab.com/crossref/retraction-watch-data
+  hours: 24
+  mode: GitLab API
+sri:
+  name: ETH Zürich SRI Lab
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities
+  hours: 24
+  mode: 公开报告
+pubpeer:
+  name: PubPeer
+  url: https://pubpeer.com/
+  hours: 24
+  mode: 人工 / Manual
+forums:
+  name: Reddit、知乎等 / Community tips
+  url: https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml
+  hours: 24
+  mode: 公开投稿 / Submissions
+research:
+  name: Hugging Face · ICML Open Reproductions
+  url: https://huggingface.co/blog/icml-2026-open-reproductions
+  hours: 24
+  mode: 公开报告

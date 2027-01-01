@@ -1,0 +1,37 @@
+id: PT-2026-0050
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C050
+title: Few-Shot Knowledge Distillation of LLMs With Counterfactual Explanations
+venue: NeurIPS
+year: 2025
+paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dbb5b038bb6f396ede1da85307a13890-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/dbb5b038bb6f396ede1da85307a13890-Abstract-Conference.html
+  label: NeurIPS 2025 论文集
+kind: 按验证峰值报分
+finding: 启用 save_best 后，文件只在验证指标刷新时改写。复核未找到另一个独立测试集来评估选中的轮次。
+limit: 需核实表格的数据源和测试划分。仅保存最佳模型属于常规做法。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- test-selection
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'AuditOwl #4523'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

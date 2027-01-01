@@ -1,0 +1,41 @@
+id: PT-2026-0023
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C023
+title: Verifiable Paper-to-Video Generation
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=wUmx9uhfE5
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-wUmx9uhfE5
+  label: SRI 记录 · 获录用
+kind: 合成实验图
+finding: SRI 用种子 42 的随机序列重现图 4 左侧五个系统、每个系统 40 篇论文的全部 400 个坐标。图中 EPM 中心值与表 1 不一致。
+limit: SRI 提出可能是未替换的占位图。正文曾以该图解释系统性差距，表 1 的数值是否有误仍需独立核实。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- rng
+- plot-comparison
+evidence_level: replication
+resolution: unconfirmed
+impact: local
+features:
+- type: rng
+  seed: 42
+  source: main
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

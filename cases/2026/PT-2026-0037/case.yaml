@@ -1,0 +1,40 @@
+id: PT-2026-0037
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C037
+title: Leveraging Meta-path based Context for Top-N Recommendation with A Neural Co-Attention Model
+venue: KDD
+year: 2018
+paper: https://doi.org/10.1145/3219819.3219965
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3219819.3219965
+  label: KDD 2018 论文集
+kind: 测试峰值与指标实现
+finding: 不同轮次的测试峰值被组合报告，NDCG 计算也与常用定义有别。物品近邻方法在复测中各指标均领先。
+limit: 实现固定了元路径，复核团队只在较小的 MovieLens 数据上可靠复现。
+disciplines:
+- cs
+directions:
+- recommendation
+- graph
+issues:
+- test-selection
+- evaluation
+methods:
+- code
+- rerun
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Ferrari Dacrema 等 §4.10
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

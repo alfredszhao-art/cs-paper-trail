@@ -1,0 +1,38 @@
+id: PT-2026-0010
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C010
+title: 'E2V-SDE: From Asynchronous Events to Fast and Continuous Video Reconstruction via Neural Stochastic Differential Equations'
+venue: CVPR
+year: 2022
+paper: https://arxiv.org/abs/2206.07578v1
+acceptance:
+  kind: 会议日程
+  url: https://cvpr2022.thecvf.com/orals-623-pm
+  label: CVPR 2022 · 6 月 23 日口头报告 25b
+kind: 文本重合
+finding: arXiv 管理员以与外部来源存在不当文字重合为由撤回该预印本。公开讨论附有逐段比对。
+limit: 这里记录的是预印本平台的处理。会议录用与预印本的处置分开记录。
+disciplines:
+- cs
+directions:
+- vision
+issues:
+- attribution
+methods:
+- record-review
+- text-comparison
+evidence_level: action
+resolution: preprint-withdrawn
+impact: publication
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: arXiv 管理员公告
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

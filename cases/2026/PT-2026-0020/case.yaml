@@ -1,0 +1,42 @@
+id: PT-2026-0020
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C020
+title: 'Diagnosing Recoverability: Suppression-Like vs. Overwrite-Like Capability Loss in LLM Post-Training'
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=ifnqPJaf0e
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ifnqPJaf0e
+  label: SRI 记录 · 获录用
+kind: 合成实验图
+finding: SRI 用同一随机数生成脚本重现图 3 的 2,604 个点，其中部分四分位区间与表 7 不符。图 3 用于说明两类能力损失的恢复差异。
+limit: 作者将图 1 标作示意图，图 3 没有相同说明。SRI 明确指出摘要的主要指标仍可能正确。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- rng
+- plot-comparison
+evidence_level: replication
+resolution: unconfirmed
+impact: local
+features:
+- type: rng
+  seed: 7
+  source: main
+  generator: numpy.default_rng
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

@@ -1,0 +1,46 @@
+id: PT-2026-0028
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C028
+title: Neural Exploratory Landscape Analysis for Meta-Black-Box-Optimization
+venue: ICLR
+year: 2025
+paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/27b89ae947228a7195861e3eb307d1a8-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.iclr.cc/paper_files/paper/2025/hash/27b89ae947228a7195861e3eb307d1a8-Abstract-Conference.html
+  label: ICLR 2025 论文集
+kind: 训练曲线异常
+finding: NeurELA 图 4 用六条曲线说明微调效率。各曲线纵坐标的二阶差分与 NumPy RandomState(42) 连续六段、每段 100 个标准正态数的二阶差分相关系数均超过 0.994。
+limit: 正文第 9 页用该图支撑少量训练即可适应新任务。这里只核对曲线波动，不涉及图 3 的零样本结果。
+check: checks/iclr_figures.py
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- rng
+- correlation
+evidence_level: replication
+resolution: unconfirmed
+impact: local
+features:
+- type: rng
+  seed: 42
+  source: verification-001
+  generator: numpy.RandomState
+  transform: Δ² standard_normal
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'ETH Zürich SRI Lab 线索 · 本库复算 #5530'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0028/verifications/001
+  rebuttal: []

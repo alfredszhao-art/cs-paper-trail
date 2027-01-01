@@ -1,0 +1,37 @@
+id: PT-2026-0049
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C049
+title: 'Same Task, Different Circuits: Disentangling Modality-Specific Mechanisms in VLMs'
+venue: NeurIPS
+year: 2025
+paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fcd540792da599adf1b932624e98f1f-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fcd540792da599adf1b932624e98f1f-Abstract-Conference.html
+  label: NeurIPS 2025 论文集
+kind: 调参与报告共用样本
+finding: 复核指出层、窗口组合的搜索与表 1 准确率使用同批提示，脚本注释也说明此处未另分发现集与测试集。
+limit: 若报告的是搜索上界，则需要与独立样本上的泛化效果分开解释。
+disciplines:
+- cs
+directions:
+- nlp
+issues:
+- test-selection
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'AuditOwl #2006'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

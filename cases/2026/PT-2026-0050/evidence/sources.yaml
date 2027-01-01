@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: 'AuditOwl #4523'
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1367-L1375
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/FaisalHamman/CoD/blob/355b1f0167919d6fc2f31335196726557601c78b/text-classification/ted_no_trainer_qwen.py#L1085-L1100

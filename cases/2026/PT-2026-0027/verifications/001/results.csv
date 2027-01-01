@@ -1,0 +1,3 @@
+metric,comparison,value
+prediction_r,>,0.999999
+swapped_r,approx,0.802

@@ -1,0 +1,37 @@
+id: PT-2026-0056
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C056
+title: Text-attributed Graph Condensation via Text Selection and Attribute Matching
+venue: WWW
+year: 2026
+paper: https://doi.org/10.1145/3774904.3792205
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3774904.3792205
+  label: WWW 2026 论文集
+kind: 测试集选轮次
+finding: 每次运行都取各轮最高测试准确率再汇总。复核另指出教师模型筛选也使用测试准确率。
+limit: 应区分多次独立运行的平均值与每次先取测试峰值的平均值。
+disciplines:
+- cs
+directions:
+- graph
+issues:
+- test-selection
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ReproCheck W138
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: 'ETH Zürich SRI Lab · 检索表 notes #10487（BIzrFlp0hv）'
+  url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- id: response
+  role: response
+  label: 作者回应或修订 / Response or revision
+  url: https://github.com/pone7/PRO-MOF/tree/ff3c83f3ff7954448cc6c8ac1bc268c138b26564

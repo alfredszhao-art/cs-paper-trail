@@ -1,0 +1,40 @@
+id: PT-2026-0041
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C041
+title: 'LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models'
+venue: NeurIPS
+year: 2023
+track: 数据集与基准
+paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html
+  label: NeurIPS 2023 论文集
+scope: 评测
+kind: 数值评分失真
+finding: 在 SARA 的 96 道数值题上，保留模型输出与参考答案，只修正小数解析和零值处理后，不同模型的判对数从 8 至 9 升至 87 至 91。
+limit: 只涉及该任务、该版本和所测输出，未重算完整榜单。
+disciplines:
+- cs
+directions:
+- nlp
+- evaluation
+issues:
+- evaluation
+methods:
+- rescoring
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Xiao 等 · 表 1 右侧
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

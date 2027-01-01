@@ -1,0 +1,38 @@
+id: PT-2026-0038
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C038
+title: Spectral Collaborative Filtering
+venue: RecSys
+year: 2018
+paper: https://doi.org/10.1145/3240323.3240343
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3240323.3240343
+  label: RecSys 2018 论文集
+kind: 测试物品分布偏移
+finding: 唯一表现有竞争力的数据集使用作者提供的划分。图 2b 显示测试物品热度分布异常，重新随机划分后落后于非个性化基线。
+limit: 复核支持划分方式影响比较，无法据此判断产生原因。
+disciplines:
+- cs
+directions:
+- recommendation
+issues:
+- sampling
+methods:
+- split-audit
+- rerun
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Ferrari Dacrema 等 §4.12
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

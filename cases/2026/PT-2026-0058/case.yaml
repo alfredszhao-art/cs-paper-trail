@@ -1,0 +1,37 @@
+id: PT-2026-0058
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C058
+title: Weighted Graph Clustering via Scale Contraction and Graph Structure Learning
+venue: WWW
+year: 2026
+paper: https://doi.org/10.1145/3774904.3792363
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3774904.3792363
+  label: WWW 2026 论文集
+kind: 真值参与选模型
+finding: 无监督聚类训练逐轮用真实类别计算准确率，最佳模型及其预测被保存，复测脚本又读取该模型。
+limit: 应核实论文分数是否来自这份按真值挑选的权重。
+disciplines:
+- cs
+directions:
+- graph
+issues:
+- test-selection
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ReproCheck W296
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

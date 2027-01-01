@@ -1,0 +1,37 @@
+id: PT-2026-0057
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C057
+title: Generative Regression Based Watch Time Prediction for Short-Video Recommendation
+venue: WWW
+year: 2026
+paper: https://doi.org/10.1145/3774904.3792290
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3774904.3792290
+  label: WWW 2026 论文集
+kind: 测试集选模型
+finding: 训练脚本以测试 MAE 最低为准保存参数，同时记录这一轮的 XAUC。
+limit: 预处理脚本把同一文件称作测试或验证划分，需核对最终评测使用的日期范围。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- test-selection
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ReproCheck W223
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

@@ -1,0 +1,40 @@
+id: PT-2026-0034
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C034
+title: 'CoupledCF: Learning Explicit and Implicit User-item Couplings in Recommendation for Deep Collaborative Filtering'
+venue: IJCAI
+year: 2018
+paper: https://www.ijcai.org/proceedings/2018/509
+acceptance:
+  kind: 论文集
+  url: https://www.ijcai.org/proceedings/2018/509
+  label: IJCAI 2018 论文集
+kind: 数据划分与测试集选轮次
+finding: 提供的数据划分与论文所述流程不一致，并用测试集选训练轮数。复核中两套数据各有传统方法占优。
+limit: 部分对照使用默认超参数，也可能影响比较。
+disciplines:
+- cs
+directions:
+- recommendation
+issues:
+- test-selection
+- sampling
+methods:
+- code
+- split-audit
+- rerun
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Ferrari Dacrema 等 §4.7
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

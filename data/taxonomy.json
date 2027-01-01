@@ -1,0 +1,343 @@
+{
+  "disciplines": {
+    "cs": [
+      "计算机科学",
+      "Computer Science"
+    ],
+    "physics": [
+      "物理学",
+      "Physics"
+    ],
+    "economics": [
+      "经济学",
+      "Economics"
+    ],
+    "biology": [
+      "生物学",
+      "Biology"
+    ]
+  },
+  "directions": {
+    "ml": [
+      "机器学习",
+      "Machine Learning"
+    ],
+    "nlp": [
+      "自然语言处理",
+      "NLP"
+    ],
+    "vision": [
+      "计算机视觉",
+      "Computer Vision"
+    ],
+    "rl": [
+      "强化学习",
+      "Reinforcement Learning"
+    ],
+    "multimodal": [
+      "多模态",
+      "Multimodal Learning"
+    ],
+    "agents": [
+      "智能体",
+      "AI Agents"
+    ],
+    "evaluation": [
+      "模型评测",
+      "Evaluation"
+    ],
+    "systems": [
+      "计算机系统",
+      "Systems"
+    ],
+    "programming": [
+      "软件工程",
+      "Software Engineering"
+    ],
+    "theory": [
+      "算法与理论",
+      "Algorithms and Theory"
+    ],
+    "recommendation": [
+      "推荐系统",
+      "Recommender Systems"
+    ],
+    "timeseries": [
+      "时间序列",
+      "Time Series"
+    ],
+    "graph": [
+      "图学习",
+      "Graph Learning"
+    ],
+    "data": [
+      "数据管理与挖掘",
+      "Data Management and Mining"
+    ],
+    "robustness": [
+      "可靠性与安全",
+      "Robustness and Safety"
+    ],
+    "retrieval": [
+      "信息检索",
+      "Information Retrieval"
+    ]
+  },
+  "venues": {
+    "Machine Learning": [
+      "ICLR",
+      "ICML",
+      "NeurIPS",
+      "AAAI",
+      "IJCAI"
+    ],
+    "Computer Vision": [
+      "CVPR",
+      "ICCV",
+      "ECCV",
+      "SIGGRAPH"
+    ],
+    "Natural Language Processing": [
+      "ACL",
+      "EMNLP",
+      "NAACL"
+    ],
+    "Data Mining and Retrieval": [
+      "KDD",
+      "WWW",
+      "SIGIR",
+      "RecSys",
+      "SIGMOD",
+      "VLDB"
+    ],
+    "Systems": [
+      "ISCA",
+      "SOSP",
+      "OSDI",
+      "NSDI",
+      "ASPLOS"
+    ],
+    "Software Engineering": [
+      "ISSTA",
+      "ICSE",
+      "FSE",
+      "ASE"
+    ],
+    "Algorithms and Theory": [
+      "STOC",
+      "FOCS",
+      "SODA",
+      "COLT"
+    ]
+  },
+  "issues": {
+    "peer-review": [
+      "评审程序问题",
+      "Peer review"
+    ],
+    "attribution": [
+      "抄袭或来源标注",
+      "Attribution and text overlap"
+    ],
+    "synthetic-data": [
+      "随机数或占位数据",
+      "Synthetic or placeholder data"
+    ],
+    "curve-overlap": [
+      "曲线或图像重合",
+      "Reused plots or images"
+    ],
+    "reporting": [
+      "实验记录不符",
+      "Reporting discrepancy"
+    ],
+    "baselines": [
+      "基线比较",
+      "Baseline comparison"
+    ],
+    "leakage": [
+      "数据泄漏",
+      "Data leakage"
+    ],
+    "test-selection": [
+      "用测试集选模型",
+      "Test-set selection"
+    ],
+    "evaluation": [
+      "评测或计分问题",
+      "Evaluation and scoring"
+    ],
+    "label-errors": [
+      "标注或参考答案",
+      "Label and reference errors"
+    ],
+    "reproducibility": [
+      "复测结果差异",
+      "Reproduction discrepancy"
+    ],
+    "sampling": [
+      "抽样与数据划分",
+      "Sampling and splits"
+    ],
+    "statistics": [
+      "统计推断",
+      "Statistical inference"
+    ],
+    "implementation": [
+      "代码与描述不符",
+      "Paper–code mismatch"
+    ],
+    "theory": [
+      "理论结论缺陷",
+      "Theoretical flaw"
+    ]
+  },
+  "methods": {
+    "record-review": [
+      "核对正式记录",
+      "Documentary review"
+    ],
+    "text-comparison": [
+      "文本比对",
+      "Text comparison"
+    ],
+    "rng": [
+      "随机序列重建",
+      "RNG reconstruction"
+    ],
+    "plot-comparison": [
+      "曲线或图像比对",
+      "Plot and image comparison"
+    ],
+    "correlation": [
+      "相关性复算",
+      "Correlation analysis"
+    ],
+    "source-comparison": [
+      "对照原始资料",
+      "Source comparison"
+    ],
+    "code": [
+      "代码路径核查",
+      "Code inspection"
+    ],
+    "split-audit": [
+      "数据集交叉检查",
+      "Split audit"
+    ],
+    "rerun": [
+      "重跑实验",
+      "Experimental rerun"
+    ],
+    "rescoring": [
+      "重新计分",
+      "Rescoring"
+    ],
+    "manual-review": [
+      "人工逐项审阅",
+      "Manual review"
+    ],
+    "statistics": [
+      "统计分析",
+      "Statistical analysis"
+    ],
+    "counterexample": [
+      "构造数学反例",
+      "Mathematical counterexample"
+    ],
+    "proof": [
+      "证明核查",
+      "Proof review"
+    ],
+    "version-comparison": [
+      "版本比对",
+      "Version comparison"
+    ]
+  },
+  "evidence_level": {
+    "report": [
+      "公开报告待核",
+      "Unverified report"
+    ],
+    "replication": [
+      "独立复核",
+      "Independent check"
+    ],
+    "author": [
+      "作者确认",
+      "Author confirmation"
+    ],
+    "action": [
+      "正式处理记录",
+      "Formal action"
+    ],
+    "finding": [
+      "正式调查认定",
+      "Formal finding"
+    ]
+  },
+  "resolution": {
+    "unconfirmed": [
+      "未核实处置",
+      "No verified disposition"
+    ],
+    "investigation": [
+      "调查中",
+      "Under investigation"
+    ],
+    "corrected": [
+      "已更正",
+      "Corrected"
+    ],
+    "clarified": [
+      "已澄清",
+      "Clarified"
+    ],
+    "withdrawal-announced": [
+      "宣布撤回",
+      "Withdrawal announced"
+    ],
+    "withdrawal-requested": [
+      "已申请撤回",
+      "Withdrawal requested"
+    ],
+    "withdrawn": [
+      "录用后撤回",
+      "Withdrawn after acceptance"
+    ],
+    "preprint-withdrawn": [
+      "预印本撤回",
+      "Preprint withdrawn"
+    ],
+    "retracted": [
+      "撤稿",
+      "Retracted"
+    ],
+    "rebutted": [
+      "质疑被推翻",
+      "Rebutted"
+    ]
+  },
+  "impact": {
+    "central": [
+      "核心结论",
+      "Core claim"
+    ],
+    "experimental": [
+      "主要实验",
+      "Main experiment"
+    ],
+    "local": [
+      "局部结果",
+      "Specific result"
+    ],
+    "publication": [
+      "发表与评审",
+      "Publication process"
+    ],
+    "uncertain": [
+      "影响待核",
+      "Impact not established"
+    ]
+  }
+}

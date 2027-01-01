@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: ReproCheck W223
+  url: https://reprocheck.com/paper?id=www26-w223
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/snailma0229/GR/blob/0cd35932e8183059fa59794702e7124be3b9ef68/train.py#L297-L307

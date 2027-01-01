@@ -1,0 +1,42 @@
+id: PT-2026-0105
+added_at: '2026-12-31T22:19:42-08:00'
+title: Learning Intents behind Interactions with Knowledge Graph for Recommendation
+venue: WWW
+year: 2021
+paper: https://doi.org/10.1145/3442381.3450133
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3442381.3450133
+  label: WWW 2021 论文集
+kind: 训练与测试交互重合
+finding: KGIN 的 Last-FM 划分中，复核团队在 23,566 名用户里发现 17,290 人涉及训练测试重复。去重再划分后，多种传统基线在复测中领先。
+limit: 重新划分和基线调优同时改变，不能将全部差额归因于重合。相关论文还复用了同源划分。
+disciplines:
+- cs
+directions:
+- recommendation
+- graph
+issues:
+- leakage
+methods:
+- split-audit
+- rerun
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features:
+- type: split
+  dataset: Last-FM
+  pattern: train-test interaction overlap
+  source: main
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Shehzad 等 · §3.2 表 3
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

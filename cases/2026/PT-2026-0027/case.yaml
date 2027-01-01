@@ -1,0 +1,45 @@
+id: PT-2026-0027
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C027
+title: 'Time-LLM: Time Series Forecasting by Reprogramming Large Language Models / TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting'
+venue: ICLR
+year: 2024
+paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/680b2a8135b9c71278a09cafb605869e-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.iclr.cc/paper_files/paper/2024/hash/680b2a8135b9c71278a09cafb605869e-Abstract-Conference.html
+  label: ICLR 2024 论文集
+kind: 跨论文预测曲线高度相关
+finding: Time-LLM 图 8(a,b) 与 TimeMixer 图 18(a,b) 分别标作 Time-LLM、GPT4TS 和 TimeMixer、SCINet。排除共同输入，仅比较 M4 未来 18 步预测，两对曲线的相关系数均超过 0.999999。
+limit: 两篇为同一对照事件。共同基线 TimesNet 和 Autoformer 的预测也重合。无法由此判断复用方向、原因或总体误差。
+check: checks/iclr_figures.py
+disciplines:
+- cs
+directions:
+- timeseries
+issues:
+- curve-overlap
+methods:
+- plot-comparison
+- correlation
+evidence_level: replication
+resolution: unconfirmed
+impact: local
+features: []
+links:
+- relation: compared-figure
+  title: 'TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting'
+  url: https://proceedings.iclr.cc/paper_files/paper/2024/hash/a7ac8a21e5a27e7ab31a5f42a0117bdb-Abstract-Conference.html
+  source: main
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab 线索 · 本库复算 TimeMixer 图 18
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail/tree/main/cases/2026/PT-2026-0027/verifications/001
+  rebuttal: []

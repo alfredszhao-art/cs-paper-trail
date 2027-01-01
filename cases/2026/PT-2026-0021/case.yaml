@@ -1,0 +1,38 @@
+id: PT-2026-0021
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C021
+title: 'ENGRAM: Associative Recall for Prolonged Test-Time Adaptation'
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=bkwlR0ND2g
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-bkwlR0ND2g
+  label: SRI 记录 · 获录用
+kind: 合成多次运行记录
+finding: 图 8 将细线标为五次不同种子的运行结果。SRI 从粗线均值加同一随机序列的连续片段重现 40 条细线共 800 点。
+limit: 复核质疑各次运行与波动范围的证据，单凭这一结果不能判断均值是否源自实测。
+disciplines:
+- cs
+directions:
+- ml
+issues:
+- synthetic-data
+methods:
+- rng
+- plot-comparison
+evidence_level: replication
+resolution: unconfirmed
+impact: local
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

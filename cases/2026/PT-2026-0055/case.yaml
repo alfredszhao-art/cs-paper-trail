@@ -1,0 +1,37 @@
+id: PT-2026-0055
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C055
+title: Large Language Models-Enhanced Semantic Diffusion for User-Centric Recommendation
+venue: WWW
+year: 2026
+paper: https://doi.org/10.1145/3774904.3792148
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3774904.3792148
+  label: WWW 2026 论文集
+kind: 测试集早停
+finding: 训练脚本用 test 上召回率与 NDCG 之和选轮次并输出该轮成绩。
+limit: README 列有验证文件，复核者称公开数据目录只有训练和测试文件。需查实际划分。
+disciplines:
+- cs
+directions:
+- nlp
+issues:
+- test-selection
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ReproCheck W081
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

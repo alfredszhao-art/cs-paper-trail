@@ -1,0 +1,42 @@
+id: PT-2026-0012
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C012
+title: 'Agent-Reflex: Teaching Language Agents to Act Reflectively'
+venue: ICLR
+year: 2027
+paper: https://openreview.net/forum?id=pIJ0FMoWhq
+acceptance:
+  kind: 录用记录
+  url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-pIJ0FMoWhq
+  label: SRI 记录 · 录用后撤回
+kind: 合成训练曲线
+finding: SRI 用同一随机序列重现图 4(b) 六种算法的 24 条训练曲线。该图是摘要所称训练稳定性的唯一直接依据。
+limit: SRI 记录第一作者称图中误用了占位数据，并发布更正材料。录用后撤回，arXiv 撤回声明仅称计算问题有待核实。
+disciplines:
+- cs
+directions:
+- agents
+issues:
+- synthetic-data
+methods:
+- rng
+- plot-comparison
+evidence_level: author
+resolution: withdrawn
+impact: local
+features:
+- type: rng
+  seed: 7
+  source: main
+  generator: numpy.default_rng
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ETH Zürich SRI Lab
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

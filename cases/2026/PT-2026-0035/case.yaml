@@ -1,0 +1,40 @@
+id: PT-2026-0035
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C035
+title: 'DELF: A Dual-Embedding based Deep Latent Factor Model for Recommendation'
+venue: IJCAI
+year: 2018
+paper: https://www.ijcai.org/proceedings/2018/462
+acceptance:
+  kind: 论文集
+  url: https://www.ijcai.org/proceedings/2018/462
+  label: IJCAI 2018 论文集
+kind: 测试峰值与冷启动
+finding: 作者分享的实现选用测试过程最佳值。按纯协同过滤常用设置排除 Amazon Music 中的冷启动物品后，复测优势消失。
+limit: 冷启动处理改变了评测对象，结论限于可比较的设置。
+disciplines:
+- cs
+directions:
+- recommendation
+issues:
+- test-selection
+- sampling
+methods:
+- code
+- split-audit
+- rerun
+evidence_level: replication
+resolution: unconfirmed
+impact: experimental
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: Ferrari Dacrema 等 §4.8
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

@@ -1,0 +1,16 @@
+- id: main
+  role: report
+  label: Hugging Face · ICML 复核挑战
+  url: https://huggingface.co/blog/icml-2026-open-reproductions
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/Brainchip-Inc/Do-Transformers-Need-3-Projections/blob/ffedd92cd44bca6c6e6d530490b715f777045a97/transformer_KQV_300_M.py#L354-L373
+- id: ref1
+  role: context
+  label: 损失函数
+  url: https://github.com/Brainchip-Inc/Do-Transformers-Need-3-Projections/blob/ffedd92cd44bca6c6e6d530490b715f777045a97/transformer_KQV_300_M.py#L277-L284
+- id: ref2
+  role: context
+  label: 复核日志
+  url: https://huggingface.co/spaces/stresearch-dev/63430

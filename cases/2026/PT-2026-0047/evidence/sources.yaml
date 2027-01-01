@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: 'AuditOwl #5202'
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1427-L1435
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/Learning-for-Seq-Decision-Making/GABAR-Graph-based-action-ranking-for-planning/blob/bd4a35b77e9feb61774a2b5f80db29d16a5b64d6/ploi/test_utils.py#L386-L395

@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: ReproCheck W439
+  url: https://reprocheck.com/paper?id=www26-w439
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/126541/ORCD/blob/e9ecb9b6eea1c4042ba7d3ef5c168f1f66533018/clickbait_detection/ORCD/train-bert.py#L438-L452

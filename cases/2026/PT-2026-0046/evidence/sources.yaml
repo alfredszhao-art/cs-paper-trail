@@ -1,0 +1,8 @@
+- id: main
+  role: report
+  label: 'AuditOwl #4946'
+  url: https://github.com/PascalIversen/auditowl-neurips2025/blob/0d57853e320e6e8a752a0714e05f52dbe860054c/analysis/severe_findings.md#L1377-L1385
+- id: code
+  role: code
+  label: 相关代码 / Code
+  url: https://github.com/anupampani/Gaze-VLM/blob/52292e37b748b600ee3c4c64530749bca1ebf101/open_flamingo/open_flamingo/train/train_utils_attention.py#L719-L747

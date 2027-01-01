@@ -1,0 +1,37 @@
+id: PT-2026-0047
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C047
+title: Graph Neural Network Based Action Ranking for Planning
+venue: NeurIPS
+year: 2025
+paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb3c261cc0a611ec191f3aeb210e2f6f-Abstract-Conference.html
+acceptance:
+  kind: 论文集
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb3c261cc0a611ec191f3aeb210e2f6f-Abstract-Conference.html
+  label: NeurIPS 2025 论文集
+kind: 测试集选模型
+finding: 第 3.4 节称按验证损失选模型，公开汇总函数却把测试覆盖率最高的候选标为最佳。
+limit: 需核对主表取自哪份日志，区分额外诊断输出和最终报告值。
+disciplines:
+- cs
+directions:
+- graph
+issues:
+- test-selection
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: 'AuditOwl #5202'
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []

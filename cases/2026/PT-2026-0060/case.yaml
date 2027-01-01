@@ -1,0 +1,37 @@
+id: PT-2026-0060
+added_at: '2026-12-31T22:00:01-08:00'
+legacy_id: C060
+title: 'Relational Database Distillation: From Structured Tables to Condensed Graph Data'
+venue: WWW
+year: 2026
+paper: https://doi.org/10.1145/3774904.3792734
+acceptance:
+  kind: 论文集
+  url: https://doi.org/10.1145/3774904.3792734
+  label: WWW 2026 论文集
+kind: 测试集选模型
+finding: 分类分支拿测试表现与历史验证表现比较，回归分支按测试损失更新。入选的测试值随后被写入 CSV。
+limit: 与论文所述验证集搜索需要对照核实，超参数搜索与轮次选择是两个环节。
+disciplines:
+- cs
+directions:
+- data
+issues:
+- test-selection
+methods:
+- code
+evidence_level: report
+resolution: unconfirmed
+impact: uncertain
+features: []
+links: []
+credits:
+  discoverer: []
+  reporter:
+  - name: ReproCheck W638
+    source: main
+  curator:
+  - name: PaperTrail · AI-assisted
+    url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier: []
+  rebuttal: []
