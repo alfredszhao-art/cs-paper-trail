@@ -160,9 +160,10 @@ function updateParam(key, value) {
   else params.delete(key);
 }
 
-function sync(push = false) {
+function sync(push = false, state = {}) {
   const query = params.toString();
-  history[push ? "pushState" : "replaceState"](null, "", location.pathname + (query ? "?" + query : ""));
+  // List depth belongs to a history entry, not a shared URL.
+  history[push ? "pushState" : "replaceState"]({limit, ...state}, "", location.pathname + (query ? "?" + query : ""));
 }
 
 function displayLang() {
@@ -383,14 +384,14 @@ function progressRow(r) {
   paper.append(el("span", r.venue + " " + r.year + " · " + r.id, "rec-id"), title);
   const details = progressDetails(r);
   details.id = "detail-" + r.id;
-  details.hidden = true;
-  const expand = button(t("展开详情", "Show details"), () => {
-    details.hidden = !details.hidden;
-    expand.setAttribute("aria-expanded", String(!details.hidden));
-    expand.textContent = details.hidden ? t("展开详情", "Show details") : t("收起详情", "Hide details");
-  }, "text-btn");
+  const expand = button("", () => setExpanded(details.hidden), "text-btn");
+  function setExpanded(open) {
+    details.hidden = !open;
+    expand.setAttribute("aria-expanded", String(open));
+    expand.textContent = open ? t("收起详情", "Hide details") : t("展开详情", "Show details");
+  }
   expand.setAttribute("aria-controls", details.id);
-  expand.setAttribute("aria-expanded", "false");
+  setExpanded(history.state?.expanded?.includes(r.id) ?? false);
   paper.append(expand);
   const issue = el("div");
   issue.append(sourceLink(r, "main", t(...p.issue)), evidenceBadge(r));
@@ -426,6 +427,7 @@ function progressRow(r) {
   const sources = el("div", undefined, "progress-sources");
   target.set("section", "timeline");
   const trace = localAnchor(t("时间线", "Timeline"), "?" + target);
+  trace.className = "timeline-link";
   for (const link of [title, trace]) {
     link.onclick = e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
@@ -451,22 +453,30 @@ function change(key, value) {
     params.delete("scope");
   }
   updateParam(key, value);
-  sync();
   limit = PAGE_SIZE;
+  sync();
   render();
 }
 
 function reset() {
   for (const key of [...Object.keys(axes), "author", "group", "q", "sort", "case", "section", "scope", "cohort", "status"]) params.delete(key);
   if (isProgress()) params.set("scope", "cases");
-  sync();
   limit = PAGE_SIZE;
+  sync();
   render();
 }
 
+function expandedProgress() {
+  return Array.from($("rows").querySelectorAll('.progress-row button[aria-expanded="true"]'),
+    button => button.closest(".progress-row").dataset.id);
+}
+
 function openCase(row) {
+  // Rendering after a navigation replaces the control that opened the dialog.
+  const expanded = expandedProgress();
+  history.replaceState({limit, expanded, returnTo: row.id, timeline: params.get("section") === "timeline"}, "");
   updateParam("case", row.id);
-  sync(true);
+  sync(true, {fromList: true, expanded});
   show(row);
 }
 
@@ -903,8 +913,8 @@ function show(row) {
       related.append(button(label(k, v) + " · " + n, () => {
         d.close();
         params = new URLSearchParams({ lang: en ? "en" : "zh", [k]: v });
-        sync(true);
         limit = PAGE_SIZE;
+        sync(true);
         render();
         $("search").scrollIntoView({ behavior: "smooth", block: "nearest" });
       }, "chip"));
@@ -930,6 +940,7 @@ function show(row) {
 }
 
 function fromURL() {
+  limit = history.state?.limit || PAGE_SIZE;
   params = new URLSearchParams(location.search);
   if (params.has("lang")) en = params.get("lang") === "en";
   displayLang();
@@ -940,6 +951,12 @@ function fromURL() {
     show(row);
   } else {
     if ($("details").open) $("details").close();
+    const state = history.state;
+    if (state?.returnTo) {
+      const item = $("rows").children[matches.findIndex(r => r.id === state.returnTo)];
+      const trigger = isProgress() ? item?.querySelector(state.timeline ? ".timeline-link" : ".ptitle") : item;
+      trigger?.focus({preventScroll: true});
+    }
     if (key) $("active").append(button(t("未找到编号 · 清除", "Unknown record · clear"), () => change("case", ""), "chip"));
   }
 }
@@ -998,6 +1015,7 @@ async function start() {
   $("reset").onclick = reset;
   $("more").onclick = () => {
     limit += PAGE_SIZE;
+    sync(false, {expanded: expandedProgress()});
     renderList();
   };
   $("mobile").onclick = () => {
@@ -1021,6 +1039,11 @@ async function start() {
   };
   $("details").onclose = () => {
     if (!$("details").open && params.has("case")) {
+      // A direct link has no list to return to. Keep that visitor on the site.
+      if (history.state?.fromList) {
+        history.back();
+        return;
+      }
       params.delete("case");
       params.delete("section");
       sync();
