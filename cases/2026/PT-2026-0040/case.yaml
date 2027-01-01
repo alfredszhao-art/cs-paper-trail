@@ -11,6 +11,19 @@ acceptance:
   label: ICLR 2021 · 论文首页会议标识
 scope: 评测
 kind: 错题影响排名
+claim:
+  id: mmlu-virology-rescoring
+  zh: 剔除争议题后 Virology 子样本的排名变化
+  en: Virology sample rankings after excluding disputed items
+authors:
+- Dan Hendrycks
+- Collin Burns
+- Steven Basart
+- Andy Zou
+- Mantas Mazeika
+- Dawn Song
+- Jacob Steinhardt
+authors_source: byline
 finding: 对 Virology 抽查样本剔除错误题后，Llama 3.1 Instruct Turbo 405B 在该项复测中由第 16 升至第 1。
 limit: 排名限于该研究的模型集合及子样本，不能推广为整个 MMLU 的排名变化。
 disciplines:

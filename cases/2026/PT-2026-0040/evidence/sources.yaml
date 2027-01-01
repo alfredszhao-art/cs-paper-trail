@@ -2,3 +2,7 @@
   role: report
   label: Gema 等 · MMLU-Redux
   url: https://arxiv.org/pdf/2406.04127#page=5
+- id: byline
+  role: publication
+  label: arXiv · 公开署名 / Byline
+  url: https://arxiv.org/abs/2009.03300
