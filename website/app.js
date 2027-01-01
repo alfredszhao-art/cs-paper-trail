@@ -890,9 +890,14 @@ function show(row) {
   }
   body.append(trace);
 
-  if (row.relatedLeads) {
+  if (row.relatedPapers) {
     body.append(el("h3", t("其他公开线索（待核）", "Additional unverified leads")));
-    showReports(body, row.relatedLeads);
+    for (const paper of row.relatedPapers) {
+      const heading = el("p", undefined, "doc-links");
+      heading.append(anchor(paper.id + " · " + paper.title + " ↗", paper.paper));
+      body.append(heading);
+      showReports(body, row.relatedLeads.filter(r => r.lead_id === paper.id));
+    }
   }
 
   body.append(el("h3", t("按同特征检索", "Filter by shared attributes")));
@@ -960,7 +965,10 @@ async function start() {
     bylines.add(row || p, p);
     if (row) {
       linked.set(p.id, row.id);
-      (row.relatedLeads ??= []).push(...p.reports);
+      // Keep paper identity in the searchable/exportable row even without a byline.
+      const {reports, ...paper} = p;
+      (row.relatedPapers ??= []).push(paper);
+      (row.relatedLeads ??= []).push(...reports.map(report => ({...report, lead_id: p.id})));
     } else {
       data.push(p);
     }
