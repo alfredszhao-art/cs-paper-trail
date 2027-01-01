@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/technion-cs-nlp/vlm-circuits-analysis/blob/8bb62188acbb580386d9701ba0df54ed0e84bb41/script_backpatching_experiment.py#L379-L391
+- id: byline
+  role: publication
+  label: NeurIPS · 公开署名 / Byline
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fcd540792da599adf1b932624e98f1f-Abstract-Conference.html
