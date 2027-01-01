@@ -9,6 +9,15 @@ acceptance:
   url: https://doi.org/10.1145/3442381.3450133
   label: WWW 2021 论文集
 kind: 训练与测试交互重合
+authors:
+- Xiang Wang
+- Tinglin Huang
+- Dingxian Wang
+- Yancheng Yuan
+- Zhenguang Liu
+- Xiangnan He
+- Tat-Seng Chua
+authors_source: byline
 finding: KGIN 的 Last-FM 划分中，复核团队在 23,566 名用户里发现 17,290 人涉及训练测试重复。去重再划分后，多种传统基线在复测中领先。
 limit: 重新划分和基线调优同时改变，不能将全部差额归因于重合。相关论文还复用了同源划分。
 disciplines:
