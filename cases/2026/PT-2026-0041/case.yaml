@@ -12,6 +12,48 @@ acceptance:
   label: NeurIPS 2023 论文集
 scope: 评测
 kind: 数值评分失真
+authors:
+- Neel Guha
+- Julian Nyarko
+- Daniel Ho
+- Christopher Ré
+- Adam Chilton
+- Aditya K
+- Alex Chohlas-Wood
+- Austin Peters
+- Brandon Waldon
+- Daniel Rockmore
+- Diego Zambrano
+- Dmitry Talisman
+- Enam Hoque
+- Faiz Surani
+- Frank Fagan
+- Galit Sarfaty
+- Gregory Dickinson
+- Haggai Porat
+- Jason Hegland
+- Jessica Wu
+- Joe Nudell
+- Joel Niklaus
+- John Nay
+- Jonathan Choi
+- Kevin Tobia
+- Margaret Hagan
+- Megan Ma
+- Michael Livermore
+- Nikon Rasumov-Rahe
+- Nils Holzenberger
+- Noam Kolt
+- Peter Henderson
+- Sean Rehaag
+- Sharad Goel
+- Shang Gao
+- Spencer Williams
+- Sunny Gandhi
+- Tom Zur
+- Varun Iyer
+- Zehua Li
+authors_source: byline
 finding: 在 SARA 的 96 道数值题上，保留模型输出与参考答案，只修正小数解析和零值处理后，不同模型的判对数从 8 至 9 升至 87 至 91。
 limit: 只涉及该任务、该版本和所测输出，未重算完整榜单。
 disciplines:

@@ -2,3 +2,7 @@
   role: report
   label: Xiao 等 · 表 1 右侧
   url: https://arxiv.org/pdf/2611.07042#page=6
+- id: byline
+  role: publication
+  label: NeurIPS · 公开署名 / Byline
+  url: https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html
