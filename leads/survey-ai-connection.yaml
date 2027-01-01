@@ -1314,8 +1314,12 @@ papers:
   focus: reconstruction
   locator: 报告第 131 页 · 条目 085 · 表 2，SAFIRE、SparseViT 两行
   topic: 图像级检测基线的取值与更正
-  note: 报告称表 2 中两个基线的 28 项数值与连续均匀抽样吻合。作者更正说明称表中误留随机占位值，已换为实测值，认为主要结论不变。需分别检查原表、修订值和比较结果。
+  note: 会议版两行 28 项均匹配种子 42 的连续随机序列。作者确认误留占位值并发布更正。重算后 SparseViT 平均 AP 在七个基线中从第七升至第三。FLAME 分项未变，两个印刷均值各上调 10 个百分点，仍逐项领先。写入成因与修订值的实测依据待核。
   links:
+  - label: 复算报告与讨论 · 14
+    url: https://github.com/alfredszhao-art/cs-paper-trail/issues/14
+  - label: 四版复算与逐项对照
+    url: https://github.com/alfredszhao-art/cs-paper-trail/tree/main/checks/L-0e3913571184/0014
   - label: 作者更正与修订稿
     url: https://phoenixnir.github.io/FLAME-Correction/
   - label: 更正前后对照表

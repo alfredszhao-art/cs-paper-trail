@@ -1,0 +1,34 @@
+- recorded_at: "2027-01-01T06:32:54-08:00"
+  type: added
+  source: main
+  summary: 收录表 2 两个基线的 28 个分项与连续随机序列吻合的公开线索。
+- recorded_at: "2027-01-01T06:32:54-08:00"
+  type: response
+  id: explanation
+  claim: flame-detection
+  version: original
+  source: correction
+  occurred_on: "2026-12-26"
+  attribution: direct
+  summary: 作者承认未在提交前对照实验记录检查两个基线，推测是排版时 AI 编程助手插入了随机占位值。
+  summary_en: The authors acknowledge unchecked random placeholders and suggest an AI coding assistant may have inserted them during table formatting.
+- recorded_at: "2027-01-01T06:32:54-08:00"
+  type: disposition
+  id: erratum
+  claim: flame-detection
+  version: revised
+  source: correction
+  occurred_on: "2026-12-26"
+  resolution: corrected
+  summary: 作者发布修订稿与更正表，称已用实测值替换两行并更正四种方法的均值。原论文集版本另列。
+  summary_en: The authors released a revised PDF and a change log, reporting measured replacements and revised averages for four methods. The proceedings version is recorded separately.
+- recorded_at: "2027-01-01T06:32:54-08:00"
+  type: review
+  id: replay
+  claim: flame-detection
+  version: revised
+  source: replay
+  result: unresolved
+  checked_on: "2027-01-01"
+  summary: 会议版和 arXiv v1 均匹配 28/28，修订稿和 v3 均为 0/28。基础 FLAME 的分项未变，后五列均值 ACC、AP 原印为 0.639、0.677，重算为 0.7392、0.7766。FLAME-F 原印为 0.715、0.755，重算为 0.7754、0.8070。写入过程及修订值来源仍待核对。
+  summary_en: All 28 cells matched in the proceedings and v1, none in the revised PDF or v3. The FLAME and FLAME-F component scores were unchanged and their printed averages were corrected. The data provenance remains unresolved.

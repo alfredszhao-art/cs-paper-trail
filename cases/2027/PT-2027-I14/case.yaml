@@ -1,0 +1,48 @@
+id: PT-2027-I14
+added_at: "2027-01-01T06:32:54-08:00"
+title: 'Order within Chaos: Capturing Intrinsic Energy Anomalies for AI-Manipulated Image Forgery Localization'
+venue: ICML
+year: 2026
+paper: https://proceedings.mlr.press/v306/wang26iy.html
+authors: [Yiming Wang, Baiqi Wu, Qingming Li, Jiahao Chen, Tong Zhang, Shouling Ji]
+authors_source: proceedings
+acceptance:
+  kind: 论文集
+  url: https://proceedings.mlr.press/v306/wang26iy.html
+  label: ICML 2026 · PMLR 306 · 131220–131246
+kind: 图像检测基线使用随机占位值
+claim:
+  id: flame-detection
+  zh: 表 2 的两行基线分数与四种方法的均值
+  en: Table 2 · Two detection baselines and the averages of four methods
+finding: >-
+  会议版第 7 页表 2 把 SAFIRE 和 SparseViT 的 28 个数值列作实测结果。两行按原顺序与种子 42 的一段连续均匀抽样逐项吻合。作者确认误留随机占位值并发布更正。
+  按后五个数据集的分项重算，SparseViT 平均 AP 从 0.5338 升至 0.6170，在七个外部基线中从第七升至第三，基础 FLAME 对它的领先从 24.28 缩至 15.96 个百分点。
+limit: >-
+  28 项是两个基线各七个数据集的 ACC 和 AP，无法据此推断发生了 28 次独立失误。作者推测排版时 AI 编程助手插入了占位值，并称已换成实测值。缺少对写入历史和逐图预测的独立核验，成因和修订值的实测依据待核。
+  FLAME 和 FLAME-F 的分项未变，原表均值有误。更正后基础 FLAME 的 14 个分项仍逐项领先七个基线。复核限于图像级检测表，不判断主观意图。
+disciplines: [cs]
+directions: [vision, evaluation]
+issues: [synthetic-data, baselines, reporting]
+methods: [rng, source-comparison, version-comparison]
+evidence_level: author
+resolution: corrected
+impact: experimental
+features:
+  - type: rng
+    seed: 42
+    source: replay
+links: []
+check: checks/L-0e3913571184/0014/replay.py
+credits:
+  discoverer: []
+  reporter:
+    - name: AI Connection 1 · 085
+      source: main
+  curator:
+    - name: PaperTrail · AI-assisted
+      url: https://github.com/alfredszhao-art/cs-paper-trail
+  verifier:
+    - name: PaperTrail · Codex（自动复算，未经人工核验）
+      source: review
+  rebuttal: []

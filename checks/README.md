@@ -4,6 +4,8 @@
 
 [SHINE #12](L-5cecc1b82ab3/0012/) 提供逐题索引和两种复算方法。可[下载 ZIP](https://alfredszhao-art.github.io/cs-paper-trail/checks/L-5cecc1b82ab3/0012.zip)解压后在该目录执行 `python3 replay.py` 离线重计。核对原始数据需要另行下载约 650 MB，步骤见目录里的 README。
 
+[FLAME #14](L-0e3913571184/0014/) 提供表 2 的 28 项分数、8 个均值及四版复算脚本。[下载 ZIP](https://alfredszhao-art.github.io/cs-paper-trail/checks/L-0e3913571184/0014.zip) 后解压，在该目录运行 `uv run replay.py --download`，首次需下载约 18 MB。
+
 一般复核把输入版本、步骤、预期、实际、反证、局限及下一步写进[报告](../AGENT_GUIDE.md)就够了。已有公开代码也可直接给出固定版本链接。若需要随库保留脚本或逐项结果，使用 `checks/<论文编号>/<复核 Issue 号，至少四位>/`。每次贡献只增加自己的目录，引用前人的报告和可确认的署名，不修改前人的材料。已有 PT 档案的正式复核仍按[贡献流程](../CONTRIBUTING.md)归档。
 
 - 放一份 `README.md` 说明要验证什么、原始报告与论文位置、如何重算、需要多少资源、对照结果和下一项待查问题。标明机器辅助和未核实的范围。

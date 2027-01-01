@@ -1,0 +1,44 @@
+- id: main
+  role: report
+  label: AI Connection 1 · 第 131 页 · 条目 085
+  url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=131
+- id: proceedings
+  role: context
+  label: ICML 2026 · 论文集题录与署名
+  url: https://proceedings.mlr.press/v306/wang26iy.html
+- id: original
+  role: context
+  label: PMLR 固定版本 · 第 7 页表 2
+  url: https://raw.githubusercontent.com/mlresearch/v306/e9190533ddcfd8c7fa742a336cfe2b538e71f63a/assets/wang26iy/wang26iy.pdf#page=7
+- id: v1
+  role: context
+  label: arXiv 首版 · 2026-06-01
+  url: https://arxiv.org/abs/2606.02178v1
+- id: correction
+  role: response
+  label: 作者更正说明 · 2026-12-26 · Image-level forgery detection
+  url: https://phoenixnir.github.io/FLAME-Correction/#detection
+- id: revised
+  role: response
+  label: 作者修订稿 · 第 7 页表 2
+  url: https://raw.githubusercontent.com/phoenixnir/FLAME-Correction/0c6ef4e64cf38936652105e1cba04307b8270bfd/revised_paper.pdf#page=7
+- id: csv
+  role: response
+  label: 作者逐项更正表 · 表 2 共 36 处
+  url: https://github.com/phoenixnir/FLAME-Correction/blob/0c6ef4e64cf38936652105e1cba04307b8270bfd/corrected-values.csv
+- id: v3
+  role: context
+  label: arXiv 第三版 · 2026-12-25
+  url: https://arxiv.org/abs/2606.02178v3
+- id: review
+  role: verification
+  label: PaperTrail 复算报告与讨论 · 14
+  url: https://github.com/alfredszhao-art/cs-paper-trail/issues/14
+- id: replay
+  role: verification
+  label: 四版复算脚本、28 项对照与 8 个均值
+  url: https://github.com/alfredszhao-art/cs-paper-trail/tree/main/checks/L-0e3913571184/0014
+- id: protocol
+  role: code
+  label: 作者的基线评测脚本 · 样本选择
+  url: https://github.com/phoenixnir/FLAME/blob/3aa5a588d18a2cd30252b5594bd10203031ce6a7/FLAME/test_baselines.py#L32-L49
