@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/mpnguyen2/dfPO/blob/9dc65e7d253bd99abe48f3bdff5268b50a40dbff/analysis.ipynb
+- id: byline
+  role: publication
+  label: NeurIPS · 公开署名 / Byline
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5917b49ca312f8cfcba2fd0c08843922-Abstract-Conference.html

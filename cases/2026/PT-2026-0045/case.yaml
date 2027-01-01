@@ -10,6 +10,10 @@ acceptance:
   url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/5917b49ca312f8cfcba2fd0c08843922-Abstract-Conference.html
   label: NeurIPS 2025 论文集
 kind: 统计检验样本
+authors:
+- Minh Nguyen
+- Chandrajit Bajaj
+authors_source: byline
 finding: 公开笔记本将均值、标准差写入程序，每组重新抽取 10 个高斯样本再作 t 检验。请核对附录 C.2 和表 4 的显著性依据。
 limit: 该计算无法代替逐次运行的实测检验。尚未确定论文最终使用的脚本及原始样本。
 disciplines:
