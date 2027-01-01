@@ -10,6 +10,14 @@ acceptance:
   url: https://doi.org/10.1609/aaai.v35i16.17687
   label: AAAI 2021 论文集
 kind: 文字挪用
+authors:
+- Dong Zhang
+- Suzhong Wei
+- Shoushan Li
+- Hanqian Wu
+- Qiaoming Zhu
+- Guodong Zhou
+authors_source: byline
 finding: 撤稿记录将文字抄袭列入原因。
 limit: 涉及文本来源，不能据此评价全部实验结果。
 record: 71094
