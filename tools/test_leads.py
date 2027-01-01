@@ -9,6 +9,13 @@ from scripts.leads import load_leads
 
 
 class PaperLeads(unittest.TestCase):
+    def test_credit_is_distinct_from_the_public_source(self):
+        (self.root / "one.yaml").write_text(yaml.safe_dump(
+            {**self.paper, "source": "Conference", "credit": "匿名"}))
+        row, = load_leads([], self.root)
+        report, = row["reports"]
+        self.assertEqual((report["source"], report["credit"]), ("Conference", "匿名"))
+
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)

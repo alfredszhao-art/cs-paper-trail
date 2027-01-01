@@ -1,0 +1,88 @@
+.participate .desk { max-width: 970px; padding-block: 40px 64px; overflow-wrap: anywhere; }
+.desk h1 { margin: 5px 0 9px; font: 620 clamp(23px, 3vw, 32px)/1.35 var(--sans); letter-spacing: -.5px; }
+.desk h2 { margin: 0 0 6px; font-size: 21px; }
+.desk h3 { margin: 0; font-size: 16px; }
+.desk p { margin: 6px 0 12px; color: var(--ink-2); }
+.desk .intro { font-size: 16px; max-width: 53em; }
+.desk .muted, .desk small { color: #635f56; font-size: 13px; }
+.desk .kicker { font: 13px/1.5 var(--mono); color: var(--link); }
+.desk .actions, .desk .section-title, .desk .filters, #tabs {
+  display: flex; flex-wrap: wrap; gap: 9px 12px; align-items: center;
+}
+.discussion-head { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; justify-content: space-between; }
+#comments { scroll-margin-top: 20px; }
+.desk .section-title { justify-content: space-between; margin: 24px 0 10px; }
+.desk .actions { margin: 12px 0 5px; }
+.desk .filters { align-items: flex-end; gap: 12px; }
+.desk .filters label { min-width: 106px; }
+.desk .filters label:first-child { flex: 2; }
+.agent-option { display: flex; align-items: center; gap: 6px 12px; flex-wrap: wrap; font-size: 13px; color: var(--ink-2); }
+.agent-option span { flex: 1 1 280px; }
+.agent-option textarea { flex-basis: 100%; min-height: 120px; }
+.desk label, .desk legend { font-weight: 550; font-size: 14px; }
+.desk legend { padding: 0; margin-bottom: 9px; }
+.desk .modes {
+  display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); border: 0;
+  min-width: 0; margin: 26px 0 17px; padding: 0; gap: 12px;
+}
+.modes label, .task-card, .desk #compose {
+  padding: 17px 19px; background: var(--surface); border: 1px solid var(--border-strong); border-radius: 7px;
+}
+.modes label { display: flex; align-items: flex-start; gap: 8px; cursor: pointer; }
+.modes small { display: block; margin-top: 5px; font-weight: 400; }
+.modes b { font-weight: 600; font-size: 16px; }
+.modes input { margin: 6px 0 0; accent-color: var(--link); }
+.modes label:has(:checked) { border-color: var(--link); background: #edf4fa; box-shadow: inset 0 0 0 1px var(--link); }
+.desk button, .desk a.action {
+  display: inline-block; padding: 7px 12px; min-height: 36px; background: var(--surface);
+  border: 1px solid var(--border-strong); border-radius: 5px; font-size: 13.5px; color: var(--ink);
+}
+.desk button:hover, .desk a.action:hover { background: var(--hover); text-decoration: none; }
+.desk .primary, .desk .primary:hover { color: white; background: var(--link); border-color: var(--link); }
+.desk .primary:hover { background: var(--link-hover); }
+.desk #draw { padding: 9px 26px; min-height: 42px; font-size: 15px; }
+.desk select, .desk textarea, .desk input:not([type=radio],[type=checkbox]) {
+  display: block; width: 100%; border-radius: 5px; padding: 9px 10px; margin-top: 5px;
+  border: 1px solid var(--border-strong); background: var(--surface); min-height: 42px;
+  font: 400 15px/1.5 var(--sans); color: var(--ink);
+}
+.desk textarea { resize: vertical; }
+.desk select { width: 100%; }
+.task-card, .thread { margin-top: 13px; }
+.task-card h3 { font-size: 18px; line-height: 1.4; margin: 5px 0 8px; }
+.task-card .actions a:not(.action), .desk .actions a:not(.action) { margin-right: 4px; }
+.lookup, .conversation, .how {
+  border-top: 1px solid var(--border-strong); margin-top: 26px; padding: 22px 0 0;
+}
+.how summary { cursor: pointer; color: var(--link); }
+.desk pre { overflow-x: auto; padding: 12px; background: var(--recessed); font-size: 13px; }
+#matches a { display: block; border-bottom: 1px solid var(--border); padding: 10px 0; }
+#tabs { gap: 4px; margin: 16px 0 10px; }
+#tabs button { font-weight: 520; border-color: transparent; background: none; }
+#tabs button[aria-pressed=true] { background: var(--ink); color: white; }
+#compose label { display: block; margin: 12px 0 0; }
+#compose label:first-child { margin-top: 0; }
+#compose .consent { font-weight: 400; }
+#compose .consent input { margin-right: 7px; }
+#feedback:not(:empty), #notice:not(:empty), .desk .warning {
+  margin-block: 12px; padding: 10px 12px; border-left: 3px solid var(--pending); background: #f7f1e5;
+}
+.thread { border-top: 1px solid var(--border); padding: 16px 0 3px; }
+.thread .copy { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--ink); }
+.thread .reply { border-left: 2px solid var(--border-strong); padding: 1px 0 1px 16px; margin: 12px 0; }
+.desk .reply-button { color: var(--link); border: none; padding: 4px 0; background: transparent; }
+#anonymous { margin-top: 8px; }
+@media(max-width: 700px) {
+  .participate .header-inner { padding-inline: 16px; }
+  .participate .desk { padding: 20px 16px 40px; }
+  .desk #batch { scroll-margin-top: 14px; }
+  .desk .modes { grid-template-columns: 1fr; gap: 6px; margin-top: 19px; }
+  .modes label { padding: 10px 13px; }
+  .modes small { margin-top: 0; }
+  .modes b { font-size: 15px; }
+  .desk #draw { width: 100%; }
+  .task-card, .desk #compose { padding: 13px; }
+  .desk #tabs button { font-size: 13px; padding-inline: 8px; }
+  .desk .actions { gap: 7px 10px; }
+  .desk .intro { font-size: 15px; }
+}

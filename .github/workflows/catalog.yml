@@ -31,6 +31,7 @@ jobs:
             exit 1
           fi
       - run: python -m unittest discover -s tools
+      - run: node --test tools/*.test.cjs
       - run: python scripts/build.py
       - run: python scripts/build.py --check
       - if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'

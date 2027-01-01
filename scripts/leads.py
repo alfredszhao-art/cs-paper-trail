@@ -39,6 +39,10 @@ def records(path):
             fields(row, "claim source")
             pir = re.search(r"/(PIR-\d{4}-\d+)/?", row["url"])
             require(pir and pir[1] in row["source"] and row.get("links"), "请署名 PIR 编号并附原始证据")
+        if "credit" in row:
+            value = row["credit"]
+            require(isinstance(value, str) and len(value) <= 80 and len(value.splitlines()) <= 1,
+                    "贡献者署名需为 80 字符内的单行文本")
         if "claim" in row:
             fields(row, "claim")
         if "paper_info" in row:
@@ -97,7 +101,7 @@ def load_leads(cases, directory=ROOT / "leads"):
             entry["case_id"] = entry["case_id"] or case_id
             if any(report["url"] == r["url"] for report in entry["reports"]):
                 continue
-            report = {k: r[k] for k in ("url", "topic", "claim", "note", "locator", "overview", "links", "recorded_at")
+            report = {k: r[k] for k in ("url", "topic", "claim", "note", "locator", "overview", "links", "recorded_at", "credit")
                       if r.get(k)}
             report["source"] = r.get("source") or urlsplit(r["url"]).hostname
             if "paper_info" in r:

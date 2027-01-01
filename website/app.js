@@ -6,6 +6,7 @@ let en = params.has("lang") ? params.get("lang") === "en" : !navigator.language.
 const t = (zh, eng) => (en ? eng : zh);
 
 const captions = {
+  participate: ["参与复核", "Contribute"],
   byAuthor: ["作者", "Author"],
   byGroup: ["课题组", "Research group"],
   progress: ["案件进展", "Case progress"],
@@ -175,6 +176,7 @@ function displayLang() {
     node.href = repo + node.dataset.doc;
   });
   $("lang").textContent = t("EN", "中文");
+  $("participate-link").href = "participate.html" + (en ? "?lang=en" : "");
   $("query").placeholder = innerWidth < 760
     ? t("搜索论文标题、会议或链接…", "Search title, venue, or link…")
     : t("搜索论文标题、PT 编号、会议、数据集，或粘贴公开链接…", "Search titles, PT IDs, venues, datasets, or paste a public link…");
@@ -766,6 +768,7 @@ function showReports(body, reports) {
     for (const ref of report.links || []) links.append(anchor(ref.label + " ↗", ref.url));
     if (report.overview) links.append(anchor(t("来源说明 ↗", "Methodology ↗"), report.overview));
     section.append(links);
+    if (report.credit) section.append(el("p", t("线索贡献 · ", "Contributed by · ") + report.credit, "locator"));
     if (report.locator) section.append(el("p", report.locator, "locator"));
     if (report.note) section.append(el("p", report.note));
     if (report.paper_info) section.append(showPaperInfo(report.paper_info));
@@ -795,6 +798,13 @@ function show(row) {
   heading.tabIndex = -1;
 
   const primary = el("div", undefined, "doc-links");
+  const id = linked.get(params.get("case")) === row.id ? params.get("case") : row.id;
+  const participate = "participate.html?id=" + encodeURIComponent(id) + (en ? "&lang=en" : "");
+  primary.append(
+    localAnchor(t("参与讨论", "Discuss"), participate),
+    localAnchor(t("提交复核结果", "Submit a check"), participate + "&action=report"),
+    localAnchor(t("作者澄清", "Author response"), participate + "&action=response")
+  );
   if (row.reports) {
     primary.append(anchor(t("论文与会议记录 ↗", "Paper record ↗"), row.paper));
     body.append(heading, primary);
@@ -872,6 +882,7 @@ function show(row) {
   for (const v of row.verifications) {
     const li = el("li");
     li.append(anchor(t("复核报告", "Verification") + " · " + v.title + " ↗", repo + "/blob/main/" + row.path + "/" + v.report));
+    if (v.credit) li.append(" · ", v.credit);
     if (v.recorded_at) li.append(" · ", anchor("#" + Number(v.id) + " ↗", repo + "/issues/" + Number(v.id)));
     refs.append(li);
   }
