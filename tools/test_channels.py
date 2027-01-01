@@ -1,10 +1,11 @@
+import json
 import os
 import unittest
 from datetime import datetime
 from unittest.mock import patch
 
 from scripts.channels import bind, official
-from scripts.watch_channels import arxiv, forum_snapshot, forums, listing, metadata, toc, update
+from scripts.watch_channels import arxiv, forum_snapshot, forums, listing, metadata, public_status, toc, update
 
 
 class ChannelTests(unittest.TestCase):
@@ -69,3 +70,47 @@ class ChannelTests(unittest.TestCase):
         update(state, rows, "arxiv", lambda _: self.fail(), now)
         self.assertEqual(state["weeks"]["2027-W01"]["events"][0][3], "v1 → v2")
         self.assertFalse(state["checks"]["arxiv"]["failed"])
+
+    @patch("builtins.print")
+    def test_secondary_index_requires_forum_edition_and_title(self, output):
+        state = {"checks": {}, "weeks": {"2026-W53": {"events": []}}}
+        now = datetime.fromisoformat("2027-01-01T10:00:00+08:00")
+        records = [{"id": "case", "venue": "ICLR", "forum": "ABC123", "year": 2026, "title": "Title"}]
+        data = {"cols": ["year", "id", "title", "status"], "rows": [[2026, "ABC123", "Title", "Accepted"]]}
+        def refresh():
+            public_status(state, records, now, force=True, get=lambda _: json.dumps(data))
+        refresh()
+        data["rows"][0] = [2025, "ABC123", "Title", "Withdrawn"]
+        refresh()
+        self.assertTrue(state["checks"]["sri_status"]["failed"])
+        data["rows"][0] = [2026, "ABC123", "Other", "Withdrawn"]
+        refresh()
+        self.assertEqual(state["snapshots"]["sri_status"]["ABC123"], "Accepted")
+        self.assertFalse(state["weeks"]["2026-W53"]["events"])
+        data["rows"][0] = [2026, "ABC123", "Title", "Withdrawn"]
+        refresh()
+        self.assertEqual(state["weeks"]["2026-W53"]["events"][0][1:3], ["sri_status", "case"])
+        self.assertNotIn("openreview", state["checks"])
+
+    def test_neurips_publication_doi(self):
+        from scripts.identifiers import neurips_record
+        url = "https://proceedings.neurips.cc/paper_files/paper/2025/hash/be690ea16f005c174f6c4102a5970e67-Abstract-Conference.html"
+        row = {"venue": "NeurIPS", "year": 2025, "title": "TTRL: Test-Time Reinforcement Learning", "paper": url}
+        body = ('<meta name="citation_title" content="TTRL: Test-Time Reinforcement Learning">'
+                '<meta name="citation_doi" content="10.52202/085713-4376">')
+        self.assertEqual(neurips_record(row, lambda _: body)["doi"], "10.52202/085713-4376")
+        self.assertIsNone(neurips_record({**row, "year": 2024}, lambda _: self.fail()))
+        self.assertIsNone(neurips_record(row, lambda _: body.replace("TTRL", "Unrelated")))
+        self.assertIsNone(neurips_record(row, lambda _: body.replace("10.52202", "10.48550")))
+
+    def test_cvf_program_excludes_ambiguous_and_cross_edition_titles(self):
+        from scripts.watch_channels import cvf_program
+        listing_url = "https://openaccess.thecvf.com/CVPR2025?day=all"
+        papers = {"url": {"title": "Paper A", "venue": "CVPR", "year": 2025}}
+        entry = {"name": "Paper A", "authors": [{"fullname": "A"}]}
+        with patch("scripts.watch_channels.public_page") as get:
+            get.return_value = json.dumps({"results": [entry]})
+            self.assertIn("url", cvf_program(listing_url, papers))
+            self.assertEqual(cvf_program(listing_url.replace("2025", "2024"), papers), {})
+            get.return_value = json.dumps({"results": [entry, entry]})
+            self.assertEqual(cvf_program(listing_url, papers), {})

@@ -3,14 +3,14 @@ import csv
 import io
 import json
 import re
-from collections import defaultdict
-from urllib.parse import quote
+from collections import Counter, defaultdict
+from urllib.parse import quote, urlsplit
 
 from .catalog import REPO, SITE
 from .channels import bind, channel_url
 from .identifiers import assign, doi
 from .monitor import DAILY, NAMES, read_state
-from .monitor_sources import BL, MO
+from .monitor_sources import BL, MO, SRI_INDEX
 from .surveys import load_surveys
 
 
@@ -88,6 +88,8 @@ def monitor_files(rows, state, flags, page):
         title = item(key)
         if name in ("mo", "bl"):
             target = (r.get("observatory", MO) if name == "mo" else r.get("blacklight", BL))
+        elif name == "sri_status":
+            target = SRI_INDEX
         elif name == "sri":
             target = r.get("acceptance", {}).get("url")
         elif name in ("arxiv", "proceedings", "openreview"):
@@ -115,6 +117,12 @@ def monitor_files(rows, state, flags, page):
             count = sum(state.get("channels", {}).get(name, {}).get(k, [None])[0] == max(state.get("weeks", {}), default="")
                         for k in {r[field] for r in rows if r.get(field)})
         channels[name] = {"bound": bound, "checked": count, "reason": check.get("reason", "")}
+    week = max(state.get("weeks", {}), default="")
+    seen = state.get("channels", {}).get("proceedings", {})
+    gaps = Counter(urlsplit(url).netloc for url in {r["proceedings"] for r in rows if r.get("proceedings")}
+                   if seen.get(url, [None])[0] != week)
+    if seen:
+        channels["proceedings"]["unread"] = dict(gaps)
     data["channels"] = channels
     yield "data/monitor.json", json.dumps(data, ensure_ascii=False, sort_keys=True) + "\n"
     weeks = state.get("weeks", {})
@@ -137,6 +145,12 @@ def monitor_files(rows, state, flags, page):
         lines.append(f"|{title}|{info['bound']:,}|{info['checked']:,}|{what}|")
     lines += ["", "每行按标识或网址去重，同一篇可出现在多行。DOI 含期刊与预印本索引，其余三行统计会议主目录。"
               "未读到的记录继续重试。预印本撤回、会议投稿撤回和正式撤稿分别核实。", ""]
+    if gaps and seen:
+        lines += ["本周未读到的会议记录按来源列出。其他渠道照常检查。", "",
+                  "、".join(f"{host}（{n}）" for host, n in gaps.most_common()), ""]
+    if channels["openreview"]["reason"] == "pending":
+        lines += ["OpenReview 公开讨论待授权，仍可在论文详情打开论坛原页。"
+                  "另查 [ETH SRI 检索表](" + SRI_INDEX + ") 中可匹配的 ICLR 投稿状态，单列统计，不含论坛回复。", ""]
     if not weeks:
         lines += ["尚未载入线上监控快照。", ""]
     else:

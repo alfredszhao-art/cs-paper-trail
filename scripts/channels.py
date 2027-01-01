@@ -20,6 +20,11 @@ ARXIV_ID = re.compile(r"\d{4}\.\d{4,5}")
 
 
 def official(url):
+    # Some papers were removed or replaced. Follow the publisher’s file history
+    # while retaining the original revision as the paper link.
+    history = re.fullmatch(r"https://github.com/mlresearch/(v\d+)/blob/[a-f0-9]{40}/(_posts/[\w.-]+\.md)", url)
+    if history:
+        return f"https://github.com/mlresearch/{history[1]}/commits/HEAD/{history[2]}"
     parts = urlsplit(url)
     if parts.scheme != "https" or parts.netloc not in HOSTS or parts.query or parts.fragment:
         return ""

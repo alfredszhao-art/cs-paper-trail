@@ -10,7 +10,7 @@ from urllib.parse import urlencode
 
 from . import monitor_sources as feeds
 from .catalog import ROOT, load_cases, taxonomy
-from .identifiers import DBLP, assign, match, query, stream
+from .identifiers import DBLP, assign, match, neurips_record, query, stream
 from .leads import load_leads
 from .surveys import load_surveys
 from .validate import require
@@ -19,7 +19,8 @@ STATE = ROOT / ".cache/watch/state.json"
 DAILY = {"rw": "Retraction Watch", "cr": "Crossref 变更通知"}
 WEEKLY = {"catalog": "站内收录、线索与档案", "dblp": "DBLP 书目匹配",
           "titles": "Crossref DOI 书目", "mo": "Metascience Observatory", "bl": "Blacklight",
-          "sri": "ETH SRI 逐案记录", "arxiv": "arXiv 版本", "proceedings": "会议官网与论文集",
+          "sri": "ETH SRI 逐案记录", "sri_status": "ETH SRI 公开投稿状态",
+          "arxiv": "arXiv 版本", "proceedings": "会议官网与论文集",
           "openreview": "OpenReview 公开讨论与决定",
           "discussion": "档案关联的 GitHub 讨论", "inbox": "本站更正与回应投稿"}
 NAMES = DAILY | WEEKLY
@@ -84,6 +85,10 @@ def new_identifiers(get, rows, state, now):
         q = query_url(name, min(r["year"] for r in group))
         results = match(group, [get(q, "text/csv")])
         incoming.update(results)
+        if name == "nips":
+            for row in group:
+                if row["id"] not in incoming and (record := neurips_record(row, get)):
+                    incoming[row["id"]] = record
     state.setdefault("identifiers", {}).update(incoming)
     lookup.update({r["id"]: now.date().isoformat() for name in selected for r in batches[name]})
     assign(rows, state.get("identifiers"))
@@ -185,6 +190,9 @@ def refresh(state, rows, cases, surveys, now, get=feeds.fetch, force=False):
         state["missing"] = missing
         return records, count
 
+    # Refresh added DOI records even if the rest of this week's survey is complete.
+    if checks.get("titles", {}).get("week") == week and log.get("scope") != len(targets):
+        checks["titles"].pop("week")
     notices("titles", check_titles)
     snapshot("catalog", lambda: catalog(rows, surveys))
     snapshot("mo", lambda: feeds.observatory(get))

@@ -99,3 +99,22 @@ def assign(rows, extra=None):
             require(number, "DOI 格式错误")
         if number and not number.startswith(("10.48550/", "10.5281/")):
             r.update(doi=number, doi_source=ref)
+
+
+def neurips_record(row, get):
+    """Some NeurIPS volumes list individual publication DOIs only at the publisher."""
+    source = row["paper"]
+    if row["venue"] != "NeurIPS" or row["year"] < 2022 or not re.fullmatch(
+        rf"https://proceedings\.neurips\.cc/paper_files/paper/{row['year']}/hash/[a-f0-9]{{32}}-Abstract[-\w]*\.html",
+        source
+    ):
+        return None
+    document = get(source)
+    titles = re.findall(r'<meta name="citation_title" content="([^"]+)"', document)
+    numbers = re.findall(r'<meta name="citation_doi" content="([^"]+)"', document)
+    if len(titles) != 1 or len(numbers) != 1 or key(titles[0]) != key(row["title"]):
+        return None
+    number = doi(numbers[0])
+    if number.startswith("10.52202/"):
+        return dict(doi=number, source=source, title=row["title"], venue=row["venue"], year=row["year"])
+    return None

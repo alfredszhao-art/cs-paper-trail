@@ -17,7 +17,7 @@ from .channels import bind, channel_url
 from .identifiers import key
 from .leads import load_leads
 from .monitor import NAMES, read_state, save
-from .monitor_sources import digest, fetch, proceedings as detail, text
+from .monitor_sources import SRI_INDEX, digest, fetch, proceedings as detail, text
 
 ERRORS = (OSError, ValueError, TypeError, KeyError, ET.ParseError, subprocess.TimeoutExpired,
           http.client.HTTPException)
@@ -127,6 +127,9 @@ def metadata(body, row):
 
 
 def public_page(url):
+    history = re.fullmatch(r"https://github.com/mlresearch/(v\d+)/commits/HEAD/(_posts/[\w.-]+\.md)", url)
+    if history:
+        url = f"https://api.github.com/repos/mlresearch/{history[1]}/commits?path={history[2]}&per_page=1"
     args = ["curl", "-fsSL", "--proto", "=https", "--compressed", "--max-redirs", "3",
             "--max-filesize", "48000000", "--max-time", "25" if listing(url) == url else "12",
             "-A", "PaperTrail/1.0 (https://github.com/alfredszhao-art/cs-paper-trail)"]
@@ -136,6 +139,30 @@ def public_page(url):
     if response.returncode:
         raise OSError("unavailable")
     return response.stdout.decode("utf-8", errors="replace")
+
+
+def cvf_program(page, papers):
+    # CVF publishes separate annual programs, including names and abstracts.
+    edition = re.fullmatch(r"https://openaccess\.thecvf\.com/(CVPR|ICCV)(\d{4})\?day=all", page)
+    if not edition or int(edition[2]) < (2023 if edition[1] == "CVPR" else 2025):
+        return {}
+    venue, year = edition[1].lower(), edition[2]
+    schedule = f"https://{venue}.thecvf.com/static/virtual/data/{venue}-{year}-orals-posters.json"
+    entries = json.loads(public_page(schedule))["results"]
+    titles = defaultdict(list)
+    for entry in entries:
+        titles[key(entry["name"])].append(entry)
+    found = {}
+    for url, row in papers.items():
+        matches = titles[key(row["title"])]
+        # A poster and an oral can share a title. Require the same publisher URL.
+        if len(matches) > 1 and all(url == r.get("paper_pdf_url") for r in matches):
+            matches = matches[:1]
+        if len(matches) == 1 and row["venue"] == edition[1] and row["year"] == int(year):
+            record = matches[0]
+            names = [author.get("fullname") for author in record.get("authors") or []]
+            found[url] = [digest([record["name"], names, record.get("abstract")]), "CVF 会议日程"]
+    return found
 
 
 def proceedings(targets):
@@ -161,6 +188,9 @@ def proceedings(targets):
                 elif page not in papers:
                     matches = toc(body, site)
                     results = {u: matches.get(record_key(u)) for u in papers}
+                elif site == "github.com":
+                    history = json.loads(body)
+                    results = {page: [digest(history[0]["sha"]), "PMLR 论文条目修订"] if history else None}
                 elif page.endswith(".pdf"):
                     fields = re.findall(r"^(?:last-modified|etag|content-length):[^\r\n]+", body, re.I | re.M)
                     results = {page: [digest(fields), "会议材料元数据"] if fields and "application/pdf" in body else None}
@@ -172,6 +202,14 @@ def proceedings(targets):
             except ERRORS:
                 failures += 1
             time.sleep(.45)
+        if site == "openaccess.thecvf.com":
+            for page, papers in hosts[site].items():
+                missing = {k: v for k, v in papers.items() if k not in result}
+                if missing:
+                    try:
+                        result.update(cvf_program(page, missing))
+                    except ERRORS:
+                        continue
         return result
 
     combined = {}
@@ -282,7 +320,8 @@ def update(state, rows, name, read, now, force=False):
     for k in sorted(results):
         old = records.get(k)
         new = results[k]
-        if old and old[1:] != new:
+        switched = old and {old[2], new[1]} == {"CVF 会议日程", "会议记录"}
+        if old and old[1:] != new and not switched:
             note = old[2] + " → " + new[1] if old[2] != new[1] else "内容更新 · " + new[1]
             entry = [stamp[:10], name, targets[k]["id"], note, channel_url(targets[k], name)]
             if entry not in log["events"]:
@@ -290,11 +329,50 @@ def update(state, rows, name, read, now, force=False):
         records[k] = [week, *new]
     count = sum(records.get(k, [None])[0] == week for k in targets)
     failed = len(due) - len(results)
-    check.update(attempt=stamp, week=week, bound=len(targets), size=count, failed=bool(failed),
+    check.update(attempt=stamp, week=week, bound=len(targets), size=count, failed=bool(failed) and reason != "pending",
                  unavailable=failed, reason=reason)
     if results:
         check["success"] = stamp
     print(f"{name}: {count}/{len(targets)} checked this week, {failed} unavailable {reason}", flush=True)
+
+
+def public_status(state, rows, now, force=False, get=fetch):
+    """A secondary public index, not a substitute for OpenReview discussions."""
+    week = max(state["weeks"])
+    check = state["checks"].setdefault("sri_status", {})
+    if check.get("week") == week and not force:
+        return
+    stamp = now.isoformat(timespec="seconds")
+    check["attempt"] = stamp
+    check["failed"] = True
+    targets = {r["forum"]: r for r in rows if r.get("forum") and r["venue"] == "ICLR"}
+    old = state.setdefault("snapshots", {}).get("sri_status", {})
+    found = {}
+    try:
+        index = json.loads(get(SRI_INDEX))
+        for values in index["rows"]:
+            row = dict(zip(index["cols"], values))
+            ident = row["id"]
+            item = targets.get(ident)
+            if item and row["year"] == item["year"] and key(row["title"]) == key(item["title"]):
+                found[ident] = row["status"]
+    except ERRORS:
+        return
+    if not found or len(found) < len(old) * .9:
+        return
+    log = state["weeks"][week]
+    for ident, status in found.items():
+        if ident in old and old[ident] != status:
+            change = f"来源状态待核 · {old[ident]} → {status}"
+            event = [stamp[:10], "sri_status", targets[ident]["id"], change, ""]
+            if event not in log["events"]:
+                log["events"].append(event)
+    state["snapshots"]["sri_status"] = old | found
+    missing = set(old).intersection(targets) - found.keys()
+    check.update(success=stamp, size=len(found), failed=bool(missing))
+    if not missing:
+        check["week"] = week
+    print(f"ETH SRI status: {len(found)} public records", flush=True)
 
 
 def main():
@@ -310,6 +388,7 @@ def main():
     if args.openreview:
         update(state, rows, "openreview", forums, now, args.weekly)
     else:
+        public_status(state, rows, now, args.weekly)
         with ThreadPoolExecutor(max_workers=2) as workers:
             tasks = [workers.submit(update, state, rows, name, task, now, args.weekly)
                      for name, task in (("arxiv", preprints), ("proceedings", proceedings))]
