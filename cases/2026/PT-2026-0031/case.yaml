@@ -10,6 +10,14 @@ acceptance:
   url: https://doi.org/10.1145/3038912.3052569
   label: WWW 2017 论文集
 kind: 测试集选轮次
+authors:
+- Xiangnan He
+- Lizi Liao
+- Hanwang Zhang
+- Liqiang Nie
+- Xia Hu
+- Tat-Seng Chua
+authors_source: byline
 finding: 复核在原代码中发现训练轮数通过测试数据选择。重新调优基线后，所提方法未稳定超过非神经网络方法。
 limit: 基线调优和选轮次都发生了变化，无法把差额单独归于某一项。
 disciplines:
