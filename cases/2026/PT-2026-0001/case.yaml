@@ -10,6 +10,17 @@ acceptance:
   url: https://doi.org/10.1145/3307650.3322260
   label: ISCA 2019 论文集
 kind: 同行评审串通
+claim:
+  id: isca19-review
+  zh: ISCA 2019 评审串通与泄密
+  en: Collusion and confidentiality in ISCA 2019 peer review
+authors:
+- Huixiang Chen
+- Mingcong Song
+- Jiechen Zhao
+- Yuting Dai
+- Tao Li
+authors_source: publication
 finding: 联合调查认定部分审稿人串通并泄露评审信息，该文被撤稿。
 limit: 调查对评审流程作出认定。不能从这一决定推断所有被质疑的实验数据均属编造。
 record: 26150

@@ -4,5 +4,45 @@
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
-  source: main
+  source: publication
   summary: 撤稿
+  id: publication
+  claim: isca19-review
+  version: paper
+  resolution: retracted
+  summary_en: Paper retracted.
+  occurred_on: '2021-01-26'
+- recorded_at: '2026-12-31T22:00:01-08:00'
+  type: decision
+  id: decision
+  claim: isca19-review
+  version: paper
+  source: main
+  summary: 认定部分参与者串通并泄露评审信息，仅限评审流程。
+  summary_en: Found collusion and breaches of reviewer confidentiality by certain participants. Scope here is peer review only.
+  body: ACM Publications Board
+  result: misconduct
+  occurred_on: '2021-02-08'
+- recorded_at: '2027-01-01T01:09:49-08:00'
+  type: sanction
+  id: sanction
+  claim: isca19-review
+  version: paper
+  source: main
+  summary: 2020 年 10 月 29 日表决处分调查中被认定违规者，从警告到最长 15 年的出版及评审等禁令。公告未对应到本论文的具体作者。
+  summary_en: On 29 October 2020, the board voted on penalties ranging from warnings to 15-year bans on publishing and reviewing. The public notice does not assign them to specific authors of this paper.
+  body: ACM Publications Board
+  occurred_on: '2021-02-08'
+- recorded_at: '2027-01-01T01:09:49-08:00'
+  type: check
+  id: check
+  claim: isca19-review
+  version: paper
+  source: main
+  summary: 核对 ACM 公告和 Crossref 撤稿记录。
+  summary_en: Checked the ACM announcement and Crossref retraction entry.
+  result: checked
+  records:
+  - main
+  - publication
+  checked_on: '2027-01-01'
