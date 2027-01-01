@@ -10,6 +10,15 @@ acceptance:
   url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7f47a73d631c0410cbc2748a8015241-Abstract-Conference.html
   label: ICLR 2026 论文集
 kind: 占位数据
+claim:
+  id: fig3-4-mof
+  zh: 图 3、4 的实验走势
+  en: Figs. 3 and 4 · Experimental trends
+authors:
+- Zicheng Liu
+- Ben Fei
+- Di Huang
+authors_source: byline
 finding: SRI 记录第一作者确认第 8、9 页图 3、4 使用了占位图，原图无法直接支撑对应的实验走势。
 limit: 作者已发布更正图、代码和日志。此处保留原版本记录，未复跑更正后的实验。
 disciplines:

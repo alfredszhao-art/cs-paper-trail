@@ -3,6 +3,20 @@
   source: main
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
+  type: response
+  id: response
+  claim: fig3-4-mof
+  version: paper
+  source: main
+  summary: 据 SRI，第一作者确认使用占位图，后续发布了更正材料。
+  summary_en: SRI reports that the first author confirmed placeholder plots. Corrected materials were released.
+  attribution: reported
+- recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
   source: response
   summary: 已更正图表
+  id: publication
+  claim: fig3-4-mof
+  version: paper
+  resolution: corrected
+  summary_en: Correction published.

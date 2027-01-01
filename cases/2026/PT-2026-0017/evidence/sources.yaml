@@ -6,3 +6,7 @@
   role: response
   label: 作者回应或修订 / Response or revision
   url: https://github.com/pone7/PRO-MOF/tree/ff3c83f3ff7954448cc6c8ac1bc268c138b26564
+- id: byline
+  role: publication
+  label: ICLR · 公开署名 / Byline
+  url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7f47a73d631c0410cbc2748a8015241-Abstract-Conference.html
