@@ -1,0 +1,519 @@
+defaults:
+  recorded_at: '2027-01-01T07:18:20+00:00'
+papers:
+- title: Clifford-Algebra-Based Geometric Feature Fusion for Real-Time UHD Low-Light Image Enhancement
+  venue: ACM MM
+  year: 2026
+  paper: https://doi.org/10.1145/3767308.3835165
+  source: 社区讨论 · 知乎
+  url: https://www.zhihu.com/question/2104933122630476610
+  topic: 基线可比性与参考文献
+  note: 讨论质疑低照度增强基线是否适配了测试数据，以及部分引文能否对应原始文献。据采访，通讯作者称团队已申请撤稿。申请与会议最终处理需分开看。
+  links:
+  - label: 会议奖项页
+    url: https://2026.acmmm.org/site/awards.html
+  - label: 通讯作者回应报道
+    url: https://www.accesspath.com/ai-models/acm-mworamqzofb6
+  - label: PaperWeekly 引文对照
+    url: https://www.shuwu5.cn/article/7131.html
+- title: 'TurboQuant: Online Vector Quantization with Near-optimal Distortion Rate'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/5c802ef38ab6e366c2ea06eee554c088-Abstract-Conference.html
+  source: 社区讨论 · X
+  url: https://x.com/gaoj0017/status/2037532673812443214
+  topic: 与 RaBitQ 的比较
+  note: RaBitQ 团队质疑原文对前作的技术描述、理论保证和比较设置，并报告按公开配置未能复现部分运行时间和召回率。双方对比较方式有分歧，需区分论文和实现的版本。
+  links:
+  - label: 质疑方的技术说明
+    url: https://arxiv.org/abs/2604.19528
+  - label: OpenReview 双方讨论
+    url: https://openreview.net/forum?id=tO3ASKZlok
+  - label: 关于作者回应的讨论
+    url: https://www.reddit.com/r/MachineLearning/comments/1s8yni2/
+- title: 'MedTrinity-25M: A Large-scale Multimodal Dataset with Multigranular Annotations for Medicine'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/11c483499c285f30daf832c17dc752bd-Abstract-Conference.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/UCSC-VLAA/MedTrinity-25M/issues/26
+  topic: 数据划分与评测
+  note: 提问者报告 VQA-RAD 测试集与训练样本重合。仓库合作者确认旧评测误用了含训练样本的测试集，称训练划分正确，已更换测试集、重评并更新论文。
+  links:
+  - label: 后续回应
+    url: https://github.com/UCSC-VLAA/MedTrinity-25M/issues/26#issuecomment-3061594339
+- title: 'TTRL: Test-Time Reinforcement Learning'
+  venue: NeurIPS
+  year: 2025
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/be690ea16f005c174f6c4102a5970e67-Abstract-Conference.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/PRIME-RL/TTRL/issues/1
+  topic: 测试时学习与评测设计
+  note: 提问者质疑在测试题上训练后报告成绩是否可与常规测试直接比较。项目成员解释其测试时强化学习使用投票伪标签，不读取测试真值，并讨论了等计算量的对照。
+  links:
+  - label: 后续回应
+    url: https://github.com/PRIME-RL/TTRL/issues/1#issuecomment-2825009002
+- title: Unsupervised Continual Anomaly Detection with Contrastively-Learned Prompt
+  venue: AAAI
+  year: 2024
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/28153
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/jiaq-liu/UCAD/issues/27
+  topic: 模型选择与测试集
+  note: 提问者指出 run_ucad.py 根据测试集 AUROC 更新各任务的记忆特征。维护者解释这是为了保留当前任务的最优状态，并提出各任务固定训练轮数的替代方案。
+  links:
+  - label: 后续回应
+    url: https://github.com/jiaq-liu/UCAD/issues/27#issuecomment-2819930295
+- title: Improved Baselines with Visual Instruction Tuning
+  venue: CVPR
+  year: 2024
+  paper: https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Improved_Baselines_with_Visual_Instruction_Tuning_CVPR_2024_paper.pdf
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/haotian-liu/LLaVA/issues/680
+  topic: 多模态微调复现
+  note: 提问者报告 LLaVA-1.5-7B 微调后的 MME 得分为 1457.7，所引论文值为 1510.7，其他任务差距不一。维护者提出分布式训练的随机性可能有关，未确认原因。
+  links:
+  - label: 后续回应
+    url: https://github.com/haotian-liu/LLaVA/issues/680#issuecomment-1828158251
+- title: 'ImagenHub: Standardizing the evaluation of conditional image generation models'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/cbdeb402cd9adc39f5c50725c961b552-Abstract-Conference.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/TIGER-AI-Lab/ImagenHub/issues/16
+  topic: 图像生成评分实现
+  note: 提问者称在一组相同生成图像上得到不同 CLIPScore。项目成员确认公开实现与实验分支有差异并更新代码，提问者随后表示仅余很小差异。
+  links:
+  - label: 后续回应
+    url: https://github.com/TIGER-AI-Lab/ImagenHub/issues/16#issuecomment-1987368336
+- title: 'FNSPID: A Comprehensive Financial News Dataset in Time Series'
+  venue: KDD
+  year: 2024
+  paper: https://doi.org/10.1145/3637528.3671629
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/Zdong104/FNSPID_Financial_News_Dataset/issues/11
+  topic: 时序预测与预处理
+  note: 提问者质疑旧版 run.py 在划分前拟合缩放器，以及脚本与论文所述模型不一致。维护者指向更新后的代码，解释量纲并贴出重跑结果，认为影响有限。
+  links:
+  - label: 后续回应
+    url: https://github.com/Zdong104/FNSPID_Financial_News_Dataset/issues/11#issuecomment-2956536354
+- title: Are Language Models Actually Useful for Time Series Forecasting?
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/6ed5bf446f59e2c6646d23058c86424b-Abstract-Conference.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/BennyTMT/LLMsForTimeSeries/issues/10
+  topic: 时序预测评测切片
+  note: 提问者质疑 PAttn 测试代码将通道轴当作时间轴切片。维护者称已修改代码，并贴出 Traffic 和 Electricity 重训结果，表示与此前一致。
+  links:
+  - label: 后续回应
+    url: https://github.com/BennyTMT/LLMsForTimeSeries/issues/10#issuecomment-2970586200
+- title: 'DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/1704ddd0bb89f159dfe609b32c889995-Abstract-Conference.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/DigiRL-agent/digirl/issues/6
+  topic: 训练与测试任务重合
+  note: 提问者举例指出 Android 操作任务的训练与测试文件中有相同指令。仓库贡献者称这是所用 Android-in-the-Wild 任务集的已知现象，并补充表 1 的复现配置。
+  links:
+  - label: 后续回应
+    url: https://github.com/DigiRL-agent/digirl/issues/6#issuecomment-2221924580
+- title: 'Vid2Seq: Large-Scale Pretraining of a Visual Language Model for Dense Video Captioning'
+  venue: CVPR
+  year: 2023
+  paper: https://ieeexplore.ieee.org/document/10203714
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/google-research/scenic/issues/803
+  topic: 字幕生成复现与输入差异
+  note: 提问者称用公开权重和 WhisperX 转录时，YouCook2 的 METEOR 为 4.5，低于论文所报 9.3。贡献者解释训练使用未公开的 Google ASR 转录，差距成因尚未确定。
+  links:
+  - label: 后续回应
+    url: https://github.com/google-research/scenic/issues/803#issuecomment-1606858884
+- title: Do We Really Need Complicated Model Architectures For Temporal Networks?
+  venue: ICLR
+  year: 2023
+  paper: https://iclr.cc/virtual/2023/poster/11024
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/CongWeilin/GraphMixer/issues/4
+  topic: 时序图采样
+  note: 提问者质疑邻接矩阵和邻居采样可能带入预测时点的信息。维护者解释建图只使用此前的边，另将采样问题指向上游 TGL 的讨论。
+  links:
+  - label: 后续回应
+    url: https://github.com/CongWeilin/GraphMixer/issues/4#issuecomment-1770130224
+- title: 'Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task'
+  venue: ICLR
+  year: 2023
+  paper: https://iclr.cc/virtual/2023/poster/11827
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/likenneth/othello_world/issues/8
+  topic: 棋谱重复与数据划分
+  note: 提问者称 WTHOR 和 LiveOthello 的棋谱存在重复，考虑对称性后重合更多。维护者也查到重复，但数量不同。双方讨论了数据年份和来源，未确定训练与验证实际重合量。
+  links:
+  - label: 后续回应
+    url: https://github.com/likenneth/othello_world/issues/8#issuecomment-2480874768
+- title: 'OpenFE: Automated Feature Generation with Expert-level Performance'
+  venue: ICML
+  year: 2023
+  paper: https://proceedings.mlr.press/v202/zhang23ay.html
+  source: 社区讨论 · Medium
+  url: https://medium.com/data-science-collective/openfes-dark-secret-how-i-built-a-safer-alternative-without-sacrificing-its-potential-78fb17b75e05
+  topic: 特征变换能否使用测试集分布
+  note: 博文质疑 transform 合并训练和测试数据计算部分特征，并报告修改实现后的分数差异。文章使用自己的示例，需要区分归纳式和传导式评测，不能直接推及原论文所有实验。
+  links:
+  - label: 博文作者的分支
+    url: https://github.com/AutoViML/Leakage_Free_OpenFE
+  - label: 原实现
+    url: https://github.com/IIIS-Li-Group/OpenFE
+- title: 'DropPos: Pre-Training Vision Transformers by Reconstructing Dropped Positions'
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/9098e2901b4eb54772f83535f89cb8ac-Abstract-Conference.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/Haochen-Wang409/DropPos/issues/4
+  topic: 视觉预训练复现
+  note: 提问者称 ViT-L 预训练 200 轮后微调得到 82.8% Top-1。维护者指出相应的论文对照值是 83.7%，提问者随后更正了此前引用的数字。
+  links:
+  - label: 后续回应
+    url: https://github.com/Haochen-Wang409/DropPos/issues/4#issuecomment-2082944669
+- title: 'Inference-Time Intervention: Eliciting Truthful Answers from a Language Model'
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/81b8390039b7302c909cb769f8b6cd93-Abstract-Conference.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/likenneth/honest_llama/issues/6
+  topic: 交叉验证与样本顺序
+  note: 提问者质疑 TruthfulQA 的交叉验证索引与特征次序不一致。维护者称已对齐 CSV 和 Hugging Face 的排序，并贴出重跑结果，报告变化较小。
+  links:
+  - label: 后续回应
+    url: https://github.com/likenneth/honest_llama/issues/6#issuecomment-1617175145
+- title: Learning Topology-Agnostic EEG Representations with Geometry-Aware Modeling
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/a8c893712cb7858e49631fb03c941f8d-Abstract-Conference.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/microsoft/PhysioPro/issues/16
+  topic: 脑电信号预处理
+  note: 提问者质疑 SEED 数据的平滑处理是否使同一试次的信息进入预测。仓库合作者说明各基线共用官方 DE 特征，讨论了平滑方法及其对比较的影响。
+  links:
+  - label: 后续回应
+    url: https://github.com/microsoft/PhysioPro/issues/16#issuecomment-1990937766
+- title: Segment Everything Everywhere All at Once
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/3ef61f7e4afacf9a2c5b71c726172b86-Abstract-Conference.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/UX-Decoder/Segment-Everything-Everywhere-All-At-Once/issues/20
+  topic: 指代表达分割数据重叠
+  note: 提问者质疑合并 RefCOCO 系列标注后是否混入评测图像。仓库合作者表示合并时会排除与评测集重合的图像，并给出相关划分说明。
+  links:
+  - label: 后续回应
+    url: https://github.com/UX-Decoder/Segment-Everything-Everywhere-All-At-Once/issues/20#issuecomment-1523601249
+- title: 'M2EU: Meta Learning for Cold-start Recommendation via Enhancing User Preference Estimation'
+  venue: SIGIR
+  year: 2023
+  paper: https://doi.org/10.1145/3539618.3591719
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/zhenchaowu/M2EU/issues/1
+  topic: 冷启动测试划分
+  note: 提问者复查后撤回用户冷启动部分的质疑，仍询问物品冷启动的测试用户是否混入新用户，以及评测是否过滤训练时已见的物品。
+  links:
+  - label: 后续回应
+    url: https://github.com/zhenchaowu/M2EU/issues/1#issuecomment-4290546074
+- title: Hierarchical Context Tagging for Utterance Rewriting
+  venue: AAAI
+  year: 2022
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/21331
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/lisjin/hct/issues/1
+  topic: BLEU 计算与论文版本
+  note: 提问者指出早期 score.py 将字符串传给 corpus_bleu，质疑分词与计分方式。维护者已提交修复，并表示会将更正后的分数用于 AAAI 终稿。
+  links:
+  - label: 后续回应
+    url: https://github.com/lisjin/hct/issues/1#issuecomment-1066888672
+- title: 'Deep Vanishing Point Detection: Geometric Priors Make Dataset Variations Vanish'
+  venue: CVPR
+  year: 2022
+  paper: https://openaccess.thecvf.com/content/CVPR2022/papers/Lin_Deep_Vanishing_Point_Detection_Geometric_Priors_Make_Dataset_Variations_Vanish_CVPR_2022_paper.pdf
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/yanconglin/VanishingPoint_HoughTransform_GaussianSphere/issues/7
+  topic: 消失点评测配置
+  note: 提问者指出 YUD 评测配置与论文使用的 SU3 训练设置不一致。讨论中给出图像缩放方案，维护者也指出发布代码中有配置问题并提供修改方法。
+  links:
+  - label: 后续回应
+    url: https://github.com/yanconglin/VanishingPoint_HoughTransform_GaussianSphere/issues/7#issuecomment-2439663946
+- title: Finetuned Language Models are Zero-Shot Learners
+  venue: ICLR
+  year: 2022
+  paper: https://openreview.net/forum?id=gEZrGCozdqR
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/google-research/FLAN/issues/19
+  topic: 少样本提示的抽样方法
+  note: 提问者质疑 FLAN 训练样本同时作为少样本示例会否导致过拟合。合作者讨论了独立留出示例池的方案，未确认对留出任务成绩有影响。
+  links:
+  - label: 后续回应
+    url: https://github.com/google-research/FLAN/issues/19#issuecomment-1445240018
+- title: Forecasting Future World Events With Neural Networks
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/aec870a6772336c15dac992c16f2e7c9-Abstract-Datasets_and_Benchmarks.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/andyzoujm/autocast/issues/8
+  topic: 预测基准与时间截点
+  note: 提问者质疑 UnifiedQA-v2 的训练语料是否含 AutoCast 测试分界日后的信息。维护者表示部分下游数据可能晚于分界日，建议按时间过滤后重训，未指出具体泄漏题目。
+  links:
+  - label: 后续回应
+    url: https://github.com/andyzoujm/autocast/issues/8#issuecomment-1606573661
+- title: 'TANKBind: Trigonometry-Aware Neural NetworKs for Drug-Protein Binding Structure Prediction'
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/2f89a23a19d1617e7fb16d4f7a049ce2-Abstract-Conference.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/luwei0917/TankBind/issues/5
+  topic: 数据划分与基线比较
+  note: 提问者发现预印本与 EquiBind 的训练样本数不同。维护者回复称旧划分包含部分与测试集相同的配体，换用 EquiBind 划分重训后各项指标有升有降。
+  links:
+  - label: 后续回应
+    url: https://github.com/luwei0917/TankBind/issues/5#issuecomment-1158965432
+- title: Cylindrical and Asymmetrical 3D Convolution Networks for LiDAR Segmentation
+  venue: CVPR
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/CVPR2021/papers/Zhu_Cylindrical_and_Asymmetrical_3D_Convolution_Networks_for_LiDAR_Segmentation_CVPR_2021_paper.pdf
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/xinge008/Cylinder3D/issues/30
+  topic: 激光雷达分割复现
+  note: 提问者报告 SemanticKITTI 预训练模型得分偏低。维护者称重跑验证集约为 65 mIoU，建议加载权重后立即切换为评测模式，并检查依赖版本。
+  links:
+  - label: 后续回应
+    url: https://github.com/xinge008/Cylinder3D/issues/30#issuecomment-797190221
+- title: Fully Convolutional Networks for Panoptic Segmentation
+  venue: CVPR
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/CVPR2021/papers/Li_Fully_Convolutional_Networks_for_Panoptic_Segmentation_CVPR_2021_paper.pdf
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/JIA-Lab-research/PanopticFCN/issues/21
+  topic: 全景分割复现
+  note: 提问者自行适配 Cityscapes 后报告物体类别的 PQ 有差距。贡献者随后给出 Detectron2 的裁剪实现与模型，称 R50 重测得到 59.4 PQ，计划修订该数值。
+  links:
+  - label: 后续回应
+    url: https://github.com/JIA-Lab-research/PanopticFCN/issues/21#issuecomment-887167971
+- title: 'RfD-Net: Point Scene Understanding by Semantic Instance Reconstruction'
+  venue: CVPR
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/CVPR2021/papers/Nie_RfD-Net_Point_Scene_Understanding_by_Semantic_Instance_Reconstruction_CVPR_2021_paper.pdf
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/GAP-LAB-CUHK-SZ/RfDNet/issues/5
+  topic: 三维场景逐类评测
+  note: 提问者报告公开模型各类别 AP 有升有降，并质疑逐类候选框计分。合作者解释了软件版本差异和沿用 VoteNet 的评测设计，提问者接受了后一项解释。
+  links:
+  - label: 后续回应
+    url: https://github.com/GAP-LAB-CUHK-SZ/RfDNet/issues/5#issuecomment-917186077
+- title: 'Skeleton Merger: An Unsupervised Aligned Keypoint Detector'
+  venue: CVPR
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/CVPR2021/html/Shi_Skeleton_Merger_An_Unsupervised_Aligned_Keypoint_Detector_CVPR_2021_paper.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/eliphatfs/SkeletonMerger/issues/13
+  topic: 无监督学习与数据重叠
+  note: 提问者质疑 ShapeNetCore 与 KeypointNet 的来源重叠对评测的影响。维护者回应采用无监督、按类别训练的设置，不认同数据泄漏判断。
+  links:
+  - label: 后续回应
+    url: https://github.com/eliphatfs/SkeletonMerger/issues/13#issuecomment-2349305288
+- title: 'BARF: Bundle-Adjusting Neural Radiance Fields'
+  venue: ICCV
+  year: 2021
+  paper: https://ieeexplore.ieee.org/document/9710404
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/chenhsuanlin/bundle-adjusting-NeRF/issues/25
+  topic: 相机姿态误差复现
+  note: 复现者在 LLFF 的 fern 场景上报告旋转误差 0.689，论文为 0.191。双方对比了 CUDA、PyTorch 等环境配置，未定位具体原因。
+  links:
+  - label: 后续回应
+    url: https://github.com/chenhsuanlin/bundle-adjusting-NeRF/issues/25#issuecomment-1098556475
+- title: 'Generic Event Boundary Detection: A Benchmark for Event Segmentation'
+  venue: ICCV
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/ICCV2021/papers/Shou_Generic_Event_Boundary_Detection_A_Benchmark_for_Event_Segmentation_ICCV_2021_paper.pdf
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/StanLei52/GEBD/issues/2
+  topic: 事件检测基线计分
+  note: 提问者指出评测代码对列表做乘法时重复了元素，未按比例缩放帧号。维护者确认影响 Kinetics-GEBD 和 TAPOS 上的 PA 基线，并公布更新后的评测。
+  links:
+  - label: 后续回应
+    url: https://github.com/StanLei52/GEBD/issues/2#issuecomment-896035286
+- title: 'm-RevNet: Deep Reversible Neural Networks with Momentum'
+  venue: ICCV
+  year: 2021
+  paper: https://arxiv.org/abs/2108.05862
+  source: 社区讨论 · Reddit
+  url: https://www.reddit.com/r/MachineLearning/comments/p59pzp/
+  topic: 残差网络方法与前作的重合
+  note: 讨论对照了这篇论文与 Momentum Residual Neural Networks 的前向方程、例子和图表。录用及撤稿申请见报道，第一作者回应称文献调研有疏漏。arXiv 标注了预印本撤回。
+  links:
+  - label: 录用记录与各方回应
+    url: https://www.thepaper.cn/newsDetail_forward_14081488
+  - label: ICML 前作
+    url: https://arxiv.org/abs/2102.07870
+- title: Autoregressive Entity Retrieval
+  venue: ICLR
+  year: 2021
+  paper: https://openreview.net/forum?id=5k8F6UU39V
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/facebookresearch/GENRE/issues/18
+  topic: 实体检索评测脚本
+  note: 提问者报告批量评测脚本存在问题，ACE2004 分数与论文不同。仓库贡献者修复了批处理，称 MSNBC 得分吻合，ACE2004 的差异可能与 fairseq 版本有关。
+  links:
+  - label: 后续回应
+    url: https://github.com/facebookresearch/GENRE/issues/18#issuecomment-810059453
+- title: Deep Reinforced Attention Learning for Quality-Aware Visual Recognition
+  venue: ECCV
+  year: 2020
+  paper: https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2586_ECCV_2020_paper.php
+  source: 社区讨论 · 澎湃号
+  url: https://www.thepaper.cn/newsDetail_forward_14081488
+  topic: 注意力模块与前作的关系
+  note: 报道提到另一项独立质疑，涉及这篇论文与 DIANet 的方法重合程度。报道主体讨论的是其他论文，不能把其处理情况套用到本篇。
+  links:
+  - label: 供比较的 DIANet
+    url: https://arxiv.org/abs/1905.10671
+- title: 'GRNet: Gridding Residual Network for Dense Point Cloud Completion'
+  venue: ECCV
+  year: 2020
+  paper: https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123540341.pdf
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/hzxie/GRNet/issues/8
+  topic: 点云补全与模型选择
+  note: 复现者发现预训练模型在测试集上的距离指标优于验证集。维护者称所讨论的模型按测试集表现选择，另说明 Completion3D 基准按验证集选择。
+  links:
+  - label: 后续回应
+    url: https://github.com/hzxie/GRNet/issues/8#issuecomment-706472616
+- title: 'InterHand2.6M: A Dataset and Baseline for 3D Interacting Hand Pose Estimation from a Single RGB Image'
+  venue: ECCV
+  year: 2020
+  paper: https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3540_ECCV_2020_paper.php
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/facebookresearch/InterHand2.6M/issues/41
+  topic: 手部姿态估计数据版本
+  note: 复现者称交互手势的误差高于表 4。仓库贡献者说明当时公开的 v0.0 与论文使用的完整版都提供 5 FPS 配置，两者数据范围不同。
+  links:
+  - label: 后续回应
+    url: https://github.com/facebookresearch/InterHand2.6M/issues/41#issuecomment-778590278
+- title: Dense Passage Retrieval for Open-Domain Question Answering
+  venue: EMNLP
+  year: 2020
+  paper: https://aclanthology.org/2020.emnlp-main.550/
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/facebookresearch/DPR/issues/123
+  topic: 检索指标与模型版本
+  note: 表 2 复现讨论中，仓库贡献者说明 NQ 上用于训练阅读器的检索模型优于早期论文所报版本，早期公开模型与表中版本也有差别。
+  links:
+  - label: 后续回应
+    url: https://github.com/facebookresearch/DPR/issues/123#issuecomment-813770717
+- title: 'PoKED: A Semi-Supervised System for Word Sense Disambiguation'
+  venue: ICML
+  year: 2020
+  paper: https://icml.cc/media/Slides/icml/2020/virtual%28no-parent%29-16-13-00UTC-6075-poked_a_semi-s.pdf
+  source: 社区讨论 · 量子位
+  url: https://www.qbitai.com/2020/12/20298.html
+  topic: 文本、公式与网络结构图
+  note: 报道转述 Reddit 帖子，把 PoKED 的部分表述、公式及结构图与三份先前工作并列。会议链接为报告幻灯片，未确认处置结果。
+- title: 'Radioactive data: tracing through training'
+  venue: ICML
+  year: 2020
+  paper: https://proceedings.mlr.press/v119/sablayrolles20a.html
+  source: 社区讨论 · Reddit
+  url: https://www.reddit.com/r/MachineLearning/comments/j8bq3h/r_issues_replicating_radioactive_data_tracing/
+  topic: 数据标记与复现
+  note: 发帖者称在 CIFAR-10、Imagenette 上尝试时，关闭数据增强才能复现表 1 的部分现象，后续实验也遇到困难。其未使用原论文的 ImageNet 设置。
+- title: 'Sample Factory: Egocentric 3D Control from Pixels at 100000 FPS with Asynchronous Reinforcement Learning'
+  venue: ICML
+  year: 2020
+  paper: https://proceedings.mlr.press/v119/petrenko20a.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/alex-petrenko/sample-factory/issues/109
+  topic: 强化学习复现
+  note: 提问者称复跑 DMLab-30 后，截断平均分比图 5 低约 10%。合作者对比了其中一项任务的多个代码版本，未观察到明显的版本退化。
+  links:
+  - label: 后续回应
+    url: https://github.com/alex-petrenko/sample-factory/issues/109#issuecomment-859329506
+- title: Space-Time Correspondence as a Contrastive Random Walk
+  venue: NeurIPS
+  year: 2020
+  paper: https://proceedings.neurips.cc/paper/2020/hash/e2ef524fbf3d9fe611d5a8e90fefdc9c-Abstract.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/ajabri/videowalk/issues/10
+  topic: 视频对应关系复现
+  note: 提问者复测发现 VIP 和 JHMDB 指标偏低。按维护者建议调整半径后 JHMDB 得分改善，维护者表示当时仍未解决 PCK@0.2 差距。
+  links:
+  - label: 后续回应
+    url: https://github.com/ajabri/videowalk/issues/10#issuecomment-794618401
+- title: 'Accel: A Corrective Fusion Network for Efficient Semantic Segmentation on Video'
+  venue: CVPR
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_CVPR_2019/papers/Jain_Accel_A_Corrective_Fusion_Network_for_Efficient_Semantic_Segmentation_on_CVPR_2019_paper.pdf
+  source: 社区讨论 · 知乎
+  url: https://www.zhihu.com/question/327139341
+  topic: 视频语义分割的基线
+  note: 量子位整理的第 4 段讨论质疑 Accel 使用的基线成绩偏低。报道还讨论了其他论文，未提供这篇的同配置复现。
+  links:
+  - label: 量子位 · 质疑 4
+    url: https://www.qbitai.com/2019/07/4749.html
+- title: SlowFast Networks for Video Recognition
+  venue: ICCV
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_ICCV_2019/papers/Feichtenhofer_SlowFast_Networks_for_Video_Recognition_ICCV_2019_paper.pdf
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/facebookresearch/SlowFast/issues/141
+  topic: 视频动作识别复现
+  note: 提问者称 AVA 验证集 mAP 停在约 26，低于所引 29。项目成员说明提问者采用的 c2 配置仅供推理，R101 的训练设置当时还未发布。
+  links:
+  - label: 后续回应
+    url: https://github.com/facebookresearch/SlowFast/issues/141#issuecomment-608231118
+- title: 'Manifold Mixup: Better Representations by Interpolating Hidden States'
+  venue: ICML
+  year: 2019
+  paper: https://proceedings.mlr.press/v97/verma19a.html
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/vikasverma1077/manifold_mixup/issues/3
+  topic: 半监督分类复现
+  note: 提问者称早期代码在 CIFAR-10 半监督任务上测得约 18% 错误率，高于所引约 10%。维护者回复称找到了计算 ZCA 时维度排列的问题。
+  links:
+  - label: 后续回应
+    url: https://github.com/vikasverma1077/manifold_mixup/issues/3#issuecomment-471199319
+- title: Perturbative Neural Networks
+  venue: CVPR
+  year: 2018
+  paper: https://openaccess.thecvf.com/content_cvpr_2018/papers/Juefei-Xu_Perturbative_Neural_Networks_CVPR_2018_paper.pdf
+  source: 社区讨论 · Reddit
+  url: https://www.reddit.com/r/MachineLearning/comments/9jhhet/discussion_i_tried_to_reproduce_results_from_a/
+  topic: CIFAR-10 准确率与曲线平滑
+  note: 复现者报告准确率低于原文，提出了计算和绘图方面的疑问。作者回应称已修正可视化平滑设置，并认为两版实现和超参数的差异解释了主要性能差距。
+  links:
+  - label: 复现代码
+    url: https://github.com/michaelklachko/pnn.pytorch
+  - label: 作者更新
+    url: https://github.com/juefeix/pnn.pytorch.update
+  - label: 回应报道
+    url: https://cloud.tencent.com/developer/article/1373663
+- title: Audio-Visual Event Localization in Unconstrained Videos
+  venue: ECCV
+  year: 2018
+  paper: https://openaccess.thecvf.com/content_ECCV_2018/papers/Yapeng_Tian_Audio-Visual_Event_Localization_ECCV_2018_paper.pdf
+  source: 社区讨论 · GitHub Issues
+  url: https://github.com/YapengTian/AVE-ECCV18/issues/18
+  topic: 音视频事件定位复现
+  note: 提问者报告 AV_att 初次复跑得到 61.5，与所引 72.7 有差距。后续结果改善，维护者讨论了软件版本、设备和预训练模型的差异。
+  links:
+  - label: 后续回应
+    url: https://github.com/YapengTian/AVE-ECCV18/issues/18#issuecomment-660521555
+- title: Learning Word Vectors for Sentiment Analysis
+  venue: ACL
+  year: 2011
+  paper: https://aclanthology.org/P11-1015/
+  source: 社区讨论 · Hacker News · Label Errors
+  url: https://news.ycombinator.com/item?id=26624050
+  topic: 情感分析数据集标签
+  note: Label Errors 团队在 Hacker News 介绍了公开标签复查。其报告表 1 将这篇论文发布的 IMDb 测试集中 725 条评论标为疑似错标，范围限于数据标注。
+  links:
+  - label: 标签复查报告表 1
+    url: https://arxiv.org/pdf/2103.14749#page=4

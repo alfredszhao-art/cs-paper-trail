@@ -1,0 +1,83 @@
+defaults:
+  recorded_at: '2027-01-01T07:18:20+00:00'
+  source: RefChecker · 逐条复查记录
+  topic: 引文元数据对照
+  overview: https://arxiv.org/abs/2607.00738
+papers:
+- title: 'CollabLLM: From Passive Responders to Active Collaborators'
+  venue: ICML
+  year: 2025
+  paper: https://icml.cc/virtual/2025/poster/45988
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-17
+  locator: 复查表第 17 项
+  note: RefChecker 的复查者认为，题名可定位，但所列作者可能与该文署名不符。需回到论文对应版本核对。
+- title: Conformal Prediction as Bayesian Quadrature
+  venue: ICML
+  year: 2025
+  paper: https://icml.cc/virtual/2025/oral/47227
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-18
+  locator: 复查表第 18 项
+  note: RefChecker 的复查者认为，未找到题名完全吻合的贝叶斯非参数方法文献。需回到论文对应版本核对。
+- title: Fuzzing the PHP Interpreter via Dataflow Fusion
+  venue: USENIX Security
+  year: 2025
+  paper: https://www.usenix.org/conference/usenixsecurity25/presentation/jiang-yuancheng
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-70
+  locator: 复查表第 70 项
+  note: RefChecker 的复查者认为，一条引文的第一作者与原始记录不同。需回到论文对应版本核对。
+- title: Learning Interactive Real-World Simulators
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/c4d66eae503694424123b93ac0fbaf17-Abstract-Conference.html
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-4
+  locator: 复查表第 4 项
+  note: RefChecker 的复查者认为，题名所对应的作者、年份与发表渠道可能不符。需回到论文对应版本核对。
+- title: 'Position: Considerations for Differentially Private Learning with Large-Scale Public Pretraining'
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/poster/33114
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-15
+  locator: 复查表第 15 项
+  note: RefChecker 的复查者认为，Prochlo 一条引文的题名用词和作者名单值得对照。需回到论文对应版本核对。
+- title: Bayesian Model Selection, the Marginal Likelihood, and Generalization
+  venue: ICML
+  year: 2022
+  paper: https://proceedings.mlr.press/v162/lotfi22a/lotfi22a.pdf
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-6
+  locator: 复查表第 6 项
+  note: RefChecker 的复查者认为，一部确有其书的著作可能写错了作者和日期。需回到论文对应版本核对。
+- title: Learning inverse folding from millions of predicted structures
+  venue: ICML
+  year: 2022
+  paper: https://proceedings.mlr.press/v162/hsu22a/hsu22a.pdf
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-10
+  locator: 复查表第 10 项
+  note: RefChecker 的复查者认为，一条题名似乎混合了两项不同的蛋白质工程工作。需回到论文对应版本核对。
+- title: Learning Mixtures of Linear Dynamical Systems
+  venue: ICML
+  year: 2022
+  paper: https://proceedings.mlr.press/v162/chen22t/chen22t.pdf
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-8
+  locator: 复查表第 8 项
+  note: RefChecker 的复查者认为，一部专著的第一作者可能被替换成了另一人。需回到论文对应版本核对。
+- title: A Neural Corpus Indexer for Document Retrieval
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/a46156bd3579c3b268108ea6aca71d13-Abstract-Conference.html
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-21
+  locator: 复查表第 21 项
+  note: RefChecker 的复查者认为，一条引文可能把单位名称误列为一位作者。需回到论文对应版本核对。
+- title: An empirical analysis of compute-optimal large language model training
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/c1e2faff6f588870935f114ebe04a3e5-Abstract-Conference.html
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-22
+  locator: 复查表第 22 项
+  note: RefChecker 的复查者认为，Compressive Transformers 一条引文的作者名单与原文不符。需回到论文对应版本核对。
+- title: On the Expressivity of Markov Reward
+  venue: NeurIPS
+  year: 2021
+  paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/4079016d940210b4ae9ae7d41c4a2065-Abstract.html
+  url: https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md#reference-20
+  locator: 复查表第 20 项
+  note: RefChecker 的复查者认为，一篇两人署名论文的作者列表可能多列了三人。需回到论文对应版本核对。

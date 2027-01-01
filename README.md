@@ -6,6 +6,8 @@
 
 **PaperTrail tracks public reports about accepted CS conference papers. Inclusion is not a finding of misconduct.** [Search in English](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en) · [Evidence policy](STANDARDS.md) · [Corrections](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)
 
+[社区讨论和题库勘误](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E7%A4%BE%E5%8C%BA%E8%AE%A8%E8%AE%BA) · [独立复现报告](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E5%A4%8D%E7%8E%B0%E6%8A%A5%E5%91%8A) · [评测方法讨论](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E8%AF%84%E6%B5%8B%E8%AE%A8%E8%AE%BA) · [引文检查](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=RefChecker)
+
 ## 参与
 
 **看到一条帖子，直接贴链接即可。** 在[搜索页](https://alfredszhao-art.github.io/cs-paper-trail/)粘贴公开链接可以先查重。没有结果时可把链接带入投稿表单。维护者也可[直接收录](leads/README.md)，无需预先开 Issue 或复算。[查看 OmniSpatial 示例](https://alfredszhao-art.github.io/cs-paper-trail/?case=L-c62816e9b9ca)

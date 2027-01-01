@@ -1,0 +1,104 @@
+defaults:
+  recorded_at: '2027-01-01T07:18:20+00:00'
+  source: 社区讨论 · Benchmark Errata
+  topic: 评测题与参考答案
+  overview: https://huggingface.co/datasets/jonnynadeau/benchmark-errata
+papers:
+- title: 'PRISM-Physics: Causal DAG-Based Process Evaluation for Physics Reasoning'
+  venue: ICLR
+  year: 2026
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/1a379b51d7ec80b32d8c14f40c281ce1-Abstract-Conference.html
+  url: https://github.com/Open-PRISM/PRISM-Physics-Code/issues/1
+  locator: PRISM-Physics · 例如 Electromagnetism:02_cleaned_dag:2010
+  note: Benchmark Errata 列出 9 条记录，其中 7 条被整理者标为可能改变得分，涉及参考答案有误。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'PhysReason: A Comprehensive Benchmark towards Physics-Based Reasoning'
+  venue: ACL
+  year: 2025
+  paper: https://aclanthology.org/2025.acl-long.811/
+  url: https://github.com/zhang-xinyu-1204/PhysReason/issues/5
+  locator: PhysReason · 例如 cal_problem_00535/4
+  note: Benchmark Errata 列出 56 条记录，其中 3 条被整理者标为可能改变得分，涉及参考答案有误。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'UGMathBench: A Diverse and Dynamic Benchmark for Undergraduate-Level Mathematical Reasoning with Large Language Models'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/c3af3531df85264decc31382cb319781-Abstract-Conference.html
+  url: https://github.com/YangLabHKUST/UGMathBench/issues/1
+  locator: UGMathBench · 例如 Linear_algebra_0194
+  note: Benchmark Errata 列出 86 条记录，其中 60 条被整理者标为可能改变得分，涉及多个选项可成立、无正确选项。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'UGPhysics: A Comprehensive Benchmark for Undergraduate Physics Reasoning with Large Language Models'
+  venue: ICML
+  year: 2025
+  paper: https://icml.cc/virtual/2025/poster/45927
+  url: https://github.com/YangLabHKUST/UGPhysics/issues/6
+  locator: UGPhysics · 例如 Atomic Physics:1124
+  note: Benchmark Errata 列出 288 条记录，其中 57 条被整理者标为可能改变得分，涉及参考答案有误。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems'
+  venue: ACL
+  year: 2024
+  paper: https://aclanthology.org/2024.acl-long.211/
+  url: https://github.com/OpenBMB/OlympiadBench/issues/22
+  locator: OlympiadBench · 例如 OE_MM_physics_en_COMP:1028
+  note: Benchmark Errata 列出 9 条记录，其中 3 条被整理者标为可能改变得分，涉及参考答案有误。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'ArabicMMLU: Assessing Massive Multitask Language Understanding in Arabic'
+  venue: ACL Findings
+  year: 2024
+  paper: https://aclanthology.org/2024.findings-acl.334/
+  url: https://github.com/mbzuai-nlp/ArabicMMLU/issues/3
+  locator: ArabicMMLU · 例如 10045
+  note: Benchmark Errata 列出 207 条记录，其中 206 条被整理者标为可能改变得分，涉及参考答案有误、多个选项可成立、无正确选项。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'CMMLU: Measuring massive multitask language understanding in Chinese'
+  venue: ACL Findings
+  year: 2024
+  paper: https://aclanthology.org/2024.findings-acl.671/
+  url: https://github.com/haonan-li/CMMLU/issues/97
+  locator: CMMLU · 例如 data/test/agronomy.csv:30
+  note: Benchmark Errata 列出 288 条记录，其中 233 条被整理者标为可能改变得分，涉及参考答案有误、多个选项可成立、无正确选项。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'SciBench: Evaluating College-Level Scientific Problem-Solving Abilities of Large Language Models'
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/poster/33621
+  url: https://github.com/mandyyyyii/scibench/issues/10
+  locator: SciBench · 例如 atkins:e2.12(a)(a)
+  note: Benchmark Errata 列出 27 条记录，其中 13 条被整理者标为可能改变得分，涉及参考答案有误。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models'
+  venue: NAACL Findings
+  year: 2024
+  paper: https://aclanthology.org/2024.findings-naacl.149/
+  url: https://github.com/ruixiangcui/AGIEval/issues/31
+  locator: AGIEval · 例如 aqua-rat:104
+  note: Benchmark Errata 列出 50 条记录，其中 24 条被整理者标为可能改变得分，涉及参考答案有误、多个选项可成立、无正确选项。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/ad236edc564f3e3156e1b2feafb99a24-Abstract-Datasets_and_Benchmarks_Track.html
+  url: https://github.com/TIGER-AI-Lab/MMLU-Pro/issues/85
+  locator: MMLU-Pro · 例如 10066
+  note: Benchmark Errata 列出 88 条记录，其中 57 条被整理者标为可能改变得分，涉及参考答案有误、多个选项可成立、无正确选项。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'Large Language Models Only Pass Primary School Exams in Indonesia: A Comprehensive Test on IndoMMLU'
+  venue: EMNLP
+  year: 2023
+  paper: https://aclanthology.org/2023.emnlp-main.760/
+  url: https://github.com/fajri91/IndoMMLU/issues/1
+  locator: IndoMMLU · 例如 2690
+  note: Benchmark Errata 列出 486 条记录，其中 427 条被整理者标为可能改变得分，涉及参考答案有误、多个选项可成立、无正确选项。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'TheoremQA: A Theorem-driven Question Answering Dataset'
+  venue: EMNLP
+  year: 2023
+  paper: https://aclanthology.org/2023.emnlp-main.489/
+  url: https://github.com/wenhuchen/TheoremQA/issues/6
+  locator: TheoremQA · 例如 elainewan/math_algebra_6_4.json
+  note: Benchmark Errata 列出 33 条记录，其中 22 条被整理者标为可能改变得分，涉及参考答案有误。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models'
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/c6ec1844bec96d6d32ae95ae694e23d8-Abstract-Datasets_and_Benchmarks.html
+  url: https://github.com/hkust-nlp/ceval/issues/100
+  locator: C-Eval · 例如 college_economics:36
+  note: Benchmark Errata 列出 12 条记录，其中 12 条被整理者标为可能改变得分，涉及参考答案有误、多个选项可成立、无正确选项。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。
+- title: 'EXAMS: A Multi-subject High School Examinations Dataset for Cross-lingual and Multilingual Question Answering'
+  venue: EMNLP
+  year: 2020
+  paper: https://aclanthology.org/2020.emnlp-main.438/
+  url: https://github.com/mhardalov/exams-qa/issues/4
+  locator: EXAMS · 例如 28a8e7dd-7722-11ea-9116-54bef70b159e
+  note: Benchmark Errata 列出 729 条记录，其中 602 条被整理者标为可能改变得分，涉及参考答案有误、多个选项可成立、无正确选项。原帖及数据版本可能有后续更正，不能据此估计整个题库的错误率。

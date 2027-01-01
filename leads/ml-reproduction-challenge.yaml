@@ -1,0 +1,143 @@
+defaults:
+  recorded_at: '2027-01-01T07:18:20+00:00'
+  source: 复现报告 · ML Reproducibility Challenge
+  overview: https://github.com/ReScience/MLRC
+papers:
+- title: 'CrossWalk: Fairness-Enhanced Node Representation Learning'
+  venue: AAAI
+  year: 2022
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/21454
+  url: https://openreview.net/forum?id=WnaVgRhlyT
+  topic: 节点表示与群体公平性
+  note: 一组复现实验支持性能保持的结论，但认为公平性增益受波动影响，公式、伪代码和实现也需对照。另一组在部分任务上复现了公平性增益。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2022/27/summary.tex
+  - label: 另一份复现报告
+    url: https://openreview.net/forum?id=tpk45Zll8eh
+  - label: 另一份复现报告
+    url: https://openreview.net/forum?id=KNp7Zq3KkT0&noteId=xqiAvezWIN
+- title: 'Proto2Proto: Can You Recognize the Car, the Way I Do?'
+  venue: CVPR
+  year: 2022
+  paper: https://openaccess.thecvf.com/content/CVPR2022/papers/Keswani_Proto2Proto_Can_You_Recognize_the_Car_the_Way_I_Do_CVPR_2022_paper.pdf
+  url: https://openreview.net/forum?id=a_9YF58u61
+  topic: 师生模型局部表示
+  note: 复现组认为部分实验结果与原文相符，但不同意这些结果足以支持关于局部表示相似性的第 3 项主张。另有实验未完成。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2022/22/summary.tex
+- title: 'FairCal: Fairness Calibration for Face Verification'
+  venue: ICLR
+  year: 2022
+  paper: https://openreview.net/forum?id=nRj0NcmSuxb
+  url: https://openreview.net/forum?id=uVHUy7CWCL
+  topic: 人脸验证与图像预处理
+  note: 多数结果落在原报告一个标准差以内。复现组认为图像预处理信息不足，未得到完全一致的数值。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2022/15/summary.tex
+- title: 'G-Mixup: Graph Data Augmentation for Graph Classification'
+  venue: ICML
+  year: 2022
+  paper: https://proceedings.mlr.press/v162/han22c.html
+  url: https://openreview.net/forum?id=XxUIomN-ndH
+  topic: 图分类与数据增强
+  note: 复现组报告若干实现细节缺失，实验支持部分主张，但未能重现全部结果。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2022/1/summary.tex
+- title: Label-Free Explainability for Unsupervised Models
+  venue: ICML
+  year: 2022
+  paper: https://proceedings.mlr.press/v162/crabbe22a.html
+  url: https://openreview.net/forum?id=qP34dvJpHd
+  topic: 无监督解释方法的适用范围
+  note: 复现组认为原实验大体支持主要结论，在扩展至图数据等新设置时遇到不一致。另附两组独立复现供比较。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2022/11/summary.tex
+  - label: 另一份复现报告
+    url: https://openreview.net/forum?id=sF_vYZSxSV
+  - label: 另一份复现报告
+    url: https://openreview.net/forum?id=n2qXFXiMsAM
+- title: 'Pre-Train Your Loss: Easy Bayesian Transfer Learning with Informative Priors'
+  venue: NeurIPS
+  year: 2022
+  paper: https://proceedings.neurips.cc/paper_files/paper/2022/hash/b1e7f61f40d68b2177857bfcb195a507-Abstract-Conference.html
+  url: https://openreview.net/forum?id=JpaQ8GFOVu
+  topic: 先验缩放与低秩近似
+  note: 复现组观察到学习先验和缩放的主要趋势，但未复现协方差近似的秩对性能的影响，也未观察到相对 SGD 的同等增益。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2022/9/summary.tex
+- title: A Cluster-based Approach for Improving Isotropy in Contextual Embedding Space
+  venue: ACL
+  year: 2021
+  paper: https://aclanthology.org/2021.acl-short.73/
+  url: https://openreview.net/forum?id=rxWeB3zQ2CY
+  topic: 上下文嵌入与语义任务
+  note: 复现组支持各向同性提高的结论，但报告不同语义任务有升有降，GPT-2 结构信息实验也得到不同结果。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2021/dzubur2022re/openreview/content.tex
+- title: Hate Speech Detection Based on Sentiment Knowledge Sharing
+  venue: ACL
+  year: 2021
+  paper: https://aclanthology.org/2021.acl-long.556/
+  url: https://openreview.net/forum?id=SSSGs3M7nRY
+  topic: 情感特征对分类的影响
+  note: 复现组报告，在其多任务仇恨言论检测设置中，加入情感特征后 F1 反而下降。两版实现及实验条件仍需对照。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2021/brivio2022reproducibility/openreview/content.tex
+- title: Learning To Count Everything
+  venue: CVPR
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/CVPR2021/papers/Ranjan_Learning_To_Count_Everything_CVPR_2021_paper.pdf
+  url: https://openreview.net/forum?id=HKbgd3zmh0t
+  topic: 少样本计数和跨数据集表现
+  note: 复现组在原文提出的数据集上复现了结果，在 CARPK 和密度图生成等实验中得到不同结果，调参后获得相似密度图。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2021/tersek2022re/openreview/content.tex
+- title: 'SCOUTER: Slot Attention-Based Classifier for Explainable Image Recognition'
+  venue: ICCV
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/ICCV2021/papers/Li_SCOUTER_Slot_Attention-Based_Classifier_for_Explainable_Image_Recognition_ICCV_2021_paper.pdf
+  url: https://openreview.net/forum?id=HZNlq3fmhRF
+  topic: 分类器解释指标
+  note: 复现组按自定容差复现了部分分数，认为若干可解释性指标难以重现，另一些指标与全连接基线相近。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2021/burger2022reproducibility/openreview/content.tex
+- title: Fair Selective Classification Via Sufficiency
+  venue: ICML
+  year: 2021
+  paper: https://proceedings.mlr.press/v139/lee21b.html
+  url: https://openreview.net/forum?id=r9Leh2M7hCt
+  topic: 选择性分类与最差群体精确率
+  note: 复现组报告准确率、精确率和分类间隔分布与原文有差别，和基线的差距缩小。其结果仍支持改善最差群体精确率的主要结论。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2021/peters2022reproducing/openreview/content.tex
+- title: Nondeterminism and Instability in Neural Network Optimization
+  venue: ICML
+  year: 2021
+  paper: https://proceedings.mlr.press/v139/summers21a.html
+  url: https://openreview.net/forum?id=BNefkaG73At
+  topic: 训练波动与集成效果
+  note: 复现支持优化不稳定性是主要因素的判断，但测试时增强与加速集成降低波动的幅度有差异。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2021/ahmed2022re/openreview/content.tex
+- title: On Warm-Starting Neural Network Training
+  venue: NeurIPS
+  year: 2020
+  paper: https://proceedings.neurips.cc/paper_files/paper/2020/hash/288cd2567953f06e460a33951f55daaf-Abstract.html
+  url: https://openreview.net/forum?id=N43DVxrjCw
+  topic: 热启动的泛化差距
+  note: 复现组报告在部分实验下没有观察到热启动差距，或 Shrink-Perturb 改善有限。结果随实验设置而变。
+  links:
+  - label: 复现报告原稿
+    url: https://github.com/ReScience/MLRC/blob/67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6/2020/mohtashami2021reproducibility/journal/content.tex
