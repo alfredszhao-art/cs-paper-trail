@@ -2,3 +2,7 @@
   role: report
   label: 'Retraction Watch #33715'
   url: https://doi.org/10.1609/aaai.v33i01.33015133
+- id: byline
+  role: publication
+  label: Crossref · 公开署名 / Byline
+  url: https://api.crossref.org/works/10.1609/aaai.v33i01.33015133
