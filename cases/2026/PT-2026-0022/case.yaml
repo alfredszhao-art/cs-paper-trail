@@ -10,6 +10,10 @@ acceptance:
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ZFCw6a3QKH
   label: SRI 记录 · 获录用
 kind: 合成相关性数据
+claim:
+  id: fig3c-correlation
+  zh: 图 3(c) 的 184 个点及其相关性
+  en: Fig. 3(c) · Correlation across 184 points
 finding: SRI 用种子 2027 生成图 3(c) 的全部 184 个条件点，计算得到的 Spearman 相关系数为 −0.829，与论文报告的 −0.83 吻合。
 limit: 论文称每个条件汇总了五次训练和四个生成种子，复核针对该关联及相关分组分析。
 disciplines:
