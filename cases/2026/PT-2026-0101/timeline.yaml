@@ -3,6 +3,20 @@
   source: main
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:19:42-08:00'
+  type: response
+  id: response
+  claim: kl-direction
+  version: paper
+  source: response
+  summary: 作者说明实验使用逐词元前向 KL。
+  summary_en: The authors specify token-level forward KL for the experiments.
+  attribution: direct
+- recorded_at: '2026-12-31T22:19:42-08:00'
   type: disposition
   source: response
   summary: 已澄清
+  id: publication
+  claim: kl-direction
+  version: paper
+  resolution: clarified
+  summary_en: Authors clarified the implementation.

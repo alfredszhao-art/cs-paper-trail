@@ -14,3 +14,7 @@
   role: context
   label: 复核日志
   url: https://huggingface.co/spaces/codemaivanngu/repro-self-distillation-enables-continual-learning
+- id: byline
+  role: publication
+  label: arXiv · 公开署名 / Byline
+  url: https://arxiv.org/abs/2601.19897v1

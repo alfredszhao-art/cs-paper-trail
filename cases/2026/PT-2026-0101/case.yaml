@@ -9,6 +9,16 @@ acceptance:
   url: https://icml.cc/virtual/2026/poster/61434
   label: ICML 2026 · 海报 61434
 kind: 理论与实际损失函数不同
+claim:
+  id: kl-direction
+  zh: 论文推导与实现的 KL 方向
+  en: KL direction in the derivation and implementation
+authors:
+- Idan Shenfeld
+- Mehul Damani
+- Jonas Hübotter
+- Pulkit Agrawal
+authors_source: byline
 finding: 原稿用反向 KL 散度解释自蒸馏。作者在官方仓库确认，论文实验使用的是逐词元前向 KL，采样仍为在线采样。
 limit: 作者已在 arXiv v2 第 4 页澄清实现。方向不同影响理论与实测结果的对应，不能据此判断全部性能收益消失。
 disciplines:
