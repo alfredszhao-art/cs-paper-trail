@@ -1,0 +1,114 @@
+  <main class="wrap front" id="front">
+    <section class="intro">
+      <div>
+        <h1 data-en="Investigating CS conference papers">计算机顶会学术打假</h1>
+        <p data-en="Investigate data fabrication claims, evaluation leakage and peer review violations. Inclusion alone does not establish misconduct.">追查数据造假疑点、评测泄漏和评审违规，公开证据与回应。收录不代表认定不端。</p>
+      </div>
+      <form id="lookup" role="search" action="./">
+        <input type="hidden" name="view" value="search">
+        <input type="hidden" name="lang" value="zh">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="8.5" cy="8.5" r="5.75"/><path d="m13 13 5 5"/></svg>
+        <input type="search" id="lookup-input" name="q" placeholder="论文标题、编号或链接" aria-label="论文标题、编号或链接" autocomplete="off">
+        <button data-en="Search">查论文</button>
+      </form>
+    </section>
+
+    <nav class="sections" aria-label="PaperTrail">
+      <a data-local data-tab="home" href="./" data-en="Investigations">重点调查</a>
+      <a data-local data-tab="work" href="?view=work" data-en="Help check">参与核查</a>
+      <a data-local data-tab="updates" href="?view=updates" data-en="Outcomes">处理进展</a>
+      <a data-local class="all-records" href="?view=search" data-en="Catalog →">全部记录 →</a>
+    </nav>
+
+    <section id="home">
+      <article class="story">
+        <div class="story-copy">
+          <div class="byline"><strong>FLAME</strong> ICML 2026 <span data-en="Authors issued a correction">作者已更正</span></div>
+          <h2 data-en="Two rows of baseline scores match a random sequence, value for value">表 2 的两行基线分数，与一串随机数逐项吻合</h2>
+          <p data-en="The authors say random placeholders were left in by mistake. Recomputing mean AP over the last five datasets, FLAME’s lead over SparseViT fell from $old_gap to $new_gap percentage points.">作者确认误留了随机占位值。按后五个数据集重算平均 AP，FLAME 对 SparseViT 的优势从 $old_gap 缩至 $new_gap 个百分点，仍然领先。</p>
+          <div class="references">
+            <a href="$original" target="_blank" rel="noopener" data-en="Table 2 ↗">会议版表 2 ↗</a>
+            <a href="$response" target="_blank" rel="noopener" data-en="Correction ↗">作者更正 ↗</a>
+            <a data-local href="?view=home&amp;case=$flame" data-en="Full case →">完整档案 →</a>
+          </div>
+        </div>
+        <figure class="evidence">
+          <figcaption data-en="Scores matching the seed-42 sequence">与种子 42 生成的随机数相同的分数</figcaption>
+          <div class="measure"><span data-en="Published">会议版</span><strong>$before<span> / $total</span></strong></div>
+          <div aria-hidden="true" class="strip" style="--n:$total;--value:$before"></div>
+          <div class="measure"><span data-en="Revised">修订稿</span><strong>$after<span> / $total</span></strong></div>
+          <div aria-hidden="true" class="strip" style="--n:$total;--value:$after"></div>
+          <small data-en="Automated check · pending human review">PaperTrail 自动复算，待人工核验</small>
+        </figure>
+        <details class="evidence-note">
+          <summary data-en="Compare all $total scores and inspect the method">逐项对照 $total 个分数与复算方法</summary>
+          <p data-en="Read ACC and AP for seven datasets per method in table order. Compare to the reported seed-42 sequence at three decimals. This does not identify who inserted the values or verify the revised measurements.">按原表先取 SAFIRE 再取 SparseViT，每种方法取七个数据集的 ACC 和 AP。按公开报告给出的种子生成连续随机数，保留三位小数。比对无法确定写入过程，更正值仍需对照逐图预测与样本清单。</p>
+          <div class="references">
+            <a href="$report" target="_blank" rel="noopener" data-en="AI Connection 1 · p. 131 ↗">AI Connection 1 第 131 页 ↗</a>
+            <a href="$replay" target="_blank" rel="noopener" data-en="Script and CSV ↗">复算脚本与 CSV ↗</a>
+            <a data-local href="participate.html?id=$flame&amp;action=response" data-en="Respond or add evidence">回应或补证</a>
+          </div>
+          <table>
+            <caption data-en="Table 2 · Image-level forgery detection">表 2 · 图像级检测</caption>
+            <thead><tr><th data-en="Dataset">数据集</th><th data-en="Metric">指标</th><th data-en="Paper">会议版</th><th data-en="Seed 42">随机值</th><th data-en="Revised">修订稿</th></tr></thead>
+            $score_rows
+          </table>
+        </details>
+      </article>
+
+      <article class="story">
+        <div class="story-copy">
+          <div class="byline"><strong>SHINE</strong> ICML 2026 <span data-en="Training records needed">待查训练记录</span></div>
+          <h2 data-en="$matched of $sample evaluation questions and answers also appear in public fine-tuning data">$sample 道评测题中，$matched 道连同答案出现在公开微调样本中</h2>
+          <p data-en="The check covers single-turn MS MARCO v2.1 QA in Table 2. The public recipe shows overlap. We still need run logs to establish actual use, and fresh questions to measure any effect on scores.">复核只涉及表 2 的 MS MARCO v2.1 单轮问答。按公开流程能找到重合，实际训练使用了哪些题还缺日志，分数受了多大影响也未测定。</p>
+          <div class="references">
+            <a href="$shine_paper" target="_blank" rel="noopener" data-en="Paper ↗">论文原文 ↗</a>
+            <a href="$checks" target="_blank" rel="noopener" data-en="Item-level data ↗">逐题索引 ↗</a>
+            <a data-local href="participate.html?id=$shine#previous" data-en="Continue check #12 →">接着查 #12 →</a>
+          </div>
+        </div>
+        <figure class="evidence overlap">
+          <figcaption data-en="Same question, first answer and passages">问题、首个答案和原文段落同时匹配</figcaption>
+          <div class="measure"><span data-en="Public recipe">按公开流程处理答案</span><strong>$matched<span> / $sample</span></strong></div>
+          <div aria-hidden="true" class="strip" style="--value:$matched;--n:$sample"></div>
+          <div class="measure"><span data-en="Trim spaces only">答案仅去首尾空白</span><strong>$strict<span> / $sample</span></strong></div>
+          <div aria-hidden="true" class="strip" style="--value:$strict;--n:$sample"></div>
+          <small data-en="Automated check · pending human review">PaperTrail 自动复核，待人工核验</small>
+        </figure>
+        <details class="evidence-note">
+          <summary data-en="What would change the conclusion?">哪些证据能改变判断？</summary>
+          <p data-en="Both counts apply the training length limits. The public recipe also capitalizes the first letter of the first answer. Compare the item index to the actual training manifest. If the run excluded these IDs, the overlap is confined to the public data preparation process.">两种口径都按训练时的长度上限筛选，公开流程还会将首个答案的首字母转成大写。请用训练时的实际样本清单对照题号。若这些题当时已被排除，发现就只限于公开数据构建流程。</p>
+          <div class="references">
+            <a href="$shine_report" target="_blank" rel="noopener" data-en="AI Connection 1 · p. 104 ↗">AI Connection 1 第 104 页 ↗</a>
+            <a href="https://github.com/alfredszhao-art/cs-paper-trail/issues/12" target="_blank" rel="noopener" data-en="Check #12 and replies ↗">复核报告和回复 ↗</a>
+            <a data-local href="?view=home&amp;case=$shine" data-en="Original report and sources">原始线索与出处</a>
+            <a data-local href="participate.html?id=$shine&amp;action=report" data-en="Add a check">补充复核</a>
+          </div>
+        </details>
+      </article>
+      <div class="next-step"><a data-local href="?view=work" data-en="Find a question to check →">选一个尚待核查的问题 →</a></div>
+    </section>
+
+    <section id="work" hidden>
+      <div class="section-head">
+        <p data-en="These questions are open. Expand one to see what to check and what could explain the result.">以下疑点仍待核实。展开一项，查看原始材料和能解释异常的反证。</p>
+        <a data-local href="participate.html" data-en="Get tasks for your AI →">给自己的 AI 领任务 →</a>
+      </div>
+      <div id="kinds" role="group" aria-label="核查方式">
+        <button data-kind="all" data-en="All" aria-pressed="true">全部</button>
+        <button data-kind="table" data-en="Tables">核对表格</button>
+        <button data-kind="data" data-en="Data">追溯数据</button>
+        <button data-kind="code" data-en="Code">检查代码</button>
+      </div>
+      <div id="questions">$questions</div>
+      <div class="next-step"><a data-local href="?scope=checks" data-en="All priority leads →">全部重点核查线索 →</a></div>
+    </section>
+
+    <section id="updates" hidden>
+      <div class="section-head">
+        <p data-en="Selected by outcome. A request does not confirm retraction. An author’s clarification alone cannot settle a concern.">按处理结果选读。申请撤稿仍需确认结果，作者澄清也要与独立复核区分。</p>
+        <a data-local href="?view=progress&amp;scope=cases" data-en="All case histories →">全部案件进展 →</a>
+      </div>
+      $updates
+    </section>
+  </main>

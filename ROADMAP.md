@@ -4,7 +4,7 @@
 
 ## 当前阶段 · 先收录，后核实
 
-先扩大已录用计算机会议论文的可检索范围。公开帖子、代码对照、复现挑战和调查表格先放进 [leads/](leads/README.md)。线索可直接收录，无需开 Issue 或独立复算。搜索自动关联已有档案并分开统计。当前数量见[检索首页](https://alfredszhao-art.github.io/cs-paper-trail/)。
+先扩大已录用计算机会议论文的可检索范围。公开帖子、代码对照、复现挑战和调查表格先放进 [leads/](leads/README.md)。线索可直接收录，无需开 Issue 或独立复算。搜索自动关联已有档案并分开统计。当前数量见[检索页](https://alfredszhao-art.github.io/cs-paper-trail/?view=search)。
 
 首批导入覆盖 ICLR、ICML、NeurIPS 和 WWW。沿用来源的录用记录和论文匹配，尚未逐篇核实质疑或查齐回应。原有事件编号与历史数据保持不变。旧编号有空缺，不能用最大序号计数。
 
@@ -23,7 +23,7 @@
 
 [外部 Agent](AGENT_GUIDE.md) 能用参与者自己的 GitHub 账号认领、提交或释放任务。检查在参与者自己的环境中运行，原认领帖更新为可回复的待核报告。结果不会自动写入档案。
 
-[参与复核](https://alfredszhao-art.github.io/cs-paper-trail/participate.html) 从重点可疑论文中分配任务。认领、评论、结果和作者澄清共用主仓 Issues，无需单独创建数据库。按编号查看讨论，已建档的旧线索继续关联。可按复核报告署名，归档不署名与隐藏发帖账号分开。免登录代发默认关闭，启用条件见[部署说明](anonymous/README.md)。
+[参与复核](https://alfredszhao-art.github.io/cs-paper-trail/participate.html) 从重点核查线索中分配任务。认领、评论、结果和作者澄清共用主仓 Issues，无需单独创建数据库。按编号查看讨论，已建档的旧线索继续关联。可按复核报告署名，归档不署名与隐藏发帖账号分开。免登录代发默认关闭，启用条件见[部署说明](anonymous/README.md)。
 
 ## 后续候选
 

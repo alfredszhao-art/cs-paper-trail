@@ -4,11 +4,14 @@
   <meta charset="utf-8">
   <base href="../">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PaperTrail · 论文线索与复核目录</title>
-  <meta name="description" content="Public index of leads, independent verifications, author responses, and formal actions for accepted computer science conference papers.">
+  <title>PaperTrail · 计算机顶会学术打假</title>
+  <meta name="description" content="公开核查计算机会议论文的实验数据与评测结果，追踪作者回应和处理决定。Investigations, evidence and outcomes for accepted CS papers.">
   <link rel="alternate" type="application/rss+xml" title="PaperTrail" href="feed.xml">
   <link rel="icon" type="image/svg+xml" href="website/mark.svg">
   <link rel="stylesheet" href="website/style.css">
+  <link rel="stylesheet" href="website/home.css">
+  <script defer src="website/tasks.js"></script>
+  <script defer src="website/home.js"></script>
   <link rel="stylesheet" href="website/bylines.css">
   <script defer src="website/bylines.js"></script>
   <script defer src="website/app.js"></script>
@@ -16,46 +19,45 @@
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="./"><img alt="" src="website/mark.svg" width="22" height="22"><span>PaperTrail</span></a>
-      <nav class="links" aria-label="Primary">
-        <a id="participate-link" href="participate.html" data-i="participate">参与复核</a>
-        <a href="trails.html" data-i="trails">串联线索</a>
-        <a href="ai-connection.html" data-i="connection">合著图谱</a>
-        <a href="index/monitor/" data-i="monitor">监控周报</a>
-        <a href="sources/" data-i="sources">来源</a>
-        <a href="index/links.html" data-i="linksShort">关联</a>
-        <a data-doc="/blob/main/STANDARDS.md" data-i="standards" target="_blank" rel="noopener">标准</a>
-        <a data-doc="" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="brand" data-local href="./"><img alt="" src="website/mark.svg" width="22" height="22"><span>PaperTrail</span></a>
+      <nav id="catalog-nav" class="links" aria-label="PaperTrail" hidden>
+        <a data-local href="./" data-i="investigations">重点调查</a>
+        <a data-local href="?view=work" data-i="work">参与核查</a>
+        <a data-local href="?view=updates" data-i="updates">处理进展</a>
       </nav>
       <div class="header-actions">
         <button id="lang" type="button" aria-label="Change language">EN</button>
-        <a class="submit-btn" href="https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml" target="_blank" rel="noopener"><span data-i="lead">提交线索</span></a>
+        <a id="submit-lead" class="submit-btn" href="https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml" target="_blank" rel="noopener"><span data-i="lead">提交线索</span></a>
       </div>
     </div>
   </header>
 
-  <main class="wrap">
+  <!-- investigations -->
+
+  <noscript><p class="wrap"><a href="browse.html">事件档案 / Cases</a> · <a href="leads.html">公开线索 / Leads</a> · <a href="participate.html">参与复核 / Contribute</a></p></noscript>
+  <main class="wrap" id="directory" hidden>
     <section class="masthead">
       <div class="masthead-copy">
         <h1 id="title" data-i="title">论文线索与复核目录</h1>
         <p id="mission" class="dek" data-i="mission">主目录收录计算机会议已录用论文的公开质疑、复核和回应，重点关注实验数据真实性与评测有效性。期刊与预印本另列。收录不代表认定不端。</p>
       </div>
       <aside id="coverage" hidden></aside>
-      <aside id="ledger" class="ledger-summary" aria-label="Catalog summary">
+      <details id="ledger" class="ledger-summary">
+        <summary data-i="breakdown">收录统计与证据分布</summary>
         <div id="stat" class="stat-line"></div>
-        <p class="stat-note" data-i="subsetNote">重点可疑论文已计入被质疑的论文，事件档案另计。</p>
+        <p class="stat-note" data-i="subsetNote">重点核查线索是被质疑论文的子集，事件档案另计。</p>
         <div class="dist-head"><span data-i="distribution">事件档案证据分布</span></div>
         <div id="bar" class="dist-bar"></div>
         <div id="legend" class="dist-legend"></div>
-      </aside>
+      </details>
     </section>
 
     <section class="toolbar" aria-label="Search and record scope">
       <div class="scope-bar">
         <div id="scope" class="scope-tabs" role="group" aria-label="Record type">
-          <button type="button" data-scope="all"><span data-i="scopeAll">全部会议</span><span class="tab-n" id="n-all"></span></button>
+          <button type="button" data-scope="all"><span data-i="scopeAll">全部记录</span><span class="tab-n" id="n-all"></span></button>
           <button type="button" data-scope="leads"><span data-i="scopeLeads">被质疑的论文</span><span class="tab-n" id="n-leads"></span></button>
-          <button type="button" data-scope="checks"><span data-i="scopeChecks">重点可疑论文</span><span class="tab-n" id="n-checks"></span></button>
+          <button type="button" data-scope="checks"><span data-i="scopeChecks">重点核查线索</span><span class="tab-n" id="n-checks"></span></button>
           <button type="button" data-scope="cases"><span data-i="scopeCases">事件档案</span><span class="tab-n" id="n-cases"></span></button>
           <a id="progress-link" data-i="progress" href="?scope=cases&amp;view=progress">案件进展</a>
           <a id="cs-link" data-i="csPapers" href="trails.html?collection=cs">期刊与预印本 ↗</a>
@@ -127,25 +129,61 @@
           <span data-i="colRecord">论文与公开记录</span>
           <span data-i="colStatus">证据状态</span>
         </div>
-        <div id="rows"><noscript><a href="leads.html">被质疑的论文 / Questioned papers</a> · <a href="browse.html">事件档案 / Cases</a></noscript></div>
+        <div id="rows"></div>
         <button id="more" type="button" hidden></button>
       </section>
     </section>
   </main>
 
   <footer class="wrap site-footer">
-    <span class="foot-brand">PaperTrail</span>
+    <details class="tools">
+      <summary data-i="tools">调查工具与数据</summary>
+      <div class="foot-links">
+        <a href="trails.html" data-i="trails">串联线索</a>
+        <a href="ai-connection.html" data-i="connection">合著图谱</a>
+        <a href="index/monitor/" data-i="monitor">监控周报</a>
+        <a href="sources/" data-i="sources">来源</a>
+        <a href="trails.html?collection=cs" data-i="csPapers">期刊与预印本 ↗</a>
+        <a href="browse.html" data-i="browseCases">事件档案页</a>
+        <a href="leads.html" data-i="browseLeads">按会议浏览被质疑的论文</a>
+        <a href="index/links.html" data-i="links">跨论文关联</a>
+        <a href="feed.xml">RSS</a>
+        <a href="data/cases.json" download data-i="allData">档案 JSON</a>
+        <a href="data/leads.json" download data-i="leadData">线索 JSON</a>
+        <a data-doc="/blob/main/CONTRIBUTING.md" data-i="guide" target="_blank" rel="noopener">参与指南</a>
+      </div>
+    </details>
     <div class="foot-links">
-      <a href="browse.html" data-i="browseCases">事件档案页</a>
-      <a href="leads.html" data-i="browseLeads">按会议浏览被质疑的论文</a>
-      <a href="index/links.html" data-i="links">跨论文关联</a>
-      <a href="feed.xml">RSS</a>
-      <a href="data/cases.json" download data-i="allData">档案 JSON</a>
-      <a href="data/leads.json" download data-i="leadData">线索 JSON</a>
-      <a data-doc="/blob/main/CONTRIBUTING.md" data-i="guide" target="_blank" rel="noopener">参与指南</a>
+      <a id="participate-link" href="participate.html" data-i="participate">参与复核</a>
+      <a data-doc="/blob/main/STANDARDS.md" data-i="standards" target="_blank" rel="noopener">收录标准</a>
       <a data-doc="/issues/new?template=correction.yml" data-i="correct" target="_blank" rel="noopener">纠错或回应</a>
+      <a data-doc="" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </footer>
+
+  <dialog id="report" aria-labelledby="report-title">
+    <div class="report-head">
+      <h2 id="report-title" data-i="lead">提交线索</h2>
+      <button type="button" id="dismiss" aria-label="关闭 / Close">×</button>
+    </div>
+    <p data-i="publicNotice">只需一个公开链接。GitHub 会显示你的账号和帖子，请勿提交私信、私人信息或未公开评审。</p>
+    <form id="draft" method="dialog">
+      <label for="report-url" data-i="publicURL">公开链接</label>
+      <input id="report-url" type="url" autocomplete="off" required maxlength="700" placeholder="https://…">
+      <label for="report-note" data-i="whatToCheck">图表位置或疑点（选填）</label>
+      <textarea id="report-note" maxlength="500" rows="3"></textarea>
+      <button class="submit-btn" data-i="preview">预览线索</button>
+    </form>
+    <div id="review-draft" hidden>
+      <h3 data-i="draft">待提交内容</h3>
+      <p id="preview-text"></p>
+      <p data-i="confirmOnGitHub">下一步将把内容带到 GitHub 表单，在那里确认后才会公开。</p>
+      <div class="report-actions">
+        <button type="button" class="text-btn" id="edit-draft" data-i="edit">返回修改</button>
+        <a id="open-draft" target="_blank" rel="noopener noreferrer" class="submit-btn" data-i="openDraft">到 GitHub 确认 ↗</a>
+      </div>
+    </div>
+  </dialog>
 
   <dialog id="details" aria-labelledby="paper">
     <div class="dialoghead">

@@ -1,0 +1,102 @@
+# One editorial question per lead. The build resolves the cited report and paper
+# from the catalog. A source suffix pins the exact report even when priorities change.
+- id: L-90a725ebfaae
+  source: AI-Connection-1-265.pdf#page=89
+  name: EasyCreator
+  kind: table
+  question:
+    - 表 1 的五个平均名次相加，应该等于 15 吗？
+    - Should the five mean ranks in Table 1 add up to 15?
+  test:
+    - 公开报告称多列超出 15。先查附录 D。若每张选票都排出第一至第五名，且五种方法共用一组选票和权重，均值之和应为 15。核对舍入、并列、缺票或分母差异能否解释超额。
+    - A report flags several columns. Check Appendix D. Complete, equally weighted rankings from 1 to 5 sum to 15 even after averaging. Allow for rounding and check whether ties, missing ballots or different denominators explain the excess.
+- id: L-5cecc1b82ab3
+  source: AI-Connection-1-265.pdf#page=104
+  name: SHINE
+  kind: data
+  question:
+    - 公开微调样本中重合的评测题，训练时真的用过吗？
+    - Did the training run use the overlapping evaluation examples?
+  test:
+    - 对照复核报告 #12 的逐题索引与实际训练清单或公开日志。若这些题被排除了，重合只涉及公开配方。即使训练用过，还要用未见题重测，才能估计表 2 单轮问答成绩受了多大影响。
+    - Match the index from report #12 to a public run manifest or logs. If the questions were excluded, the overlap concerns the public recipe only. Even if used, the single-turn result in Table 2 needs a fresh test set to measure the effect.
+- id: L-94f6b036db12
+  source: github.com/jiaq-liu/UCAD/issues/27
+  name: UCAD
+  kind: code
+  question:
+    - 用测试集 AUROC 选状态，会改变方法间的排名吗？
+    - Does selecting states by test AUROC change the ranking?
+  test:
+    - 维护者解释了 run_ucad.py 的状态选择，并建议固定轮数。先核对论文运行用的版本，再用相同数据划分比较两种策略。若论文未走这条代码路径，或名次未变，分别记录。
+    - The maintainer explained state selection in run_ucad.py and suggested fixed epochs. Trace the paper’s actual code path, then compare both policies on identical splits. Record if that path was unused or the ranking held.
+- id: L-711a72ece52f
+  source: AI-Connection-1-265.pdf#page=106
+  name: EviRank
+  kind: code
+  question:
+    - 表 14 的三项检索指标能从同一批排名算出吗？
+    - Can the same rankings produce all three metrics in Table 14?
+  test:
+    - 公开报告对照了 MRR@5、首位和前五位命中率。先确认生成表格的脚本版本，再按相同查询、截断位置和分母重算。若聚合方式不同，分别列出能重现原表的口径。
+    - The report compares MRR@5 with hits at 1 and 5. Confirm the script version, queries, cutoff and denominator before recalculating. If aggregation differs, document which definitions reproduce the table.
+- id: L-88d5ae7c5081
+  source: github.com/UCSC-VLAA/MedTrinity-25M/issues/26
+  name: MedTrinity-25M
+  kind: data
+  question:
+    - 更换 VQA-RAD 测试集后，原来的优势还剩多少？
+    - What remains of the reported gain on the replacement VQA-RAD test set?
+  test:
+    - 仓库合作者称旧测试集包含训练样本，已换集重评。对照新旧样本编号与两版结果，分别检查训练划分和评测划分。若新版已排除重合，不能把旧问题沿用到新版。
+    - A collaborator says the old test set included training examples and was replaced. Compare IDs and results across both versions. Check the training and evaluation splits separately and exclude the revised version from the concern if the overlap is gone.
+- id: L-1681ca99bfa5
+  source: AI-Connection-1-265.pdf#page=52
+  name: ET-Agent
+  kind: data
+  question:
+    - 图 8 的两条曲线，为什么错开一步后几乎重合？
+    - Why do the curves in Figure 8 nearly align after a one-step shift?
+  test:
+    - 报告指出 178 对读数近似。查第 9 页的指标定义，按日志时间戳对齐更新前后两次记录。若两条曲线按定义就应相差一步，给出对应关系即可解释。
+    - A report flags 178 pairs. Read the metric definitions on page 9 and align the records before and after each update using timestamps. A one-step lag may follow directly from the logging convention.
+- id: L-676315765152
+  source: AI-Connection-1-265.pdf#page=128
+  name: GraphMaster
+  kind: table
+  question:
+    - 表 1 和表 4 的 GCN、JKNet 分数是否来自同一组实验？
+    - Do the GCN and JKNet scores in Tables 1 and 4 refer to the same runs?
+  test:
+    - 报告称有 124 对均值相同。先对齐任务、数据划分和基线定义，再查是否明示沿用同一组结果。报告未支持另一项固定比例的说法，两者应分开。
+    - The report notes 124 equal pairs of means. Align tasks, splits and baseline definitions, then check for disclosed reuse of the same runs. A separate proportionality claim was not supported by the report.
+- id: L-b5f323acf5d0
+  source: AI-Connection-1-265.pdf#page=97
+  name: PINNacle
+  kind: code
+  question:
+    - HNd 任务的两项误差，是否符合公式 5 的定义？
+    - Do the two HNd errors follow the definition in Equation 5?
+  test:
+    - 公开报告质疑表 9、10 的误差范围。先核对 HNd 所在列，再按评测代码的归一化方式与聚合顺序复算。区分列错位、指标定义差异和实际误差。
+    - A report questions the error bounds in Tables 9 and 10. Locate the HNd column and reproduce normalization and aggregation in code. Check column alignment and metric definitions before attributing a discrepancy to the measurements.
+- id: L-25f7e523394f
+  source: AI-Connection-1-265.pdf#page=91
+  name: LLM-Explorer
+  kind: data
+  question:
+    - 表 1 的训练时长来自计时记录，还是词元数估算？
+    - Were the training times in Table 1 measured or estimated from token counts?
+  test:
+    - 报告称同一换算式可以解释 20 个时长。先找表注与计时方法，再对照吞吐量和运行日志。若文中已说明是估算，就按估算值评价。
+    - The report fits one conversion to 20 times. Check the caption and timing method, then compare throughput and logs. If the paper explicitly reports estimates, assess them as estimates.
+- id: L-c0b2d9f029a0
+  source: AI-Connection-1-265.pdf#page=53
+  name: DemoNSF
+  kind: table
+  question:
+    - 表 3 和 RevisitNSF 表 2 的同值项，比较的是同一任务吗？
+    - Do matching entries in Table 3 and RevisitNSF Table 2 measure the same task?
+  test:
+    - 公开报告称重排行列后 18 项有 15 项相同。先按原列名建立任务映射，标出哪些是有出处的共用基线。若任务不对应，保留原表顺序，说明哪些比较无法成立。
+    - A report matches 15 of 18 entries after reordering. Map tasks by their original labels and mark shared baselines with citations. If the tasks differ, keep the original order and identify invalid comparisons.
