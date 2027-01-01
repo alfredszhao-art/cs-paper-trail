@@ -160,11 +160,10 @@ function updateParam(key, value) {
   else params.delete(key);
 }
 
-function sync(push = false) {
+function sync(push = false, state = {}) {
   const query = params.toString();
   // List depth belongs to a history entry, not a shared URL.
-  const state = {limit, fromList: push && params.has("case")};
-  history[push ? "pushState" : "replaceState"](state, "", location.pathname + (query ? "?" + query : ""));
+  history[push ? "pushState" : "replaceState"]({limit, ...state}, "", location.pathname + (query ? "?" + query : ""));
 }
 
 function displayLang() {
@@ -385,14 +384,14 @@ function progressRow(r) {
   paper.append(el("span", r.venue + " " + r.year + " · " + r.id, "rec-id"), title);
   const details = progressDetails(r);
   details.id = "detail-" + r.id;
-  details.hidden = true;
-  const expand = button(t("展开详情", "Show details"), () => {
-    details.hidden = !details.hidden;
-    expand.setAttribute("aria-expanded", String(!details.hidden));
-    expand.textContent = details.hidden ? t("展开详情", "Show details") : t("收起详情", "Hide details");
-  }, "text-btn");
+  const expand = button("", () => setExpanded(details.hidden), "text-btn");
+  function setExpanded(open) {
+    details.hidden = !open;
+    expand.setAttribute("aria-expanded", String(open));
+    expand.textContent = open ? t("收起详情", "Hide details") : t("展开详情", "Show details");
+  }
   expand.setAttribute("aria-controls", details.id);
-  expand.setAttribute("aria-expanded", "false");
+  setExpanded(history.state?.expanded?.includes(r.id) ?? false);
   paper.append(expand);
   const issue = el("div");
   issue.append(sourceLink(r, "main", t(...p.issue)), evidenceBadge(r));
@@ -467,11 +466,17 @@ function reset() {
   render();
 }
 
+function expandedProgress() {
+  return Array.from($("rows").querySelectorAll('.progress-row button[aria-expanded="true"]'),
+    button => button.closest(".progress-row").dataset.id);
+}
+
 function openCase(row) {
-  // Rendering after a navigation replaces the button that opened the dialog.
-  history.replaceState({limit, returnTo: row.id, timeline: params.get("section") === "timeline"}, "");
+  // Rendering after a navigation replaces the control that opened the dialog.
+  const expanded = expandedProgress();
+  history.replaceState({limit, expanded, returnTo: row.id, timeline: params.get("section") === "timeline"}, "");
   updateParam("case", row.id);
-  sync(true);
+  sync(true, {fromList: true, expanded});
   show(row);
 }
 
@@ -1010,7 +1015,7 @@ async function start() {
   $("reset").onclick = reset;
   $("more").onclick = () => {
     limit += PAGE_SIZE;
-    sync();
+    sync(false, {expanded: expandedProgress()});
     renderList();
   };
   $("mobile").onclick = () => {
