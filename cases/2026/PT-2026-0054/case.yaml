@@ -10,6 +10,13 @@ acceptance:
   url: https://doi.org/10.1145/3774904.3792130
   label: WWW 2026 论文集
 kind: 测试集早停
+authors:
+- Yu Xia
+- Qing Tan
+- He Chen
+- Jingyu Chen
+- Qian Dong
+authors_source: byline
 finding: 点击率训练脚本每轮在 test_loader 计算 AUC，并据此保存模型和决定何时停止。
 limit: 来源按仓库 README 关联论文，未核到原文全文。还需核实该文件是否对应主表及有无独立终测。
 disciplines:
