@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/Renovamen/ShiftDC/blob/df91f41b6e3a0834e4e3bb700ea98a948511061e/run_shiftdc.py#L227-L229
+- id: byline
+  role: publication
+  label: NeurIPS · 公开署名 / Byline
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a627b9468c319c13a70b7c2fb8df65a3-Abstract-Conference.html

@@ -10,6 +10,12 @@ acceptance:
   url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/a627b9468c319c13a70b7c2fb8df65a3-Abstract-Conference.html
   label: NeurIPS 2025 论文集
 kind: 对照条件
+authors:
+- Xiaohan Zou
+- Jian Kang
+- George Kesidis
+- Lu Lin
+authors_source: byline
 finding: 公开代码在干预组生成前额外套用 NORMAL_SAFE 指令模板。若基线未用相同模板，难以分离指令与激活干预的贡献。
 limit: 尚未确定全部比较组的实际提示文本，不能据此推定分数变化。
 disciplines:
