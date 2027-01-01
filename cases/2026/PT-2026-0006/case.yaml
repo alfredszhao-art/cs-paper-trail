@@ -10,6 +10,13 @@ acceptance:
   url: https://doi.org/10.1609/aaai.v36i3.20267
   label: AAAI 2022 论文集
 kind: 实验与结论错误
+authors:
+- Man Zhou
+- Jie Huang
+- Yanchi Fang
+- Xueyang Fu
+- Aiping Liu
+authors_source: byline
 finding: 撤稿记录涉及数据、方法以及结果或结论错误。
 limit: 记录未确认错误的主观原因。
 record: 71095
