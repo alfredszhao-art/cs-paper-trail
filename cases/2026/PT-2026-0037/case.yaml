@@ -10,6 +10,12 @@ acceptance:
   url: https://doi.org/10.1145/3219819.3219965
   label: KDD 2018 论文集
 kind: 测试峰值与指标实现
+authors:
+- Binbin Hu
+- Chuan Shi
+- Wayne Xin Zhao
+- Philip S. Yu
+authors_source: byline
 finding: 不同轮次的测试峰值被组合报告，NDCG 计算也与常用定义有别。物品近邻方法在复测中各指标均领先。
 limit: 实现固定了元路径，复核团队只在较小的 MovieLens 数据上可靠复现。
 disciplines:

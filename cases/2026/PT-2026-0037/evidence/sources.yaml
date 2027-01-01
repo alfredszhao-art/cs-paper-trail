@@ -2,3 +2,7 @@
   role: report
   label: Ferrari Dacrema 等 §4.10
   url: https://arxiv.org/pdf/1911.07698#page=14
+- id: byline
+  role: publication
+  label: Crossref · 公开署名 / Byline
+  url: https://api.crossref.org/works/10.1145/3219819.3219965
