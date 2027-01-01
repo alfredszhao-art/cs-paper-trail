@@ -10,6 +10,18 @@ acceptance:
   url: https://cvpr2022.thecvf.com/orals-623-pm
   label: CVPR 2022 · 6 月 23 日口头报告 25b
 kind: 文本重合
+claim:
+  id: preprint-text
+  zh: arXiv 预印本文字重合
+  en: Text overlap in the arXiv preprint
+authors:
+- Jongwan Kim
+- DongJin Lee
+- Byunggook Na
+- Seongsik Park
+- Jeonghee Jo
+- Sungroh Yoon
+authors_source: byline
 finding: arXiv 管理员以与外部来源存在不当文字重合为由撤回该预印本。公开讨论附有逐段比对。
 limit: 这里记录的是预印本平台的处理。会议录用与预印本的处置分开记录。
 disciplines:

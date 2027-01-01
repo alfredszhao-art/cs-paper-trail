@@ -18,3 +18,7 @@
   role: context
   label: 视频比对
   url: https://www.youtube.com/watch?v=UCmkpLduptU
+- id: byline
+  role: publication
+  label: arXiv · 公开署名 / Byline
+  url: https://arxiv.org/abs/2206.07578v1

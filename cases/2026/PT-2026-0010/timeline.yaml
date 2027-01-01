@@ -6,3 +6,8 @@
   type: disposition
   source: main
   summary: 预印本撤回
+  id: publication
+  claim: preprint-text
+  version: paper
+  resolution: preprint-withdrawn
+  summary_en: Only the preprint was withdrawn.
