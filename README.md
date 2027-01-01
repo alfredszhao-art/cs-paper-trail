@@ -1,6 +1,6 @@
 # PaperTrail
 
-先收录计算机会议论文及相关公开讨论，再逐步整理独立复核、作者回应与正式处理。**待核论文**和**事件档案**可一起搜索，分开统计。**收录不代表认定不端。**
+主目录收录计算机会议论文及相关公开讨论，期刊与预印本另列。**待核论文**和**事件档案**可一起搜索，分开统计。**收录不代表认定不端。**
 
 [搜索全部](https://alfredszhao-art.github.io/cs-paper-trail/) · [待核论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads) · [事件档案](https://alfredszhao-art.github.io/cs-paper-trail/browse.html) · [案件进展](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress) · [最新进展](https://alfredszhao-art.github.io/cs-paper-trail/index/latest.html) · [周报](https://alfredszhao-art.github.io/cs-paper-trail/index/weekly/) · [跨论文关联](https://alfredszhao-art.github.io/cs-paper-trail/index/links.html) · [线索 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/leads.json) · [档案 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cases.json) · [RSS](https://alfredszhao-art.github.io/cs-paper-trail/feed.xml)
 
@@ -12,7 +12,9 @@
 
 [SRI 主报告最初录用的论文](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=progress&cohort=sri-iclr-2027-accepted) · [全部 ICLR 2027 档案](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress&venue=ICLR&year=2027)。在案件进展页并排查看疑点、回应和处置，展开可查原文与时间线。可多选状态，每案只计一次。[判定依据](STANDARDS.md#案件进展)
 
-**[串联线索](https://alfredszhao-art.github.io/cs-paper-trail/trails.html)**　从站内任一论文出发，沿共同署名或出处选取对照，添加笔记，分享可续编的链接或导出 PDF。分享内容由访客提供，未经本站核实。[全报告索引](https://alfredszhao-art.github.io/cs-paper-trail/trails.html?report=all) · [单独查期刊](https://alfredszhao-art.github.io/cs-paper-trail/trails.html?report=journal) · [范围与匹配说明](sources/ai-connection-1.md)
+**[期刊与预印本](https://alfredszhao-art.github.io/cs-paper-trail/trails.html?collection=cs)**　从 Metascience Observatory 和 Blacklight 的公开筛查清单中选取计算机研究和跨学科计算应用。按 DOI 去重，保留来源、回应和更正标记。可按来源、方向、版本和期刊筛选。[收录说明](sources/cs-surveys.md) · [CSV](https://alfredszhao-art.github.io/cs-paper-trail/data/cs-surveys.csv) · [JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cs-surveys.json)
+
+**[串联线索](https://alfredszhao-art.github.io/cs-paper-trail/trails.html)**　从站内任一论文出发，沿共同署名或出处选取对照，添加笔记，分享可续编的链接或导出 PDF。分享内容由访客提供，未经本站核实。[全报告索引](https://alfredszhao-art.github.io/cs-paper-trail/trails.html?report=all) · [查报告中的期刊论文](https://alfredszhao-art.github.io/cs-paper-trail/trails.html?report=journal) · [范围与匹配说明](sources/ai-connection-1.md)
 
 [AI Connection 1 · 合著图谱](https://alfredszhao-art.github.io/cs-paper-trail/ai-connection.html) · [查看已纳入会议目录的线索](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=ai-connection-1-265)。点多个署名查看共同论文，可切换 DRILL 的会议日程和首版预印本署名。[来源与范围](leads/README.md#ai-connection-1)
 

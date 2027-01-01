@@ -38,7 +38,7 @@
     <section class="masthead">
       <div class="masthead-copy">
         <h1 id="title" data-i="title">论文线索与复核目录</h1>
-        <p id="mission" class="dek" data-i="mission">收录计算机会议已录用论文的公开线索、独立复核与回应。收录不代表事实认定，待核线索与事件档案分开统计。</p>
+        <p id="mission" class="dek" data-i="mission">主目录收录计算机会议已录用论文的公开线索、独立复核与回应。期刊与预印本另列。收录不代表事实认定。</p>
       </div>
       <aside id="coverage" hidden></aside>
       <aside id="ledger" class="ledger-summary" aria-label="Catalog summary">
@@ -52,10 +52,11 @@
     <section class="toolbar" aria-label="Search and record scope">
       <div class="scope-bar">
         <div id="scope" class="scope-tabs" role="group" aria-label="Record type">
-          <button type="button" data-scope="all"><span data-i="scopeAll">全部</span><span class="tab-n" id="n-all"></span></button>
+          <button type="button" data-scope="all"><span data-i="scopeAll">全部会议</span><span class="tab-n" id="n-all"></span></button>
           <button type="button" data-scope="cases"><span data-i="scopeCases">事件档案</span><span class="tab-n" id="n-cases"></span></button>
           <a id="progress-link" data-i="progress" href="?scope=cases&amp;view=progress">案件进展</a>
           <button type="button" data-scope="leads"><span data-i="scopeLeads">待核论文</span><span class="tab-n" id="n-leads"></span></button>
+          <a id="cs-link" data-i="csPapers" href="trails.html?collection=cs">期刊与预印本 ↗</a>
         </div>
         <button type="button" id="download" class="util-btn"><span data-i="download">导出 JSON</span></button>
       </div>

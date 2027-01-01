@@ -23,7 +23,7 @@
           <rect x="20" y="18" width="2.5" height="2.5" fill="#8f3b31" /></svg
         >PaperTrail</a
       ><span> / 串联线索</span
-      ><a href="https://archive.org/details/ai-connection-1-265" target="_blank" rel="noopener"
+      ><a id="original" href="https://archive.org/details/ai-connection-1-265" target="_blank" rel="noopener"
         >原报告 ↗</a
       >
     </header>
@@ -34,8 +34,38 @@
         <section id="find">
           <nav>
             <button id="catalog">主目录</button><button id="archive">AI Connection 1</button
-            ><button class="flat" id="excluded">未纳入主目录</button>
+            ><button id="cs">期刊与预印本</button>
+            <button class="flat" id="excluded">未纳入主目录</button>
           </nav>
+          <div id="surveys" hidden>
+            <div class="bar">
+              <strong>计算机研究与应用</strong>
+              <a class="right hint" href="https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/cs-surveys.md">收录范围</a>
+              <a class="hint" href="https://alfredszhao-art.github.io/cs-paper-trail/data/cs-surveys.csv" download>CSV ↓</a>
+              <a class="hint" href="https://alfredszhao-art.github.io/cs-paper-trail/data/cs-surveys.json" download>JSON ↓</a>
+            </div>
+            <p class="hint">
+              来自 <a href="https://metascienceobservatory.org/scaling-forensic-metascience/findings" target="_blank" rel="noopener">Metascience Observatory</a>（MO）和
+              <a href="https://blacklight.science/posts/papers-report-rng-data/" target="_blank" rel="noopener">Blacklight</a>，按 DOI 去重。筛查、回应与更正均按来源标注，本站未逐篇复核。收录不代表认定不端。
+            </p>
+            <div class="bar" id="csFilters">
+              <select id="csSource" aria-label="筛选线索来源">
+                <option value="">全部来源</option>
+                <option value="observatory">Metascience Observatory</option>
+                <option value="blacklight">Blacklight</option>
+                <option value="both">两家均收录</option>
+              </select>
+              <select id="csField" aria-label="筛选研究方向">
+                <option value="">全部方向</option>
+              </select>
+              <select id="csKind" aria-label="筛选论文版本">
+                <option value="">全部版本</option>
+              </select>
+              <select id="csVenue" aria-label="筛选期刊或平台">
+                <option value="">全部期刊与平台</option>
+              </select>
+            </div>
+          </div>
           <div id="report" hidden>
             <div class="bar">
               <strong>AI Connection 1　报告索引</strong
@@ -47,7 +77,7 @@
               >
             </div>
             <p class="hint">
-              按报告版本列出，疑点未经逐篇复核。主目录只收有录用依据的计算机主要会议论文。其他条目仅供查找，不计入主目录。
+              按报告版本列出，疑点未经逐篇复核。主目录只收有录用依据的计算机主要会议论文。其他条目仅供查找，不计入主目录。<button class="flat" id="expandCS">查看更多计算机期刊论文</button>
             </p>
             <div class="buttons" id="cats"></div>
             <div class="bar" id="journals" hidden>
@@ -88,13 +118,13 @@
             <button class="flat right" id="undo">撤销上一步</button>
           </div>
           <p class="hint">
-            访客笔记未经本站核实。主目录按姓名文字匹配，报告内部沿用原署名索引。同名可能对应不同人，关联不能证明个人责任。
+            访客笔记未经本站核实。跨目录按姓名文字匹配，报告内部沿用原署名索引。同名可能对应不同人，关联不能证明个人责任。
           </p>
           <p class="hint" id="shared" hidden>
             已打开一份访客笔记。你可以续编，再分享自己的副本。
           </p>
           <div class="empty" id="empty">
-            点击「加入」开始记录。可以跨两个目录选论文，或手动搜索没有共同署名的对照样本。
+            点击「加入」开始记录。可以跨目录选论文，或手动搜索没有共同署名的对照样本。
           </div>
           <div id="path"></div>
           <div class="actions">
@@ -127,7 +157,7 @@
       </footer>
     </main>
     <noscript
-      >串联线索需要 JavaScript。也可<a href="data/ai-connection-1.csv">下载报告索引</a>。</noscript
+      >串联线索需要 JavaScript。也可<a href="data/ai-connection-1.csv">下载报告索引</a>或<a href="data/cs-surveys.csv">期刊与预印本清单</a>。</noscript
     >
     <script type="application/json" id="records">
       __DATA__

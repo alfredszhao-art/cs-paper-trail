@@ -23,10 +23,11 @@ const captions = {
   links: ["跨论文关联", "Cross-paper links"],
   title: ["论文线索与复核目录", "CS paper leads & case files"],
   mission: [
-    "收录计算机会议已录用论文的公开线索、独立复核与回应。收录不代表事实认定，待核线索与事件档案分开统计。",
-    "Public leads, independent checks, and responses for accepted CS conference papers. Inclusion is not a finding of misconduct; leads and case files are counted separately."
+    "主目录收录计算机会议已录用论文的公开线索、独立复核与回应。期刊与预印本另列。收录不代表事实认定。",
+    "The main catalog covers accepted CS conference papers. Journals and preprints have a separate index. Inclusion is not a finding of misconduct."
   ],
-  scopeAll: ["全部", "All"],
+  scopeAll: ["全部会议", "All conferences"],
+  csPapers: ["期刊与预印本 ↗", "Journals & preprints (中文) ↗"],
   scopeCases: ["事件档案", "Case files"],
   scopeLeads: ["待核论文", "Unverified leads"],
   distribution: ["事件档案证据分布", "Evidence breakdown (case files)"],
@@ -582,6 +583,8 @@ function render() {
   $("sort").value = (!requestedSort || (requestedSort === "cases" && scope !== "all")) ? defaultSort : requestedSort;
 
   const query = qVal.trim();
+  const csQuery = [query, ...params.getAll("author")].filter(Boolean).join(" ");
+  $("cs-link").href = "trails.html?collection=cs" + (csQuery ? "&q=" + encodeURIComponent(csQuery) : "");
   const post = query.match(/^https?:\/\/(?:www\.)?(?:twitter\.com|x\.com)\/[^/]+\/status\/(\d+)/i);
   const terms = (post ? post[1] : query).toLocaleLowerCase().split(/\s+/).filter(Boolean);
 

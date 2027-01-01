@@ -172,6 +172,7 @@ nav button {
   max-width: 100%;
   font-size: 14px;
 }
+#surveys,
 #report {
   padding: 3px 0 10px;
 }
@@ -397,13 +398,19 @@ aside {
     font-size: 16px;
   }
 }
+#csFilters,
 #journals {
   margin-top: 10px;
 }
+#csFilters select,
 #journals select {
   flex: 1 1 155px;
   max-width: 100%;
   font-size: 14px;
+}
+#csFilters select {
+  flex-basis: 44%;
+  min-width: min(100%, 150px);
 }
 #about {
   border-top: 1px solid var(--line);

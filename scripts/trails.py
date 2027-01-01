@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 
 from .catalog import ROOT, SITE
 from .connection import REPORT
+from .surveys import load_surveys, survey_csv, survey_records
 from .validate import fields, require, url
 
 KINDS = {
@@ -94,8 +95,12 @@ def report_csv(rows):
 def trail_files(cases, papers):
     report = list(report_records(papers))
     yield "data/ai-connection-1.csv", report_csv(report)
+    items = load_surveys()
+    surveys = list(survey_records(items, report))
+    yield "data/cs-surveys.csv", survey_csv(items)
+    yield "data/cs-surveys.json", json.dumps(items, ensure_ascii=False, separators=(",", ":")) + "\n"
     # Keep the exported HTML editable offline, with the same CSS, JS and data as the site.
-    data = [*catalog_records(cases, papers), *report]
+    data = [*catalog_records(cases, papers), *report, *surveys]
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     template = (ROOT / "website/trails.html").read_text(encoding="utf-8")
     for kind in ("css", "js"):

@@ -8,6 +8,10 @@ for (const row of all) for (const alias of row.aliases || []) map.set(alias, row
 const pristine = document.documentElement.cloneNode(true);
 const path = JSON.parse($("saved").textContent),
   historyStack = [];
+const scope = (r) => (r.cs ? "cs" : r.pg ? "report" : "catalog");
+const csRows = all.filter((r) => r.cs);
+const journalLinks = new Map(csRows.filter((r) => r.main).map((r) => [r.main, r.ref]));
+const csFilters = ["csSource", "csField", "csKind", "csVenue"];
 const reportRows = all.filter((r) => r.pg);
 const categories = {
   all: "全部",
@@ -39,7 +43,8 @@ const sources = {
 };
 const sourceName = (u) => sources[new URL(u).hostname] || new URL(u).hostname;
 const journalName = (r) => r.v.split(" · ")[0];
-$("catalog").append(" · " + (all.length - reportRows.length).toLocaleString("en-US"));
+$("catalog").append(" · " + (all.length - reportRows.length - csRows.length).toLocaleString("en-US"));
+$("cs").append(" · " + csRows.length);
 $("archive").append(" · " + reportRows.length);
 $("excluded").textContent = "未纳入的 " + reportRows.filter((r) => !r.main).length + " 篇";
 const clean = (s) => s.normalize("NFKC").toLowerCase().trim().replace(/\s+/g, " ");
@@ -64,7 +69,7 @@ function link(s, url) {
 }
 const serial = (n) => String(n).padStart(2, "0");
 let focus,
-  catalog = true,
+  mode = "catalog",
   category = "all",
   related = false,
   max = 12;
@@ -77,6 +82,17 @@ function options(field, items) {
     $(field).append(new Option(name + " · " + count, name));
   }
 }
+function matchesSource(r, value) {
+  if (!value) return true;
+  if (value === "both") return r.src.length === 2;
+  const host = value === "observatory" ? "metascienceobservatory.org" : "blacklight.science";
+  return r.src.some((u) => new URL(u).hostname === host);
+}
+for (const option of $("csSource").options)
+  option.textContent += " · " + csRows.filter((r) => matchesSource(r, option.value)).length;
+options("csField", csRows.map((r) => r.topics[0]));
+options("csKind", csRows.map((r) => r.kind));
+options("csVenue", csRows.map(journalName));
 options("journal", journals.map(journalName));
 options(
   "source",
@@ -103,9 +119,8 @@ for (const r of all) {
   for (const u of r.src) freq.set(u, (freq.get(u) || 0) + 1);
   r.names = r.a.map(clean);
   r.search = clean(
-    [r.id, r.t, r.v, ...r.a, ...r.repo, ...r.topics, ...r.src, r.p, r.loc || "", r.pg || ""].join(
-      " ",
-    ),
+    [r.id, r.t, r.v, ...r.a, ...r.repo, ...r.topics, ...r.src, r.p, r.loc, r.pg,
+      r.kind, r.note, ...(r.status || []), ...(r.cs ? r.src.map(sourceName) : [])].join(" "),
   );
 }
 function overlap(a, b) {
@@ -119,16 +134,31 @@ function overlap(a, b) {
     reasons.push(
       (a.pg && b.pg ? "报告共同署名" : "相同署名文字") + " · " + [...new Set(shared)].join("、"),
     );
-  const url = a.src.find((x) => b.src.includes(x) && freq.get(x) <= 10);
+  // Two Blacklight records lead to the full list instead of a paper-specific page.
+  const url = a.src.find(
+    (x) => x !== "https://blacklight.science/posts/papers-report-rng-data/" &&
+      b.src.includes(x) && freq.get(x) <= 10,
+  );
   if (url) reasons.push("引用同一出处 · " + url);
   return reasons;
 }
 function ref(row) {
   const box = text("div", "", "links");
+  if (row.cs) {
+    box.append(link("论文 DOI", row.p));
+    for (const u of [...row.src, ...row.repo]) box.append(link(sourceName(u), u));
+    if (row.main) {
+      const report = entry(row.main);
+      box.append(link("报告第 " + report.pg + " 页", report.ref));
+    }
+    box.append(link("条目", row.ref));
+    return box;
+  }
   box.append(
     link(row.pg ? "报告第 " + row.pg + " 页" : "站内详情", row.ref),
     link(row.pg ? "报告所链原文" : "论文", row.p),
   );
+  if (journalLinks.has(row.id)) box.append(link("期刊条目", journalLinks.get(row.id)));
   if (row.main) box.append(link("主目录", entry(row.main).ref));
   if (row.group)
     box.append(
@@ -144,16 +174,27 @@ function ref(row) {
       box.append(link("来源" + (row.src.length > 1 ? " " + (i + 1) : ""), url));
   return box;
 }
+function surveyLines(r) {
+  return [
+    [...r.topics, r.loc].filter(Boolean).join(" · "),
+    r.status.join(" · "),
+    r.note,
+  ].filter(Boolean);
+}
+function appendSurvey(box, r) {
+  for (const line of surveyLines(r)) box.append(text("div", line, line === r.note ? "hint note" : "hint"));
+}
 function meta(r) {
+  if (r.cs) return r.kind + " · " + r.v + " · 待核";
   return (r.pg ? "P." + r.pg + " · " + labels[r.cat] + " · " : r.id + " · ") + r.v;
 }
 function resetSearch() {
   max = 12;
-  for (const field of ["q", "group", "journal", "source"]) $(field).value = "";
+  for (const field of ["q", "group", "journal", "source", ...csFilters]) $(field).value = "";
   related = false;
 }
-function setMode(first, k = "all") {
-  catalog = first;
+function setMode(next, k = "all") {
+  mode = next;
   category = k;
   resetSearch();
   render();
@@ -167,7 +208,7 @@ function query(q) {
 }
 function jump(id) {
   focus = id;
-  catalog = !entry(id).pg;
+  mode = scope(entry(id));
   category = "all";
   resetSearch();
   related = true;
@@ -195,14 +236,20 @@ function results() {
     seen = new Set(path.map((a) => entry(a.id).main || a.id)),
     hits = [];
   for (const r of all) {
-    if (Boolean(r.pg) === catalog) continue;
+    if (scope(r) !== mode) continue;
+    if (r.cs) {
+      if (!matchesSource(r, $("csSource").value)) continue;
+      if ($("csField").value && r.topics[0] !== $("csField").value) continue;
+      if ($("csKind").value && r.kind !== $("csKind").value) continue;
+      if ($("csVenue").value && journalName(r) !== $("csVenue").value) continue;
+    }
     if (
-      !catalog &&
+      r.pg &&
       ((g && r.group !== g) ||
         (category === "out" ? r.cat === "in" : category !== "all" && category !== r.cat))
     )
       continue;
-    if (!catalog && category === "journal") {
+    if (r.pg && category === "journal") {
       if ($("journal").value && journalName(r) !== $("journal").value) continue;
       if ($("source").value && !r.src.some((u) => sourceName(u) === $("source").value)) continue;
     }
@@ -243,7 +290,8 @@ function results() {
     body.append(text("div", meta(r), "meta"), text("h3", r.t));
     if (!taken.has(r.id) && seen.has(r.main || r.id))
       body.append(text("div", "已选过这篇的另一版本，加入仅作版本对照", "meta note"));
-    if (r.pg)
+    if (r.cs) appendSurvey(body, r);
+    else if (r.pg)
       body.append(text("div", "报告分类（待核） · " + r.topics.join(" / ") + "　" + r.loc, "hint"));
     else if (r.topics.length) body.append(text("div", r.topics.slice(0, 2).join(" · "), "hint"));
     if (why.length) body.append(text("div", why.join(" / "), "reason"));
@@ -294,6 +342,7 @@ function board() {
     const r = entry(item.id),
       box = text("div", "", "node" + (r.id === focus ? " start" : ""));
     box.append(text("span", i + 1, "num"), text("div", meta(r), "meta"), text("h3", r.t));
+    if (r.cs) appendSurvey(box, r);
     if (r.pg) box.append(text("div", "原文位置 · " + r.loc, "hint"));
     if (item.from) box.append(text("div", matchText(item), "reason"));
     if (path.slice(0, i).some((other) => (entry(other.id).main || other.id) === (r.main || r.id)))
@@ -332,8 +381,9 @@ function board() {
 }
 function render() {
   for (const [id, active] of [
-    ["catalog", catalog],
-    ["archive", !catalog],
+    ["catalog", mode === "catalog"],
+    ["archive", mode === "report"],
+    ["cs", mode === "cs"],
     ["excluded", category === "out"],
   ]) {
     $(id).classList.toggle("on", active && id !== "excluded");
@@ -343,10 +393,15 @@ function render() {
     b.classList.toggle("on", category === b.dataset.cat);
     b.setAttribute("aria-pressed", String(category === b.dataset.cat));
   }
-  $("report").hidden = catalog;
-  $("group").hidden = catalog;
-  $("journals").hidden = catalog || category !== "journal";
-  $("q").placeholder = catalog ? "搜论文、署名、仓库或编号" : "搜题名、署名、期刊或页码";
+  $("surveys").hidden = mode !== "cs";
+  $("original").hidden = $("examples").hidden = $("excluded").hidden = mode === "cs";
+  $("report").hidden = $("group").hidden = mode !== "report";
+  $("journals").hidden = mode !== "report" || category !== "journal";
+  $("q").placeholder = {
+    catalog: "搜论文、署名、仓库或编号",
+    report: "搜题名、署名、期刊或页码",
+    cs: "搜题名、署名、DOI、期刊或回应",
+  }[mode];
   results();
   board();
   mobile();
@@ -357,22 +412,22 @@ function mobile() {
   $("mobile").onclick = () => $(open ? "find" : "pad").scrollIntoView();
 }
 addEventListener("scroll", mobile, { passive: true });
-$("catalog").onclick = () => setMode(true);
-$("archive").onclick = () => setMode(false);
-$("excluded").onclick = () => setMode(false, "out");
-$("journal").onchange =
-  $("source").onchange =
-  $("group").onchange =
-    () => {
-      max = 12;
-      results();
-    };
+$("catalog").onclick = () => setMode("catalog");
+$("archive").onclick = () => setMode("report");
+$("excluded").onclick = () => setMode("report", "out");
+$("cs").onclick = $("expandCS").onclick = () => setMode("cs");
+for (const id of ["journal", "source", "group", ...csFilters]) {
+  $(id).onchange = () => {
+    max = 12;
+    results();
+  };
+}
 $("q").oninput = () => {
   max = 12;
   related = false;
   results();
 };
-$("reset").onclick = () => setMode(catalog);
+$("reset").onclick = () => setMode(mode);
 $("more").onclick = () => {
   max += 15;
   results();
@@ -386,7 +441,7 @@ $("ex1").onclick = () => {
   const id = entry("R125").main || "R125";
   path.some((a) => a.id === id) ? jump(id) : add(entry(id));
 };
-$("ex2").onclick = () => setMode(false, "journal");
+$("ex2").onclick = () => setMode("report", "journal");
 $("ex3").onclick = () => {
   const id = "PT-2026-0031";
   path.some((a) => a.id === id) ? jump(id) : add(entry(id));
@@ -394,14 +449,14 @@ $("ex3").onclick = () => {
 $("clear").onclick = () => {
   commit(() => path.splice(0));
   focus = undefined;
-  setMode(catalog);
+  setMode(mode);
 };
 $("undo").onclick = () => {
   const old = historyStack.pop();
   path.splice(0, path.length, ...old.path);
   focus = old.focus;
   $("copytext").hidden = true;
-  setMode(focus ? !entry(focus).pg : catalog);
+  setMode(focus ? scope(entry(focus)) : mode);
 };
 $("copy").onclick = async () => {
   const lines = [
@@ -411,6 +466,7 @@ $("copy").onclick = async () => {
   path.forEach((item, i) => {
     const r = entry(item.id);
     lines.push("", i + 1 + ". " + r.t, meta(r), r.ref, r.p, ...r.src);
+    if (r.cs) lines.push(...surveyLines(r), ...r.repo);
     if (r.pg) lines.push("原文位置 · " + r.loc);
     if (item.from) lines.push(matchText(item));
     if (item.note) lines.push("笔记 · " + item.note);
@@ -477,15 +533,21 @@ function restore() {
   }
   focus = path.at(-1)?.id;
   if (focus) {
-    catalog = !entry(focus).pg;
+    mode = scope(entry(focus));
     related = true;
     if (location.hash || (location.protocol === "file:" && !params.has("start"))) {
       $("shared").hidden = false;
       if (matchMedia("(max-width:800px)").matches)
         requestAnimationFrame(() => $("pad").scrollIntoView());
     }
+  } else if (params.get("collection") === "cs") {
+    mode = "cs";
+    for (const id of csFilters) {
+      const key = id.slice(2).toLowerCase();
+      if (params.has(key)) $(id).value = params.get(key);
+    }
   } else if (params.has("report")) {
-    catalog = false;
+    mode = "report";
     const kind = params.get("report");
     if (kind === "out" || Object.hasOwn(categories, kind)) category = kind;
     if (category === "journal") {
