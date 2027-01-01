@@ -6,3 +6,7 @@
   role: code
   label: 相关代码 / Code
   url: https://github.com/FishT0ucher/EVOREFUSE/blob/6f9d69cba8e68bfbeaf5e7d69b679bc26632acf7/framework/evorefuse.py#L318-L326
+- id: byline
+  role: publication
+  label: NeurIPS · 公开署名 / Byline
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/027613d38d7a8bc9e42ee862fcced7ea-Abstract-Conference.html

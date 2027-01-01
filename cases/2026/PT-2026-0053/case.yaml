@@ -10,6 +10,17 @@ acceptance:
   url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/027613d38d7a8bc9e42ee862fcced7ea-Abstract-Conference.html
   label: NeurIPS 2025 论文集
 kind: 判定结果复用
+authors:
+- Xiaorui Wu
+- Fei Li
+- Xiaofeng Mao
+- Xin Zhang
+- Li Zheng
+- Yuxiang Peng
+- Chong Teng
+- Donghong Ji
+- Zhuang Li
+authors_source: byline
 finding: 重组流程创建了新的判定请求，但紧接着按先前的判定结果决定是否收录新样本。
 limit: 需核对第 3.3 节实验是否走该路径，以及后续是否有独立复审。
 disciplines:
