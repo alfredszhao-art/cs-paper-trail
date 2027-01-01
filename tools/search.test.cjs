@@ -50,3 +50,19 @@ test("ordinary text uses all terms per record and respects the selected source i
   assert.equal(reportQuery("", "知乎").preferred(reports), second);
   assert.equal(reportQuery("知乎", "GitHub").preferred(reports), first);
 });
+
+test("GitHub issue shares use the repository and complete number, even with cross-links", () => {
+  const url = "https://github.com/Example/Project/issues/4";
+  const other = {url: url + "4", links: [{url}]};
+  const target = {url, links: [{url: url + "#issuecomment-300"}]};
+  const query = reportQuery(url + "?utm_source=share");
+  assert.ok(!query.matches(other.url));
+  assert.ok(!query.matches("https://github.com/other/project/issues/4"));
+  assert.ok(query.matches(url.toLowerCase()));
+  assert.equal(query.preferred([other, target]), target);
+  assert.ok(query.matches(target.links[0].url));
+  const comment = reportQuery(url + "?utm_source=share#issuecomment-300");
+  assert.ok(comment.matches(JSON.stringify(target)));
+  assert.ok(!comment.matches(url));
+  assert.ok(!comment.matches(url + "#issuecomment-3000"));
+});

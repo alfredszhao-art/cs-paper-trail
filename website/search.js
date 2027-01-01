@@ -4,6 +4,11 @@
 function postKeys(link) {
   const status = link.match(/^https?:\/\/(?:(?:www|mobile)\.)?(?:x|twitter)\.com\/(?:i\/web|\w+)\/status\/(\d+)(?=[/?#]|$)/i);
   if (status) return ["x/" + status[1]];
+  const issue = link.match(/^https?:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/issues\/(\d+)\/?(?:\?[^#]*)?(?:#(issuecomment-\d+))?$/i);
+  if (issue) {
+    const thread = "github/" + issue[1].toLowerCase() + "/" + issue[2];
+    return issue[3] ? [thread + "#" + issue[3].toLowerCase(), thread] : [thread];
+  }
   const zhihu = link.match(/^https?:\/\/(?:www\.)?zhihu\.com\/(?:question\/(\d+)(?:\/answer\/(\d+))?|(?:en\/)?answer\/(\d+))\/?(?:[?#].*)?$/i);
   if (!zhihu) return [];
   const [, question, answer, short] = zhihu;
@@ -29,8 +34,12 @@ function reportQuery(input, origin) {
     if (!origin && !terms.length) return null;
     const candidates = origin ? reports.filter(r => r.source === origin) : reports;
     // A post can be the main source of one report and a further link in another.
-    if (post) return candidates.find(r => postKeys(r.url).includes(post))
-      || candidates.find(r => referencesPost(JSON.stringify(r))) || (origin ? candidates[0] : null);
+    if (post) {
+      return candidates.find(r => postKeys(r.url)[0] === post)
+        || candidates.find(r => postKeys(r.url).includes(post))
+        || candidates.find(r => referencesPost(JSON.stringify(r)))
+        || (origin ? candidates[0] : null);
+    }
     let best = origin ? candidates[0] : null;
     let score = 0;
     for (const r of candidates) {
