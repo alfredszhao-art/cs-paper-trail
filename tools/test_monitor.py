@@ -45,7 +45,8 @@ class Monitoring(unittest.TestCase):
         self.assertEqual(n, 1)
         self.assertEqual(next(iter(got.values()))[:3], ["10.1111/a", "更正", "10.1111/notice"])
         data = {"message": {"items": [{"DOI": "10.1111/a", "title": ["Notice of Retraction: Example"]}]}}
-        got, _ = title_notices(lambda _: json.dumps(data), ["10.1111/a"])
+        got, _, missing = title_notices(lambda _: json.dumps(data), ["10.1111/a"])
+        self.assertEqual(missing, [])
         self.assertEqual(alerts({"snapshots": {"titles": got}})["10.1111/a"][0]["label"], "题名含撤稿标记")
         with self.assertRaises(ValueError):
             proceedings(lambda _: "", "https://example.org/a.html")
@@ -60,7 +61,8 @@ class Monitoring(unittest.TestCase):
         remote = {"10.1000/1": ["10.1000/1", "撤稿", "10.1000/notice", ""]}
         with patch("scripts.monitor.feeds") as feed, patch("scripts.monitor.catalog", return_value=inventory):
             feed.retraction_watch.return_value = ({}, 70000)
-            feed.crossref.return_value = feed.title_notices.return_value = ({}, 0)
+            feed.crossref.return_value = ({}, 0)
+            feed.title_notices.return_value = ({}, 0, [])
             feed.observatory.return_value = records
             feed.blacklight.return_value = copy.deepcopy(records)
             feed.sri.return_value = feed.arxiv.return_value = feed.github.return_value = feed.submissions.return_value = {}

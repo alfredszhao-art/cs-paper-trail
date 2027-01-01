@@ -203,7 +203,7 @@ def title_notices(get, targets):
             if re.match(r"^\s*[\[(]?(?:retracted\b|(?:notice of )?retraction\s*[:\]])", title, re.I):
                 records[original + "|title"] = [original, "题名含撤稿标记", original, ""]
     require(len(found) >= len(targets) * .90, "Crossref 批量结果不完整")
-    return records, len(found)
+    return records, len(found), sorted(set(targets) - found)
 
 
 def submissions(get):

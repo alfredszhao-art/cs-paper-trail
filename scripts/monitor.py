@@ -161,8 +161,10 @@ def refresh(state, rows, cases, surveys, now, get=feeds.fetch, force=False):
             if previous and name != "cr":
                 for ident in previous.keys() - data.keys():
                     number = previous[ident][0]
-                    if number in targets:
+                    if number in targets and not (name == "titles" and number in state.get("missing", [])):
                         event(name, number, "本次未见原标记，需复查")
+            if previous and name == "titles":
+                data.update({key: row for key, row in previous.items() if row[0] in state.get("missing", [])})
             snapshots[name] = ((previous or {}) | data) if name == "cr" else data
             return count
         run(name, collect)
@@ -172,7 +174,17 @@ def refresh(state, rows, cases, surveys, now, get=feeds.fetch, force=False):
     since = datetime.fromisoformat(checks.get("cr", {}).get("success", stamp)) - timedelta(days=2)
     notices("rw", lambda: feeds.retraction_watch(get, targets))
     notices("cr", lambda: feeds.crossref(get, targets, since.date().isoformat()))
-    notices("titles", lambda: feeds.title_notices(get, sorted(targets)))
+    def check_titles():
+        records, count, missing = feeds.title_notices(get, sorted(targets))
+        if "missing" in state:
+            for number in sorted(set(missing) - set(state["missing"])):
+                event("titles", number, "本次书目未返回，待核对")
+            for number in sorted((set(state["missing"]) - set(missing)) & targets):
+                event("titles", number, "本次已返回书目")
+        state["missing"] = missing
+        return records, count
+
+    notices("titles", check_titles)
     snapshot("catalog", lambda: catalog(rows, surveys))
     snapshot("mo", lambda: feeds.observatory(get))
     snapshot("bl", lambda: feeds.blacklight(get))

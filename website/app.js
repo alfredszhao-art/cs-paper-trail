@@ -813,6 +813,8 @@ function show(row) {
   );
   if (row.doi) {
     primary.append(anchor("DOI ↗", "https://doi.org/" + row.doi));
+    if (row.doi_unconfirmed)
+      primary.append(el("span", t("Crossref 未返回，待核对", "Not returned by Crossref"), "muted"));
     if (row.doi_source !== row.paper)
       primary.append(anchor(t("书目依据 ↗", "Metadata ↗"), row.doi_source));
   } else {

@@ -121,6 +121,7 @@ jobs:
     name: Pages
     needs: catalog
     if: >-
+      needs.catalog.result == 'success' && !cancelled() &&
       github.repository == 'alfredszhao-art/cs-paper-trail' && github.ref == 'refs/heads/main' &&
       (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
     runs-on: ubuntu-latest

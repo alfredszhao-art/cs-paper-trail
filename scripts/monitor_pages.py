@@ -48,6 +48,8 @@ def prepare(rows, papers):
     assign([*rows, *papers], state.get("identifiers"))
     flags = alerts(state)
     for r in [*rows, *papers]:
+        if r.get("doi") in state.get("missing", []):
+            r["doi_unconfirmed"] = True
         if r.get("doi") in flags:
             r["notices"] = flags[r["doi"]]
     return state, flags
@@ -59,9 +61,11 @@ def monitor_files(rows, state, flags, page):
     index.update({r["doi"]: r for r in [*rows, *surveys] if r.get("doi")})
     matched = sum(bool(r.get("doi")) for r in rows)
     total = len({r["doi"] for r in [*rows, *surveys] if r.get("doi")})
-    yield "data/doi.csv", csv_text(["编号", "题名", "会议或期刊", "年份", "DOI", "原记录", "DOI 依据"],
+    missing = {n for n in state.get("missing", []) if n in index}
+    yield "data/doi.csv", csv_text(["编号", "题名", "会议或期刊", "年份", "DOI", "原记录", "DOI 依据", "书目状态"],
         ([r.get("id", ""), r["title"], r["venue"], r["year"], r.get("doi", ""),
-          r.get("paper") or paper_url(r["doi"]), r.get("doi_source") or r.get("observatory") or r.get("blacklight", "")]
+          r.get("paper") or paper_url(r["doi"]), r.get("doi_source") or r.get("observatory") or r.get("blacklight", ""),
+          "待补 DOI" if not r.get("doi") else ("Crossref 未返回" if r["doi"] in missing else "有 DOI")]
          for r in [*rows, *surveys]))
 
     def item(ident):
@@ -95,7 +99,7 @@ def monitor_files(rows, state, flags, page):
         return f"- {date} · {source} · **{safe(message)}** · {title}"
 
     data = {k: state.get(k) for k in ("created", "checked", "checks", "weeks")}
-    data.update(coverage=dict(catalog=len(rows), matched=matched, surveys=len(surveys), dois=total), notices=flags)
+    data.update(coverage=dict(catalog=len(rows), matched=matched, surveys=len(surveys), dois=total), notices=flags, missing=sorted(missing))
     yield "data/monitor.json", json.dumps(data, ensure_ascii=False, sort_keys=True) + "\n"
     weeks = state.get("weeks", {})
     lines = ["# 自动监控与每周变化", "",
@@ -150,6 +154,10 @@ def monitor_files(rows, state, flags, page):
             f"[{x['source']} · {x['label']}]({x['url']})" for x in badges))
     if not flags:
         lines += ["暂无可展示的匹配记录。"]
+    if missing:
+        lines += ["", "## Crossref 本次未返回的 DOI", "",
+                  "保留已有标识和原始出处，下次继续检查。缺少返回结果不表示撤稿。", ""]
+        lines += [f"- {item(n)} · [{safe(n)}]({paper_url(n)})" for n in sorted(missing)]
     lines += ["", "## 来源运行状态", "", "数量为上次成功检查的记录量或书目查询量，各行不可相加。失败时保留上次快照。", "",
               "|来源|频率|上次成功（北京时间）|数量|状态|", "|---|---|---|---:|---|"]
     for k, name in NAMES.items():
