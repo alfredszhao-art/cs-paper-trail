@@ -10,6 +10,14 @@ acceptance:
   url: https://doi.org/10.1145/3533767.3534411
   label: ISSTA 2022 论文集
 kind: 实验与结论错误
+authors:
+- Zhiming Li
+- Xiaofei Xie
+- Haoliang Li
+- Zhengzi Xu
+- Yi Li
+- Yang Liu
+authors_source: byline
 finding: 撤稿记录涉及数据、方法和图像错误，结果或结论被列为不可靠。
 limit: 数据库分类不足以推断作者意图。
 record: 71448

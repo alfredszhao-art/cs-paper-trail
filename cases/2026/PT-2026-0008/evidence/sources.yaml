@@ -2,3 +2,7 @@
   role: report
   label: 'Retraction Watch #71448'
   url: https://doi.org/10.1145/3533767.3534411
+- id: byline
+  role: publication
+  label: Crossref · 公开署名 / Byline
+  url: https://api.crossref.org/works/10.1145/3533767.3534411
