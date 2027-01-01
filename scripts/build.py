@@ -17,6 +17,7 @@ from scripts.catalog import (AXES, ISSUE, LEGACY, REPO, ROLES, ROOT, SITE, as_js
                              group, label, load_cases, read, taxonomy, timestamp, values)
 from scripts.leads import load_leads
 from scripts.pages import OUTPUT, publish
+from scripts.participation import participation
 from scripts.progress import substantive
 from scripts.validate import NEW_ID, validate
 
@@ -62,6 +63,11 @@ def table(rows, prefix, latest=False):
     return "\n".join(lines)
 
 
+def report_link(report):
+    credit = " · " + md(report["credit"]) if report.get("credit") else ""
+    return link(report["source"], report["url"]) + credit
+
+
 def detail(r, papers):
     a, key = r["acceptance"], r["id"]
     refs = {s["id"]: s for s in r["sources"]}
@@ -70,7 +76,8 @@ def detail(r, papers):
              " / " + key, "", "# " + md(r["title"]), "",
              f"**{r['venue']} {r['year']}** · {link('论文 / Paper', r['paper'])} · " +
              link(a["label"], a["url"]) + (" · " + link("在网站查看 / Web", SITE + "?case=" + key) if SITE else ""), ""]
-    actions = [link("独立复核 / Verify", action("verification", r)),
+    actions = [link("参与讨论 / Discuss", "../../../participate.html?id=" + key),
+               link("独立复核 / Verify", action("verification", r)),
                link("回应与更正 / Respond", action("correction", r))]
     if match := NEW_ID.fullmatch(key):
         actions.append(link(f"线索 #{match[2]}", f"{REPO}/issues/{match[2]}"))
@@ -93,13 +100,15 @@ def detail(r, papers):
                   "仅列出相关公开记录，未独立核实，不改变本档证据状态。", ""]
         for paper in papers:
             for report in paper["reports"]:
-                lines.append("- " + link(report["source"], report["url"]) + " · " + md(paper["title"]))
+                lines.append("- " + report_link(report) + " · " + md(paper["title"]))
     lines += ["", "## 复核 / Verification", ""]
     for v in r["verifications"]:
         files = [link(f, f"verifications/{v['id']}/{f}") for f in v["files"] if f != "report.md"]
         if "recorded_at" in v:
             issue = int(v["id"])
             files.append(link(f"复核 #{issue}", f"{REPO}/issues/{issue}"))
+        if v.get("credit"):
+            files.insert(0, md(v["credit"]))
         lines.append("- " + " · ".join([link(v["title"], v["report"]), *files]))
     if not r["verifications"]:
         lines.append("暂无本库独立复核附件。外部复核见上方来源。")
@@ -203,14 +212,14 @@ def weekly(rows):
 def lead_index(pending):
     intro = ["# 待核论文 / Unverified leads", "",
              f"{len(pending)} 篇论文有公开线索，暂未整理成事件档案。疑点未经本库核实，收录不代表结论成立。",
-             "", "[搜索全部](index.html) · [事件档案](INDEX.md) · [来源说明](leads/README.md)", ""]
+             "", "[搜索全部](index.html) · [事件档案](INDEX.md) · [来源说明](leads/README.md) · [分配复核任务](participate.html)", ""]
     for venue in sorted({row["venue"] or "其他" for row in pending}):
         subset = [p for p in pending if (p["venue"] or "其他") == venue]
         intro += [f"## {md(venue)} · {len(subset)}", "", "| 年份 | 论文 | 公开线索 |", "|---|---|---|"]
         for row in sorted(subset, key=lambda r: (-(r["year"] or 0), r["title"].casefold())):
-            reports = " · ".join(link(s["source"], s["url"]) for s in row["reports"])
+            reports = " · ".join(map(report_link, row["reports"]))
             detail_link = link("详情", SITE + "?case=" + row["id"])
-            intro.append(f"| {row['year'] or '—'} | {link(row['title'], row['paper'])} | {reports} · {detail_link} |")
+            intro.append(f"| {row['year'] or '—'} | {link(row['title'], row['paper'])} | {reports} · {detail_link} · [讨论](participate.html?id={row['id']}) |")
         intro.append("")
     return page(*intro)
 
@@ -222,6 +231,11 @@ def render(rows, papers):
         if paper["case_id"]:
             linked[paper["case_id"]].append(paper)
     yield "leads.md", lead_index(pending)
+    yield "participate.html", (ROOT / "website/participate.html").read_text(encoding="utf-8")
+    yield "data/participation.json", participation(rows, papers)
+    yield "data/record-ids.txt", "".join(r["id"] + "\n" for r in [*rows, *papers])
+    for asset in ("tasks.js", "participate.js", "participate.css"):
+        yield "website/" + asset, (ROOT / "website" / asset).read_text(encoding="utf-8")
     yield "data/leads.json", as_json(papers)
     yield "index.html", (ROOT / "website/index.html").read_text().replace('<base href="../">', '<base href="./">')
     yield "data/cases.json", as_json(rows)

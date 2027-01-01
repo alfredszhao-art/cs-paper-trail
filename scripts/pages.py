@@ -68,6 +68,7 @@ def html_page(path, content, generated):
 <a href="{root}browse.html">事件档案</a>
 <a href="{root}index.html?view=progress">案件进展</a>
 <a href="{root}leads.html">待核论文</a>
+<a href="{root}participate.html">参与复核</a>
 <a href="{root}index/weekly/">周报</a>
 <a href="{root}sources/">来源</a>
 <a href="{root}index/links.html">关联</a>
