@@ -67,9 +67,68 @@ def feature_labels(case):
             yield item["label"]
 
 
+def timestamp(value):
+    if not isinstance(value, str) or not value:
+        raise ValueError("时间需使用带引号的 ISO 8601 字符串")
+    stamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    if stamp.tzinfo is None:
+        raise ValueError("时间须带时区")
+    return stamp
+
+
+def verification(folder, directory):
+    report = directory / "report.md"
+    number = directory.name
+    if not report.is_file() or not re.fullmatch(r"[0-9]{3,}", number):
+        raise ValueError(f"需要 verifications/复核编号/report.md，检查 {directory}")
+    text = report.read_text(encoding="utf-8")
+    data = {"id": number, "report": report.relative_to(folder).as_posix()}
+    # The original reports predate Issue-based IDs and have no separate timestamp.
+    if number != "001":
+        if int(number) < 1 or number != f"{int(number):04d}":
+            raise ValueError(f"{directory} 请用复核 Issue 号补足四位")
+        header, sep, text = text.partition("\n---\n")
+        if not sep or not header.startswith("---\n"):
+            raise ValueError(f"{report} 缺少模板中的 recorded_at 区块")
+        meta = yaml.safe_load(header)
+        try:
+            timestamp(meta["recorded_at"])
+        except (KeyError, TypeError, ValueError) as exc:
+            raise ValueError(f"{report} 请填写带时区的 recorded_at 并保留引号") from exc
+        data.update(recorded_at=meta["recorded_at"], source=f"verification-{number}")
+    heading, _, body = text.lstrip().partition("\n")
+    title = heading.removeprefix("# ").strip()
+    if not heading.startswith("# ") or not title:
+        raise ValueError(f"{report} 需要以 # 开头的具体标题")
+    prose = re.sub(r"<!--.*?-->", "", body, flags=re.S)
+    if not any(line.strip() and not line.startswith("#") for line in prose.splitlines()):
+        raise ValueError(f"{report} 请填写复核正文")
+    data.update(title=title, files=sorted(f.name for f in directory.iterdir() if f.is_file()))
+    return data
+
+
+def load_verifications(r, folder):
+    reports = []
+    for directory in sorted((folder / "verifications").glob("*")):
+        if directory.name.startswith("."):
+            continue
+        v = verification(folder, directory)
+        reports.append(v)
+        if "recorded_at" not in v:
+            continue
+        # Derived references preserve the timeline schema without touching shared YAML.
+        r["sources"].append({"id": v["source"], "role": "verification", "label": v["title"],
+                             "url": f"{REPO}/blob/main/{r['path']}/{v['report']}"})
+        r["timeline"].append({"recorded_at": v["recorded_at"], "type": "verification",
+                              "source": v["source"], "summary": "新增复核 · " + v["title"]})
+    return reports
+
+
 def load_cases(tax):
     cases = []
     for folder in sorted((ROOT / "cases").glob("*/*")):
+        if folder.name.startswith("."):
+            continue
         if not folder.is_dir():
             raise ValueError(f"Expected a case directory: {folder}")
         r = read(folder / "case.yaml")
@@ -77,23 +136,18 @@ def load_cases(tax):
             raise ValueError(f"Expected case fields: {folder}")
         r["path"] = folder.relative_to(ROOT).as_posix()
         r["sources"] = read(folder / "evidence/sources.yaml")
-        r["timeline"] = sorted(read(folder / "timeline.yaml"),
-                               key=lambda e: datetime.fromisoformat(e["recorded_at"]))
+        r["timeline"] = read(folder / "timeline.yaml")
+        for key, file in [("timeline", "timeline.yaml"), ("sources", "evidence/sources.yaml")]:
+            if not isinstance(r[key], list) or not r[key]:
+                raise ValueError(f"{r['path']}/{file} 需要非空列表")
+        reports = load_verifications(r, folder)
+        try:
+            r["timeline"].sort(key=lambda e: timestamp(e["recorded_at"]))
+        except (KeyError, TypeError, ValueError) as exc:
+            raise ValueError(f"{r['path']}/timeline.yaml 请检查 recorded_at · {exc}") from exc
         r["updated_at"] = r["timeline"][-1]["recorded_at"]
         r["feature_keys"] = list(dict.fromkeys(feature_labels(r)))
-        r["verifications"] = []
-        for directory in sorted((folder / "verifications").glob("*")):
-            if directory.name.startswith("."):
-                continue
-            report = directory / "report.md"
-            if not re.fullmatch(r"[0-9]{3,}", directory.name) or not report.is_file():
-                raise ValueError(f"Expected verifications/NNN/report.md: {directory}")
-            title = report.read_text(encoding="utf-8").split("\n", 1)[0].lstrip("# ").strip()
-            if not title:
-                raise ValueError(f"Missing report title: {report}")
-            r["verifications"].append({
-                "id": directory.name, "report": str(report.relative_to(folder)), "title": title,
-                "files": sorted(f.name for f in directory.iterdir() if f.is_file())})
+        r["verifications"] = reports
         # Keep the old export keys available for previous readers.
         r["status"] = LEGACY[r["evidence_level"]][0]
         r["outcome"] = tax["resolution"][r["resolution"]][0]
@@ -119,7 +173,7 @@ def group(cases, key):
 
 
 def by_update(cases):
-    return sorted(cases, key=lambda r: (datetime.fromisoformat(r["updated_at"]), r["id"]), reverse=True)
+    return sorted(cases, key=lambda r: (timestamp(r["updated_at"]), r["id"]), reverse=True)
 
 
 def as_json(data):

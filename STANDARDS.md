@@ -31,10 +31,16 @@
 | `case.yaml` | 论文与录用依据、摘要与限制、[分类](taxonomy/)、署名、可关联特征和跨论文关系 |
 | `evidence/sources.yaml` | 带稳定来源 ID 的公开报告、回应、原文、代码与上下文链接 |
 | `timeline.yaml` | `recorded_at` 为数据库记录时间，`occurred_on` 为可确认的公开事件日期，两者分开 |
-| `verifications/复核编号/` | 可选的独立复核报告、脚本和结果，见[实际样例](cases/2026/PT-2026-0028/verifications/001/) |
+| `verifications/复核编号/` | 每次复核一份 [report.md](templates/verification/report.md)，可附公开脚本和结果 |
 | `_site/cases/…/index.html` | 生成的单案阅读页，不提交 |
 
 `issues` 表示问题类型，`methods` 表示检测方法。`features` 记录有出处的种子、生成器、变换、数据划分或有明确标签的其他特征。`links` 保存相关论文、对照关系及证据来源。共同特征只用于检索。`credits` 区分首次披露、报告来源、整理、复核、反驳，不清楚的署名留空。
+
+### 复核与导出
+
+新复核目录使用主仓复核 Issue 号，至少补足四位。`report.md` 顶部 YAML 里的 `recorded_at` 使用带时区的 ISO 8601 字符串，下面是一级标题和正文。生成时，报告在导出的 `sources` 中取得 `verification-<目录名>` 来源 ID，时间线自动增加 `verification` 事件。原始 YAML 不重复登记该事件，证据标签不随之升级。周报列出当周每份报告，RSS 按案例显示最近一次进展。
+
+[早期复核](cases/2026/PT-2026-0028/verifications/001/)保留 `001/` 格式。缺少独立记录时间时只展示附件，不推测日期。
 
 ## 本地生成 / Build
 

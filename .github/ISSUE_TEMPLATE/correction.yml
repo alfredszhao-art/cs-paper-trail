@@ -3,10 +3,15 @@ labels: [correction]
 description: 补充原文、发现遗漏、申请更正或说明已经解决的问题。
 title: "[更正] "
 body:
+  - type: input
+    id: case
+    attributes:
+      label: 案例编号或论文名
+      description: 如从案例页进入，此项可自动带入。
   - type: textarea
     id: detail
     attributes:
       label: 需要补充或更正什么
-      description: 请注明编号或论文名，附上可公开核对的原文或链接。不要提交私人通信和身份信息。
+      description: 请附上可公开核对的原文或链接。涉及隐私时只标位置。不要提交私人通信和身份信息。
     validations:
       required: true

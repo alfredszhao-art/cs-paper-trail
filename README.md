@@ -11,8 +11,10 @@
 | 想做什么 | 从哪里开始 | 需要提交 |
 |---|---|---|
 | 提供线索 | [贴一个公开链接](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml) | 无需建档或写代码 |
-| 整理案例 | [认领 Issue](https://github.com/alfredszhao-art/cs-paper-trail/issues?q=is%3Aissue+is%3Aopen+label%3Alead)，fork 后复制[案例模板](templates/case/) | 一个目录里的三份 YAML |
-| 独立复核 | [领取复核编号](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=verification.yml)，使用[报告模板](templates/verification/report.md) | 在原案下加自己的复核目录 |
+| 整理案例 | [认领 Issue](https://github.com/alfredszhao-art/cs-paper-trail/issues?q=is%3Aissue+is%3Aopen+label%3Alead)，fork 后用 `python scripts/new.py case 42` | 同一目录下的[三份 YAML](templates/case/) |
+| 独立复核 | [领取复核编号](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=verification.yml)，使用[报告模板](templates/verification/report.md) | 只提交自己的复核目录 |
+
+上表的 42 代表主仓线索 Issue 号。复核已有案例可运行 `python scripts/new.py verify PT-2026-0028 73`，将案例编号和复核 Issue 号换成自己的。[完整步骤](CONTRIBUTING.md#从-issue-到-pr)
 
 作者及读者可随时[回应、补证或申请更正](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)。请只贴公开材料，注明论文或编号。复核推翻原质疑也欢迎提交。
 

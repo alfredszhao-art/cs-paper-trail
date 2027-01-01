@@ -37,3 +37,21 @@ class ReviewPolicy(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "#42"):
             check("base", "merged", {})
         api.assert_called_once_with("issues/42")
+
+    @patch("scripts.review.level", return_value="report")
+    @patch("scripts.review.git")
+    def test_only_one_report_and_no_shared_edits(self, git, level):
+        prefix = "cases/2026/PT-2026-0028/"
+        for other in ("timeline.yaml", "verifications/0074/report.md"):
+            git.return_value = prefix + "verifications/0073/report.md\0" + prefix + other + "\0"
+            with self.assertRaisesRegex(ValueError, "一份复核"):
+                check("base", "merged", {})
+
+    @patch("scripts.review.level", return_value="report")
+    @patch("scripts.review.api", return_value={"number": 73})
+    @patch("scripts.review.git")
+    def test_report_and_attachments_share_one_issue(self, git, api, level):
+        prefix = "cases/2026/PT-2026-0028/verifications/0073/"
+        git.side_effect = [prefix + "report.md\0" + prefix + "data.csv\0", ""]
+        check("base", "merged", {})
+        api.assert_called_once_with("issues/73")

@@ -49,23 +49,27 @@ def check(base, merged, pr):
         raise ValueError("案例 PR 仅修改一个案例目录，框架改动请另开 PR。")
     folder = folders.pop()
     before, after = level(base, folder), level(merged, folder)
-    tasks = set()
+    task = None
     if before is None:
         match = re.fullmatch(r"PT-[0-9]{4}-I([1-9][0-9]*)", folder.name)
         if not match:
             raise ValueError("新案须使用主仓 Issue 编号，旧编号不得重用。")
-        tasks.add(int(match[1]))
-    for name in changed:
-        parts = PurePosixPath(name).parts
-        if len(parts) >= 6 and parts[3] == "verifications":
-            number = parts[4]
-            if not git("ls-tree", base, "--", f"{folder}/verifications/{number}"):
-                if not number.isdigit() or int(number) < 1 or number != f"{int(number):04d}":
-                    raise ValueError("新复核目录使用复核 Issue 号，至少补齐四位。")
-                tasks.add(int(number))
-    for number in tasks:
-        if "pull_request" in api(f"issues/{number}"):
-            raise ValueError(f"#{number} 是 PR，请使用主仓 Issue 号。")
+        task = int(match[1])
+
+    # A report PR must remain mergeable independently of edits to the case or other reports.
+    reports = {parts[4] for name in changed if len(parts := PurePosixPath(name).parts) >= 6
+               and parts[3] == "verifications"}
+    if reports and after is not None:
+        number = next(iter(reports))
+        directory = f"{folder}/verifications/{number}"
+        if any(not name.startswith(directory + "/") for name in changed):
+            raise ValueError("一份复核单独开 PR，勿同时修改原案或其他复核。")
+        if not git("ls-tree", base, "--", directory):
+            if not re.fullmatch(r"[0-9]{4,}", number) or int(number) < 1 or number != f"{int(number):04d}":
+                raise ValueError("新复核目录使用复核 Issue 号，至少补齐四位。")
+            task = int(number)
+    if task is not None and "pull_request" in api(f"issues/{task}"):
+        raise ValueError(f"#{task} 是 PR，请使用主仓 Issue 号。")
     if HIGH.intersection({before, after}):
         reviewers = approvals(api(f"pulls/{pr['number']}/reviews?per_page=100"),
                               pr["head"]["sha"], pr["user"]["login"])

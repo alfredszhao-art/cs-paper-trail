@@ -1,9 +1,8 @@
 """Offline structural checks. No fetching evidence or executing attachments."""
 import re
-from datetime import datetime
 from urllib.parse import urlsplit
 
-from .catalog import ROOT, ROLES
+from .catalog import ROOT, ROLES, timestamp
 
 ACCEPTANCE_KINDS = {"论文集", "会议日程", "录用名单", "会议书目", "录用记录"}
 EXCLUDED_TRACKS = {"投稿", "演示", "预印本", "未录用", "拒稿", "撤回未录用"}
@@ -25,12 +24,6 @@ def url(value):
     require(u.scheme == "https" and u.hostname and not re.search(r"\s", value),
             f"请使用 HTTPS 链接 {value}")
     return u.hostname
-
-
-def timestamp(value):
-    stamp = datetime.fromisoformat(value)
-    require(stamp.tzinfo, "时间须带时区")
-    return stamp
 
 
 def validate_row(r, tax):
@@ -94,9 +87,12 @@ def validate(rows, tax):
     for r in rows:
         try:
             number = validate_row(r, tax)
+            tasks = [int(v["id"]) for v in r["verifications"] if "recorded_at" in v]
             if number:
-                require(number not in issues, f"Issue #{number} 已建档")
-                issues.add(number)
+                tasks.append(number)
+            for task in tasks:
+                require(task not in issues, f"Issue #{task} 已用于另一份案例或复核")
+                issues.add(task)
             title = re.sub(r"[^\w]", "", r["title"].casefold())
             require(title and title not in titles, "标题重复或为空")
             titles.add(title)

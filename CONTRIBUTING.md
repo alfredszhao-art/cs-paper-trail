@@ -6,37 +6,57 @@
 
 ## 从 Issue 到 PR
 
-1. 先搜主仓 [Issues](https://github.com/alfredszhao-art/cs-paper-trail/issues) 和[已有案例](https://alfredszhao-art.github.io/cs-paper-trail/)，按标题、DOI、OpenReview ID 查重。已有档案直接补证。新线索用表单，评论“我来整理 + 范围”，确认没有重复认领，再 fork 并创建分支。
-2. 新案用**主仓线索 Issue 号**。例如主仓 #42 在 2027 年首次入库，目录为 `cases/2027/PT-2027-I42/`。I 是大写字母，不补零。不得用 fork 的 Issue 号、PR 号或最大编号加一。跨年不迁移旧档。
-3. 从根目录复制模板，填写所有空值。时间戳带时区并保留引号。分类值见 [taxonomy](taxonomy/)，有疑问先在 Issue 中说明。参考[普通案例](cases/2026/PT-2026-0101/)。
-4. 运行 [README 中的构建命令](README.md#本地构建)，只提交自己的目录，向主仓 main 发 PR，正文引用对应 Issue。合并后由维护者关闭已处理的任务。
+先在 [Issues](https://github.com/alfredszhao-art/cs-paper-trail/issues) 和[已有案例](https://alfredszhao-art.github.io/cs-paper-trail/)搜索标题、DOI 或 OpenReview ID。已有档案直接补证。认领时在任务下评论“我来整理 + 范围”，确认没有重复认领，再 fork，按 [README](README.md#本地构建) 准备 Python 环境。
+
+### 整理新案
+
+找到有录用依据的[公开线索](https://github.com/alfredszhao-art/cs-paper-trail/issues?q=is%3Aissue+is%3Aopen+label%3Alead)。以下假设主仓线索为 #42，实际操作时换成自己的 Issue 号。
 
 ```sh
-# 仅示范路径，请用真实的归档年和主仓 Issue 号
-year=2027
-issue=42
-dest="cases/$year/PT-$year-I$issue"
-mkdir -p "cases/$year"
-mkdir "$dest" && cp -R templates/case/. "$dest/"
+git switch -c case-42
+python scripts/new.py case 42
 ```
 
-### 只做独立复核
+脚本使用本地年份、时区和主仓 Issue 号。2027 年运行时会从[模板](templates/case/)创建 `cases/2027/PT-2027-I42/`。I 是大写字母，后面的数字不补零。不得用 fork 里的编号、PR 号或最大编号加一。跨年后旧档留在原目录。
 
-认领一个未被占用的复核 Issue，或为自己的复核[单独开一个 Issue](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=verification.yml)，注明原案与复核范围。每份复核用自己的 Issue 号，左侧补零到至少四位，旧 `001/` 保留。下例假设复核 Issue 为 #73。
+- `case.yaml` 填写论文、录用依据、具体发现、局限和[分类](taxonomy/)。会议年份与入库年份分开。参考[普通案例](cases/2026/PT-2026-0101/)。
+- `evidence/sources.yaml` 用 `main` 标记公开报告，按需补充代码、回应、反证等来源。每个来源有独立 ID。
+- `timeline.yaml` 的 `source` 对应来源 ID。首次记录时间与 `added_at` 一致，保留引号和时区。只有能确认原事件日期时才写 `occurred_on`。
+
+### 独立复核
+
+从单案页点击「独立复核」，或[单独开复核 Issue](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=verification.yml)注明原案与范围。每份复核用自己的主仓 Issue。以下假设复核任务为 #73。
 
 ```sh
-dest=cases/2026/PT-2026-0028/verifications/0073
-mkdir "$dest" && cp templates/verification/report.md "$dest/"
+git switch -c verify-73
+python scripts/new.py verify PT-2026-0028 73
 ```
 
-只添加自己的 `report.md` 和可公开的附件，无需改原案三份 YAML、相邻报告或汇总表。报告第一行写具体标题。生成器自动列出复核。若要修正原案结论，另开更正 PR，追加证据和时间线。
+在原案的 `verifications/0073/report.md` 填写标题和正文，确认顶部 `recorded_at` 是本次记录时间。只提交该目录下的报告及公开附件。编号至少四位，旧 `001/` 保留。没有 Python 时也可直接复制[报告模板](templates/verification/report.md)，自行填写时间。
 
-### 队列与审核
+**不用改原案 YAML。** 构建会把每份新报告汇入时间线与周报，最新进展进入索引和 RSS。原案的证据标签、结论保持不变。若要更正结论，另开更正 PR，保留原始公开出处，添加新的来源与时间线。
 
-- `lead` 表示待分流，`needs-acceptance-proof` 表示缺录用依据，`needs-verification` 表示可独立复核，`correction` 表示回应或更正。维护者根据进展调整标签。暂时无法继续时在原 Issue 留言释放任务。
-- CI 检查目录、字段、来源引用、去重与录用依据的类型及链接格式。新案与新复核还检查主仓 Issue 存在且不是 PR。**链接是否真的证明录用、是否对应这次任务，须由人核对。**
-- [CODEOWNERS](.github/CODEOWNERS) 指定维护者。只要原案或改后证据标记为 `author`、`action`、`finding`，包括降级、删除和补充复核，当前提交须有两名不同的非提交者在 GitHub Review 中批准。机器人不计，推送新提交后重新审核。凑不齐两人时保留待审。
-- 作者或读者可直接提交相反材料。维护者在原 Issue 记录核对结果，沿用编号更正摘要、状态与时间线，保留原始公开出处。涉及隐私时只标位置。
+### 提交与审核
+
+```sh
+python scripts/build.py
+python scripts/build.py --check
+git status --short
+```
+
+只暂存自己的目录，提交并推送到 fork，向主仓 main 开 PR 并引用对应 Issue。上面的命令只进行本地操作，不会发帖或提交文件。两个必需检查均通过后才可合并。
+
+- **Catalog** 检查目录、字段、来源引用、编号冲突、标题和论文链接重复，以及录用依据的类型与链接格式。**链接是否真的证明录用、是否对应这次任务，由人核对。**
+- **Evidence review** 检查改动范围和主仓 Issue。每个案例 PR 只动一案，每份复核单独提交。原案或改后为 `author`、`action`、`finding` 时，含降级、删除及补充复核，须有两名不同的非 PR 作者在当前提交上批准。机器人不计，推送新提交后需重新审核。凑不齐两人时保留待审。
+
+[维护者](.github/CODEOWNERS)用标签分流任务，合并后关闭已处理的 Issue。暂时无法继续时请在原 Issue 留言释放任务。
+
+| 标签 | 处理方式 |
+|---|---|
+| [lead](https://github.com/alfredszhao-art/cs-paper-trail/labels/lead) | 查重，追踪公开出处 |
+| [needs-acceptance-proof](https://github.com/alfredszhao-art/cs-paper-trail/labels/needs-acceptance-proof) | 补明确录用依据，未找到前暂不建档 |
+| [needs-verification](https://github.com/alfredszhao-art/cs-paper-trail/labels/needs-verification) | 看认领留言与复核范围，各自使用独立编号 |
+| [correction](https://github.com/alfredszhao-art/cs-paper-trail/labels/correction) | 回应、更正、补证，核对后在原 Issue 说明结果 |
 
 ## 什么会进入索引
 
