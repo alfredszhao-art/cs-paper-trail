@@ -1,0 +1,376 @@
+defaults:
+  recorded_at: '2027-01-01T08:15:00+00:00'
+  source: 读者原帖 · GitHub · 数据划分
+  topic: 数据划分或评测信息的使用
+  note: 发帖者提出数据划分、集合重合或评测信息使用方面的疑问。尚未核对实际影响与答复。
+  overview: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/leads/README.md#github-issues
+papers:
+- title: Auto-Regressive Moving Diffusion Models for Time Series Forecasting
+  venue: AAAI
+  year: 2025
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/33838
+  url: https://github.com/daxin007/ARMD/issues/5
+  locator: 'daxin007/ARMD #5 · 2025-10-21'
+- title: 'SQLdepth: Generalizable Self-Supervised Fine-Structured Monocular Depth Estimation'
+  venue: AAAI
+  year: 2024
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/28383
+  url: https://github.com/hisfog/SfMNeXt-Impl/issues/49
+  locator: 'hisfog/SfMNeXt-Impl #49 · 2024-10-29'
+- title: A Re-evaluation of Knowledge Graph Completion Methods
+  venue: ACL
+  year: 2020
+  paper: https://aclanthology.org/2020.acl-main.489/
+  url: https://github.com/svjan5/kg-reeval/issues/5
+  locator: 'svjan5/kg-reeval #5 · 2020-07-16'
+  paper_info:
+    authors: [Zhiqing Sun, Shikhar Vashishth, Soumya Sanyal, Partha Talukdar, Yiming Yang]
+- title: 'How Does NLP Benefit Legal System: A Summary of Legal Artificial Intelligence'
+  venue: ACL
+  year: 2020
+  paper: https://aclanthology.org/2020.acl-main.466/
+  url: https://github.com/thunlp/CLAIM/issues/2
+  locator: 'thunlp/CLAIM #2 · 2021-07-07'
+  paper_info:
+    authors: [Haoxi Zhong, Chaojun Xiao, Cunchao Tu, Tianyang Zhang, Zhiyuan Liu, Maosong Sun]
+- title: Improving Multi-hop Question Answering over Knowledge Graphs using Knowledge Base Embeddings
+  venue: ACL
+  year: 2020
+  paper: https://aclanthology.org/2020.acl-main.412/
+  url: https://github.com/malllabiisc/EmbedKGQA/issues/94
+  locator: 'malllabiisc/EmbedKGQA #94 · 2021-08-03'
+- title: Learning Attention-based Embeddings for Relation Prediction in Knowledge Graphs
+  venue: ACL
+  year: 2019
+  paper: https://aclanthology.org/P19-1466/
+  url: https://github.com/deepakn97/relationPrediction/issues/28
+  locator: 'deepakn97/relationPrediction #28 · 2020-07-26'
+  links:
+  - label: 'deepakn97/relationPrediction #17 · 2020-02-06'
+    url: https://github.com/deepakn97/relationPrediction/issues/17
+- title: Personalizing Dialogue Agents via Meta-Learning
+  venue: ACL
+  year: 2019
+  paper: https://aclanthology.org/P19-1542/
+  url: https://github.com/HLTCHKUST/PAML/issues/10
+  locator: 'HLTCHKUST/PAML #10 · 2020-04-09'
+- title: Sentiment Classification Using Document Embeddings Trained with Cosine Similarity
+  venue: ACL
+  year: 2019
+  paper: https://aclanthology.org/P19-2057/
+  url: https://github.com/tanthongtan/dv-cosine/issues/1
+  locator: 'tanthongtan/dv-cosine #1 · 2019-09-02'
+  paper_info:
+    authors: [Tan Thongtan, Tanasanee Phienthrakul]
+- title: Adapting Visual-Language Models for Generalizable Anomaly Detection in Medical Images
+  venue: CVPR
+  year: 2024
+  paper: https://cvpr.thecvf.com/virtual/2024/poster/29250
+  url: https://github.com/MediaBrain-SJTU/MVFA-AD/issues/17
+  locator: 'MediaBrain-SJTU/MVFA-AD #17 · 2025-04-16'
+  paper_info:
+    authors: [Chaoqin Huang, Aofan Jiang, Jinghao Feng, Ya Zhang, Xinchao Wang, Yanfeng Wang]
+- title: 'GLaMM: Pixel Grounding Large Multimodal Model'
+  venue: CVPR
+  year: 2024
+  paper: https://cvpr.thecvf.com/virtual/2024/poster/31094
+  url: https://github.com/mbzuai-oryx/groundingLMM/issues/74
+  locator: 'mbzuai-oryx/groundingLMM #74 · 2024-10-17'
+  paper_info:
+    authors: [Hanoona Rasheed, Muhammad Maaz, Sahal Shaji, Abdelrahman Shaker, Salman Khan, Hisham Cholakkal, Rao M. Anwer, Eric Xing, Ming-Hsuan Yang, Fahad S. Khan]
+- title: Task-Customized Mixture of Adapters for General Image Fusion
+  venue: CVPR
+  year: 2024
+  paper: https://cvpr.thecvf.com/virtual/2024/poster/29826
+  url: https://github.com/YangSun22/TC-MoA/issues/12
+  locator: 'YangSun22/TC-MoA #12 · 2024-04-28'
+  paper_info:
+    authors: [Pengfei Zhu, Yang Sun, Bing Cao, Qinghua Hu]
+- title: 'Unknown Prompt the only Lacuna: Unveiling CLIP''s Potential for Open Domain Generalization'
+  venue: CVPR
+  year: 2024
+  paper: https://cvpr.thecvf.com/virtual/2024/poster/30422
+  url: https://github.com/mainaksingha01/ODG-CLIP/issues/5
+  locator: 'mainaksingha01/ODG-CLIP #5 · 2024-11-23'
+  paper_info:
+    authors: [Mainak Singha, Ankit Jha, Shirsha Bose, Ashwin Nair, Moloud Abdar, Biplab Banerjee]
+- title: Explicit Boundary Guided Semi-Push-Pull Contrastive Learning for Supervised Anomaly Detection
+  venue: CVPR
+  year: 2023
+  paper: https://cvpr.thecvf.com/virtual/2023/poster/22619
+  url: https://github.com/xcyao00/BGAD/issues/9
+  locator: 'xcyao00/BGAD #9 · 2023-09-13'
+  paper_info:
+    authors: [Xincheng Yao, Ruoqi Li, Jing Zhang, Jun Sun, Chongyang Zhang]
+- title: 'OrienterNet: Visual Localization in 2D Public Maps With Neural Matching'
+  venue: CVPR
+  year: 2023
+  paper: https://cvpr.thecvf.com/virtual/2023/poster/22371
+  url: https://github.com/facebookresearch/OrienterNet/issues/48
+  locator: 'facebookresearch/OrienterNet #48 · 2024-02-27'
+  paper_info:
+    authors: [Paul-Edouard Sarlin, Daniel DeTone, Tsun-Yi Yang, Armen Avetisyan, Julian Straub, Tomasz Malisiewicz, Samuel Rota Bulò, Richard Newcombe, Peter Kontschieder, Vasileios Balntas]
+- title: Global Tracking Transformers
+  venue: CVPR
+  year: 2022
+  paper: https://openaccess.thecvf.com/content/CVPR2022/html/Zhou_Global_Tracking_Transformers_CVPR_2022_paper.html
+  url: https://github.com/xingyizhou/GTR/issues/33
+  locator: 'xingyizhou/GTR #33 · 2022-07-30'
+  paper_info:
+    authors: [Xingyi Zhou, Tianwei Yin, Vladlen Koltun, Philipp Krähenbühl]
+- title: Fine-Grained Video-Text Retrieval With Hierarchical Graph Reasoning
+  venue: CVPR
+  year: 2020
+  paper: https://openaccess.thecvf.com/content_CVPR_2020/html/Chen_Fine-Grained_Video-Text_Retrieval_With_Hierarchical_Graph_Reasoning_CVPR_2020_paper.html
+  url: https://github.com/cshizhe/hgr_v2t/issues/21
+  locator: 'cshizhe/hgr_v2t #21 · 2021-02-20'
+  paper_info:
+    authors: [Shizhe Chen, Yida Zhao, Qin Jin, Qi Wu]
+- title: 'nuScenes: A Multimodal Dataset for Autonomous Driving'
+  venue: CVPR
+  year: 2020
+  paper: https://openaccess.thecvf.com/content_CVPR_2020/html/Caesar_nuScenes_A_Multimodal_Dataset_for_Autonomous_Driving_CVPR_2020_paper.html
+  url: https://github.com/nutonomy/nuscenes-devkit/issues/838
+  locator: 'nutonomy/nuscenes-devkit #838 · 2022-11-13'
+  paper_info:
+    authors: [Holger Caesar, Varun Bankiti, Alex H. Lang, Sourabh Vora, Venice Erin Liong, Qiang Xu, Anush Krishnan, Yu Pan, Giancarlo Baldan, Oscar Beijbom]
+- title: Meta-Learning With Differentiable Convex Optimization
+  venue: CVPR
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_CVPR_2019/html/Lee_Meta-Learning_With_Differentiable_Convex_Optimization_CVPR_2019_paper.html
+  url: https://github.com/kjunelee/MetaOptNet/issues/55
+  locator: 'kjunelee/MetaOptNet #55 · 2021-12-21'
+  paper_info:
+    authors: [Kwonjoon Lee, Subhransu Maji, Avinash Ravichandran, Stefano Soatto]
+- title: Recurrent MVSNet for High-Resolution Multi-View Stereo Depth Inference
+  venue: CVPR
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_CVPR_2019/html/Yao_Recurrent_MVSNet_for_High-Resolution_Multi-View_Stereo_Depth_Inference_CVPR_2019_paper.html
+  url: https://github.com/YoYo000/MVSNet/issues/111
+  locator: 'YoYo000/MVSNet #111 · 2020-10-31'
+  paper_info:
+    authors: [Yao Yao, Zixin Luo, Shiwei Li, Tianwei Shen, Tian Fang, Long Quan]
+- title: Preventing Catastrophic Forgetting through Memory Networks in Continuous Detection
+  venue: ECCV
+  year: 2024
+  paper: https://eccv2024.ecva.net//virtual/2024/poster/1897
+  url: https://github.com/GauravBh1010tt/MD-DETR/issues/7
+  locator: 'GauravBh1010tt/MD-DETR #7 · 2024-12-05'
+  paper_info:
+    authors: [Gaurav Bhatt, Leonid Sigal, James Ross]
+- title: Neighborhood Contrastive Learning for Scientific Document Representations with Citation Embeddings
+  venue: EMNLP
+  year: 2022
+  paper: https://aclanthology.org/2022.emnlp-main.802/
+  url: https://github.com/malteos/scincl/issues/2
+  locator: 'malteos/scincl #2 · 2022-02-28'
+  paper_info:
+    authors: [Malte Ostendorff, Nils Rethmeier, Isabelle Augenstein, Bela Gipp, Georg Rehm]
+- title: 'SLURP: A Spoken Language Understanding Resource Package'
+  venue: EMNLP
+  year: 2020
+  paper: https://aclanthology.org/2020.emnlp-main.588/
+  url: https://github.com/pswietojanski/slurp/issues/5
+  locator: 'pswietojanski/slurp #5 · 2023-04-26'
+  links:
+  - label: 'pswietojanski/slurp #3 · 2022-06-29'
+    url: https://github.com/pswietojanski/slurp/issues/3
+  paper_info:
+    authors: [Emanuele Bastianelli, Andrea Vanzo, Pawel Swietojanski, Verena Rieser]
+- title: 'Benchmarking Zero-shot Text Classification: Datasets, Evaluation and Entailment Approach'
+  venue: EMNLP
+  year: 2019
+  paper: https://aclanthology.org/D19-1404/
+  url: https://github.com/yinwenpeng/BenchmarkingZeroShot/issues/5
+  locator: 'yinwenpeng/BenchmarkingZeroShot #5 · 2021-04-04'
+  paper_info:
+    authors: [Wenpeng Yin, Jamaal Hay, Dan Roth]
+- title: 'RWKV: Reinventing RNNs for the Transformer Era'
+  venue: EMNLP Findings
+  year: 2023
+  paper: https://aclanthology.org/2023.findings-emnlp.936/
+  url: https://github.com/BlinkDL/RWKV-LM/issues/38
+  locator: 'BlinkDL/RWKV-LM #38 · 2023-03-06'
+- title: Self-Calibrating Neural Radiance Fields
+  venue: ICCV
+  year: 2021
+  paper: https://openaccess.thecvf.com/content/ICCV2021/html/Jeong_Self-Calibrating_Neural_Radiance_Fields_ICCV_2021_paper.html
+  url: https://github.com/POSTECH-CVLab/SCNeRF/issues/23
+  locator: 'POSTECH-CVLab/SCNeRF #23 · 2022-10-24'
+  paper_info:
+    authors: [Yoonwoo Jeong, Seokjun Ahn, Christopher Choy, Anima Anandkumar, Minsu Cho, Jaesik Park]
+- title: 'NeuroLM: A Universal Multi-task Foundation Model for Bridging the Gap between Language and EEG Signals'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html
+  url: https://github.com/935963004/NeuroLM/issues/10
+  locator: '935963004/NeuroLM #10 · 2025-10-16'
+  links:
+  - label: '935963004/NeuroLM #5 · 2025-05-20'
+    url: https://github.com/935963004/NeuroLM/issues/5
+  paper_info:
+    authors: [Wei-Bang Jiang, Yansen Wang, Bao-liang Lu, Dongsheng Li]
+- title: 'Omni-MATH: A Universal Olympiad Level Mathematic Benchmark for Large Language Models'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/f9e1e8b56c7e363985ebeb0e9dd1a85c-Abstract-Conference.html
+  url: https://github.com/KbsdJames/Omni-MATH/issues/4
+  locator: 'KbsdJames/Omni-MATH #4 · 2024-11-17'
+  paper_info:
+    authors: [Bofei Gao, Feifan Song, Zhe Yang, Zefan Cai, Yibo Miao, Qingxiu Dong, Lei Li, Chenghao Ma, Liang Chen, runxin xu, Zhengyang Tang, Wang Benyou, Daoguang Zan, Shanghaoran Quan, Ge Zhang, Lei Sha, Yichang Zhang, Xuancheng Ren, Tianyu Liu, Baobao Chang]
+- title: 'AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/d7b50b8ac2c781a12f26155f48310d8d-Abstract-Conference.html
+  url: https://github.com/zqhang/AnomalyCLIP/issues/9
+  locator: 'zqhang/AnomalyCLIP #9 · 2024-04-19'
+- title: Deep Reinforcement Learning Guided Improvement Heuristic for Job Shop Scheduling
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/c75abb33341363ee874a71f81dc45a3a-Abstract-Conference.html
+  url: https://github.com/zcaicaros/L2S/issues/1
+  locator: 'zcaicaros/L2S #1 · 2024-04-01'
+  paper_info:
+    authors: [Cong Zhang, Zhiguang Cao, Wen Song, Yaoxin Wu, Jie Zhang]
+- title: 'Diffusion-TS: Interpretable Diffusion for General Time Series Generation'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/b5b66077d016c037576cc56a82f97f66-Abstract-Conference.html
+  url: https://github.com/Y-debug-sys/Diffusion-TS/issues/67
+  locator: 'Y-debug-sys/Diffusion-TS #67 · 2024-11-04'
+- title: 'iTransformer: Inverted Transformers Are Effective for Time Series Forecasting'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/2ea18fdc667e0ef2ad82b2b4d65147ad-Abstract-Conference.html
+  url: https://github.com/thuml/iTransformer/issues/152
+  locator: 'thuml/iTransformer #152 · 2024-12-19'
+- title: Composition-based Multi-Relational Graph Convolutional Networks
+  venue: ICLR
+  year: 2020
+  paper: https://openreview.net/forum?id=BylA_C4tPr
+  url: https://github.com/malllabiisc/CompGCN/issues/14
+  locator: 'malllabiisc/CompGCN #14 · 2020-05-05'
+  paper_info:
+    authors: [Shikhar Vashishth, Soumya Sanyal, Vikram Nitin, Partha Talukdar]
+- title: Efficient Probabilistic Logic Reasoning with Graph Neural Networks
+  venue: ICLR
+  year: 2020
+  paper: https://openreview.net/forum?id=rJg76kStwH
+  url: https://github.com/expressGNN/ExpressGNN/issues/1
+  locator: 'expressGNN/ExpressGNN #1 · 2020-03-04'
+  paper_info:
+    authors: [Yuyu Zhang, Xinshi Chen, Yuan Yang, Arun Ramamurthy, Bo Li, Yuan Qi, Le Song]
+- title: 'Forest-of-Thought: Scaling Test-Time Compute for Enhancing LLM Reasoning'
+  venue: ICML
+  year: 2025
+  paper: https://icml.cc/virtual/2025/poster/46117
+  url: https://github.com/iamhankai/Forest-of-Thought/issues/2
+  locator: 'iamhankai/Forest-of-Thought #2 · 2025-08-19'
+  paper_info:
+    authors: [Zhenni Bi, Kai Han, Chuanjian Liu, Yehui Tang, Yunhe Wang]
+- title: A decoder-only foundation model for time-series forecasting
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/poster/33288
+  url: https://github.com/google-research/timesfm/issues/338
+  locator: 'google-research/timesfm #338 · 2025-11-07'
+- title: 'ProtST: Multi-Modality Learning of Protein Sequences and Biomedical Texts'
+  venue: ICML
+  year: 2023
+  paper: https://icml.cc/virtual/2023/poster/25247
+  url: https://github.com/DeepGraphLearning/ProtST/issues/9
+  locator: 'DeepGraphLearning/ProtST #9 · 2023-11-02'
+  paper_info:
+    authors: [Minghao Xu, Xinyu Yuan, Santiago Miret, Jian Tang]
+- title: 'Multi-Grained Vision Language Pre-Training: Aligning Texts with Visual Concepts'
+  venue: ICML
+  year: 2022
+  paper: https://icml.cc/virtual/2022/poster/17335
+  url: https://github.com/zengyan-97/X-VLM/issues/31
+  locator: 'zengyan-97/X-VLM #31 · 2023-05-22'
+  paper_info:
+    authors: [Yan Zeng, Xinsong Zhang, Hang Li]
+- title: Fast and Scalable Bayesian Deep Learning by Weight-Perturbation in Adam
+  venue: ICML
+  year: 2018
+  paper: https://icml.cc/virtual/2018/poster/2261
+  url: https://github.com/emtiyaz/vadam/issues/3
+  locator: 'emtiyaz/vadam #3 · 2019-02-11'
+  paper_info:
+    authors: [Mohammad Khan, Didrik Nielsen, Voot Tangkaratt, Wu Lin, Yarin Gal, Akash Srivastava]
+- title: 'Roboflow100-VL: A Multi-Domain Object Detection Benchmark for Vision-Language Models'
+  venue: NeurIPS
+  year: 2025
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1013f8ff40a194f3f12a6bcc5221bb34-Abstract-Datasets_and_Benchmarks_Track.html
+  url: https://github.com/roboflow/rf100-vl/issues/32
+  locator: 'roboflow/rf100-vl #32 · 2026-10-27'
+  paper_info:
+    authors: [Matvei Popov, Peter Robicheaux, Anish Madan, Isaac Robinson, Joseph Nelson, Deva Ramanan, Neehar Peri]
+- title: 'DeTeCtive: Detecting AI-generated Text via Multi-Level Contrastive Learning'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/a117a3cd54b7affad04618c77c2fb18b-Abstract-Conference.html
+  url: https://github.com/heyongxin233/DeTeCtive/issues/7
+  locator: 'heyongxin233/DeTeCtive #7 · 2025-11-27'
+  paper_info:
+    authors: [Xun Guo, Shan Zhang, Yongxin He, Ting Zhang, Wanquan Feng, Haibin Huang, Chongyang Ma]
+- title: 'DF40: Toward Next-Generation Deepfake Detection'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/34239f60eca7ce9bee5280aaf81362d8-Abstract-Datasets_and_Benchmarks_Track.html
+  url: https://github.com/YZY-stack/DF40/issues/38
+  locator: 'YZY-stack/DF40 #38 · 2025-10-18'
+  paper_info:
+    authors: [Zhiyuan Yan, Taiping Yao, Shen Chen, Yandan Zhao, Xinghe Fu, Junwei Zhu, Donghao Luo, Chengjie Wang, Shouhong Ding, Yunsheng Wu, Li Yuan]
+- title: Visual Decoding and Reconstruction via EEG Embeddings with Guided Diffusion
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/ba5f1233efa77787ff9ec015877dbd1f-Abstract-Conference.html
+  url: https://github.com/dongyangli-del/EEG_Image_decode/issues/7
+  locator: 'dongyangli-del/EEG_Image_decode #7 · 2024-04-07'
+- title: 'Yo''LLaVA: Your Personalized Language and Vision Assistant'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/48088756ec0ce6ba362bddc7ebeb3915-Abstract-Conference.html
+  url: https://github.com/WisconsinAIVision/YoLLaVA/issues/4
+  locator: 'WisconsinAIVision/YoLLaVA #4 · 2024-10-09'
+  paper_info:
+    authors: [Thao Nguyen, Haotian Liu, Yuheng Li, Mu Cai, Utkarsh Ojha, Yong Jae Lee]
+- title: 'FourierGNN: Rethinking Multivariate Time Series Forecasting from a Pure Graph Perspective'
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/dc1e32dd3eb381dbc71482f6a96cbf86-Abstract-Conference.html
+  url: https://github.com/aikunyi/FourierGNN/issues/10
+  locator: 'aikunyi/FourierGNN #10 · 2024-01-16'
+  paper_info:
+    authors: [Kun Yi, Qi Zhang, Wei Fan, Hui He, Liang Hu, Pengyang Wang, Ning An, Longbing Cao, Zhendong Niu]
+- title: Intermediate Layers Matter in Momentum Contrastive Self Supervised Learning
+  venue: NeurIPS
+  year: 2021
+  paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/c9f06258da6455f5bf50c5b9260efeff-Abstract.html
+  url: https://github.com/aakashrkaku/intermdiate_layer_matter_ssl/issues/4
+  locator: 'aakashrkaku/intermdiate_layer_matter_ssl #4 · 2023-03-09'
+  paper_info:
+    authors: [Aakash Kaku, Sahana Upadhya, Narges Razavian]
+- title: Monash Time Series Forecasting Archive
+  venue: NeurIPS
+  year: 2021
+  paper: https://openreview.net/forum?id=wEc1mgAjU-
+  url: https://github.com/rakshitha123/TSForecasting/issues/13
+  locator: 'rakshitha123/TSForecasting #13 · 2022-12-05'
+- title: Pareto Domain Adaptation
+  venue: NeurIPS
+  year: 2021
+  paper: https://proceedings.neurips.cc/paper_files/paper/2021/hash/6ba3af5d7b2790e73f0de32e5c8c1798-Abstract.html
+  url: https://github.com/BIT-DA/ParetoDA/issues/2
+  locator: 'BIT-DA/ParetoDA #2 · 2023-06-19'
+  paper_info:
+    authors: [fangrui lv, Jian Liang, Kaixiong Gong, Shuang Li, Chi Harold Liu, Han Li, Di Liu, Guoren Wang]
+- title: 'Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development'
+  venue: NeurIPS
+  year: 2021
+  paper: https://openreview.net/forum?id=8nvgnORnoWr
+  url: https://github.com/mims-harvard/TDC/issues/166
+  locator: 'mims-harvard/TDC #166 · 2022-07-28'
+  paper_info:
+    authors: [Kexin Huang, Tianfan Fu, Wenhao Gao, Yue Zhao, Yusuf H Roohani, Jure Leskovec, Connor W. Coley, Cao Xiao, Jimeng Sun, Marinka Zitnik]

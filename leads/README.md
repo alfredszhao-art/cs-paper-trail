@@ -12,6 +12,8 @@
 
 ## 公开讨论与复现报告
 
+[知乎](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E7%9F%A5%E4%B9%8E) · [X](https://alfredszhao-art.github.io/cs-paper-trail/?q=X%E5%B8%96) · [GitHub 读者原帖](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96) · [复现差异](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96%20%E5%A4%8D%E7%8E%B0%E5%B7%AE%E5%BC%82) · [数据划分](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96%20%E6%95%B0%E6%8D%AE%E5%88%92%E5%88%86)
+
 [社区讨论和题库勘误](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E7%A4%BE%E5%8C%BA%E8%AE%A8%E8%AE%BA) · [独立复现报告](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E5%A4%8D%E7%8E%B0%E6%8A%A5%E5%91%8A) · [评测方法讨论](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E8%AF%84%E6%B5%8B%E8%AE%A8%E8%AE%BA) · [引文检查](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=RefChecker)
 
 一篇论文可能同时出现在多个来源中。论文链接优先使用正式论文集和会议日程。录用后撤回、会议材料只剩幻灯片等情况在条目中说明。Findings 按实际发表渠道单列。原帖、早期代码和终稿可能描述不同版本。
@@ -23,6 +25,22 @@
 | [ML Reproducibility Challenge](https://github.com/ReScience/MLRC) · [收录条目](ml-reproduction-challenge.yaml) | 从复现报告中选取结果差异、设置缺失或适用范围存疑的部分，链接 OpenReview 和报告原稿。 | 复现团队也可能支持部分或大部分主张。扩展实验与原设置分开看。 |
 | [评测讨论](benchmark-discussions.yaml) | 通过 [Benchmark Almanac](https://www.benchmarkalmanac.com/audits/) 查找原始研究、公开博客及更正，记录具体涉及的基准。 | 有些问题只涉及后来的数据版本、使用方式或外部打分服务，不能归到原论文作者身上。 |
 | [RefChecker](https://github.com/markrussinovich/refchecker-iclr2026/tree/0d097918df6dce3d3a8ea4a534df23e0085217da/reports) · [扫描清单](refchecker-scan.yaml) · [复查记录](refchecker-review.yaml) | 收入各会议清单列出的至少三条引文被标记的论文。按会议、年份、题名或论文网址关联，合并重复扫描。另收录获奖论文复查表中被保留的引文疑问。 | 对[复查表](https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md)覆盖的论文只采用复查后保留的疑问。其他扫描没有逐条复查，标记可能源于解析、译名或索引缺失。 |
+
+## 知乎与 X
+
+[公开讨论](social-2027-01.yaml)与[早期帖子](community-2027-01.yaml)保留原帖链接。部分帖子只能通过截图、转载或 [AINews](https://news.smol.ai/) 的摘录定位。多篇论文可能出现在同一个问题里，较早的对照工作也会注明，不能按论文数计算举报次数。
+
+有现成署名时可在 `paper_info.authors` 按论文顺序填写名字。其他字段可以省略。已知的会议处理和预印本变动分别记在 `publication` 和 `preprint`，附上所据链接和观察日期 `as_of`。申请撤稿不等于正式撤稿。未查的项目留空。
+
+部分作者名附有个人网站、机构或 [CSRankings](https://github.com/emeryberger/CSrankings/tree/61f0e54174591c01c9766ce6be25652b0b8302e2) 列出的 Google Scholar 入口。题名检索、个人主页是否公开、某篇论文是否列在主页是不同的问题。[Google Scholar 的说明](https://scholar.google.com/intl/en-us/scholar/citations.html)介绍了可见性和条目管理。访问受限、未搜到或未列出都不足以判断有人刻意隐藏论文。
+
+## GitHub Issues
+
+[复现差异](user-posts-repro-2027-01.yaml) · [论文与实现](user-posts-method-2027-01.yaml) · [数据划分](user-posts-split-2027-01.yaml) · [比较设置](user-posts-baseline-2027-01.yaml) · [其他公开讨论](user-posts-credit-2027-01.yaml)
+
+这批线索取自读者在论文项目里提出的中英文问题。按公开帖的标题及正文关键词粗分，保留仓库、帖号、日期和链接。相同论文若有多个帖子，可从详情页分别打开。部分帖子可能已解决，可能只涉及特定版本或本地配置。未逐条阅读回复或检查撤稿状态，归类和论文匹配也可能有误。
+
+按仓库地址关联公开书目中的代码链接，并按题名归并。使用 [Papers with Code 的官方实现标记](https://huggingface.co/datasets/pwc-archive/links-between-paper-and-code/tree/56cc5c1938678c33dedebf5f74fc4e62e2c35381)、[Paper Copilot 会议清单](https://github.com/papercopilot/paperlists/tree/c9e8ea38d659b1bac5afd31e1c21d8054ec6d4f9)和 [Hugging Face Paper Central](https://huggingface.co/datasets/huggingface/paper-central-data)。只保留能对应录用记录、仓库指向单篇论文的匹配。题名、署名和会议入口沿用公开书目。Papers with Code 的对应关系按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 署名及共享，经过筛选和合并。原帖权利归发帖人。
 
 ## 首次导入的来源
 

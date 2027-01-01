@@ -1,0 +1,61 @@
+defaults:
+  recorded_at: '2027-01-01T08:15:00+00:00'
+  source: 读者原帖 · GitHub · 对比设置
+  topic: 实验比较条件
+  note: 读者询问基线或实验设置是否可比。未核对具体配置、结果或作者回复。
+  overview: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/leads/README.md#github-issues
+papers:
+- title: Rethinking Prior Information Generation with CLIP for Few-Shot Segmentation
+  venue: CVPR
+  year: 2024
+  paper: https://cvpr.thecvf.com/virtual/2024/poster/30426
+  url: https://github.com/vangjin/PI-CLIP/issues/3
+  locator: 'vangjin/PI-CLIP #3 · 2024-06-13'
+  paper_info:
+    authors: [Jin Wang, Bingfeng Zhang, Jian Pang, Honglong Chen, Weifeng Liu]
+- title: Mask Transfiner for High-Quality Instance Segmentation
+  venue: CVPR
+  year: 2022
+  paper: https://openaccess.thecvf.com/content/CVPR2022/html/Ke_Mask_Transfiner_for_High-Quality_Instance_Segmentation_CVPR_2022_paper.html
+  url: https://github.com/SysCV/transfiner/issues/11
+  locator: 'SysCV/transfiner #11 · 2022-04-18'
+  paper_info:
+    authors: [Lei Ke, Martin Danelljan, Xia Li, Yu-Wing Tai, Chi-Keung Tang, Fisher Yu]
+- title: Rethinking IoU-Based Optimization for Single-Stage 3D Object Detection
+  venue: ECCV
+  year: 2022
+  paper: https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3295_ECCV_2022_paper.php
+  url: https://github.com/hlsheng1/RDIoU/issues/5
+  locator: 'hlsheng1/RDIoU #5 · 2022-07-22'
+  paper_info:
+    authors: [Hualian Sheng, Sijia Cai, Na Zhao, Bing Deng, Jianqiang Huang, Xian-Sheng Hua, Min-Jian Zhao, Gim Hee Lee]
+- title: 'TuckER: Tensor Factorization for Knowledge Graph Completion'
+  venue: EMNLP
+  year: 2019
+  paper: https://aclanthology.org/D19-1522/
+  url: https://github.com/ibalazevic/TuckER/issues/13
+  locator: 'ibalazevic/TuckER #13 · 2019-09-23'
+- title: 'ViDA: Homeostatic Visual Domain Adapter for Continual Test Time Adaptation'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/d3e38662377dcce6203f4bb91b2a9b03-Abstract-Conference.html
+  url: https://github.com/Yangsenqiao/vida/issues/4
+  locator: 'Yangsenqiao/vida #4 · 2023-12-25'
+  paper_info:
+    authors: [Jiaming Liu, Senqiao Yang, Peidong Jia, Renrui Zhang, Ming Lu, Yandong Guo, Wei Xue, Shanghang Zhang]
+- title: 'db-CBS: Discontinuity-Bounded Conflict-Based Search for Multi-Robot Kinodynamic Motion Planning'
+  venue: ICRA
+  year: 2024
+  paper: https://ieeexplore.ieee.org/document/10610999/
+  url: https://github.com/IMRCLab/db-CBS/issues/54
+  locator: 'IMRCLab/db-CBS #54 · 2023-08-25'
+  paper_info:
+    authors: [Akmaral Moldagalieva, Joaquim Ortiz-Haro, Marc Toussaint, Wolfgang Hönig, Akmaral Moldagalieva, Joaquim Ortiz-Haro, Marc Toussaint, Wolfgang Hönig]
+- title: 'Demystify Mamba in Vision: A Linear Attention Perspective'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/e618724ac897c6cf3fbfb273f8695d67-Abstract-Conference.html
+  url: https://github.com/LeapLabTHU/MLLA/issues/15
+  locator: 'LeapLabTHU/MLLA #15 · 2024-06-25'
+  paper_info:
+    authors: [Dongchen Han, Ziyi Wang, Zhuofan Xia, Yizeng Han, Yifan Pu, Chunjiang Ge, Jun Song, Shiji Song, Bo Zheng, Gao Huang]

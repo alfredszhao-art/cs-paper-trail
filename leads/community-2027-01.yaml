@@ -16,6 +16,26 @@ papers:
     url: https://www.accesspath.com/ai-models/acm-mworamqzofb6
   - label: PaperWeekly 引文对照
     url: https://www.shuwu5.cn/article/7131.html
+  - label: 相关预印本撤回记录
+    url: https://arxiv.org/abs/2604.09321
+  locator: 社交线索 · 知乎 · 据公开报道及作者说明整理
+  paper_info:
+    authors:
+    - Xiaohan Wang
+    - Chen Wu
+    - Dawei Zhao
+    - Guangwei Gao
+    - Dianjie Lu
+    - Guijuan Zhang
+    - Linwei Fan
+    - Xu Lu
+    - Shuai Wu
+    - Hang Wei
+    - Zhuoran Zheng
+    as_of: '2027-01-01'
+    publication: 通讯作者向媒体表示团队已申请撤稿。ACM MM 2026 仍有奖项记录，未确认出版方最终决定。
+    preprint: 相同署名、题名不同的 arXiv:2604.09321 已于 2026-11-19 撤回，作者在备注中提到基线数据和引文错误。
+    scholar: 访问受限，未确认论文索引或个人主页可见性。无法判断是否隐藏。
 - title: 'TurboQuant: Online Vector Quantization with Near-optimal Distortion Rate'
   venue: ICLR
   year: 2026
@@ -31,6 +51,19 @@ papers:
     url: https://openreview.net/forum?id=tO3ASKZlok
   - label: 关于作者回应的讨论
     url: https://www.reddit.com/r/MachineLearning/comments/1s8yni2/
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2504.19874
+  locator: 社交线索 · X帖 · 结合 RaBitQ 团队的技术说明
+  paper_info:
+    authors:
+    - Amir Zandieh
+    - Majid Daliri
+    - Majid Hadian
+    - Vahab Mirrokni
+    as_of: '2027-01-01'
+    publication: ICLR 2026 论文集仍列出该文，所查页面未见撤稿标记。
+    preprint: arXiv:2504.19874 未见撤回标记。
+    scholar: 访问受限，未确认论文索引或个人主页可见性。无法判断是否隐藏。
 - title: 'MedTrinity-25M: A Large-scale Multimodal Dataset with Multigranular Annotations for Medicine'
   venue: ICLR
   year: 2025
@@ -458,6 +491,24 @@ papers:
   links:
   - label: 量子位 · 质疑 4
     url: https://www.qbitai.com/2019/07/4749.html
+  - label: 会议出版记录
+    url: https://doi.org/10.1109/cvpr.2019.00907
+  - label: Samvit Jain 个人网站
+    url: https://samvitjain.com/
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  locator: 社交线索 · 知乎 · CVPR 2019 同一讨论中的第 4 项
+  paper_info:
+    authors:
+    - Samvit Jain
+    - Xin Wang
+    - Joseph E. Gonzalez
+    as_of: '2027-01-01'
+    publication: CVPR 2019 出版记录题名未见撤稿标记。
+    scholar: 署名链接指向首位作者网站及公开目录列出的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Samvit Jain: 2zVPXJgAAAAJ
+      Joseph E. Gonzalez: gM2WW9UAAAAJ
 - title: SlowFast Networks for Video Recognition
   venue: ICCV
   year: 2019

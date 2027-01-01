@@ -493,6 +493,30 @@ function renderList() {
   }
 }
 
+function showPaperInfo(info) {
+  const ledger = el("dl", undefined, "dossier-meta paper-info");
+  const authors = el("span");
+  info.authors.forEach((name, i) => {
+    if (i) authors.append(", ");
+    const id = info.profiles?.[name];
+    if (id) {
+      const profile = anchor(name + " ↗", "https://scholar.google.com/citations?user=" + encodeURIComponent(id));
+      profile.title = name + " · Google Scholar";
+      authors.append(profile);
+    } else authors.append(name);
+  });
+  const scholar = el("span", info.scholar || t("本批未查主页可见性。", "Profile visibility not checked."));
+  scholar.append(" ", anchor(t("按题名检索 ↗", "Search by title ↗"), info.scholar_url));
+  ledger.append(metaField(t("论文署名", "Authors"), authors));
+  if (info.publication) {
+    const term = [t("会议或出版方", "Conference or publisher"), info.as_of].filter(Boolean).join(" · ");
+    ledger.append(metaField(term, info.publication));
+  }
+  if (info.preprint) ledger.append(metaField(t("预印本", "Preprint"), info.preprint));
+  ledger.append(metaField("Google Scholar", scholar));
+  return ledger;
+}
+
 function showReports(body, reports) {
   for (const report of reports) {
     const section = el("section", undefined, "lead-report");
@@ -504,6 +528,7 @@ function showReports(body, reports) {
     section.append(links);
     if (report.locator) section.append(el("p", report.locator, "locator"));
     if (report.note) section.append(el("p", report.note));
+    if (report.paper_info) section.append(showPaperInfo(report.paper_info));
     body.append(section);
   }
 }

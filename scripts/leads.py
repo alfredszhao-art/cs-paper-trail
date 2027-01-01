@@ -2,12 +2,12 @@
 import hashlib
 import re
 import unicodedata
-from urllib.parse import urlsplit
+from urllib.parse import urlencode, urlsplit
 
 import yaml
 
 from .catalog import ROOT, timestamp
-from .validate import fields, url
+from .validate import fields, require, url
 
 
 def title_key(title):
@@ -34,6 +34,15 @@ def records(path):
         for extra in row.get("links", []):
             fields(extra, "url label")
             url(extra["url"])
+        if "paper_info" in row:
+            info = row["paper_info"]
+            authors = info.get("authors")
+            require(isinstance(authors, list) and authors and all(
+                isinstance(name, str) and name.strip() for name in authors
+            ), "请按论文署名顺序填写 authors")
+            for name, profile in info.get("profiles", {}).items():
+                require(name in authors and isinstance(profile, str) and
+                        re.fullmatch(r"[A-Za-z0-9_-]+", profile), "请使用署名作者对应的 Scholar ID")
         if row.get("recorded_at"):
             timestamp(row["recorded_at"])
         yield row
@@ -68,6 +77,11 @@ def load_leads(cases, directory=ROOT / "leads"):
             report = {k: r[k] for k in ("url", "topic", "note", "locator", "overview", "links", "recorded_at")
                       if r.get(k)}
             report["source"] = r.get("source") or urlsplit(r["url"]).hostname
+            if "paper_info" in r:
+                # Keep the title of the source version even when the case groups multiple papers.
+                query = urlencode({"q": '"' + r["title"] + '"'})
+                report["paper_info"] = {**r["paper_info"],
+                                        "scholar_url": "https://scholar.google.com/scholar?" + query}
             entry["reports"].append(report)
             at = r.get("recorded_at")
             if at and (not entry["updated_at"] or timestamp(at) > timestamp(entry["updated_at"])):

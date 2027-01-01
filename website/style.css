@@ -1059,6 +1059,12 @@ dialog::backdrop {
   color: var(--ink);
 }
 .lead-report .doc-links { margin: 6px 0 8px; }
+.lead-report .paper-info {
+  grid-template-columns: minmax(0, 1fr);
+  margin: 12px 0 0;
+  overflow-wrap: anywhere;
+}
+.paper-info a { text-decoration: underline; text-underline-offset: 3px; }
 
 .trace {
   list-style: none;
