@@ -37,3 +37,29 @@ class PaperLeads(unittest.TestCase):
         self.assertEqual(after["case_id"], case["id"])
         self.assertEqual(case["evidence_level"], "report")
         self.assertNotIn("reports", case)
+
+    def test_publication_notes_follow_the_source_not_the_verdict(self):
+        info = {"as_of": "2027-01-01", "authors": ["First Author", "Second Author"],
+                "profiles": {"Second Author": "example_AA"}, "scholar": "未确认",
+                "publication": "撤稿申请", "preprint": "已撤回"}
+        (self.root / "two.yaml").write_text(yaml.safe_dump({
+            **self.paper, "url": "https://example.org/post", "paper_info": info,
+        }))
+        row, = load_leads([], self.root)
+        self.assertEqual(row["status"], "unverified")
+        self.assertNotIn("paper_info", row["reports"][0])
+        details = row["reports"][1]["paper_info"]
+        self.assertEqual(details["authors"], info["authors"])
+        self.assertEqual(details["publication"], "撤稿申请")
+        self.assertEqual(details["preprint"], "已撤回")
+        self.assertEqual(details["scholar_url"], "https://scholar.google.com/scholar?q=%22Example+Paper%22")
+
+    def test_author_only_import_does_not_infer_visibility_or_retraction(self):
+        (self.root / "one.yaml").write_text(yaml.safe_dump({
+            **self.paper, "paper_info": {"authors": ["First Author"]},
+        }))
+        row, = load_leads([], self.root)
+        info = row["reports"][0]["paper_info"]
+        self.assertEqual(info["authors"], ["First Author"])
+        self.assertNotIn("publication", info)
+        self.assertNotIn("scholar", info)

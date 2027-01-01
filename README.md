@@ -6,6 +6,8 @@
 
 **PaperTrail tracks public reports about accepted CS conference papers. Inclusion is not a finding of misconduct.** [Search in English](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en) · [Evidence policy](STANDARDS.md) · [Corrections](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)
 
+[知乎](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E7%9F%A5%E4%B9%8E) · [X](https://alfredszhao-art.github.io/cs-paper-trail/?q=X%E5%B8%96) · [GitHub 读者原帖](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96) · [复现差异](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96%20%E5%A4%8D%E7%8E%B0%E5%B7%AE%E5%BC%82) · [数据划分](https://alfredszhao-art.github.io/cs-paper-trail/?q=%E8%AF%BB%E8%80%85%E5%8E%9F%E5%B8%96%20%E6%95%B0%E6%8D%AE%E5%88%92%E5%88%86)
+
 [社区讨论和题库勘误](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E7%A4%BE%E5%8C%BA%E8%AE%A8%E8%AE%BA) · [独立复现报告](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E5%A4%8D%E7%8E%B0%E6%8A%A5%E5%91%8A) · [评测方法讨论](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=%E8%AF%84%E6%B5%8B%E8%AE%A8%E8%AE%BA) · [引文检查](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&q=RefChecker)
 
 ## 参与

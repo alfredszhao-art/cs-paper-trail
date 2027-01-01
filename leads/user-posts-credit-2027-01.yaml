@@ -1,0 +1,23 @@
+defaults:
+  recorded_at: '2027-01-01T08:15:00+00:00'
+  source: 读者原帖 · GitHub · 公开异议
+  topic: 论文相关的公开讨论
+  note: 帖子涉及研究归属或其他公开异议。仅保留原帖入口，未核实说法及后续处理。
+  overview: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/leads/README.md#github-issues
+papers:
+- title: 'SpikeZIP-TF: Conversion is All You Need for Transformer-based SNN'
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/poster/34194
+  url: https://github.com/Intelligent-Computing-Research-Group/SpikeZIP-TF/issues/4
+  locator: 'Intelligent-Computing-Research-Group/SpikeZIP-TF #4 · 2024-08-12'
+  paper_info:
+    authors: [kang you, Zekai Xu, Chen Nie, Zhijie Deng, Qinghai Guo, Xiang Wang, Zhezhi He]
+- title: 'Understand What LLM Needs: Dual Preference Alignment for Retrieval-Augmented Generation'
+  venue: WWW
+  year: 2025
+  paper: https://openreview.net/forum?id=2ZaqnRIUCV
+  url: https://github.com/dongguanting/DPA-RAG/issues/2
+  locator: 'dongguanting/DPA-RAG #2 · 2026-12-22'
+  paper_info:
+    authors: [Guanting Dong, Yutao Zhu, Chenghao Zhang, Zechen Wang, Ji-Rong Wen, Zhicheng Dou]

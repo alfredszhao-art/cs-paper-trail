@@ -1,0 +1,804 @@
+defaults:
+  recorded_at: '2027-01-01T08:11:10+00:00'
+papers:
+- title: 'Mind Your Clever Neighbours: Unsupervised Person Re-identification via Adaptive Clustering Relationship Modeling'
+  venue: AAAI
+  year: 2022
+  paper: https://arxiv.org/abs/2112.01839
+  source: 知乎 · 读者对排序方式的质疑
+  url: https://www.zhihu.com/question/504163027/answer/2261735071
+  topic: 无监督行人重识别中的文件名排序
+  locator: 社交线索 · 知乎 · 据答复转载和录用报道整理
+  note: 读者指出，如果按包含身份信息的文件名排序，同一身份的图片可能被排到一起，影响聚类。通讯作者承认排序失误，介绍了打乱顺序后的实验。预印本未包含全部答辩补充实验。
+  links:
+  - label: 另一位读者的提问
+    url: https://www.zhihu.com/question/504163027/answer/2259411683
+  - label: 通讯作者回复
+    url: https://www.zhihu.com/question/504163027/answer/2262519289
+  - label: 答复转载
+    url: https://developer.cloud.tencent.com/article/1922976
+  - label: 录用报道
+    url: https://www.sohu.com/a/506930445_473283
+  paper_info:
+    authors:
+    - Lianjie Jia
+    - Chenyang Yu
+    - Xiehao Ye
+    - Tianyu Yan
+    - Yinjie Lei
+    - Pingping Zhang
+    as_of: '2027-01-01'
+    publication: 据报道已获 AAAI 2022 录用。通讯作者表示全体作者同意申请撤稿，未确认会议最终决定。
+    preprint: arXiv:2112.01839 已于 2021-12-08 撤回，作者备注称实验结果不充分。
+    scholar: 访问受限，未确认论文索引或个人主页可见性。无法判断是否隐藏。
+- title: 'TableFormer: Table Structure Understanding with Transformers'
+  venue: CVPR
+  year: 2022
+  paper: https://doi.org/10.1109/cvpr52688.2022.00457
+  source: 知乎 · TableMaster 团队的讨论
+  url: https://www.zhihu.com/question/539137931/answer/2542178330
+  topic: TableFormer 与 TableMaster 的方法和归属争议
+  locator: 社交线索 · 知乎 · 同一争议另见原团队在 Reddit 和 GitHub 的说明
+  note: IBM 公告称 IEEE 已驳回相关指控。TableMaster 团队曾对表格解码、推理缓存和图示提出质疑。IBM 解释了 PDF 与图像输入、识别流程和独立开发时间线的差异，提出质疑的一方也作了回应。
+  links:
+  - label: IBM 回应与处理结果
+    url: https://research.ibm.com/blog/tableformer-response
+  - label: TableMaster 团队原帖
+    url: https://www.reddit.com/r/MachineLearning/comments/vlpnuw/
+  - label: 团队对 IBM 的回复
+    url: https://github.com/JiaquanYe/TableMASTER-mmocr/blob/master/Reply2IBMZurich.pdf
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2203.01017
+  - label: IBM 研究人员主页
+    url: https://research.ibm.com/people/ahmed-nassar
+  paper_info:
+    authors:
+    - Ahmed Nassar
+    - Nikolaos Livathinos
+    - Maksym Lysak
+    - Peter Staar
+    as_of: '2027-01-01'
+    publication: 据 IBM 2022-08-02 更新，IEEE 审查后驳回了指控。未见撤稿标记。
+    preprint: arXiv:2203.01017 未见撤回标记。
+    scholar: 署名链接指向IBM 研究人员页面给出的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Ahmed Nassar: u8Xl7CYAAAAJ
+- title: 'Scoot: A Perceptual Metric for Facial Sketches'
+  venue: ICCV
+  year: 2019
+  paper: https://doi.org/10.1109/iccv.2019.00571
+  source: 知乎 · 摘要对比
+  url: https://www.zhihu.com/question/344291855
+  topic: 人脸素描评价论文的摘要重合与作者回应
+  locator: 社交线索 · 知乎 · 据作者答复转载及 arXiv 记录整理
+  note: 讨论将摘要与 CVPR 2018 的论文作比较。arXiv 的版本记录注明文字重合。据公开转载，作者称 IEEE 认为不构成抄袭并建议修改。该说法来自作者，未取得 IEEE 决定原文。
+  links:
+  - label: 作者答复
+    url: https://www.zhihu.com/question/344291855/answer/813176343
+  - label: 讨论与回应转载
+    url: https://www.zhuanzhiai.com/document/82abe5a857ffdc0aa12439f6159a5f47
+  - label: arXiv 文字重合提示
+    url: https://arxiv.org/abs/1908.08433
+  - label: 第一作者网站
+    url: https://dengpingfan.github.io/
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Deng-Ping Fan
+    - Shengchuan Zhang
+    - Yu-Huan Wu
+    - Yun Liu
+    - Ming-Ming Cheng
+    - Bo Ren
+    - Paul Rosin
+    - Rongrong Ji
+    as_of: '2027-01-01'
+    publication: ICCV 2019 出版记录题名未见撤稿标记。
+    preprint: arXiv:1908.08433 标注文段与 arXiv:1804.02975 重合，未见撤回标记。
+    scholar: 署名链接指向第一作者网站及公开目录列出的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Deng-Ping Fan: kakwJ5QAAAAJ
+      Shengchuan Zhang: GToqXScAAAAJ
+      Ming-Ming Cheng: huWpVyEAAAAJ
+- title: Self-Supervised Representation Learning by Rotation Feature Decoupling
+  venue: CVPR
+  year: 2019
+  paper: https://doi.org/10.1109/cvpr.2019.01061
+  source: 知乎 · CVPR 2019 公开讨论
+  url: https://www.zhihu.com/question/327139341
+  topic: 旋转特征解耦方法与两项前作的关系
+  locator: 社交线索 · 知乎 · 与 Accel 同一讨论中的第 5 项
+  note: 据量子位整理，讨论把这篇论文的结构图与旋转预测、实例判别两项前作并列，质疑独立贡献的范围。这是一项对方法新颖性的意见，图示相似本身不能判定不当使用。
+  links:
+  - label: 量子位 · 讨论摘录
+    url: https://tech.sina.com.cn/csj/2019-07-05/doc-ihytcerm1518167.shtml
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Zeyu Feng
+    - Chang Xu
+    - Dacheng Tao
+    as_of: '2027-01-01'
+    publication: CVPR 2019 出版记录题名未见撤稿标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Chang Xu: N4F_3eoAAAAJ
+      Dacheng Tao: RwlJNLcAAAAJ
+- title: 'm-RevNet: Deep Reversible Neural Networks with Momentum'
+  venue: ICCV
+  year: 2021
+  paper: https://arxiv.org/abs/2108.05862
+  source: X · @PierreAblin
+  url: https://x.com/PierreAblin/status/1426899071495819265
+  topic: 前作作者公开对比网络结构
+  locator: 社交线索 · X帖、知乎 · 据报道所引帖子及作者说明整理
+  note: 前作共同作者公开比较了两篇文章的网络更新方程和图示。第一作者表示文献调研有疏漏，预印本撤回说明提到与既有工作重合。这和先前收录的 Reddit 讨论属于同一事件。
+  links:
+  - label: 知乎答复
+    url: https://www.zhihu.com/question/480075870/answer/2064880784
+  - label: 帖子、录用记录与作者回应
+    url: https://www.thepaper.cn/newsDetail_forward_14081488
+  - label: ICML 前作
+    url: https://arxiv.org/abs/2102.07870
+  paper_info:
+    authors:
+    - Duo Li
+    - Shang-Hua Gao
+    as_of: '2027-01-01'
+    publication: 据报道已获 ICCV 2021 录用，作者随后申请撤稿。未确认会议最终决定。
+    preprint: arXiv:2108.05862 已于 2021-08-16 撤回。
+    scholar: 访问受限，未确认论文索引或个人主页可见性。无法判断是否隐藏。
+- title: 'E2V-SDE: From Asynchronous Events to Fast and Continuous Video Reconstruction via Neural Stochastic Differential Equations'
+  venue: CVPR
+  year: 2022
+  paper: https://arxiv.org/abs/2206.07578v1
+  source: 知乎 · 逐段对照讨论
+  url: https://www.zhihu.com/question/539378810/answer/2543302209
+  topic: 逐段文字比对与出版方撤稿通知
+  locator: 社交线索 · 知乎 · 结合原始比对材料及两个独立平台记录
+  note: 社区公开了与多篇前作对照的材料。IEEE 登记的同篇论文题名现已标注 Notice of Retraction，另有 arXiv 管理员对不当文字重合的说明。
+  links:
+  - label: IEEE 撤稿通知
+    url: https://doi.org/10.1109/cvpr52688.2022.01319
+  - label: Crossref 出版元数据
+    url: https://api.crossref.org/works/10.1109/cvpr52688.2022.01319
+  - label: arXiv 管理员说明
+    url: https://arxiv.org/abs/2206.07578
+  - label: 原始比对材料
+    url: https://github.com/KillerPipilu/Immoral_CVPR2022
+  - label: CVPR 口头报告日程
+    url: https://cvpr2022.thecvf.com/orals-623-pm
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Jongwan Kim
+    - DongJin Lee
+    - Byunggook Na
+    - Seongsik Park
+    - Jeonghee Jo
+    - Sungroh Yoon
+    as_of: '2027-01-01'
+    publication: 已撤稿。IEEE 的 CVPR 2022 出版记录标有 Notice of Retraction。
+    preprint: arXiv:2206.07578 由管理员于 2022-10-13 撤回。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Sungroh Yoon: Bphl_fIAAAAJ
+- title: 'Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors'
+  venue: ECCV
+  year: 2026
+  paper: https://arxiv.org/abs/2606.06891
+  source: GitHub · SGEthan 原始复现报告
+  url: https://github.com/hanxunyu/Stream3D-VLM/issues/11
+  topic: Stream3D-Bench 测试数据混入训练集
+  locator: 社交线索 · X帖 · 转述另附，首发依据为复现者在项目中的提问
+  note: 复现者平移时间窗口后发现数值回答的准确率大幅下降。作者确认发布的 4B 权重在训练中误用了 Forward 子集，并在版本备注中解释了推理代码的影响。结论限于该模型和子集。
+  links:
+  - label: 作者回复
+    url: https://github.com/hanxunyu/Stream3D-VLM/issues/11#issuecomment-8142784466
+  - label: ECCV 海报
+    url: https://eccv.ecva.net/virtual/2026/poster/3538
+  - label: X 转述 · @_FORAB
+    url: https://x.com/_FORAB/status/2137492462994403592
+  - label: X 帖文索引
+    url: https://mmaihot.com/zh/items/i4gzigjsaw8u3i43gx1c39wdt
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Hanxun Yu
+    - Xuan Qu
+    - Lei Ke
+    - Boqiang Zhang
+    - Yuxin Wang
+    - Jianke Zhu
+    - Dong Yu
+    as_of: '2027-01-01'
+    publication: 作者表示已正式请求从 ECCV 2026 论文集撤稿。未确认会议最终决定。
+    preprint: arXiv:2606.06891 的 v2 于 2026-12-29 更新，附作者说明，未见预印本撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Jianke Zhu: SC-WmzwAAAAJ
+- title: 'GL-GIN: Fast and Accurate Non-Autoregressive Model for Joint Multiple Intent Detection and Slot Filling'
+  venue: ACL
+  year: 2021
+  paper: https://aclanthology.org/2021.acl-long.15/
+  source: 知乎 · 五篇对话理解论文的对比
+  url: https://www.zhihu.com/question/510855265
+  topic: GL-GIN 与 AGIF 的图示和训练描述
+  locator: 社交线索 · 知乎 · 同一帖比较 5 篇论文 · 讨论涉及的后续论文
+  note: 帖子对照了架构图、编码器、图模块和训练说明。有答复指出，截取的图示没有涵盖解码差异，部分重复来自共同任务的描述。
+  links:
+  - label: 多方观点与对照图转载
+    url: https://finance.sina.com.cn/tech/csj/2022-01-14/doc-ikyamrmz5150544.shtml
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2106.01925
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Libo Qin
+    - Fuxuan Wei
+    - Tianbao Xie
+    - Xiao Xu
+    - Wanxiang Che
+    - Ting Liu
+    as_of: '2027-01-01'
+    publication: ACL 2021 论文集仍列出该文，所查页面未见撤稿标记。
+    preprint: arXiv:2106.01925 未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Libo Qin: 8lVpK1QAAAAJ
+      Wanxiang Che: SVlQ6IEAAAAJ
+      Ting Liu: zyMJ1V0AAAAJ
+- title: 'Co-GAT: A Co-Interactive Graph Attention Network for Joint Dialog Act Recognition and Sentiment Classification'
+  venue: AAAI
+  year: 2021
+  paper: https://doi.org/10.1609/aaai.v35i15.17616
+  source: 知乎 · 五篇对话理解论文的对比
+  url: https://www.zhihu.com/question/510855265
+  topic: Co-GAT 与 DCR-Net 的共同段落
+  locator: 社交线索 · 知乎 · 同一帖比较 5 篇论文 · 讨论涉及的后续论文
+  note: 讨论涉及示意图、方法描述和实验表。另有答复指出两者对上下文及任务关系的建模有区别，不能凭重复比例判断贡献。
+  links:
+  - label: 多方观点与对照图转载
+    url: https://finance.sina.com.cn/tech/csj/2022-01-14/doc-ikyamrmz5150544.shtml
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2012.13260
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Libo Qin
+    - Zhouyang Li
+    - Wanxiang Che
+    - Minheng Ni
+    - Ting Liu
+    as_of: '2027-01-01'
+    publication: AAAI 2021 出版记录题名未见撤稿标记。
+    preprint: arXiv:2012.13260 提示与 arXiv:2008.06914 文字重合，未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Libo Qin: 8lVpK1QAAAAJ
+      Wanxiang Che: SVlQ6IEAAAAJ
+      Ting Liu: zyMJ1V0AAAAJ
+- title: A Co-Interactive Transformer for Joint Slot Filling and Intent Detection
+  venue: ICASSP
+  year: 2021
+  paper: https://doi.org/10.1109/icassp39728.2021.9414110
+  source: 知乎 · 五篇对话理解论文的对比
+  url: https://www.zhihu.com/question/510855265
+  topic: 注意力模块、任务差别与引用关系
+  locator: 社交线索 · 知乎 · 同一帖比较 5 篇论文 · 讨论涉及的后续论文
+  note: 提问者比较了本文与 DCR-Net 的交互模块，询问引用关系。其他回答指出两篇处理的任务不同，模块形式也有区别。
+  links:
+  - label: 多方观点与对照图转载
+    url: https://finance.sina.com.cn/tech/csj/2022-01-14/doc-ikyamrmz5150544.shtml
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2010.03880
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Libo Qin
+    - Tailu Liu
+    - Wanxiang Che
+    - Bingbing Kang
+    - Sendong Zhao
+    - Ting Liu
+    as_of: '2027-01-01'
+    publication: ICASSP 2021 出版记录题名未见撤稿标记。
+    preprint: arXiv:2010.03880 未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Libo Qin: 8lVpK1QAAAAJ
+      Wanxiang Che: SVlQ6IEAAAAJ
+      Ting Liu: zyMJ1V0AAAAJ
+- title: 'DCR-Net: A Deep Co-Interactive Relation Network for Joint Dialog Act Recognition and Sentiment Classification'
+  venue: AAAI
+  year: 2020
+  paper: https://doi.org/10.1609/aaai.v34i05.6391
+  source: 知乎 · 五篇对话理解论文的对比
+  url: https://www.zhihu.com/question/510855265
+  topic: 对照前作 DCR-Net
+  locator: 社交线索 · 知乎 · 同一帖比较 5 篇论文 · 对照前作
+  note: 该文是帖子比较 Co-GAT 和另一篇交互模型时引用的先前工作。共同任务描述、模块变化和引用关系存在不同解读。本条标出对照来源，不单列为一次举报。
+  links:
+  - label: 多方观点与对照图转载
+    url: https://finance.sina.com.cn/tech/csj/2022-01-14/doc-ikyamrmz5150544.shtml
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2008.06914
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Libo Qin
+    - Wanxiang Che
+    - Yangming Li
+    - Mingheng Ni
+    - Ting Liu
+    as_of: '2027-01-01'
+    publication: AAAI 2020 出版记录题名未见撤稿标记。
+    preprint: arXiv:2008.06914 未见撤回标记。会议出版元数据中第四位署名为 Mingheng Ni，预印本拼作 Minheng Ni。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Libo Qin: 8lVpK1QAAAAJ
+      Wanxiang Che: SVlQ6IEAAAAJ
+      Ting Liu: zyMJ1V0AAAAJ
+- title: 'AGIF: An Adaptive Graph-Interactive Framework for Joint Multiple Intent Detection and Slot Filling'
+  venue: Findings of EMNLP
+  year: 2020
+  paper: https://aclanthology.org/2020.findings-emnlp.163/
+  source: 知乎 · 五篇对话理解论文的对比
+  url: https://www.zhihu.com/question/510855265
+  topic: 对照前作 AGIF
+  locator: 社交线索 · 知乎 · 同一帖比较 5 篇论文 · 对照前作
+  note: 该文是讨论 GL-GIN 图示和训练描述时引用的早期工作。回答中有人认为对比遗漏了结构差异。本条保留对照关系，不单列为一次举报。
+  links:
+  - label: 多方观点与对照图转载
+    url: https://finance.sina.com.cn/tech/csj/2022-01-14/doc-ikyamrmz5150544.shtml
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2004.10087
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Libo Qin
+    - Xiao Xu
+    - Wanxiang Che
+    - Ting Liu
+    as_of: '2027-01-01'
+    publication: Findings of EMNLP 2020 论文集仍列出该文，所查页面未见撤稿标记。
+    preprint: arXiv:2004.10087 未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Libo Qin: 8lVpK1QAAAAJ
+      Wanxiang Che: SVlQ6IEAAAAJ
+      Ting Liu: zyMJ1V0AAAAJ
+- title: Strong Model Collapse
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/284afdc2309f9667d2d4fb9290235b0c-Abstract-Conference.html
+  source: X · @RylanSchaeffer
+  url: https://x.com/RylanSchaeffer/status/1911153029509992859
+  topic: 合成数据递归训练的引用争议
+  locator: 社交线索 · X帖 · 据双方公开发言摘录及会议记录整理
+  note: COLM 论文的共同作者质疑该文没有引用其团队的研究。ICLR 作者回应称双方讨论的模型崩溃定义和数据混合设定不同，是否应当引用存在分歧。此处与 COLM 条目记录的是同一场讨论。
+  links:
+  - label: ICLR 论文作者发言
+    url: https://x.com/dohmatobelvis/status/1911107171078615088
+  - label: ICLR 公开评审和讨论
+    url: https://openreview.net/forum?id=et5l9qPUhm
+  - label: 两方发言摘录与链接
+    url: https://hub.baai.ac.cn/view/44868
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2410.04840
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Elvis Dohmatob
+    - Yunzhen Feng
+    - Arjun Subramonian
+    - Julia Kempe
+    as_of: '2027-01-01'
+    publication: ICLR 2025 论文集仍列出该文，所查页面未见撤稿标记。
+    preprint: arXiv:2410.04840 未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Elvis Dohmatob: FDWgJY8AAAAJ
+      Julia Kempe: m9WZOV4AAAAJ
+- title: Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data
+  venue: COLM
+  year: 2024
+  paper: https://openreview.net/forum?id=5B2K4LRgmz
+  source: X · @KempeLab
+  url: https://x.com/KempeLab/status/1817135401124934089
+  topic: 既有模型崩溃研究与合成数据累积实验的关系
+  locator: 社交线索 · X帖 · 据双方发言摘录整理
+  note: 另一组研究者对前作的表述、归属和实验设定提出异议。原团队强调累积保留真实与合成数据的区别。与 Strong Model Collapse 条目属于同一场公开争论，不能据此推断研究意图。
+  links:
+  - label: COLM 作者发言
+    url: https://x.com/RylanSchaeffer/status/1816535790534701304
+  - label: 两方发言摘录与链接
+    url: https://hub.baai.ac.cn/view/44868
+  - label: 讨论时间线
+    url: https://hub.baai.ac.cn/view/44890
+  - label: COLM 会议稿
+    url: https://openreview.net/attachment?id=5B2K4LRgmz&name=pdf
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2404.01413
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Matthias Gerstgrasser
+    - Rylan Schaeffer
+    - Apratim Dey
+    - Rafael Rafailov
+    - Henry Sleight
+    - John Hughes
+    - Tomasz Korbak
+    - Rajashree Agrawal
+    - Dhruv Pai
+    - Andrey Gromov
+    - Daniel A. Roberts
+    - Diyi Yang
+    - David L. Donoho
+    - Sanmi Koyejo
+    as_of: '2027-01-01'
+    publication: COLM 2024 会议稿可定位，未确认有正式撤稿决定。
+    preprint: arXiv:2404.01413 未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Diyi Yang: j9jhYqQAAAAJ
+      Sanmi Koyejo: EaaOeJwAAAAJ
+- title: 'The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity'
+  venue: NeurIPS
+  year: 2025
+  paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/9b26ad15462c81548c0689188d2e8018-Abstract-Conference.html
+  source: X · @scaling01
+  url: https://x.com/scaling01/status/1931783050511126954
+  topic: 汉诺塔实验的输出长度和推理难度
+  locator: 社交线索 · X帖 · 据帖文转载整理，原帖针对早期版本
+  note: 发帖者重跑汉诺塔提示词，指出按要求列出所有动作可能超过输出上限，质疑用最短路径长度表示推理难度。该解释主要涉及较大规模的汉诺塔，不能外推到所有谜题。后来的会议版附录增加了讨论。
+  links:
+  - label: 原帖摘录与分析
+    url: https://www.thepaper.cn/newsDetail_forward_30954159
+  - label: 同一复现者的进一步讨论
+    url: https://x.com/scaling01/status/1931854370716426246
+  - label: Apple 研究页
+    url: https://machinelearning.apple.com/research/illusion-of-thinking
+  - label: 预印本及会议版更新
+    url: https://arxiv.org/abs/2506.06941
+  - label: Iman Mirzadeh 个人网站
+    url: https://imirzadeh.me/
+  paper_info:
+    authors:
+    - Parshin Shojaee
+    - Iman Mirzadeh
+    - Keivan Alizadeh vahid
+    - Maxwell Horton
+    - Samy Bengio
+    - Mehrdad Farajtabar
+    as_of: '2027-01-01'
+    publication: NeurIPS 2025 论文集仍列出该文，所查页面未见撤稿标记。
+    preprint: arXiv:2506.06941 含会议定稿与新增讨论，未见撤回标记。署名采用会议记录。
+    scholar: 署名链接指向Iman Mirzadeh 个人网站列出的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Iman Mirzadeh: AjKbt44AAAAJ
+- title: 'MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark'
+  venue: NeurIPS
+  year: 2024
+  paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/ad236edc564f3e3156e1b2feafb99a24-Abstract-Datasets_and_Benchmarks_Track.html
+  source: X · @giffmana
+  url: https://x.com/giffmana/status/2011859715043836166
+  topic: 选项前导空格可能提示答案
+  locator: 社交线索 · X帖 · 另有数据集原帖和维护者答复
+  note: 读者报告部分题目正确选项更常带前导空格。eric-tramel 在数据集讨论区给出示例。维护团队称已在 2026-01-18 更新中清理空格。本条不推断模型是否利用了这一特征。
+  links:
+  - label: 原始报告与修正回复
+    url: https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/discussions/41
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-01-15-openresponses/
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2406.01574
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Yubo Wang
+    - Xueguang Ma
+    - Ge Zhang
+    - Yuansheng Ni
+    - Abhranil Chandra
+    - Shiguang Guo
+    - Weiming Ren
+    - Aaran Arulraj
+    - Xuan He
+    - Ziyan Jiang
+    - Tianle Li
+    - Max Ku
+    - Kai Wang
+    - Alex Zhuang
+    - Rongqi Fan
+    - Xiang Yue
+    - Wenhu Chen
+    as_of: '2027-01-01'
+    publication: NeurIPS 2024 论文集仍列出该文，所查页面未见撤稿标记。
+    preprint: arXiv:2406.01574 未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Wenhu Chen: U8ShbhUAAAAJ
+- title: Measuring Massive Multitask Language Understanding
+  venue: ICLR
+  year: 2021
+  paper: https://openreview.net/forum?id=d7KBjmI3GmQ
+  source: X · @PMinervini
+  url: https://x.com/PMinervini/status/2011782967723511868
+  topic: MMLU 人工复标与题目歧义
+  locator: 社交线索 · X帖 · 依据原团队复标工作及帖文索引
+  note: MMLU-Redux 团队报告原题库的部分子集存在标注错误或歧义。复查覆盖的子集和版本有限。
+  links:
+  - label: 复标论文
+    url: https://arxiv.org/abs/2406.04127
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-01-15-openresponses/
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2009.03300
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Dan Hendrycks
+    - Collin Burns
+    - Steven Basart
+    - Andy Zou
+    - Mantas Mazeika
+    - Dawn Song
+    - Jacob Steinhardt
+    as_of: '2027-01-01'
+    publication: 预印本列明 ICLR 2021 录用，未确认有正式撤稿决定。
+    preprint: arXiv:2009.03300 未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Dawn Song: 84WzBlYAAAAJ
+      Jacob Steinhardt: LKv32bgAAAAJ
+- title: 'SWE-bench: Can Language Models Resolve Real-world Github Issues?'
+  venue: ICLR
+  year: 2024
+  paper: https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  source: X · @whitfill_parker
+  url: https://x.com/whitfill_parker/status/2031408266660503743
+  topic: 测试通过和维护者愿意合并之间的差异
+  locator: 社交线索 · X帖 · SWE-bench Verified 后续版本
+  note: METR 研究者比较了自动测试和维护者对补丁的判断。OpenAI 另报告测试设计与训练数据暴露问题。两项工作针对后续的 Verified 子集，不能直接归到 ICLR 论文的全部原始任务。
+  links:
+  - label: METR 报告
+    url: https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/
+  - label: OpenAI 原帖
+    url: https://x.com/OpenAIDevs/status/2026002219909427270
+  - label: OpenAI 说明
+    url: https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-03-10-ami-labs/
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2310.06770
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Carlos E Jimenez
+    - John Yang
+    - Alexander Wettig
+    - Shunyu Yao
+    - Kexin Pei
+    - Ofir Press
+    - Karthik Narasimhan
+    as_of: '2027-01-01'
+    publication: ICLR 2024 论文集仍列出该文，所查页面未见撤稿标记。评测方停用子集和论文撤稿是两件事。
+    preprint: arXiv:2310.06770 未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Karthik Narasimhan: euc0GX4AAAAJ
+- title: 'SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?'
+  venue: ICML
+  year: 2026
+  paper: https://icml.cc/virtual/2026/poster/61047
+  source: X · @OpenAI
+  url: https://x.com/OpenAI/status/2074972179385720836
+  topic: 任务描述与测试条件的匹配
+  locator: 社交线索 · X帖 · 评测方发帖及配套说明
+  note: OpenAI 就实际审查的任务提出测试要求、歧义和有效性问题，表示不再推荐该基准。与已收录的技术报告属于同一来源。
+  links:
+  - label: 技术报告
+    url: https://openai.com/index/separating-signal-from-noise-coding-evaluations/
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-07-08-grok-45/
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2509.16941
+  paper_info:
+    authors:
+    - Xiang Deng
+    - Jeff Da
+    - Edwin Pan
+    - Yannis Yiming He
+    - Charles Ide
+    - Kanak Garg
+    - Niklas Lauffer
+    - Andrew Park
+    - Chetan Rane
+    - Karmini Sampath
+    - Maya Krishnan
+    - Srivatsa Kundurthy
+    - Sean Hendryx
+    - Zifan Wang
+    - Chen Bo Calvin Zhang
+    - Noah Jacobson
+    - Bing Liu
+    - Brad Kenstler
+    as_of: '2027-01-01'
+    publication: ICML 2026 仍有海报页面。未确认有正式撤稿决定。
+    preprint: arXiv:2509.16941 未见撤回标记。预印本与海报名单不同，此处按会议海报署名。
+    scholar: 访问受限，未确认论文索引或个人主页可见性。无法判断是否隐藏。
+- title: 'Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference'
+  venue: ICML
+  year: 2024
+  paper: https://icml.cc/virtual/2024/poster/35068
+  source: X · @RealJosephus
+  url: https://x.com/RealJosephus/status/1807840624852586938
+  topic: 模型身份、回答风格与偏好投票
+  locator: 社交线索 · X帖 · 读者分析及另一组研究者的后续报告
+  note: 发帖者对比公开数据后提出，模型身份提示和开场方式可能影响投票。平台后来介绍了风格控制。另有团队讨论后续榜单中的私测机会及模型选择，研究对象与原始论文的时间范围不同。
+  links:
+  - label: 风格控制说明
+    url: https://arena.ai/blog/style-control
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-07-02-ainews-graphrag-the-marriage-of-knowledge-graphs-and-rag/
+  - label: 后续报告团队发言
+    url: https://x.com/mziizm/status/1996489947159961740
+  - label: The Leaderboard Illusion
+    url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/70a93f260a51123b3c0e33ecd1b4de97-Abstract-Datasets_and_Benchmarks_Track.html
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2403.04132
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Wei-Lin Chiang
+    - Lianmin Zheng
+    - Ying Sheng
+    - Anastasios Nikolas Angelopoulos
+    - Tianle Li
+    - Dacheng Li
+    - Banghua Zhu
+    - Hao Zhang
+    - Michael Jordan
+    - Joseph E. Gonzalez
+    - Ion Stoica
+    as_of: '2027-01-01'
+    publication: ICML 2024 论文集仍列出该文，所查页面未见撤稿标记。
+    preprint: arXiv:2403.04132 未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Joseph E. Gonzalez: gM2WW9UAAAAJ
+      Ion Stoica: vN-is70AAAAJ
+- title: DETRs Beat YOLOs on Real-time Object Detection
+  venue: CVPR
+  year: 2024
+  paper: https://doi.org/10.1109/cvpr52733.2024.01605
+  source: GitHub · xiuqhou
+  url: https://github.com/lyuwenyu/RT-DETR/issues/349
+  topic: RT-DETR 与 DINO 的测速条件
+  locator: 社交线索 · GitHub · 复现者与维护者对话
+  note: 复现者提出速度差距与数据增强设置问题。维护者说明论文的测速使用 T4 和 TensorRT FP16，提问者用 3090 运行 PyTorch，两个配置不可直接比较。
+  links:
+  - label: 维护者答复
+    url: https://github.com/lyuwenyu/RT-DETR/issues/349#issuecomment-2193357474
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/2304.08069
+  paper_info:
+    authors:
+    - Yian Zhao
+    - Wenyu Lv
+    - Shangliang Xu
+    - Jinman Wei
+    - Guanzhong Wang
+    - Qingqing Dang
+    - Yi Liu
+    - Jie Chen
+    as_of: '2027-01-01'
+    publication: CVPR 2024 出版记录题名未见撤稿标记。
+    preprint: arXiv:2304.08069 未见撤回标记。
+    scholar: 访问受限，未确认论文索引或个人主页可见性。无法判断是否隐藏。
+- title: Fast Spatio-Temporal Residual Network for Video Super-Resolution
+  venue: CVPR
+  year: 2019
+  paper: https://doi.org/10.1109/cvpr.2019.01077
+  source: 知乎 · CVPR 2019 公开讨论
+  url: https://www.zhihu.com/question/327139341
+  topic: FSTRN 的卷积分解与 P3D 的关系
+  locator: 社交线索 · 知乎 · 同一讨论摘录第 2 项
+  note: 发帖者并列两篇论文的摘要，讨论三维卷积分解与已有工作的关系。两篇研究的应用任务不同，例子不足以判定贡献归属。
+  links:
+  - label: 量子位 · 知乎讨论摘录
+    url: https://tech.sina.com.cn/csj/2019-07-05/doc-ihytcerm1518167.shtml
+  - label: ICCV 2017 对照论文
+    url: https://arxiv.org/abs/1711.10305
+  - label: arXiv 版本记录
+    url: https://arxiv.org/abs/1904.02870
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Sheng Li
+    - Fengxiang He
+    - Bo Du
+    - Lefei Zhang
+    - Yonghao Xu
+    - Dacheng Tao
+    as_of: '2027-01-01'
+    publication: CVPR 2019 出版记录题名未见撤稿标记。
+    preprint: arXiv:1904.02870 未见撤回标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Fengxiang He: QSx-Yu0AAAAJ
+      Bo Du: Shy1gnMAAAAJ
+      Lefei Zhang: BLKHwNwAAAAJ
+      Dacheng Tao: RwlJNLcAAAAJ
+- title: Towards Robust Curve Text Detection With Conditional Spatial Expansion
+  venue: CVPR
+  year: 2019
+  paper: https://doi.org/10.1109/cvpr.2019.00744
+  source: 知乎 · CVPR 2019 公开讨论
+  url: https://www.zhihu.com/question/327139341
+  topic: 曲线文字检测的基线设置
+  locator: 社交线索 · 知乎 · 同一讨论摘录第 3 项
+  note: 读者对比不同论文在文字检测数据集上的基线成绩。截图中 MRCNN 和 PAN Mask R-CNN 的设置未确认一致，不能只凭表中数值认定比较有误。
+  links:
+  - label: 量子位 · 知乎讨论摘录
+    url: https://tech.sina.com.cn/csj/2019-07-05/doc-ihytcerm1518167.shtml
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Zichuan Liu
+    - Guosheng Lin
+    - Sheng Yang
+    - Fayao Liu
+    - Weisi Lin
+    - Wang Ling Goh
+    as_of: '2027-01-01'
+    publication: CVPR 2019 出版记录题名未见撤稿标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Guosheng Lin: ZudEhvcAAAAJ
+      Weisi Lin: D_S41X4AAAAJ
+- title: 'ArcFace: Additive Angular Margin Loss for Deep Face Recognition'
+  venue: CVPR
+  year: 2019
+  paper: https://doi.org/10.1109/cvpr.2019.00482
+  source: 知乎 · 王峰
+  url: https://www.zhihu.com/question/327139341/answer/712075929
+  topic: 人脸识别损失函数的改进幅度
+  locator: 社交线索 · 知乎 · 同一讨论摘录第 1 项
+  note: 据转载的表格和答复，读者讨论不同损失函数在 LFW、CFP-FP 和 AgeDB-30 上的差异是否足以支持改进幅度。这里只记录方法比较意见。
+  links:
+  - label: 量子位 · 知乎讨论摘录
+    url: https://tech.sina.com.cn/csj/2019-07-05/doc-ihytcerm1518167.shtml
+  - label: 作者主页索引 · CSRankings
+    url: https://github.com/emeryberger/CSrankings/blob/61f0e54174591c01c9766ce6be25652b0b8302e2/csrankings.csv
+  paper_info:
+    authors:
+    - Jiankang Deng
+    - Jia Guo
+    - Niannan Xue
+    - Stefanos Zafeiriou
+    as_of: '2027-01-01'
+    publication: CVPR 2019 出版记录题名未见撤稿标记。
+    scholar: 署名链接指向公开目录所列的 Scholar 主页。受访问限制，未确认该文是否被索引或列在个人主页。
+    profiles:
+      Jiankang Deng: Z_UoQFsAAAAJ
+      Stefanos Zafeiriou: QKOH5iYAAAAJ
