@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>串联线索 · PaperTrail</title>
+    <style>
+      __CSS__
+    </style>
+  </head>
+  <body>
+    <header>
+      <a
+        class="brand"
+        href="https://alfredszhao-art.github.io/cs-paper-trail/"
+        target="_blank"
+        rel="noopener"
+        ><svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+          <path d="M3 3H19V23H3Z" stroke="currentColor" stroke-width="1.6" />
+          <path d="M8 6H24V26H8Z" fill="white" stroke="currentColor" stroke-width="1.6" />
+          <path d="M12 11H21M12 15H21M12 19H18" stroke="currentColor" stroke-width="1.6" />
+          <rect x="20" y="18" width="2.5" height="2.5" fill="#8f3b31" /></svg
+        >PaperTrail</a
+      ><span> / 串联线索</span
+      ><a href="https://archive.org/details/ai-connection-1-265" target="_blank" rel="noopener"
+        >原报告 ↗</a
+      >
+    </header>
+    <main>
+      <h1>串联线索</h1>
+      <p>从一篇论文出发，沿署名或出处找关联，记录待核问题和反证。也可以手动加入对照论文。</p>
+      <div class="split">
+        <section id="find">
+          <nav>
+            <button id="catalog">主目录</button><button id="archive">AI Connection 1</button
+            ><button class="flat" id="excluded">未纳入主目录</button>
+          </nav>
+          <div id="report" hidden>
+            <div class="bar">
+              <strong>AI Connection 1　报告索引</strong
+              ><a
+                class="right hint"
+                href="https://alfredszhao-art.github.io/cs-paper-trail/data/ai-connection-1.csv"
+                download
+                >下载完整 CSV ↓</a
+              >
+            </div>
+            <p class="hint">
+              按报告版本列出，疑点未经逐篇复核。主目录只收有录用依据的计算机主要会议论文。其他条目仅供查找，不计入主目录。
+            </p>
+            <div class="buttons" id="cats"></div>
+            <div class="bar" id="journals" hidden>
+              <select id="journal" aria-label="筛选期刊">
+                <option value="">全部期刊</option>
+              </select>
+              <select id="source" aria-label="筛选报告引用的站点">
+                <option value="">全部来源</option>
+              </select>
+            </div>
+          </div>
+          <div class="bar" id="controls">
+            <input
+              type="search"
+              id="q"
+              placeholder="搜论文、署名、仓库或编号"
+              aria-label="检索论文"
+            /><select id="group" hidden aria-label="选择报告合作图">
+              <option value="">全部图组</option></select
+            ><button id="reset">重置</button>
+          </div>
+          <div class="buttons" id="examples">
+            试一试 <button class="flat" id="ex1">从 EasyVFX 出发</button
+            ><button class="flat" id="ex2">按期刊找线索</button
+            ><button class="flat" id="ex3">查看同一复核出处</button>
+          </div>
+          <div id="next" hidden></div>
+          <div class="bar" id="count">
+            <span id="num" aria-live="polite"></span
+            ><button class="flat right" id="limit" hidden></button>
+          </div>
+          <div id="results"></div>
+          <button id="more">显示更多</button>
+        </section>
+        <aside id="pad">
+          <div class="bar">
+            <h2>我的线索 <span class="meta" id="size"></span></h2>
+            <button class="flat right" id="undo">撤销上一步</button>
+          </div>
+          <p class="hint">
+            访客笔记未经本站核实。主目录按姓名文字匹配，报告内部沿用原署名索引。同名可能对应不同人，关联不能证明个人责任。
+          </p>
+          <p class="hint" id="shared" hidden>
+            已打开一份访客笔记。你可以续编，再分享自己的副本。
+          </p>
+          <div class="empty" id="empty">
+            点击「加入」开始记录。可以跨两个目录选论文，或手动搜索没有共同署名的对照样本。
+          </div>
+          <div id="path"></div>
+          <div class="actions">
+            <button class="primary" id="share">复制分享链接</button
+            ><button id="save">保存离线网页</button><button id="print">打印 / 存 PDF</button
+            ><button id="copy">复制文本</button><button class="flat right" id="clear">清空</button>
+          </div>
+          <p id="privacy" class="hint">
+            链接和离线网页包含全部笔记，持有者均可阅读和续编。请勿填入隐私信息。
+          </p>
+          <p class="hint" id="status" role="status">关闭前请保存。不会自动提交到主站。</p>
+          <textarea readonly hidden id="copytext" aria-label="可复制的线索文本"></textarea>
+        </aside>
+      </div>
+      <button class="primary" id="mobile">查看线索</button>
+      <footer id="about">
+        <a href="https://alfredszhao-art.github.io/cs-paper-trail/ai-connection.html"
+          >主目录合著图谱</a
+        >
+        ·
+        <a
+          href="https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/ai-connection-1.md"
+          >来源与匹配说明</a
+        >
+        ·
+        <a
+          href="https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml"
+          >补证与更正</a
+        >
+      </footer>
+    </main>
+    <noscript
+      >串联线索需要 JavaScript。也可<a href="data/ai-connection-1.csv">下载报告索引</a>。</noscript
+    >
+    <script type="application/json" id="records">
+      __DATA__
+    </script>
+    <script type="application/json" id="saved">
+      []
+    </script>
+    <script>
+      __JS__
+    </script>
+  </body>
+</html>

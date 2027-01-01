@@ -12,7 +12,9 @@
 
 [SRI 主报告最初录用的论文](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=progress&cohort=sri-iclr-2027-accepted) · [全部 ICLR 2027 档案](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress&venue=ICLR&year=2027)。在案件进展页并排查看疑点、回应和处置，展开可查原文与时间线。可多选状态，每案只计一次。[判定依据](STANDARDS.md#案件进展)
 
-[AI Connection 1 · 合著图谱](https://alfredszhao-art.github.io/cs-paper-trail/ai-connection.html) · [按论文看全部线索](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=ai-connection-1-265)。点多个署名查看共同论文，可切换 DRILL 的会议日程和首版预印本署名。[来源与范围](leads/README.md#ai-connection-1)
+**[串联线索](https://alfredszhao-art.github.io/cs-paper-trail/trails.html)**　从站内任一论文出发，沿共同署名或出处选取对照，添加笔记，分享可续编的链接或导出 PDF。分享内容由访客提供，未经本站核实。[全报告索引](https://alfredszhao-art.github.io/cs-paper-trail/trails.html?report=all) · [单独查期刊](https://alfredszhao-art.github.io/cs-paper-trail/trails.html?report=journal) · [范围与匹配说明](sources/ai-connection-1.md)
+
+[AI Connection 1 · 合著图谱](https://alfredszhao-art.github.io/cs-paper-trail/ai-connection.html) · [查看已纳入会议目录的线索](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=ai-connection-1-265)。点多个署名查看共同论文，可切换 DRILL 的会议日程和首版预印本署名。[来源与范围](leads/README.md#ai-connection-1)
 
 **按作者和课题组查论文**　[首页](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh)可选择多个合著署名，或用课题组简称和中文别名筛选。姓名按文字匹配，课题组关联附论文目录或项目页。同名和共同署名不能确定个人身份或责任。[查询示例及数据来源](bibliography/README.md)
 

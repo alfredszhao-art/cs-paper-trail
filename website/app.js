@@ -6,6 +6,7 @@ let en = params.has("lang") ? params.get("lang") === "en" : !navigator.language.
 const t = (zh, eng) => (en ? eng : zh);
 
 const captions = {
+  trails: ["串联线索", "Build a trail (中文)"],
   connection: ["合著图谱", "Co-authorship (中文)"],
   participate: ["参与复核", "Contribute"],
   byAuthor: ["作者", "Author"],
@@ -802,6 +803,7 @@ function show(row) {
   const id = linked.get(params.get("case")) === row.id ? params.get("case") : row.id;
   const participate = "participate.html?id=" + encodeURIComponent(id) + (en ? "&lang=en" : "");
   primary.append(
+    localAnchor(t(...captions.trails), "trails.html?start=" + encodeURIComponent(row.id)),
     localAnchor(t("参与讨论", "Discuss"), participate),
     localAnchor(t("提交复核结果", "Submit a check"), participate + "&action=report"),
     localAnchor(t("作者澄清", "Author response"), participate + "&action=response")

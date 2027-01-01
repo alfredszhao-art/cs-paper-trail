@@ -1129,7 +1129,7 @@ dialog::backdrop {
   .wrap { padding: 0 16px; }
   .header-inner {
     flex-wrap: wrap;
-    padding: 10px 0 0;
+    padding: 10px 16px 0;
     gap: 8px 14px;
   }
   .links {

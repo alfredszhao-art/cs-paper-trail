@@ -110,6 +110,7 @@ function card(r) {
   note.append(el("b", r.topic), "　", r.note);
   const refs = el("div", "", "refs");
   refs.append(link(r.url, "报告第 " + r.page + " 页 ↗"), link(r.paper, "论文记录 ↗"));
+  refs.append(link("trails.html?start=R" + r.page, "从这篇串联 ↗"));
   const {authors, source} = byline(r);
   if (authors.length && source !== r.paper) refs.append(link(source, "署名出处 ↗"));
   refs.append(link("participate.html?id=" + encodeURIComponent(r.id), "讨论与回应 ↗"));
