@@ -10,6 +10,12 @@
 
 一份公开清单用一个文件，`defaults` 填通用信息，`papers` 下逐篇列最少字段。同一篇的补充材料可用 `links` 列出标注与链接，或另建来源文件。保留反例、更正和不同复现结果。不要转贴全文、私信或未公开材料。
 
+## 会议撤稿
+
+[查看会议撤稿记录](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&resolution=retracted) · [论文集及出版方记录](proceedings-retractions.yaml)
+
+核对会议版原文与正式公告、论文集标注或出版方登记的撤稿题名后，才在对应来源上填写 `publication_status: retracted`，附会议、年份、出处、说明和记录时间。撤稿申请、预印本撤回和自动监控提示不能使用该字段。每篇论文只在“处理结果”筛选中显示一次。未建档的论文保留待核线索身份，撤稿事实不证明质疑成立。已有档案的处理结果仍取自该档案时间线。
+
 ## AI Connection 1
 
 [合著图谱](https://alfredszhao-art.github.io/cs-paper-trail/ai-connection.html) · [逐篇线索](survey-ai-connection.yaml) · [原报告](https://archive.org/details/ai-connection-1-265)

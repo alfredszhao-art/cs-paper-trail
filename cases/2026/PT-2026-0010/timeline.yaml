@@ -10,4 +10,14 @@
   claim: preprint-text
   version: paper
   resolution: preprint-withdrawn
-  summary_en: Only the preprint was withdrawn.
+  summary_en: The arXiv preprint was withdrawn.
+- recorded_at: '2027-01-01T05:35:58-08:00'
+  checked_on: '2027-01-01'
+  type: disposition
+  id: proceedings-retraction
+  source: ieee-notice
+  records: [ieee-notice, proceedings]
+  version: proceedings
+  resolution: retracted
+  summary: IEEE 的会议版题名已标注撤稿，原因及日期未核实。
+  summary_en: IEEE marked the conference publication as retracted. The reason and date remain unverified.

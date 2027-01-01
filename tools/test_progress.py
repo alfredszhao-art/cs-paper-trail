@@ -126,8 +126,17 @@ class Progress(unittest.TestCase):
         self.assertEqual(CASES["0016"]["year"], 2027)
         copycat = {**CASES["0013"], "paper": "https://example.org/forum?id=RT78MFtfKQ"}
         self.assertFalse(derive(copycat, TAX)["cohorts"])
-        for key in ["0010", "0011", "0013"]:
+        for key in ["0011", "0013"]:
             self.assertNotIn("withdrawn", CASES[key]["progress"]["flags"])
+
+    def test_conference_retraction_is_separate_from_preprint_withdrawal(self):
+        row = CASES["0010"]
+        event = row["timeline"][row["progress"]["disposition"]]
+        self.assertEqual((event["version"], event["resolution"]), ("proceedings", "retracted"))
+        self.assertEqual(row["progress"]["flags"], ["withdrawn"])
+        earlier = {**row, "resolution": "preprint-withdrawn", "timeline": row["timeline"][:-1]}
+        self.assertEqual(earlier["timeline"][-1]["resolution"], earlier["resolution"])
+        self.assertNotIn("withdrawn", derive(earlier, TAX)["flags"])
 
     def test_pir_needs_review_and_both_identifiers(self):
         pir = catalog.read("leads/paper-broadside.yaml")

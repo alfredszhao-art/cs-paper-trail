@@ -45,6 +45,11 @@ def records(path):
                     "贡献者署名需为 80 字符内的单行文本")
         if "claim" in row:
             fields(row, "claim")
+        if "publication_status" in row:
+            fields(row, "source note recorded_at")
+            require(row["publication_status"] == "retracted" and row.get("venue")
+                    and type(row.get("year")) is int and "claim" not in row,
+                    "会议撤稿记录须注明会议、年份和出版依据，不能绑定某项质疑")
         if "paper_info" in row:
             info = row["paper_info"]
             authors = info.get("authors")
@@ -98,10 +103,15 @@ def load_leads(cases, directory=ROOT / "leads"):
                     "reports": [], "updated_at": None,
                 }
             entry = papers[key]
+            if r.get("publication_status") or any(x.get("publication_status") for x in entry["reports"]):
+                require(original == paper_key(entry["paper"]) or
+                        (entry["venue"], entry["year"]) == (r.get("venue"), r.get("year")),
+                        "同名论文的会议或年份不同，请核对撤稿版本")
             entry["case_id"] = entry["case_id"] or case_id
             if any(report["url"] == r["url"] for report in entry["reports"]):
                 continue
-            report = {k: r[k] for k in ("url", "topic", "claim", "note", "locator", "overview", "links", "recorded_at", "credit")
+            report = {k: r[k] for k in ("url", "topic", "claim", "note", "locator", "overview", "links",
+                                        "recorded_at", "credit", "publication_status")
                       if r.get(k)}
             report["source"] = r.get("source") or urlsplit(r["url"]).hostname
             if "paper_info" in r:
@@ -113,4 +123,9 @@ def load_leads(cases, directory=ROOT / "leads"):
             at = r.get("recorded_at")
             if at and (not entry["updated_at"] or timestamp(at) > timestamp(entry["updated_at"])):
                 entry["updated_at"] = at
+    # A notice describes the published version, never the merits of a report.
+    # Linked cases retain their own source-backed timeline and disposition.
+    for paper in papers.values():
+        if not paper["case_id"] and any(r.get("publication_status") == "retracted" for r in paper["reports"]):
+            paper["resolution"] = "retracted"
     return list(papers.values())

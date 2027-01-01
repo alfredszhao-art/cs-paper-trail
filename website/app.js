@@ -61,9 +61,9 @@ const axes = {
   venue: ["会议", "Conference"],
   year: ["会议年份", "Year"],
   origin: ["线索来源", "Lead source"],
+  resolution: ["处理结果", "Outcome"],
   evidence_level: ["证据状态", "Evidence"],
   issues: ["问题类型", "Issue"],
-  resolution: ["处理结果", "Outcome"],
   methods: ["检测方法", "Method"],
   directions: ["研究方向", "Field"],
   impact: ["影响范围", "Impact"],
@@ -71,7 +71,7 @@ const axes = {
   disciplines: ["学科", "Discipline"]
 };
 
-const commonAxes = ["venue", "year", "origin"];
+const commonAxes = ["venue", "year", "origin", "resolution"];
 const caseFilters = Object.keys(axes).filter(key => !commonAxes.includes(key));
 const colors = {
   report: "#94632b",
@@ -83,7 +83,7 @@ const colors = {
 
 const PAGE_SIZE = 30;
 const FACET_PREVIEW = 6;
-const openFacets = new Set(["venue", "year", "origin", "evidence_level", "issues"]);
+const openFacets = new Set(["venue", "year", "origin", "resolution", "evidence_level", "issues"]);
 const expandedFacets = new Set();
 
 let data = [];
@@ -153,6 +153,8 @@ function swatch(color) {
 }
 
 function evidenceBadge(row) {
+  if (row.reports && row.resolution === "retracted")
+    return el("span", t("有撤稿记录", "Retraction recorded"), "badge");
   if (row.reports) return el("span", t("线索待核", "Unverified"), "badge is-pending");
   const node = el("span", label("evidence_level", row.evidence_level), "badge");
   node.prepend(swatch(colors[row.evidence_level]));
@@ -834,7 +836,10 @@ function show(row) {
     body.append(ledger);
     bylines.details(row, body);
 
-    body.append(el("p", t(
+    body.append(el("p", row.resolution === "retracted" ? t(
+      "下方列出会议版撤稿依据。撤稿不能单独证明具体质疑成立或作者存在不端。",
+      "The sources below document a retraction. It does not by itself establish any allegation or misconduct."
+    ) : t(
       "待核线索仅供追溯公开出处。PaperTrail 尚未独立核实相关说法，不能据此认定论文有误或作者不端。",
       "These public reports have not been independently checked by PaperTrail. They establish neither error nor misconduct."
     ), "lead-notice"));

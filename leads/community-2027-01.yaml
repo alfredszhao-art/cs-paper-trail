@@ -449,7 +449,7 @@ papers:
   source: 社区讨论 · 量子位
   url: https://www.qbitai.com/2020/12/20298.html
   topic: 文本、公式与网络结构图
-  note: 报道转述 Reddit 帖子，把 PoKED 的部分表述、公式及结构图与三份先前工作并列。会议链接为报告幻灯片，未确认处置结果。
+  note: 报道转述 Reddit 帖子，把 PoKED 的部分表述、公式及结构图与三份先前工作并列。会议链接为报告幻灯片，论文集移除记录另列。
 - title: 'Radioactive data: tracing through training'
   venue: ICML
   year: 2020

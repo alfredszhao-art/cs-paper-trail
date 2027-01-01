@@ -1,0 +1,239 @@
+defaults:
+  recorded_at: '2027-01-01T05:35:58-08:00'
+  publication_status: retracted
+papers:
+- title: Constructive ℓ₂-Discrepancy Minimization with Additive Deviations
+  venue: SODA
+  year: 2026
+  paper: https://doi.org/10.1137/1.9781611978971.112
+  source: SIAM · 论文集撤稿公告
+  url: https://epubs.siam.org/doi/10.1137/1.9781611978971.244
+  topic: 会议论文撤稿
+  locator: SODA 2026 · 已撤稿，日期未确认
+  note: SIAM 公告说明，作者在论文发表后发现结果存在缺陷，主动撤稿。原文与通知有不同 DOI，实际撤稿日期未确认。
+  paper_info:
+    authors:
+    - Kunal Dutta
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: 'GEONet: Global Enhancement and Optimization Network for Lane Detection'
+  venue: AAAI
+  year: 2025
+  paper: https://doi.org/10.1609/aaai.v39i8.32924
+  source: AAAI Press · 论文撤稿说明
+  url: https://ojs.aaai.org/index.php/AAAI/article/download/32924/35079
+  topic: 会议论文撤稿
+  locator: AAAI 2025 · 2025-07-07 撤稿记录
+  note: '作者申请撤稿，AAAI Press、程序主席和大会主席已批准。作者说明投稿材料未充分呈现与前作的区别。日期取自 Retraction Watch #71098。'
+  paper_info:
+    authors:
+    - Suyang Xi
+    - Yunhao Liu
+    - Hong Ding
+    - Mingshuo Wang
+    - Zhenghan Chen
+    - Xiaoxuan Liang
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+  links:
+  - label: 出版方登记记录
+    url: https://api.crossref.org/works/10.1609/aaai.v39i8.32924
+- title: Playing 20 Question Game with Policy-Based Reinforcement Learning
+  venue: EMNLP
+  year: 2018
+  paper: https://doi.org/10.18653/v1/D18-1361
+  source: ACL Anthology · 论文集撤稿标记
+  url: https://aclanthology.org/D18-1361/
+  topic: 会议论文撤稿
+  locator: EMNLP 2018 · 2025-12-13 撤稿记录
+  note: 论文集标明撤稿，未说明原因。
+  paper_info:
+    authors:
+    - Huang Hu
+    - Xianchao Wu
+    - Bingfeng Luo
+    - Chongyang Tao
+    - Can Xu
+    - Wei Wu
+    - Zhan Chen
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: Breaking the Corpus Bottleneck for Context-Aware Neural Machine Translation with Cross-Task Pre-training
+  venue: ACL
+  year: 2021
+  paper: https://doi.org/10.18653/v1/2021.acl-long.222
+  source: ACL Anthology · 论文集撤稿标记
+  url: https://aclanthology.org/2021.acl-long.222/
+  topic: 会议论文撤稿
+  locator: ACL 2021 · 2024-07-23 撤稿记录
+  note: ACL 标明违反一稿多投政策。
+  paper_info:
+    authors:
+    - Linqing Chen (陈林卿)
+    - Junhui Li (李军辉)
+    - Zhengxian Gong (贡正仙)
+    - Boxing Chen
+    - Weihua Luo
+    - Min Zhang
+    - Guodong Zhou (周国栋)
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: Prosodic segmentation for parsing spoken dialogue
+  venue: ACL
+  year: 2021
+  paper: https://doi.org/10.18653/v1/2021.acl-long.79
+  source: ACL Anthology · 论文集撤稿标记
+  url: https://aclanthology.org/2021.acl-long.79/
+  topic: 会议论文撤稿
+  locator: ACL 2021 · 2021-10-07 撤稿记录
+  note: 音高与强度特征预处理错误影响结论。
+  paper_info:
+    authors:
+    - Elizabeth Nielsen
+    - Mark Steedman
+    - Sharon Goldwater
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: 'Syn-QG: Syntactic and Shallow Semantic Rules for Question Generation'
+  venue: ACL
+  year: 2020
+  paper: https://doi.org/10.18653/v1/2020.acl-main.69
+  source: ACL Anthology · 论文集撤稿标记
+  url: https://aclanthology.org/2020.acl-main.69/
+  topic: 会议论文撤稿
+  locator: ACL 2020 · 2021-08-09 撤稿记录
+  note: 论文集标明撤稿，未列具体原因。
+  paper_info:
+    authors:
+    - Kaustubh Dhole
+    - Christopher D. Manning
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: A Contextual Hierarchical Attention Network with Adaptive Objective for Dialogue State Tracking
+  venue: ACL
+  year: 2020
+  paper: https://doi.org/10.18653/v1/2020.acl-main.563
+  source: ACL Anthology · 论文集撤稿标记
+  url: https://aclanthology.org/2020.acl-main.563/
+  topic: 会议论文撤稿
+  locator: ACL 2020 · 2020-09-01 撤稿记录
+  note: 作者报告实验系统错误，修正后部分结果不再成立。
+  paper_info:
+    authors:
+    - Yong Shan
+    - Zekang Li
+    - Jinchao Zhang
+    - Fandong Meng
+    - Yang Feng
+    - Cheng Niu
+    - Jie Zhou
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: Transfer Learning for Cross-Lingual Sentiment Classification with Weakly Shared Deep Neural Networks
+  venue: SIGIR
+  year: 2016
+  paper: https://doi.org/10.1145/2911451.2911490
+  source: ACM · Crossref 出版题名
+  url: https://api.crossref.org/works/10.1145/2911451.2911490
+  topic: 会议论文撤稿
+  locator: SIGIR 2016 · 2018-05-03 撤稿记录
+  note: ACM 登记的题名带有撤稿日期。未依据题名推断原因。
+  paper_info:
+    authors:
+    - Guangyou Zhou
+    - Zhao Zeng
+    - Jimmy Xiangji Huang
+    - Tingting He
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: A novel lexicalized HMM-based learning framework for web opinion mining
+  venue: ICML
+  year: 2009
+  paper: https://doi.org/10.1145/1553374.1553435
+  source: ACM · Crossref 出版题名
+  url: https://api.crossref.org/works/10.1145/1553374.1553435
+  topic: 会议论文撤稿
+  locator: ICML 2009 · 2011-12-05 撤稿记录
+  note: ACM 登记的题名带有撤稿日期。未依据题名推断原因。
+  paper_info:
+    authors:
+    - Wei Jin
+    - Hung Hay Ho
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: Achieving color constancy across multiple cameras
+  venue: ACM MM
+  year: 2009
+  paper: https://doi.org/10.1145/1631272.1631441
+  source: ACM · Crossref 出版题名
+  url: https://api.crossref.org/works/10.1145/1631272.1631441
+  topic: 会议论文撤稿
+  locator: ACM MM 2009 · 2011-03-09 撤稿记录
+  note: ACM 登记的题名带有撤稿日期。未依据题名推断原因。
+  paper_info:
+    authors:
+    - Rahul Malik
+    - Peter Bajcsy
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: Generative Adversarial Networks with Bi-directional Normalization for Semantic Image Synthesis
+  venue: ICMR
+  year: 2021
+  paper: https://doi.org/10.1145/3460426.3463651
+  source: ACM · Crossref 出版题名
+  url: https://api.crossref.org/works/10.1145/3460426.3463651
+  topic: 会议论文撤稿
+  locator: ICMR 2021 · 2026-12-29 撤稿记录
+  note: ACM 登记的题名带有撤稿日期。未依据题名推断原因。
+  paper_info:
+    authors:
+    - Jia Long
+    - Hongtao Lu
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: 'Acoustic scattering AI for non-invasive object classifications: A case study on hair assessment'
+  venue: Interspeech
+  year: 2025
+  paper: https://doi.org/10.21437/interspeech.2025-1336
+  source: ISCA · 论文集撤稿标记
+  url: https://www.isca-archive.org/interspeech_2025/hoang25_interspeech.html
+  topic: 会议论文撤稿
+  locator: Interspeech 2025 · 已撤稿，日期未确认
+  note: 'ISCA 论文集已将该文标为撤稿。Retraction Watch #71677 提示日期不确定，未确认实际撤稿日及原因。'
+  paper_info:
+    authors:
+    - Long-Vu Hoang
+    - Tuan Nguyen
+    - Huy Dat Tran
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: 'NLG-Metricverse: An End-to-End Library for Evaluating Natural Language Generation'
+  venue: COLING
+  year: 2022
+  paper: https://aclanthology.org/2022.coling-1.306/
+  source: ACL Anthology · 论文集撤稿标记
+  url: https://aclanthology.org/2022.coling-1.306/
+  topic: 会议论文撤稿
+  locator: COLING 2022 · 2024-05-21 撤稿记录
+  note: 论文集标明由程序主席撤稿。
+  paper_info:
+    authors:
+    - Giacomo Frisoni
+    - Antonella Carbonaro
+    - Gianluca Moro
+    - Andrea Zammarchi
+    - Marco Avagnano
+    as_of: '2027-01-01'
+    publication: 会议版已标注撤稿。
+- title: 'PoKED: A Semi-Supervised System for Word Sense Disambiguation'
+  venue: ICML
+  year: 2020
+  paper: https://icml.cc/media/Slides/icml/2020/virtual%28no-parent%29-16-13-00UTC-6075-poked_a_semi-s.pdf
+  source: PMLR · ICML 论文集移除记录
+  url: https://github.com/mlresearch/v119/pull/5
+  topic: 会议论文撤稿与论文集移除
+  locator: ICML 2020 · 2021-01-28 移除论文文件
+  note: '论文集仓库按程序主席和大会主席的决定移除该文 PDF。Retraction Watch #38552 列为撤稿。移除记录未说明原因，不能据此认定原帖中的指控。'
+  links:
+  - label: 'Retraction Watch 数据快照 · #38552'
+    url: https://gitlab.com/crossref/retraction-watch-data/-/blob/90b37afe6261ff32ef8d9b50558f9e6260f418f4/retraction_watch.csv

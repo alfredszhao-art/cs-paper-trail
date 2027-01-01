@@ -22,3 +22,11 @@
   role: publication
   label: arXiv · 公开署名 / Byline
   url: https://arxiv.org/abs/2206.07578v1
+- id: proceedings
+  role: publication
+  label: IEEE · CVPR 2022 会议版
+  url: https://doi.org/10.1109/CVPR52688.2022.01319
+- id: ieee-notice
+  role: official
+  label: IEEE 在 Crossref 登记的撤稿题名
+  url: https://api.crossref.org/works/10.1109/CVPR52688.2022.01319

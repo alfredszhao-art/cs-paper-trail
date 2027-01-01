@@ -59,7 +59,27 @@ class PaperLeads(unittest.TestCase):
         self.assertEqual(details["authors"], info["authors"])
         self.assertEqual(details["publication"], "撤稿申请")
         self.assertEqual(details["preprint"], "已撤回")
+        self.assertNotIn("resolution", row)
         self.assertEqual(details["scholar_url"], "https://scholar.google.com/scholar?q=%22Example+Paper%22")
+
+    def test_publication_notice_does_not_promote_a_claim_or_override_case(self):
+        notice = {**self.paper, "venue": "ACL", "year": 2020, "source": "Proceedings",
+                  "url": "https://example.org/notice", "note": "Publication retracted",
+                  "recorded_at": "2027-01-01T00:00:00Z", "publication_status": "retracted"}
+        (self.root / "two.yaml").write_text(yaml.safe_dump(notice))
+        row, = load_leads([], self.root)
+        self.assertEqual((row["resolution"], row["status"]), ("retracted", "unverified"))
+        self.assertNotIn("publication_status", row["reports"][0])
+        self.assertEqual(row["reports"][1]["publication_status"], "retracted")
+        case = {**self.paper, "id": "PT-2026-0010", "acceptance": self.paper,
+                "links": [], "related": [], "resolution": "preprint-withdrawn"}
+        linked, = load_leads([case], self.root)
+        self.assertNotIn("resolution", linked)
+        self.assertEqual(case["resolution"], "preprint-withdrawn")
+        (self.root / "one.yaml").write_text(yaml.safe_dump(
+            {**self.paper, "year": 2022, "venue": "ACL", "paper": "https://example.org/other"}))
+        with self.assertRaisesRegex(ValueError, "撤稿版本"):
+            load_leads([], self.root)
 
     def test_author_only_import_does_not_infer_visibility_or_retraction(self):
         (self.root / "one.yaml").write_text(yaml.safe_dump({

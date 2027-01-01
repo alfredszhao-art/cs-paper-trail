@@ -22,8 +22,8 @@ authors:
 - Jeonghee Jo
 - Sungroh Yoon
 authors_source: byline
-finding: arXiv 管理员以与外部来源存在不当文字重合为由撤回该预印本。公开讨论附有逐段比对。
-limit: 这里记录的是预印本平台的处理。会议录用与预印本的处置分开记录。
+finding: IEEE 在 CVPR 2022 会议版题名前标注了 Notice of Retraction。arXiv 管理员另以与外部来源存在不当文字重合为由撤回预印本。
+limit: 会议版撤稿日期及原因未核实。arXiv 管理员说明仅适用于预印本，不能据此推断 IEEE 的处理理由。
 disciplines:
 - cs
 directions:
@@ -34,7 +34,7 @@ methods:
 - record-review
 - text-comparison
 evidence_level: action
-resolution: preprint-withdrawn
+resolution: retracted
 impact: publication
 features: []
 links: []
