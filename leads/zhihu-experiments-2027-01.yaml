@@ -1,0 +1,436 @@
+defaults:
+  recorded_at: '2027-01-01T03:43:19-08:00'
+papers:
+- title: 'D-FINE: Redefine Regression Task of DETRs as Fine-grained Distribution Refinement'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/6cf58a87e3097e7d1f9be3e8693a93de-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Yansong Peng
+    - Hebei Li
+    - Peixi Wu
+    - Yueyi Zhang
+    - Xiaoyan Sun
+    - Feng Wu
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/1251509286/answer/11263415495
+  topic: D-FINE 与 RT-DETR 的收敛轮次
+  note: 答主列出自己数据上三个配置的轮次和分数，观察到 D-FINE-L 更快收敛。数据与训练预算是否可比待核。
+  locator: 社交线索 · 知乎 · 实验对照 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/53128198600
+  - label: 另一场景
+    url: https://www.zhihu.com/question/1251509286/answer/37962057688
+- title: 'D-FINE: Redefine Regression Task of DETRs as Fine-grained Distribution Refinement'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/6cf58a87e3097e7d1f9be3e8693a93de-Abstract-Conference.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/1251509286/answer/37962057688
+  topic: 遥感检测上与 v11m 的比较
+  note: 答主称在自己的遥感任务上表现低于 v11m，原因未确定，不能外推至论文使用的全部数据集。
+  locator: 社交线索 · 知乎 · 复现实验 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/53128198600
+- title: 'FCOS: Fully Convolutional One-Stage Object Detection'
+  venue: ICCV
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_ICCV_2019/papers/Tian_FCOS_Fully_Convolutional_One-Stage_Object_Detection_ICCV_2019_paper.pdf
+  paper_info:
+    authors:
+    - Zhi Tian
+    - Chunhua Shen
+    - Hao Chen
+    - Tong He
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/319670356/answer/837135021
+  topic: 中心度分支会怎样影响与 RetinaNet 的比较
+  note: 答主报告中心度损失的训练现象，比较回归损失和分支位置，并追问给 RetinaNet 增加框评分结构后的差距。
+  locator: 社交线索 · 知乎 · 实验对照 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/837135021
+  - label: 版本对照
+    url: https://www.zhihu.com/question/319670356/answer/2050638687
+- title: 'FCOS: Fully Convolutional One-Stage Object Detection'
+  venue: ICCV
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_ICCV_2019/papers/Tian_FCOS_Fully_Convolutional_One-Stage_Object_Detection_ICCV_2019_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/319670356/answer/731947756
+  topic: 多尺度预测能否保留最佳候选框
+  note: 答主结合 TensorFlow 复现，讨论特征图采样对召回的影响，以及同一个框出现在多个尺度时常规 NMS 的局限。
+  locator: 社交线索 · 知乎 · 复现实验 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/1292143683
+- title: 'FCOS: Fully Convolutional One-Stage Object Detection'
+  venue: ICCV
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_ICCV_2019/papers/Tian_FCOS_Fully_Convolutional_One-Stage_Object_Detection_ICCV_2019_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/319670356/answer/648815998
+  topic: 用点作为回归参照是否仍算无锚框
+  note: 答主区分预设矩形框与回归参照点，认为应单独讨论 FPN 和中心度分支的作用。
+  locator: 社交线索 · 知乎 · 方法讨论 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/1292143683
+- title: 'FCOS: Fully Convolutional One-Stage Object Detection'
+  venue: ICCV
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_ICCV_2019/papers/Tian_FCOS_Fully_Convolutional_One-Stage_Object_Detection_ICCV_2019_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/319670356/answer/2050638687
+  topic: 中心度分支和正样本选择是否改过
+  note: 答主比较 ICCV 论文与后续版本的实现设置。版本差异需要按代码时间点核对。
+  locator: 社交线索 · 知乎 · 版本对照 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/1292143683
+- title: Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations
+  venue: ICML
+  year: 2019
+  paper: https://icml.cc/virtual/2019/poster/4085
+  paper_info:
+    authors:
+    - Francesco Locatello
+    - Stefan Bauer
+    - Mario Lucic
+    - Gunnar Raetsch
+    - Sylvain Gelly
+    - Bernhard Schölkopf
+    - Olivier Bachem
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/329270182/answer/716460545
+  topic: 无监督解耦结论需要怎样的归纳偏置
+  note: 答主追问数据与模型分别需要哪些额外假设，也讨论潜在因素相关时如何定义解耦。
+  locator: 社交线索 · 知乎 · 研究讨论 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/1766405667
+- title: Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations
+  venue: ICML
+  year: 2019
+  paper: https://icml.cc/virtual/2019/poster/4085
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/329270182/answer/723813397
+  topic: 潜变量变换在固定生成网络中的意义
+  note: 答主从编码和解码组成的回路出发，质疑分布不变变换能否直接解释固定网络的表示。未复核证明。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/1766405667
+- title: Elimination of All Bad Local Minima in Deep Learning
+  venue: AISTATS
+  year: 2020
+  paper: https://proceedings.mlr.press/v108/kawaguchi20b.html
+  paper_info:
+    authors:
+    - Kenji Kawaguchi
+    - Leslie Kaelbling
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/311728404/answer/600441462
+  topic: 消除坏局部极小值的假设与网络结构
+  note: 答主讨论证明对具体网络结构的依赖，以及数学结果可以解释哪些实际训练现象。
+  locator: 社交线索 · 知乎 · 理论范围 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/600441462
+- title: Momentum Contrast for Unsupervised Visual Representation Learning
+  venue: CVPR
+  year: 2020
+  paper: https://openaccess.thecvf.com/content_CVPR_2020/html/He_Momentum_Contrast_for_Unsupervised_Visual_Representation_Learning_CVPR_2020_paper.html
+  paper_info:
+    authors:
+    - Kaiming He
+    - Haoqi Fan
+    - Yuxin Wu
+    - Saining Xie
+    - Ross Girshick
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/355779873/answer/894687533
+  topic: 队列与动量编码器对实例判别的贡献
+  note: 答主结合自己此前的工作，比较实例特征、负样本更新方式及动量编码器对早期方法局限的改进。
+  locator: 社交线索 · 知乎 · 方法对照 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/894687533
+- title: Learning Transferable Visual Models From Natural Language Supervision
+  venue: ICML
+  year: 2021
+  paper: https://icml.cc/virtual/2021/poster/9193
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/438649654/answer/1670115915
+  topic: 图文预训练数据能否重建
+  note: 答主认为获取同等规模和构成的图文对是复现关键，区分实现算法与重建训练数据的难度。
+  locator: 社交线索 · 知乎 · 复现条件 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/2926174058
+- title: Learning Transferable Visual Models From Natural Language Supervision
+  venue: ICML
+  year: 2021
+  paper: https://icml.cc/virtual/2021/poster/9193
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/438649654/answer/1674973615
+  topic: 预训练检索词对零样本识别的影响
+  note: 答主提出训练语料的类别覆盖也可能解释 ImageNet 表现。未确认具体覆盖比例或样本重叠。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/2926174058
+- title: 'data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language'
+  venue: ICML
+  year: 2022
+  paper: https://icml.cc/virtual/2022/poster/16643
+  paper_info:
+    authors:
+    - Alexei Baevski
+    - Wei-Ning Hsu
+    - Qiantong Xu
+    - Arun Babu
+    - Jiatao Gu
+    - Michael Auli
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/512671899/answer/2323755178
+  topic: 视觉预训练能否迁移到小样本和跨域任务
+  note: 答主认为仅据文中 ImageNet 微调实验，难以判断视觉表示在小样本和跨域场景中的表现。
+  locator: 社交线索 · 知乎 · 评测范围 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/2323755178
+- title: 'Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time'
+  venue: ICML
+  year: 2022
+  paper: https://icml.cc/virtual/2022/poster/16989
+  paper_info:
+    authors:
+    - Mitchell Wortsman
+    - Gabriel Ilharco
+    - Samir Ya Gadre
+    - Rebecca Roelofs
+    - Raphael Gontijo-Lopes
+    - Ari S Morcos
+    - Hongseok Namkoong
+    - Ali Farhadi
+    - Yair Carmon
+    - Simon Kornblith
+    - Ludwig Schmidt
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/521497951/answer/2398169008
+  topic: 什么条件下参数平均能保持低损失
+  note: 答主以两个低谷之间可能有高点为例，追问参数平均的适用条件。
+  locator: 社交线索 · 知乎 · 研究讨论 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/2398169008
+- title: 'Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time'
+  venue: ICML
+  year: 2022
+  paper: https://icml.cc/virtual/2022/poster/16989
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/521497951/answer/2386542688
+  topic: 推理开销和训练开销能否分开比较
+  note: 答主肯定实验意义，指出部署单一平均模型仍需先得到多组微调权重。
+  locator: 社交线索 · 知乎 · 成本口径 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/2398169008
+- title: 'Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time'
+  venue: ICML
+  year: 2022
+  paper: https://icml.cc/virtual/2022/poster/16989
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/521497951/answer/2878987856
+  topic: 从同一预训练模型出发的权重平均
+  note: 答主对照自己此前的两项工作，区分全参数空间与受限空间内的微调及权重平均，原帖附早期文献。
+  locator: 社交线索 · 知乎 · 方法对照 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/2398169008
+- title: 'DiffusionDet: Diffusion Model for Object Detection'
+  venue: ICCV
+  year: 2023
+  paper: https://openaccess.thecvf.com/content/ICCV2023/html/Chen_DiffusionDet_Diffusion_Model_for_Object_Detection_ICCV_2023_paper.html
+  paper_info:
+    authors:
+    - Shoufa Chen
+    - Peize Sun
+    - Yibing Song
+    - Ping Luo
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/567414823/answer/2767617257
+  topic: 表 3(f) 的迭代次数、速度与精度
+  note: 答主对照不同迭代次数下的 FPS 与 AP，讨论增加采样步数是否值得，以及随机初始化与候选框筛选的影响。
+  locator: 社交线索 · 知乎 · 实验对照 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/2767617257
+- title: 'DiffusionDet: Diffusion Model for Object Detection'
+  venue: ICCV
+  year: 2023
+  paper: https://openaccess.thecvf.com/content/ICCV2023/html/Chen_DiffusionDet_Diffusion_Model_for_Object_Detection_ICCV_2023_paper.html
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/567414823/answer/2792083511
+  topic: 逐步去噪与级联检测的差别
+  note: 答主将逐轮过滤框的流程与级联检测比较，追问扩散机制单独贡献了什么。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/2767617257
+- title: Focal Loss for Dense Object Detection
+  venue: ICCV
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_ICCV_2017/papers/Lin_Focal_Loss_for_ICCV_2017_paper.pdf
+  paper_info:
+    authors:
+    - Tsung-Yi Lin
+    - Priya Goyal
+    - Ross Girshick
+    - Kaiming He
+    - Piotr Dollár
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/63581984/answer/210718764
+  topic: 与 DSSD 比较时输入尺度和多尺度训练的贡献
+  note: 答主拆分训练方式与图像尺度变化，认为应在相近条件下比较精度，同时肯定论文贡献。
+  locator: 社交线索 · 知乎 · 实验对照 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/219202307
+- title: Focal Loss for Dense Object Detection
+  venue: ICCV
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_ICCV_2017/papers/Lin_Focal_Loss_for_ICCV_2017_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/63581984/answer/211353029
+  topic: 样本重加权能否说明单阶段检测更优
+  note: 答主认为需要区分损失函数的作用与检测架构的差别，建议在两阶段方法上加入相近训练设置作对照。
+  locator: 社交线索 · 知乎 · 研究讨论 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/219202307
+- title: Focal Loss for Dense Object Detection
+  venue: ICCV
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_ICCV_2017/papers/Lin_Focal_Loss_for_ICCV_2017_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/63581984/answer/225874760
+  topic: 损失曲线与类别概率的变化
+  note: 答主报告自己的实验中损失下降较平稳，预测概率也较少接近极值。具体配置未核实。
+  locator: 社交线索 · 知乎 · 补充实验 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/219202307
+- title: 'A Gift From Knowledge Distillation: Fast Optimization, Network Minimization and Transfer Learning'
+  venue: CVPR
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_cvpr_2017/papers/Yim_A_Gift_From_CVPR_2017_paper.pdf
+  paper_info:
+    authors:
+    - Junho Yim
+    - Donggyu Joo
+    - Jihoon Bae
+    - Junmo Kim
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/63942461/answer/366270079
+  topic: 自编 Python 层的蒸馏损失量级
+  note: 答主称按论文实现后输出损失在十的负四次方或以下，询问原因。尚未确定是否与输入或实现有关。
+  locator: 社交线索 · 知乎 · 复现提问 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/222036913
+- title: Mask R-CNN
+  venue: ICCV
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_ICCV_2017/papers/He_Mask_R-CNN_ICCV_2017_paper.pdf
+  paper_info:
+    authors:
+    - Kaiming He
+    - Georgia Gkioxari
+    - Piotr Dollár
+    - Ross Girshick
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/57403701/answer/153060743
+  topic: 锚框、图像尺寸和 RoI 批量的影响
+  note: 答主结合 FPN 的基线设置，追问多处工程改动分别解释了多少分割增益。
+  locator: 社交线索 · 知乎 · 对比设置 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/153060743
+- title: Mask R-CNN
+  venue: ICCV
+  year: 2017
+  paper: https://openaccess.thecvf.com/content_ICCV_2017/papers/He_Mask_R-CNN_ICCV_2017_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/67119841/answer/249407232
+  topic: Cityscapes 上的早期第三方复现
+  note: 答主转述 TuSimple 的 MXNet 版本复现情况。没有据此认定与原实验完全一致。
+  locator: 社交线索 · 知乎 · 复现转述 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/249633327
+- title: 'Deformable ConvNets V2: More Deformable, Better Results'
+  venue: CVPR
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_CVPR_2019/papers/Zhu_Deformable_ConvNets_V2_More_Deformable_Better_Results_CVPR_2019_paper.pdf
+  paper_info:
+    authors:
+    - Xizhou Zhu
+    - Han Hu
+    - Stephen Lin
+    - Jifeng Dai
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/303900394/answer/540956977
+  topic: 表 2 的 Mask R-CNN 基线与训练轮次
+  note: 答主比较不同分辨率和可变形卷积层数下的增益，指出与 Detectron 的基线差距，也转述训练轮次可能不足的解释。
+  locator: 社交线索 · 知乎 · 基线比较 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/542739075
+- title: 'Deformable ConvNets V2: More Deformable, Better Results'
+  venue: CVPR
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_CVPR_2019/papers/Zhu_Deformable_ConvNets_V2_More_Deformable_Better_Results_CVPR_2019_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/303900394/answer/1858950426
+  topic: 替换轻量骨干后是否仍有收益
+  note: 答主询问在 MobileNet 等小模型上改用可变形卷积的效果，未提供负面实验结论。
+  locator: 社交线索 · 知乎 · 适用范围 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/542739075
+- title: 'RepPoints: Point Set Representation for Object Detection'
+  venue: ICCV
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_ICCV_2019/papers/Yang_RepPoints_Point_Set_Representation_for_Object_Detection_ICCV_2019_paper.pdf
+  paper_info:
+    authors:
+    - Ze Yang
+    - Shaohui Liu
+    - Han Hu
+    - Liwei Wang
+    - Stephen Lin
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/322372759/answer/829724795
+  topic: 分类梯度减弱后，点集学到哪些位置
+  note: 答主按实现讨论分类损失传回初始点偏移量的梯度缩放，追问偏移主要靠回归监督时，点集能否保留分类语义。
+  locator: 社交线索 · 知乎 · 代码讨论 · 据知乎英文页同问题回答整理
+  links:
+  - label: 知乎同问题回答页
+    url: https://www.zhihu.com/en/answer/690298939
+- title: 'RepPoints: Point Set Representation for Object Detection'
+  venue: ICCV
+  year: 2019
+  paper: https://openaccess.thecvf.com/content_ICCV_2019/papers/Yang_RepPoints_Point_Set_Representation_for_Object_Detection_ICCV_2019_paper.pdf
+  source: 知乎 · 公开回答
+  url: https://www.zhihu.com/question/322372759/answer/690298939
+  topic: 点集表示与可变形卷积的关系
+  note: 答主把方法理解为可变形卷积的改进，讨论内容与位置解耦对目标表示的作用。
+  locator: 社交线索 · 知乎 · 不同解释 · 据知乎英文页整理
+  links:
+  - label: 知乎英文页
+    url: https://www.zhihu.com/en/answer/690298939

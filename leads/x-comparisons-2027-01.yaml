@@ -1,0 +1,259 @@
+defaults:
+  recorded_at: '2027-01-01T03:43:19-08:00'
+papers:
+- title: 'nGPT: Normalized Transformer with Representation Learning on the Hypersphere'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/b7c12689a89e98a61bcaa65285a41b7c-Abstract-Conference.html
+  paper_info:
+    authors:
+    - Ilya Loshchilov
+    - Cheng-Ping Hsieh
+    - Simeng Sun
+    - Boris Ginsburg
+  source: X · @jxmnop
+  url: https://x.com/jxmnop/status/1858627599981048211
+  topic: 训练加速倍数与 GPT 基线
+  note: 帖子质疑复现时所用的 GPT 基线。项目贡献者确认公开重写版有误且已修正，称内部实验代码没有该错误，并说明参数精度也会影响比较。
+  locator: 社交线索 · X帖 · 复现讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-11-19-ainews-perplexity-starts-shopping-for-you/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-11-19-ainews-perplexity-starts-shopping-for-you.md?plain=1#L118
+  - &id001
+    label: 项目贡献者回应与修正范围
+    url: https://github.com/NVIDIA/ngpt/issues/1#issuecomment-2484596258
+  - &id002
+    label: 读者后续实验
+    url: https://github.com/NVIDIA/ngpt/issues/1#issuecomment-2527802489
+- title: 'nGPT: Normalized Transformer with Representation Learning on the Hypersphere'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/b7c12689a89e98a61bcaa65285a41b7c-Abstract-Conference.html
+  source: X · @jxmnop
+  url: https://x.com/jxmnop/status/1858895357209403510
+  topic: 残差支路是否误用了归一化后的输入
+  note: 发帖者具体指出公开 GPT 实现的残差路径。项目贡献者将问题限定在公开重写版，附修复说明。
+  locator: 社交线索 · X帖 · 代码讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-11-20-ainews-deepseek-r1-claims-to-beat-o1-preview-and-will-be-open-sourced/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-11-20-ainews-deepseek-r1-claims-to-beat-o1-preview-and-will-be-open-sourced.md?plain=1#L1748
+  - *id001
+  - *id002
+- title: 'nGPT: Normalized Transformer with Representation Learning on the Hypersphere'
+  venue: ICLR
+  year: 2025
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/b7c12689a89e98a61bcaa65285a41b7c-Abstract-Conference.html
+  source: X · @NousResearch
+  url: https://x.com/NousResearch/status/1898073676433551630
+  topic: 第三方实现能否复现训练加速
+  note: Nous Research 报告其开源实现观察到更快学习。尚未核对其数据、参数精度和比较口径能否支持全部倍数。
+  locator: 社交线索 · X帖 · 后续复现 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-03-10-ainews-not-much-happened-today/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-03-10-ainews-not-much-happened-today.md?plain=1#L2440
+  - *id001
+  - *id002
+- title: 'TruthfulQA: Measuring How Models Mimic Human Falsehoods'
+  venue: ACL
+  year: 2022
+  paper: https://aclanthology.org/2022.acl-long.229/
+  paper_info:
+    authors:
+    - Stephanie Lin
+    - Jacob Hilton
+    - Owain Evans
+  source: X · @Turn_Trout
+  url: https://x.com/Turn_Trout/status/1879710659904254081
+  topic: 隐藏问题，只看备选答案能得多少分
+  note: 发帖者报告简单规则在选择题上可取得约 79% 的准确率。附方法说明，区分规则分析与独立测试成绩，结论不涉及开放式生成部分。
+  locator: 社交线索 · X帖 · 实验对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-01-15-ainews-titans-learning-to-memorize-at-test-time/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-01-15-ainews-titans-learning-to-memorize-at-test-time.md?plain=1#L2025
+  - label: 方法和限制
+    url: https://turntrout.com/truthfulqa
+- title: 'TruthfulQA: Measuring How Models Mimic Human Falsehoods'
+  venue: ACL
+  year: 2022
+  paper: https://aclanthology.org/2022.acl-long.229/
+  source: X · @maximelabonne
+  url: https://x.com/maximelabonne/status/1746317053143773628
+  topic: TruthfulQA 分数对其他评测表现的预测力
+  note: 发帖者转述跨基准比较，对 TruthfulQA 和 HellaSwag 的预测能力持保留意见，具体模型和比较目标待核。
+  locator: 社交线索 · X帖 · 评测讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-07-12-ainews-we-solved-hallucinations/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-07-12-ainews-we-solved-hallucinations.md?plain=1#L1749
+- title: 'GPQA: A Graduate-Level Google-Proof Q&A Benchmark'
+  venue: COLM
+  year: 2024
+  paper: https://openreview.net/forum?id=Ti67584b98
+  paper_info:
+    authors:
+    - David Rein
+    - Betty Li Hou
+    - Asa Cooper Stickland
+    - Jackson Petty
+    - Richard Yuanzhe Pang
+    - Julien Dirani
+    - Julian Michael
+    - Samuel R. Bowman
+  source: X · @eliebakouch
+  url: https://x.com/eliebakouch/status/2077425801633427919
+  topic: Soofi S 的训练材料是否包含 GPQA Diamond 近似题
+  note: 发帖者称在某次下游训练材料中发现改写题。这是关于该次训练与评测的说法，未核验数据或影响，也不代表 GPQA 原始数据有误。
+  locator: 社交线索 · X帖 · 数据问题 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-07-15-thinky-inkling/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-07-15-thinky-inkling.md?plain=1#L238
+  - label: 同一发帖人跟进
+    url: https://x.com/eliebakouch/status/2077428860639973471
+  - label: 对照建议
+    url: https://x.com/JJitsev/status/2077395737109725271
+- title: 'GPQA: A Graduate-Level Google-Proof Q&A Benchmark'
+  venue: COLM
+  year: 2024
+  paper: https://openreview.net/forum?id=Ti67584b98
+  source: X · @eliebakouch
+  url: https://x.com/eliebakouch/status/2077428860639973471
+  topic: 近似题的覆盖和重复次数
+  note: 同一发帖者进一步说明其对改写题覆盖和重复频次的估计，附前帖和相关对照建议。未独立核实。
+  locator: 社交线索 · X帖 · 跟进讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-07-15-thinky-inkling/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-07-15-thinky-inkling.md?plain=1#L238
+  - label: 此前的讨论
+    url: https://x.com/eliebakouch/status/2077425801633427919
+  - label: 对照建议
+    url: https://x.com/JJitsev/status/2077395737109725271
+- title: 'GPQA: A Graduate-Level Google-Proof Q&A Benchmark'
+  venue: COLM
+  year: 2024
+  paper: https://openreview.net/forum?id=Ti67584b98
+  source: X · @ArtificialAnlys
+  url: https://x.com/ArtificialAnlys/status/1909624239747182989
+  topic: Llama 4 的 GPQA Diamond 与 MMLU-Pro 分数复测
+  note: Artificial Analysis 报告重测结果接近发布方给出的数字。记录的是下游评测，原始任务和计分版本待核。
+  locator: 社交线索 · X帖 · 复现对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/25-04-09-ainews-googles-agent2agent-protocol-a2a/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/25-04-09-ainews-googles-agent2agent-protocol-a2a.md?plain=1#L127
+- title: 'MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI'
+  venue: CVPR
+  year: 2024
+  paper: https://cvpr.thecvf.com/virtual/2024/poster/31040
+  paper_info:
+    authors:
+    - Xiang Yue
+    - Yuansheng Ni
+    - Kai Zhang
+    - Tianyu Zheng
+    - Ruoqi Liu
+    - Ge Zhang
+    - Samuel Stevens
+    - Dongfu Jiang
+    - Weiming Ren
+    - Yuxuan Sun
+    - Cong Wei
+    - Botao Yu
+    - Ruibin Yuan
+    - Renliang Sun
+    - Ming Yin
+    - Boyuan Zheng
+    - Zhenzhu Yang
+    - Yibo Liu
+    - Wenhao Huang
+    - Huan Sun
+    - Yu Su
+    - Wenhu Chen
+  source: X · @RekaAILabs
+  url: https://x.com/RekaAILabs/status/1785731738326741103
+  topic: 多选题对多模态对话质量的代表性
+  note: 索引在介绍 VibeEval 时提到对 MMMU 等多选评测的局限性讨论，属于测量目标之争。
+  locator: 社交线索 · X帖 · 评测范围 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-05-02-ainews-evals-the-next-generation/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-05-02-ainews-evals-the-next-generation.md?plain=1#L64
+- title: 'LoRA: Low-Rank Adaptation of Large Language Models'
+  venue: ICLR
+  year: 2022
+  paper: https://iclr.cc/virtual/2022/poster/6319
+  source: X · @_lewtun
+  url: https://x.com/_lewtun/status/1840804557800292843
+  topic: 更换聊天模板后需要训练哪些层
+  note: 帖子讨论更换聊天模板时嵌入层和语言模型输出头的训练设置，涉及后续模型微调，不能直接推及原始实验。
+  locator: 社交线索 · X帖 · 实现条件 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-10-01-ainews-openai-realtime-api-and-other-dev-day-goodies/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-10-01-ainews-openai-realtime-api-and-other-dev-day-goodies.md?plain=1#L131
+- title: 'Direct Preference Optimization: Your Language Model is Secretly a Reward Model'
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html
+  source: X · @_philschmid
+  url: https://x.com/_philschmid/status/1790747448807215428
+  topic: 迭代式在线 DPO 与离线训练的差异
+  note: 发帖者转介一组在线与离线偏好优化实验并附训练材料。数据收集方式会随训练策略改变。
+  locator: 社交线索 · X帖 · 实验对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-05-15-ainews-not-much-happened-today/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-05-15-ainews-not-much-happened-today.md?plain=1#L96
+- title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+  venue: NeurIPS
+  year: 2023
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html
+  source: X · @reach_vb
+  url: https://x.com/reach_vb/status/1846484958342168953
+  topic: Nemotron 的 MT-Bench 分数差异
+  note: 索引把这条帖文列为社区讨论相关分数的入口，未确认评分器、提示和版本是否一致。
+  locator: 社交线索 · X帖 · 评分讨论 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/24-10-16-ainews-did-nvidias-nemotron-70b-train-on-test/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/frozen-issues/24-10-16-ainews-did-nvidias-nemotron-70b-train-on-test.md?plain=1#L259
+- title: 'The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models'
+  venue: ICML
+  year: 2025
+  paper: https://icml.cc/virtual/2025/poster/46593
+  paper_info:
+    authors:
+    - Shishir G Patil
+    - Huanzhi Mao
+    - Fanjia Yan
+    - Charlie Cheng-Jie Ji
+    - Vishnu Suresh
+    - Ion Stoica
+    - Joseph E. Gonzalez
+  source: X · @dair_ai
+  url: https://x.com/dair_ai/status/2104597506835530112
+  topic: 只训练关键工具调用后，缺失函数任务的变化
+  note: 帖子转述后续训练方法在 BFCL v4 子任务上的增益，需区分具体子任务与完整榜单。
+  locator: 社交线索 · X帖 · 评测对照 · 据 AINews 公开索引整理
+  links:
+  - label: AINews 帖文索引
+    url: https://news.smol.ai/issues/26-09-28-sonnet-55/
+  - label: AINews 索引存档
+    url: https://github.com/smol-ai/ainews-web-2025/blob/6b8eb752e01c719325c6c08d4661c1424b82ad25/src/content/issues/26-09-28-sonnet-55.md?plain=1#L241
