@@ -2,3 +2,7 @@
   role: report
   label: Ferrari Dacrema 等 §4.6
   url: https://arxiv.org/pdf/1911.07698#page=13
+- id: byline
+  role: publication
+  label: IJCAI · 公开署名 / Byline
+  url: https://www.ijcai.org/proceedings/2018/510

@@ -10,6 +10,14 @@ acceptance:
   url: https://www.ijcai.org/proceedings/2018/510
   label: IJCAI 2018 论文集
 kind: 各指标分别取测试峰值
+authors:
+- Shuai Zhang
+- Lina Yao
+- Aixin Sun
+- Sen Wang
+- Guodong Long
+- Manqing Dong
+authors_source: byline
 finding: 复核指出不同指标可从不同训练轮次取测试峰值。四个常用数据集上有三个被多种基线稳定超过。
 limit: 研究者与原作者沟通过，原报告与复测差异仍未完全解释。
 disciplines:
