@@ -14,3 +14,7 @@
   role: context
   label: 复核日志
   url: https://huggingface.co/spaces/stresearch-dev/63430
+- id: byline
+  role: publication
+  label: arXiv · 公开署名 / Byline
+  url: https://arxiv.org/abs/2606.04032v3

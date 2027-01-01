@@ -9,6 +9,11 @@ acceptance:
   url: https://icml.cc/virtual/2026/poster/63430
   label: ICML 2026 · 海报 63430
 kind: 填充词元进入困惑度
+authors:
+- Ali Kayyam
+- Anusha Madan Gopal
+- M Anthony Lewis
+authors_source: byline
 finding: 数据加载器用结束词元补齐序列，再把输入直接复制为标签。损失函数只忽略 −100，补齐位置因而也进入困惑度。复核方估算约三分之二的位置是填充。
 limit: 小模型实验复现了稀释效应。主办方估算原文的 3.1% 相对代价在剔除填充后约为 9.4%，这不是对原规模模型的完整重训结果。
 disciplines:
