@@ -1,0 +1,739 @@
+papers:
+- title: 'Macrocosm: Social Media Persona Linking for Open Source Intelligence Applications'
+  venue: EMNLP
+  year: 2019
+  paper: https://aclanthology.org/D19-1000.pdf#page=54
+  url: https://github.com/acl-org/acl-anthology/pull/621
+  source: ACL Anthology · 维护记录
+  topic: 录用后撤回
+  locator: D19-1479 · 第 4725–4733 页 · 2019-11-05 移除目录条目
+  note: EMNLP-IJCNLP 主会原目录列出该文。ACL Anthology 维护者说明论文在出版前已撤回，投稿系统未标记，后从论文集删除。未说明撤回原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Graham Horwood
+    - Ning Yu
+    - Thomas Boggs
+    - Changjiang Yang
+    - Chad Holvenstot
+    as_of: '2027-01-01'
+    publication: 录用后撤回。
+  links:
+  - label: 原目录条目及移除记录
+    url: https://github.com/acl-org/acl-anthology/pull/621/files
+  publication_status: withdrawn
+- title: 'H2KGAT: Hierarchical Hyperbolic Knowledge Graph Attention Network'
+  venue: EMNLP
+  year: 2020
+  paper: https://aclanthology.org/2020.emnlp-main.0v1.pdf#page=58
+  url: https://github.com/acl-org/acl-anthology/pull/1077
+  source: ACL Anthology · 维护记录
+  topic: 录用后撤回
+  locator: 2020.emnlp-main.401 · 第 4952–4962 页 · 2020-11-19 移除目录条目
+  note: 主会原目录列出该文。ACL Anthology 维护者说明论文在会议前已撤回，未在会上报告，随后从论文集移除。未说明撤回原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Shen Wang
+    - Xiaokai Wei
+    - Cicero Nogueira dos Santos
+    - Zhiguo Wang
+    - Ramesh Nallapati
+    - Andrew Arnold
+    - Bing Xiang
+    - Philip S. Yu
+    as_of: '2027-01-01'
+    publication: 录用后撤回。
+  links:
+  - label: 原目录条目及移除记录
+    url: https://github.com/acl-org/acl-anthology/pull/1077/files
+  publication_status: withdrawn
+- title: 'EZ-STANCE: A Large Dataset for Zero-Shot Stance Detection'
+  venue: EMNLP Findings
+  year: 2023
+  paper: https://dblp.org/rec/conf/emnlp/ZhaoC23
+  url: https://github.com/acl-org/acl-anthology/pull/3077
+  source: ACL Anthology · 维护记录
+  topic: 论文集误收后移除
+  locator: 2023.findings-emnlp.64 · 第 897–911 页 · 2024-02-08 移除目录条目
+  note: ACL Anthology 将原 Findings 条目标为误收并移除。维护记录未说明原因，也未指称研究存在问题。两位作者在 ACL 2024 发表的近题论文另有独立记录。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Chenye Zhao
+    - Cornelia Caragea
+    as_of: '2027-01-01'
+    publication: 论文集误收后移除。
+  links:
+  - label: 原目录条目及移除记录
+    url: https://github.com/acl-org/acl-anthology/pull/3077/files
+  - label: ACL 2024 独立记录
+    url: https://aclanthology.org/2024.acl-long.838/
+- title: 'TPG-INR: Target Prior-Guided Implicit 3D CT Reconstruction for Enhanced Sparse-view Imaging'
+  venue: ICCV
+  year: 2025
+  paper: https://dblp.org/rec/conf/iccv/CaoTT25
+  url: https://arxiv.org/abs/2511.18806v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: ICCV 2025 · 2025-12-17 · v2
+  note: 作者在 arXiv v2 表示撤回预印本，以便重新整理研究方案。CVF 仍提供 ICCV 会议版，未确认会议撤稿。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Qinglei Cao
+    - Ziyao Tang
+    - Xiaoqin Tang
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: CVF 会议论文
+    url: https://www.openaccess.thecvf.com/content/ICCV2025/papers/Cao_TPG-INR_Target_Prior-Guided_Implicit_3D_CT_Reconstruction_for_Enhanced_Sparse-view_ICCV_2025_paper.pdf
+- title: 'Otter Weather: Skillful and Computationally Efficient Medium-Range Weather Forecasting'
+  venue: NeurIPS
+  year: 2026
+  paper: https://neurips.cc/virtual/2026/poster/148663
+  url: https://arxiv.org/abs/2606.26421v2
+  source: arXiv · 版本记录
+  topic: 同题预印本已撤回
+  locator: NeurIPS 2026 · 2026-11-03 · v2
+  note: arXiv 管理员在 v2 说明该预印本因未达到平台研究内容质量标准被撤下。NeurIPS 仍列有同题论文，未确认会议撤稿。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Cristiana Diaconu
+    - Jonas Scholz
+    - Aliaksandra Shysheya
+    - Stratis Markou
+    - Payel Mukhopadhyay
+    - Miles Cranmer
+    - Richard E. Turner
+    as_of: '2027-01-01'
+    publication: 同题预印本已撤回。
+  links:
+  - label: OpenReview 会议记录
+    url: https://openreview.net/forum?id=w4fZFKKSwS
+- title: Cross-Border Telehealth Use Cases Update
+  venue: MIE
+  year: 2025
+  paper: https://doi.org/10.3233/SHTI250460
+  url: https://journals.sagepub.com/doi/full/10.3233/SHTI250460
+  source: SHTI · 出版记录
+  topic: 出版方标注撤稿
+  locator: MIE 2025 · SHTI250460
+  note: 论文集题名标明撤稿。出版说明称通讯作者和项目资助方要求撤回，未指称研究不端。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Emiliano López
+    - María del Carmen Quispe Uznayo
+    - Federico Rolon
+    - Martín M. Díaz Maffini
+    - Sofía Olaviaga
+    - Cintia Aldana Cejas
+    - Daniel A. Rizzato Lede
+    - Adolfo Rubinstein
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.3233/SHTI250460
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/mie/X25
+  publication_status: retracted
+- title: Development of a Digital Food Atlas for Portion Size Estimation in Dietary Surveys
+  venue: MedInfo
+  year: 2025
+  paper: https://doi.org/10.3233/SHTI251368
+  url: https://pubmed.ncbi.nlm.nih.gov/40776385/
+  source: SHTI · 出版记录
+  topic: 出版方标注撤稿
+  locator: MedInfo 2025 · SHTI251368
+  note: 论文集题名标明撤稿。撤稿说明称依据政府指令撤回，未指称研究不端。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Shih-Wun Huang
+    - Chen-Yi Liu
+    - Jia-Shuo Li
+    - Hsiu-An Lee
+    - Chien-Yeh Hsu
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.3233/SHTI251368
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/medinfo/HuangLLLH25
+  publication_status: retracted
+- title: Autism Spectrum Disorder Classification via Local and Global Feature Representation of Facial Image
+  venue: SMC
+  year: 2023
+  paper: https://doi.org/10.1109/SMC53992.2023.10394092
+  url: https://api.crossref.org/works/10.1109/SMC53992.2023.10394092
+  source: IEEE · 出版记录
+  topic: 出版方标注撤稿
+  locator: SMC 2023 · 第 1892–1897 页
+  note: IEEE 登记的原文题名标有“Retracted”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Md. Nadim Mahamood
+    - Md. Zasim Uddin
+    - Md. Arif Shahriar
+    - Fady Alnajjar
+    - Md Atiqur Rahman Ahad
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: IEEE Xplore 记录
+    url: https://ieeexplore.ieee.org/document/10394092
+  publication_status: retracted
+- title: Person Re-identification Based on Transform Algorithm
+  venue: ICIC
+  year: 2022
+  paper: https://doi.org/10.1007/978-3-031-13870-6_24
+  url: https://api.crossref.org/works/10.1007/978-3-031-13870-6_24
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: ICIC 2022 · 第 292–305 页
+  note: Springer 登记的原文题名标有“RETRACTED CHAPTER”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Lei Xie
+    - Chao Wang
+    - Xiaoyong Yu
+    - Aihua Zheng
+    - Guolong Chen
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/icic/XieWYZC22
+  publication_status: retracted
+- title: 'ODNASSD: An End-to-end Object Detection Neural Architecture Search Space Design'
+  venue: ITSC
+  year: 2021
+  paper: https://doi.org/10.1109/ITSC48978.2021.9565112
+  url: https://api.crossref.org/works/10.1109/ITSC48978.2021.9565112
+  source: IEEE · 出版记录
+  topic: 出版方标注撤稿
+  locator: ITSC 2021 · 第 3075–3080 页
+  note: IEEE 登记的原文题名标有“Notice of Retraction”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Qi Kong
+    - Xin Xu
+    - Liangliang Zhang
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: IEEE Xplore 记录
+    url: https://ieeexplore.ieee.org/document/9565112
+  publication_status: retracted
+- title: Using Deep Learning To Assign Rheumatoid Arthritis Scores
+  venue: IRI
+  year: 2020
+  paper: https://doi.org/10.1109/IRI49571.2020.00065
+  url: https://api.crossref.org/works/10.1109/IRI49571.2020.00065
+  source: IEEE · 出版记录
+  topic: 出版方标注撤稿
+  locator: IRI 2020 · 第 399–402 页
+  note: IEEE 登记的原文题名标有“Notice of Retraction”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Son Do Hai Dang
+    - Leigh Allison
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: IEEE Xplore 记录
+    url: https://ieeexplore.ieee.org/document/9191665/
+  publication_status: retracted
+- title: Encouraging the Recycling Process of Urban Waste by Means of Game Theory Techniques Using a Multi-agent Architecture
+  venue: IBERAMIA
+  year: 2018
+  paper: https://doi.org/10.1007/978-3-030-03928-8_10
+  url: https://link.springer.com/chapter/10.1007/978-3-030-03928-8_42
+  source: Springer · 论文集
+  topic: 论文集章节撤稿
+  locator: IBERAMIA 2018 · 第 120–131 页
+  note: Springer 将原章节标为撤稿，另有独立撤稿说明。说明收录年份为 2024 年。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Alfonso González-Briones
+    - Pablo Chamoso
+    - Sara Rodríguez
+    - Angélica González-Arrieta
+    - Juan M. Corchado
+    as_of: '2027-01-01'
+    publication: 论文集章节撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-030-03928-8_10
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/iberamia/Gonzalez-Briones18
+  publication_status: retracted
+- title: 'Design for Meaningful Materials Experience: A Case Study About Designing Materials with Rice and Sea-Salt'
+  venue: HCII · Cross-Cultural Design
+  year: 2017
+  paper: https://doi.org/10.1007/978-3-319-57931-3_21
+  url: https://link.springer.com/chapter/10.1007/978-3-319-57931-3_61
+  source: Springer · 论文集
+  topic: 论文集章节撤稿
+  locator: HCII · Cross-Cultural Design 2017 · 第 258–268 页
+  note: 收录于 HCI International 旗下 Cross-Cultural Design 分卷。Springer 将原章节标为撤稿，另有独立撤稿说明。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Liang Yin
+    - Ziyu Zhou
+    - Hang Cheng
+    as_of: '2027-01-01'
+    publication: 论文集章节撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-319-57931-3_21
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/hci/YinZC17
+  publication_status: retracted
+- title: The Summary of Underwater Gliders Control Strategies
+  venue: ICIRA
+  year: 2017
+  paper: https://doi.org/10.1007/978-3-319-65289-4_75
+  url: https://link.springer.com/chapter/10.1007/978-3-319-65289-4_81
+  source: Springer · 论文集
+  topic: 论文集章节撤稿
+  locator: ICIRA 2017 · 第 813–824 页
+  note: Springer 将原章节标为撤稿，另有独立撤稿说明。说明收录年份为 2018 年。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Yuhai Liu
+    - Xin Luan
+    - Dalei Song
+    - Zhiqiang Su
+    as_of: '2027-01-01'
+    publication: 论文集章节撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-319-65289-4_75
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/icira/LiuLSS17a
+  publication_status: retracted
+- title: Does Refactoring of Test Smells Induce Fixing Flaky Tests?
+  venue: ICSME
+  year: 2017
+  paper: https://doi.org/10.1109/ICSME.2017.12
+  url: https://api.crossref.org/works/10.1109/ICSME.2017.12
+  source: IEEE · 出版记录
+  topic: 出版方标注撤稿
+  locator: ICSME 2017 · 第 1–12 页
+  note: IEEE 登记的原文题名标有“Notice of Retraction”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Fabio Palomba
+    - Andy Zaidman
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/icsm/PalombaZ17
+  publication_status: retracted
+- title: A Novel Voting Mathematical Rule Classification for Image Recognition
+  venue: ICCSA
+  year: 2016
+  paper: https://doi.org/10.1007/978-3-319-42092-9_20
+  url: https://link.springer.com/chapter/10.1007/978-3-319-42092-9_48
+  source: Springer · 论文集
+  topic: 论文集章节撤稿
+  locator: ICCSA 2016 · 第 257–270 页
+  note: 收录于 ICCSA 论文集，未区分具体分会场。Springer 将原章节标为撤稿，另有独立撤稿说明。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Sadrollah Abbasi
+    - Afshin Shahriari
+    - Yaser Nemati
+    as_of: '2027-01-01'
+    publication: 论文集章节撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-319-42092-9_20
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/iccsa/AbbasiSN16
+  publication_status: retracted
+- title: Clustering of Wikipedia Texts Based on Keywords
+  venue: ICCSA
+  year: 2016
+  paper: https://doi.org/10.1007/978-3-319-42092-9_39
+  url: https://api.crossref.org/works/10.1007/978-3-319-42092-9_39
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: ICCSA 2016 · 第 513–529 页
+  note: 收录于 ICCSA 论文集，未区分具体分会场。Springer 登记的原文题名标有“Retracted”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Jalalaldin Gharibi Karyak
+    - Fardin Yazdanpanah Sisakht
+    - Sadrollah Abbasi
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/iccsa/KaryakSA16
+  publication_status: retracted
+- title: A Situation-Aware Method Based on Ontology Analysis of the Semantic Social Network
+  venue: KSEM
+  year: 2015
+  paper: https://doi.org/10.1007/978-3-319-25159-2_9
+  url: https://link.springer.com/chapter/10.1007/978-3-319-25159-2_80
+  source: Springer · 论文集
+  topic: 论文集章节撤稿
+  locator: KSEM 2015 · 第 102–114 页
+  note: Springer 将原章节标为撤稿，另有独立撤稿说明。说明收录年份为 2019 年。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Wenbin Hu
+    - Huan Wang
+    as_of: '2027-01-01'
+    publication: 论文集章节撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-319-25159-2_9
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/ksem/HuW15
+  publication_status: retracted
+- title: 'ReFlexLab: Designing Transitive Wearable Technologies towards Poetic Aesthetics'
+  venue: HCII · DUXU
+  year: 2014
+  paper: https://doi.org/10.1007/978-3-319-07635-5_69
+  url: https://api.crossref.org/works/10.1007/978-3-319-07635-5_69
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: HCII · DUXU 2014 · 第 731–738 页
+  note: 收录于 HCI International 旗下 DUXU 分卷。Springer 登记的原文题名标有“Retracted Chapter”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Clemens Winkler
+    - Soomi Park
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/hci/WinklerP14
+  publication_status: retracted
+- title: Explicit Untainting to Reduce Shadow Memory Usage in Dynamic Taint Analysis
+  venue: ICCSA
+  year: 2014
+  paper: https://doi.org/10.1007/978-3-319-09156-3_13
+  url: https://link.springer.com/chapter/10.1007/978-3-319-09156-3_56
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: ICCSA 2014 · 第 175–184 页
+  note: 收录于 ICCSA 论文集，未区分具体分会场。Springer 已将原章题名标为撤稿。关联说明以 Erratum 为题，状态依据原章的撤稿标记。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Young Hyun Choi
+    - Min-Woo Park
+    - Jung-Ho Eom
+    - Tai-Myoung Chung
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-319-09156-3_13
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/iccsa/ChoiPEC14
+  publication_status: retracted
+- title: Digital pheromone based patrolling algorithm in wireless sensor and actuator networks
+  venue: CCNC
+  year: 2013
+  paper: https://doi.org/10.1109/CCNC.2013.6488489
+  url: https://api.crossref.org/works/10.1109/CCNC.2013.6488489
+  source: IEEE · 出版记录
+  topic: 出版方标注撤稿
+  locator: CCNC 2013 · 第 496–501 页
+  note: IEEE 登记的原文题名标有“Notice of Retraction”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Yanping Zhang
+    - Yang Xiao
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/ccnc/ZhangX13
+  publication_status: retracted
+- title: Group size studies for collaborated sensors/robots
+  venue: CCNC
+  year: 2013
+  paper: https://doi.org/10.1109/CCNC.2013.6488490
+  url: https://api.crossref.org/works/10.1109/CCNC.2013.6488490
+  source: IEEE · 出版记录
+  topic: 出版方标注撤稿
+  locator: CCNC 2013 · 第 502–507 页
+  note: IEEE 登记的原文题名标有“Notice of Retraction”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Bo Fu
+    - Yang Xiao
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/ccnc/FuX13
+  publication_status: retracted
+- title: A New Approach for Animating 3D Signing Avatars
+  venue: ICCSA
+  year: 2013
+  paper: https://doi.org/10.1007/978-3-642-39637-3_54
+  url: https://link.springer.com/chapter/10.1007/978-3-642-39637-3_57
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: ICCSA 2013 · 第 683–696 页
+  note: 收录于 ICCSA 论文集，未区分具体分会场。Springer 已将原章题名标为撤稿。关联说明以 Erratum 为题，状态依据原章的撤稿标记。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Nour Ben Yahia
+    - Mohamed Jemni
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-642-39637-3_54
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/iccsa/YahiaJ13
+  publication_status: retracted
+- title: 'Q-Accountable: A overhead-based quantifiable accountability in wireless networks'
+  venue: CCNC
+  year: 2012
+  paper: https://doi.org/10.1109/CCNC.2012.6181073
+  url: https://api.crossref.org/works/10.1109/CCNC.2012.6181073
+  source: IEEE · 出版记录
+  topic: 出版方标注撤稿
+  locator: CCNC 2012 · 第 138–142 页
+  note: IEEE 登记的原文题名标有“Notice of Retraction”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Bo Fu
+    - Yang Xiao
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/ccnc/FuX12
+  publication_status: retracted
+- title: Quantum Quasi-Cyclic Low-Density Parity-Check Codes
+  venue: ICIC
+  year: 2009
+  paper: https://doi.org/10.1007/978-3-642-04070-2_3
+  url: https://link.springer.com/chapter/10.1007/978-3-642-04070-2_119
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: ICIC 2009 · 第 18–27 页
+  note: Springer 已将原章题名标为撤稿。关联说明以 Erratum 为题，状态依据原章的撤稿标记。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Dazu Huang
+    - Zhigang Chen
+    - Xin Li
+    - Ying Guo
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-642-04070-2_3
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/icic/HuangCLG09
+  publication_status: retracted
+- title: Using Bayesian Network and AIS to Perform Feature Subset Selection
+  venue: ICIC
+  year: 2009
+  paper: https://doi.org/10.1007/978-3-642-04020-7_61
+  url: https://link.springer.com/chapter/10.1007/978-3-642-04020-7_119
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: ICIC 2009 · 第 573–580 页
+  note: Springer 已将原章题名标为撤稿。关联说明以 Erratum 为题，状态依据原章的撤稿标记。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Boyun Zhang
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-642-04020-7_61
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/icic/Zhang09b
+  publication_status: retracted
+- title: Stochastic event capture using single robot moving along a certain track
+  venue: MSN
+  year: 2009
+  paper: https://doi.org/10.1109/MSN.2009.40
+  url: https://api.crossref.org/works/10.1109/MSN.2009.40
+  source: IEEE · 出版记录
+  topic: 出版方标注撤稿
+  locator: MSN 2009 · 第 472–479 页
+  note: IEEE 登记的原文题名标有“Notice of Retraction”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Xiannuan Liang
+    - Yang Xiao
+    - Nanxiang Li
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/msn/LiangXL09
+  publication_status: retracted
+- title: Upper bound on network utilization under fair-access in multi-hop wireless grid sensor networks with 3-4 rows
+  venue: MSN
+  year: 2009
+  paper: https://doi.org/10.1109/MSN.2009.50
+  url: https://api.crossref.org/works/10.1109/MSN.2009.50
+  source: IEEE · 出版记录
+  topic: 出版方标注撤稿
+  locator: MSN 2009 · 第 244–251 页
+  note: IEEE 登记的原文题名标有“Notice of Retraction”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Miao Peng
+    - Yang Xiao
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/msn/PengX09
+  publication_status: retracted
+- title: Formation Control of Multiple Mobile Robots Systems
+  venue: ICIRA
+  year: 2008
+  paper: https://doi.org/10.1007/978-3-540-88513-9_9
+  url: https://link.springer.com/chapter/10.1007/978-3-540-88513-9_135
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: ICIRA 2008 · 第 75–82 页
+  note: Springer 已将原章题名标为撤稿。关联说明以 Erratum 为题，状态依据原章的撤稿标记。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Zhanfeng Li
+    - Youliang Ma
+    - Tong Ren
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-540-88513-9_9
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/icira/LiMR08
+  publication_status: retracted
+- title: Self-collision Detection for Rigid Non-convex Multi-link Model
+  venue: ICIRA
+  year: 2008
+  paper: https://doi.org/10.1007/978-3-540-88518-4_11
+  url: https://api.crossref.org/works/10.1007/978-3-540-88518-4_11
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: ICIRA 2008 · 第 91–100 页
+  note: Springer 登记的原文题名标有“Retracted Article”。未据此判断撤稿原因。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Shujuan Peng
+    - Yuanxiang Li
+    - Hui Zeng
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/icira/PengLZ08
+  publication_status: retracted
+- title: How Investigative Data Mining Can Help Intelligence Agencies to Discover Dependence of Nodes in Terrorist Networks
+  venue: ADMA
+  year: 2007
+  paper: https://doi.org/10.1007/978-3-540-73871-8_40
+  url: https://link.springer.com/chapter/10.1007/978-3-540-73871-8_61
+  source: Springer · 论文集
+  topic: 论文集章节撤稿
+  locator: ADMA 2007 · 第 430–441 页
+  note: Springer 将原章节标为撤稿，另有独立撤稿说明。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Nasrullah Memon
+    - David L. Hicks
+    - Henrik Legind Larsen
+    as_of: '2027-01-01'
+    publication: 论文集章节撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/978-3-540-73871-8_40
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/adma/MemonHL07
+  publication_status: retracted
+- title: Structural Analysis and Mathematical Methods for Destabilizing Terrorist Networks Using Investigative Data Mining
+  venue: ADMA
+  year: 2006
+  paper: https://doi.org/10.1007/11811305_113
+  url: https://link.springer.com/chapter/10.1007/11811305_120
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: ADMA 2006 · 第 1037–1048 页
+  note: Springer 已将原章题名标为撤稿。关联说明以 Erratum 为题，状态依据原章的撤稿标记。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Nasrullah Memon
+    - Henrik Legind Larsen
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/11811305_113
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/adma/MemonL06
+  publication_status: retracted
+- title: Human-Machine Collaborative Systems for Microsurgical Applications
+  venue: ISRR
+  year: 2003
+  paper: https://doi.org/10.1007/11008941_18
+  url: https://link.springer.com/chapter/10.1007/11008941_64
+  source: Springer · 论文集
+  topic: 出版方标注撤稿
+  locator: ISRR 2003 · 第 162–171 页
+  note: ISRR 2003 论文集于 2005 年出版。Springer 已将原章题名标为撤稿。关联说明以 Erratum 为题，状态依据原章的撤稿标记。
+  recorded_at: '2027-01-01T06:47:07-08:00'
+  paper_info:
+    authors:
+    - Danica Kragic
+    - Panadda Marayong
+    - Ming Li
+    - Allison M. Okamura
+    - Gregory D. Hager
+    as_of: '2027-01-01'
+    publication: 出版方标注撤稿。
+  links:
+  - label: 原文出版元数据
+    url: https://api.crossref.org/works/10.1007/11008941_18
+  - label: DBLP 题录
+    url: https://dblp.org/rec/conf/isrr/KragicMLOH03
+  publication_status: retracted
