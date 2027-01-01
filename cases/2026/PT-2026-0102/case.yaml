@@ -9,6 +9,15 @@ acceptance:
   url: https://icml.cc/virtual/2026/poster/60480
   label: ICML 2026 · 海报 60480
 kind: 收敛定理缺少条件
+claim:
+  id: theorem31
+  zh: 定理 3.1 的凸包条件
+  en: Theorem 3.1 · Convex hull condition
+authors:
+- Albert Alcalde
+- Borjan Geshkovski
+- Domènec Ruiz-Balet
+authors_source: byline
 finding: 初版定理 3.1 只要求初始凸包包含原点。复核团队用精确有理数构造三点反例，在第 224 步违反给出的能量上界。
 limit: 据复核方记录，作者确认了问题。v2 起要求每一步的凸包均含原点，原反例未推翻这一修订版。
 disciplines:

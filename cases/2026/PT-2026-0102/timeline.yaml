@@ -3,6 +3,20 @@
   source: main
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:19:42-08:00'
+  type: response
+  id: response
+  claim: theorem31
+  version: paper
+  source: main
+  summary: 复核方转述作者确认初版条件有误。
+  summary_en: The replication team reports that the authors acknowledged the missing condition.
+  attribution: reported
+- recorded_at: '2026-12-31T22:19:42-08:00'
   type: disposition
   source: response
   summary: 已修改定理
+  id: publication
+  claim: theorem31
+  version: paper
+  resolution: corrected
+  summary_en: Correction published.
