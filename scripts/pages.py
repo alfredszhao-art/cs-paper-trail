@@ -52,16 +52,37 @@ def html_page(path, content, generated):
             if child.type == "link_open":
                 child.attrSet("href", destination(path, child.attrGet("href"), generated))
     body = MARKDOWN.renderer.render(tokens, MARKDOWN.options, {})
+    body = body.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
     root = "../" * path.count("/")
     return f"""<!doctype html>
 <html lang="zh-Hans"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)} · PaperTrail</title>
+<link rel="icon" type="image/svg+xml" href="{root}website/mark.svg">
 <link rel="stylesheet" href="{root}website/catalog.css"></head>
-<body><nav><a href="{root}index.html">PaperTrail · 搜索</a>
-<a href="{root}leads.html">待核论文</a> <a href="{root}browse.html">事件档案</a> <a href="{root}index/latest.html">最近更新</a>
-<a href="{REPO}/issues/new?template=correction.yml">回应与更正</a></nav>
-<main>{body}</main></body></html>
+<body>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="{root}index.html"><img alt="" src="{root}website/mark.svg" width="22" height="22"><span>PaperTrail</span></a>
+<nav class="links" aria-label="Primary">
+<a href="{root}index.html">检索首页</a>
+<a href="{root}browse.html">事件档案</a>
+<a href="{root}leads.html">待核论文</a>
+<a href="{root}index/weekly/">周报</a>
+<a href="{root}sources/">来源</a>
+<a href="{root}index/links.html">关联</a>
+</nav>
+<a class="submit-btn" href="{REPO}/issues/new?template=correction.yml">回应与更正</a>
+</div></header>
+<main class="wrap doc">{body}</main>
+<footer class="wrap site-footer"><span class="foot-brand">PaperTrail</span>
+<div class="foot-links">
+<a href="{root}index.html">检索首页</a>
+<a href="{root}index/latest.html">最近更新</a>
+<a href="{root}feed.xml">RSS</a>
+<a href="{REPO}/blob/main/STANDARDS.md">收录标准</a>
+<a href="{REPO}">GitHub ↗</a>
+</div></footer>
+</body></html>
 """
 
 
