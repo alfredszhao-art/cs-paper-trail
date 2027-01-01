@@ -10,6 +10,13 @@ acceptance:
   url: https://ir.webis.de/anthology/publications/rec%2Bconf%2Bwww%2BWangJZLL26
   label: WWW 2026 · 论文集第 8897–8906 页
 kind: 测试集选轮次
+authors:
+- Han Wang
+- Deyi Ji
+- Lanyun Zhu
+- Jiebo Luo
+- Roy Ka-Wei Lee
+authors_source: byline
 finding: 编码器将 phase=test 的数据装入验证加载器，逐轮跟踪测试 micro-F1 并输出所选预测。
 limit: 论文披露了择优选轮次。要核实是否另有独立测试集及路由阶段使用的预测版本。
 disciplines:
