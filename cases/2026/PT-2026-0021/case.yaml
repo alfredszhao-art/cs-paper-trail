@@ -10,6 +10,10 @@ acceptance:
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-bkwlR0ND2g
   label: SRI 记录 · 获录用
 kind: 合成多次运行记录
+claim:
+  id: fig8-seeds
+  zh: 图 8 中五次运行的独立性
+  en: Fig. 8 · Independence of five runs
 finding: 图 8 将细线标为五次不同种子的运行结果。SRI 从粗线均值加同一随机序列的连续片段重现 40 条细线共 800 点。
 limit: 复核质疑各次运行与波动范围的证据，单凭这一结果不能判断均值是否源自实测。
 disciplines:
