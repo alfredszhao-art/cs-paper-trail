@@ -3,6 +3,20 @@
   source: main
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
+  type: response
+  id: response
+  claim: forward-test
+  version: paper
+  source: response
+  summary: 作者确认误用了测试子集，并宣布将撤回。尚未核实会议已办完撤回。
+  summary_en: The authors acknowledged test data use and announced withdrawal. Completion is unverified.
+  attribution: direct
+- recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
   source: response
   summary: 宣布撤回
+  id: publication
+  claim: forward-test
+  version: paper
+  resolution: withdrawal-announced
+  summary_en: Withdrawal announced.

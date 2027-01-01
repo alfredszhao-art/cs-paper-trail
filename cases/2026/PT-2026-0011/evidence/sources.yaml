@@ -10,3 +10,7 @@
   role: context
   label: 会议海报
   url: https://eccv.ecva.net/virtual/2026/poster/3538
+- id: byline
+  role: publication
+  label: arXiv · 公开署名 / Byline
+  url: https://arxiv.org/abs/2606.06891

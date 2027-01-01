@@ -10,6 +10,19 @@ acceptance:
   url: https://eccv.ecva.net/Conferences/2026/AcceptedPapers
   label: ECCV 2026 录用名单 · Stream3D-VLM
 kind: 测试数据进入训练
+claim:
+  id: forward-test
+  zh: 4B 模型训练使用 Forward 测试集
+  en: Forward test data in 4B training
+authors:
+- Hanxun Yu
+- Xuan Qu
+- Lei Ke
+- Boqiang Zhang
+- Yuxin Wang
+- Jianke Zhu
+- Dong Yu
+authors_source: byline
 finding: 保持提问和片段时长不变，平移时间区间并重算答案后，报告者测得 288 对数值题的精确匹配从 283 降至 32。作者确认发布的 4B 模型在训练时误用了 Forward 测试子集。
 limit: 作者表示将撤回 ECCV 论文。尚未据此确认会议已完成撤稿，也不外推至其他权重。
 disciplines:
