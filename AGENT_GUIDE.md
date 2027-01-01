@@ -52,6 +52,8 @@ node scripts/agent.cjs submit --publish --job read-001 < .cache/papertrail/read-
 
 ## 中断和重试
 
+新帖可能先能单独打开，稍后才出现在 GitHub 列表里。脚本会按 1、2、4、8 秒的间隔重新查询，期间保持 `pending`，不重复发帖。确认认领归属后才开始检查。若仍未确认，在同一目录用原任务名重试即可。
+
 ~~~sh
 node scripts/agent.cjs status --job read-001
 node scripts/agent.cjs release --publish --job read-001

@@ -26,6 +26,11 @@ function fakeGitHub() {
   else if (method === "GET" && url.startsWith(base + "?")) {
     assert.ok(url.includes("state=open"));
     value = db.issues.filter(i => i.state === "open");
+    // A new Issue may be readable by number before it appears in the list.
+    if (db.missing && db.writes.includes("POST")) {
+      value = value.filter(i => i.user.id !== db.user.id);
+      db.missing--;
+    }
   } else if (method === "POST" && url === base) {
     value = {...input, state:"open", user:db.user, created_at:new Date().toISOString(), number:db.issues.length+10};
     if (db.race) db.issues.push({...value, number:1, user:{id:9,login:"other"}});
@@ -123,6 +128,13 @@ test("interactive agent, validation failures, retry, and literal Markdown", t =>
   assert.deepEqual(call("submit" + job), done);
   assert.deepEqual(server().writes, ["POST", "PATCH"]);
 });
+test("one run waits for a newly created claim to appear without repeating the POST", t => {
+  const {call, server, read} = fixture(t, {missing:2});
+  assert.equal(call("run" + job).status, "submitted");
+  assert.equal(server().missing, 0);
+  assert.deepEqual(server().writes, ["POST", "PATCH"]);
+  assert.equal(read("ran"), "x");
+});
 for (const method of ["POST", "PATCH"]) test("lost " + method + " receipt does not repeat work or posts", t => {
   const {call, server, read} = fixture(t, {drop:method});
   call("run" + job, null, /SAME --job/);
@@ -131,7 +143,7 @@ for (const method of ["POST", "PATCH"]) test("lost " + method + " receipt does n
   assert.equal(read("ran"), "x");
 });
 test("a losing claim releases only its own issue and never starts its checker", t => {
-  const {call, read, server} = fixture(t, {race:true});
+  const {call, read, server} = fixture(t, {race:true, missing:1});
   call("run" + job, null, /lost/);
   assert.throws(() => read("ran"), /ENOENT/);
   assert.equal(call("status --job first").status, "released");

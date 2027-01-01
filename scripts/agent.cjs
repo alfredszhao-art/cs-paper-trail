@@ -4,6 +4,7 @@
 const fs = require("node:fs");
 const {randomUUID} = require("node:crypto");
 const {spawnSync} = require("node:child_process");
+const {setTimeout: delay} = require("node:timers/promises");
 const {parseArgs} = require("node:util");
 const T = require("../website/tasks.js");
 
@@ -78,10 +79,21 @@ function github(path, method = "GET", data) {
 const recent = () => T.recent(url => github(issues + new URL(url).search));
 const samePost = (i, post) => i.title === post.title && i.body?.replaceAll("\r\n", "\n") === post.body;
 
+// GitHub can serve an Issue by number before listing it. Retry only the reads.
+async function waitForListing(matches) {
+  let items = await recent();
+  for (const ms of [1000, 2000, 4000, 8000]) {
+    if (items.some(matches)) break;
+    await delay(ms);
+    items = await recent();
+  }
+  return items;
+}
+
 async function choose(opt, items) {
   const [part, parts] = opt.part.split("/").map(Number);
   const rows = opt.data ? JSON.parse(fs.readFileSync(opt.data, "utf8")) :
-    await T.get(T.site + "data/participation.json").catch(() => {
+    await T.get(T.site + "data/participation.json", AbortSignal.timeout(60000)).catch(() => {
       throw Error("Cannot load the published queue. Check Pages or build locally and use --data _site/data/participation.json");
     });
   const pool = T.eligible(rows, {...opt, part, parts}, T.claimed(items));
@@ -122,12 +134,13 @@ async function work(action, opt, command, file) {
     save("pending");
     const created = github(issues, "POST", claim);
     job.number = created.number;
-    save("claimed");
+    save("pending");
   } else if (!job.number) {
-    const found = (await recent()).find(i => i.user?.id === user.id && !i.pull_request && samePost(i, job.claim));
+    const matches = i => i.user?.id === user.id && !i.pull_request && samePost(i, job.claim);
+    const found = (await waitForListing(matches)).find(matches);
     if (!found) throw Error("Claim not confirmed. Check your GitHub issues before using a new job name.");
     job.number = found.number;
-    save("claimed");
+    save("pending");
   }
   if (!Number.isSafeInteger(job.number) || job.number < 1) throw Error("Invalid issue number");
   const path = issues + "/" + job.number;
@@ -147,18 +160,23 @@ async function work(action, opt, command, file) {
     save("released");
   }
   async function ownsClaim() {
-    const owner = T.claimed(await recent()).get(job.task.id);
+    const items = job.status === "pending" ? await waitForListing(i => i.number === job.number) : await recent();
+    const owner = T.claimed(items).get(job.task.id);
     // Don't leave a losing claim queued to become active when the winner finishes.
     if (owner?.number < job.number && verify()) {
       release();
       throw Error("Race lost. Released the duplicate claim. Choose a new job name.");
     }
     if (owner?.number !== job.number || owner.name !== user.login)
-      throw Error("Claim expired, lost or not visible. Retry or release. No report sent.");
+      throw Error("Claim expired, lost or not visible. Retry with the SAME --job or release. No report sent.");
   }
   if (!verify()) return receipt(job);
   if (action === "release") { release(); return receipt(job); }
   await ownsClaim();
+  if (job.status === "pending") {
+    if (!verify()) return receipt(job);
+    save("claimed");
+  }
   if (action === "claim") return {...receipt(job), task: job.task};
   if (!job.post) {
     const raw = action === "run" ? check(command, job.task) : fs.readFileSync(0, "utf8");
