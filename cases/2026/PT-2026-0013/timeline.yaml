@@ -3,6 +3,33 @@
   source: main
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
+  type: response
+  id: response
+  claim: fig3-alignment
+  version: paper
+  source: main
+  summary: 据 SRI，第一作者称图 3 误用了占位值，已申请撤回，完成情况未核实。
+  summary_en: SRI reports that the first author cited placeholder values and requested withdrawal. Completion is unverified.
+  attribution: reported
+- recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
   source: main
   summary: 录用后申请撤回
+  id: publication
+  claim: fig3-alignment
+  version: paper
+  resolution: withdrawal-requested
+  summary_en: Withdrawal requested after acceptance.
+- recorded_at: '2027-01-01T01:09:49-08:00'
+  type: check
+  id: check
+  claim: fig3-alignment
+  version: paper
+  source: forum
+  summary: OpenReview 页面未能核实撤回是否完成，申请记录来自 SRI。
+  summary_en: OpenReview could not be used to confirm completion. The request is reported by SRI.
+  result: unavailable
+  records:
+  - forum
+  - main
+  checked_on: '2027-01-01'

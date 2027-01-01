@@ -10,6 +10,10 @@ acceptance:
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ
   label: SRI 记录 · 录用后申请撤回
 kind: 占位数据
+claim:
+  id: fig3-alignment
+  zh: 图 3 的新颖性与结构对齐数据
+  en: Fig. 3 · Novelty and structural alignment
 finding: 图 3 用 300 次试验论证新颖性与结构对齐的关系。SRI 发现两套系统的 150 对横坐标完全一致，可由种子 42 的随机序列重现。
 limit: 据 SRI 转述，第一作者承认误用了设计图表时的随机占位值，已向程序主席申请撤回。是否完成撤回尚未核实。
 disciplines:

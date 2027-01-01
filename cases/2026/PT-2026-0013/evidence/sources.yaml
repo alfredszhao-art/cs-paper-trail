@@ -2,3 +2,7 @@
   role: report
   label: ETH Zürich SRI Lab
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ
+- id: forum
+  role: publication
+  label: OpenReview · AIS-Bench
+  url: https://openreview.net/forum?id=RT78MFtfKQ
