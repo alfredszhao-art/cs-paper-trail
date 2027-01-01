@@ -2,3 +2,7 @@
   role: report
   label: Wang 等 · TGB 时间审计
   url: https://arxiv.org/pdf/2611.30289#page=2
+- id: byline
+  role: publication
+  label: NeurIPS · 公开署名 / Byline
+  url: https://proceedings.neurips.cc/paper_files/paper/2023/hash/066b98e63313162f6562b35962671288-Abstract.html
