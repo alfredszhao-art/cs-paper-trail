@@ -1,0 +1,152 @@
+[
+  {
+    "path": "inputs/co2/camera.pdf",
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/a98846e9d9cc01cfb87eb694d946ce6b-Paper-Conference.pdf",
+    "sha256": "588b198759007cdc1b4b9a4bdd368339f9c8c6dc8188a4b6a755eb0d9d71a6f0",
+    "bytes": 722427
+  },
+  {
+    "path": "inputs/co2/v1.pdf",
+    "source": "https://arxiv.org/pdf/2401.16265v1",
+    "sha256": "4fbbbeff85daf0f8ec4c68c4687775e3bbb784af34bb27abb085ce2ddc34b919",
+    "bytes": 881125
+  },
+  {
+    "path": "inputs/dataeff/camera.pdf",
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/374050dc3f211267bd6bf0ea24eae184-Paper-Conference.pdf",
+    "sha256": "0a6a63b0e0074b5c0c856ca6f7dbfa8cd0f378906a2b71a6bf1ee1d353a28511",
+    "bytes": 1222332
+  },
+  {
+    "path": "inputs/dataeff/v1.pdf",
+    "source": "https://arxiv.org/pdf/2509.01321v1",
+    "sha256": "13a4fb85fd376528d5a4a5f838c9ffc427d75e10c17d064ff8d0ba5a7dbd9513",
+    "bytes": 1312781
+  },
+  {
+    "path": "inputs/agentmath/camera.pdf",
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/5c38f580f7040711b2ccf773e137b539-Paper-Conference.pdf",
+    "sha256": "62c2f336b0d10afceba1b981b8cb849d6b6fab0fee62c4cc3dd395fdca53a102",
+    "bytes": 1695008
+  },
+  {
+    "path": "inputs/agentmath/v3.pdf",
+    "source": "https://arxiv.org/pdf/2512.20745v3",
+    "sha256": "10d0144d9ffca6f198d9bfa9767728567becc07ca808abb4c4576446c678d483",
+    "bytes": 1924345
+  },
+  {
+    "path": "inputs/srft/camera.pdf",
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a79699db176ed0efc04a9da171e52112-Paper-Conference.pdf",
+    "sha256": "652815512501e5e1d0d362c6871a6bb7aa6077112652b34d6b54bb6e6de50464",
+    "bytes": 7121063
+  },
+  {
+    "path": "inputs/srft/v1.pdf",
+    "source": "https://arxiv.org/pdf/2506.19767v1",
+    "sha256": "1e065bfb5e5f6ea69b513aae40f131cf4a4d5910e7834fffa8655e45c744c43d",
+    "bytes": 3180406
+  },
+  {
+    "path": "inputs/spectral/camera.pdf",
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e5c558991e2b7ba5ed0bf0a5ba74626c-Paper-Conference.pdf",
+    "sha256": "36489d8f00cbbba4688cc39aaeedbe40109791aaf67a7f6a358c1c50c17a37eb",
+    "bytes": 3558687
+  },
+  {
+    "path": "inputs/tokencast/v2.pdf",
+    "source": "https://arxiv.org/pdf/2609.35760v2",
+    "sha256": "de76becd43f98f763304298a629d20eedf46620a7f88b692d4f7520055b5b4c2",
+    "bytes": 1536397
+  },
+  {
+    "path": "inputs/tokencast/v3.pdf",
+    "source": "https://arxiv.org/pdf/2609.35760v3",
+    "sha256": "e8499feb114950014ee1f0c1ce5653f441cc3208bc102986eb6c61c6c596ef0b",
+    "bytes": 1000872
+  },
+  {
+    "path": "inputs/steps/v2.pdf",
+    "source": "https://arxiv.org/pdf/2605.10194v2",
+    "sha256": "8e3cc0633c972373e88dad1cceeb97eb35f14644d02eeab5a098566052b94312",
+    "bytes": 7284550
+  },
+  {
+    "path": "inputs/steps/v3.pdf",
+    "source": "https://arxiv.org/pdf/2605.10194v3",
+    "sha256": "6bd5e9ed1225cabfd6ff007adab040f017d071374c799926b944d8be5ad9c74d",
+    "bytes": 7095527
+  },
+  {
+    "path": "inputs/steps/release/qwen3-1.7b/csv/math-curves-history-0.85-reward.csv",
+    "source": "https://raw.githubusercontent.com/wyy-1112/STEPS-reruns/ae7ac2d3facfa4f556266efa1a3edaaecfd24354/qwen3-1.7b/csv/math-curves-history-0.85-reward.csv",
+    "sha256": "f33813055b1c9b3e17a202758dbb588ba82434b59fcf518b927691e002bcd1d6",
+    "bytes": 36424
+  },
+  {
+    "path": "inputs/steps/release/qwen3-1.7b/csv/math-curves-history-0.85-validation.csv",
+    "source": "https://raw.githubusercontent.com/wyy-1112/STEPS-reruns/ae7ac2d3facfa4f556266efa1a3edaaecfd24354/qwen3-1.7b/csv/math-curves-history-0.85-validation.csv",
+    "sha256": "4b4745a38ab1045032fcfd9af5f5fe5864708c871fd5984f9523c2a884c28811",
+    "bytes": 8037
+  },
+  {
+    "path": "inputs/steps/release/qwen3-1.7b/logs/fkl-additional/metrics.jsonl",
+    "source": "https://raw.githubusercontent.com/wyy-1112/STEPS-reruns/ae7ac2d3facfa4f556266efa1a3edaaecfd24354/qwen3-1.7b/logs/fkl-additional/metrics.jsonl",
+    "sha256": "9ee409409a0b10877253b24ad6c99516247365946ee782e74e409c1101738475",
+    "bytes": 2076511
+  },
+  {
+    "path": "inputs/steps/release/qwen3-1.7b/logs/grpo/metrics.jsonl",
+    "source": "https://raw.githubusercontent.com/wyy-1112/STEPS-reruns/ae7ac2d3facfa4f556266efa1a3edaaecfd24354/qwen3-1.7b/logs/grpo/metrics.jsonl",
+    "sha256": "ec95ceac4523a788ea0df19f58001d4eb28cf295959797ae0f0c10462cf70e14",
+    "bytes": 1977074
+  },
+  {
+    "path": "inputs/steps/release/qwen3-1.7b/logs/rkl-additional/metrics.jsonl",
+    "source": "https://raw.githubusercontent.com/wyy-1112/STEPS-reruns/ae7ac2d3facfa4f556266efa1a3edaaecfd24354/qwen3-1.7b/logs/rkl-additional/metrics.jsonl",
+    "sha256": "1898d972fa7de017a9ddaf47924ddbf201ed203e302755a1e0ca7aafd38347bf",
+    "bytes": 2063491
+  },
+  {
+    "path": "inputs/steps/release/qwen3-1.7b/logs/rlsd/metrics.jsonl",
+    "source": "https://raw.githubusercontent.com/wyy-1112/STEPS-reruns/ae7ac2d3facfa4f556266efa1a3edaaecfd24354/qwen3-1.7b/logs/rlsd/metrics.jsonl",
+    "sha256": "b9d93051e27846a87546ae6991ae9c3cfbc25b25f573788357c902e9acb0aaee",
+    "bytes": 2102707
+  },
+  {
+    "path": "inputs/steps/release/qwen3-8b/data/reward.csv",
+    "source": "https://raw.githubusercontent.com/wyy-1112/STEPS-reruns/ae7ac2d3facfa4f556266efa1a3edaaecfd24354/qwen3-8b/data/reward.csv",
+    "sha256": "ef26771fafd4480af76427d3285f5c638b11b13c83147d33e152eb85a7e72046",
+    "bytes": 24851
+  },
+  {
+    "path": "inputs/steps/release/qwen3-8b/data/validation8.csv",
+    "source": "https://raw.githubusercontent.com/wyy-1112/STEPS-reruns/ae7ac2d3facfa4f556266efa1a3edaaecfd24354/qwen3-8b/data/validation8.csv",
+    "sha256": "05bf9472d726f5c44e835dc671320e3d7c09013c170b77672677718f982286f2",
+    "bytes": 3395
+  },
+  {
+    "path": "inputs/progressive/v3.pdf",
+    "source": "https://arxiv.org/pdf/2608.01678v3",
+    "sha256": "cf10bd53d160cf3a77a8ee6dbcee1fb0f45bd7069066801a47100908ca4b0f46",
+    "bytes": 548310
+  },
+  {
+    "path": "inputs/progressive/v4.pdf",
+    "source": "https://arxiv.org/pdf/2608.01678v4",
+    "sha256": "60251d9c712461396412e0c16e8a2e277a850fcd362dda36014ac1d1c608c6bc",
+    "bytes": 587937
+  },
+  {
+    "path": "inputs/progressive/v5.pdf",
+    "source": "https://arxiv.org/pdf/2608.01678v5",
+    "sha256": "ec42834ac2129a46e54e4e5024d1825323228e5cba01257bf76ffeeb6bdaffb7",
+    "bytes": 580637
+  },
+  {
+    "path": "inputs/progressive/release/assets/ablation_reward_dynamics.csv",
+    "source": "https://raw.githubusercontent.com/ejhshen/skill-alpha/82a283045870b355172eacfa229f75b758ebf6e9/assets/ablation_reward_dynamics.csv",
+    "sha256": "5484ac7878957648abef4ab6b6ffb6852eeff124ca32757cc676581d292c964c",
+    "bytes": 27711
+  }
+]

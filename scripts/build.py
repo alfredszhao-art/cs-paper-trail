@@ -1,6 +1,7 @@
 """Build the Pages catalog, data export, weekly digests, status and RSS."""
 import argparse
 import html
+import json
 import sys
 import xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -19,7 +20,7 @@ from scripts.connection import connection_page
 from scripts.leads import PRIORITY_FOCUS, load_leads
 from scripts.monitor_pages import monitor_files, prepare
 from scripts.pages import OUTPUT, publish
-from scripts.participation import index_reviews, participation
+from scripts.participation import index_reviews, participation, review_zip
 from scripts.progress import substantive
 from scripts.trails import trail_files
 from scripts.validate import NEW_ID, validate
@@ -224,7 +225,7 @@ def weekly(rows):
 def lead_index(pending):
     intro = ["# 被质疑的论文 / Questioned papers", "",
              f"以下 {len(pending):,} 篇论文有公开质疑，尚未建立事件档案。其中[重点可疑论文](index.html?scope=checks)涉及实验数据真实性或评测有效性。收录不代表认定不端。",
-             "", "[搜索全部](index.html) · [事件档案](INDEX.md) · [来源说明](leads/README.md) · [分配复核任务](participate.html)", ""]
+             "", "[搜索全部](index.html) · [事件档案](INDEX.md) · [来源说明](leads/README.md) · [分配复核任务](participate.html) · [八篇 ICLR 图表复核](checks/iclr-rng/README.md)", ""]
     for venue in sorted({row["venue"] or "其他" for row in pending}):
         subset = [p for p in pending if (p["venue"] or "其他") == venue]
         intro += [f"## {md(venue)} · {len(subset)}", "", "| 年份 | 论文 | 公开线索 |", "|---|---|---|"]
@@ -236,8 +237,24 @@ def lead_index(pending):
     return page(*intro)
 
 
+def figure_check():
+    """Publish the shared analysis without running any of the replay scripts."""
+    folder = ROOT / "checks/iclr-rng"
+    for name in ("README.md", "methods.md"):
+        yield "checks/iclr-rng/" + name, page((folder / name).read_text(encoding="utf-8"))
+    yield "checks/iclr-rng.zip", review_zip(folder)
+    points = json.loads((folder / "points.json").read_text(encoding="utf-8"))
+    if len(points) != 3 or not all(len(row) == 4 and all(type(x) in (int, float) for x in row)
+                                   for series in points for row in series):
+        raise ValueError("Expected three sets of numeric point comparisons")
+    template = (ROOT / "website/rng-points.html").read_text(encoding="utf-8")
+    values = json.dumps(points, allow_nan=False, separators=(",", ":"))
+    yield "checks/iclr-rng/points.html", template.replace("__POINTS__", values)
+
+
 def render(rows, papers):
     yield from index_reviews(rows, papers, ROOT)
+    yield from figure_check()
     pending = [p for p in papers if not p["case_id"]]
     linked = defaultdict(list)
     for paper in papers:

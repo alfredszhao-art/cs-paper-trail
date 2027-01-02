@@ -13,6 +13,10 @@
 - **提交到 Git 的所有文件都会公开**，清单只控制 ZIP 内容。原始下载、缓存、私密日志、凭据、论文副本和不允许再分发的数据留在仓库之外或被忽略的 `.cache/` 目录。不要提交 ZIP 本身。
 - 合入后，静态站点会把资料与对应论文和报告关联。首次复核不需要准备附件或提交代码。
 
+## ETH 已标记的八篇 ICLR 论文
+
+[逐篇复核](https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/)列出 ETH 的原始定位、PaperTrail 的复算结果、对照和作者更正。[逐点查看](https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/points.html)可比较三个例子的原始读数与换种子对照。[下载同一组复算脚本和结果](https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng.zip)，解压后运行 `uv run replay.py --download`。首次需要约 49 MB 的公开输入。只核查图中数字，未重跑训练。
+
 ## 直接从 ICLR 论文 PDF 提取曲线
 
 线索来自 [ETH Zürich SRI](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities) 的[检索表](https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json)。在仓库根目录运行 [iclr_figures.py](iclr_figures.py)，脚本从会议论文集下载五篇 PDF，核对 SHA-256，读取指定页中的矢量折线。下载缓存可选，不执行论文代码。
