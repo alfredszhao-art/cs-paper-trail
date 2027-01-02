@@ -91,3 +91,7 @@
 同一论文按原文链接或规范化题名归并。新线索不分配 PT 编号。若已有详细档案，公开来源随原案展示，不重复列入待核名单。自动匹配有误可[提出更正](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)。
 
 `data/leads.json` 包含全部来源所涉及的论文。`case_id` 为空表示仍单列待核，非空表示已关联到事件。同一事件可关联多篇论文。线索的 `status` 固定为 `unverified`，即使已关联也不改变主档的证据状态。`data/cases.json`、周报和 RSS 保持原来的事件口径。
+
+### 外部调查存档
+
+[独立的 ICLR 2027 图表清单](iclr-2027-irregular-numbers.yaml) · [Paper Broadside 会议条目](paper-broadside-2027-01.yaml) · [原始数据、署名与版本](../sources/archives/)。记录附有来源的保留意见和证据边界。主目录按论文或具体疑点组织，不能将报告数相加当作论文数。

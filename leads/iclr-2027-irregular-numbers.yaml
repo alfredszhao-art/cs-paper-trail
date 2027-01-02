@@ -1,0 +1,295 @@
+defaults:
+  recorded_at: '2027-01-02T00:54:00+00:00'
+  source: Irregular Numbers · opencvopen.cv
+  venue: ICLR
+  year: 2027
+  overview: https://opencvopen.cv/zh/index.html
+papers:
+- title: 'CompVID: Which Video Regions Deserve More Tokens? Complexity-Aware Token Compression for Video LLMs'
+  paper: https://openreview.net/forum?id=ZKCxAMXbsF
+  url: https://opencvopen.cv/zh/index.html#p8559
+  topic: 图表与固定种子序列
+  locator: '投稿 #8559 · 初稿已有 · Figure 8 · seed 2026'
+  note: 四组评测、三种方法共 2,880 个点。报告称图中纵坐标与同一串正态抽样对应，需核对逐视频计算记录。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: 'SAGE: Subspace Alignment for Classifier-Free Guidance in Mixture-of-Experts Diffusion Models'
+  paper: https://openreview.net/forum?id=RNkUvnXetH
+  url: https://opencvopen.cv/zh/index.html#p9376
+  topic: 图表与固定种子序列
+  locator: '投稿 #9376 · 初稿已有 · Figure 7 · seed 20250527'
+  note: 报告称 12 条曲线的波动连续对应同一个生成器的输出。需区分曲线趋势和叠加的波动。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: 'TAPER: Teacher-guided, Adaptive-length Policy optimization for Efficient Reasoning'
+  paper: https://openreview.net/forum?id=jQ3F4u2t5u
+  url: https://opencvopen.cv/zh/index.html#p21151
+  topic: 图表与固定种子序列
+  locator: '投稿 #21151 · 答辩期间新增 · Table L1 and Figure L1, appendix · seed 42'
+  note: 附录三列各有 24 个值。报告称去趋势后分别对应同一串抽样的第 0–23、24–47、48–71 项。单列较短，线索依赖三列衔接。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: 'NEIN-TSF: Not Every Irregularity Is Noise in Time-Series Forecasting'
+  paper: https://openreview.net/forum?id=ZOHaSrepMQ
+  url: https://opencvopen.cv/zh/index.html#p44134
+  topic: 图表与固定种子序列
+  locator: '投稿 #44134 · 初稿已有 · Figure 1 · seed 20260912'
+  note: 图 1(a) 的五条线各 96 点，报告给出的抽样起点依次相隔 96。该图说明研究动机，不能由此判断主表结果。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: 'ROAD: Modern Adversarial Training for Simple One-Step Distillation at Scale'
+  paper: https://openreview.net/forum?id=F2yhDYSxM2
+  url: https://opencvopen.cv/zh/index.html#p15585
+  topic: 图表与固定种子序列
+  locator: '投稿 #15585 · 初稿已有 · Figure 9 · seed 20260922'
+  note: 四条曲线各 80 点。报告将波动分别定位到同一序列从 0、80、160、240 开始的四段。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: 'CTIA-ODE: Continuous-Time Inter-Variable Attention for Long-Term Time Series Forecasting'
+  paper: https://openreview.net/forum?id=qhxK4rCa5z
+  url: https://opencvopen.cv/zh/index.html#p26959
+  topic: 图表与固定种子序列
+  locator: '投稿 #26959 · 初稿已有 · Figure 1(d) · seed 42'
+  note: 报告称两组共 500 个散点的横纵坐标都能与正态抽样对应，需核对绘图输入和降维输出。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: Stochastic Teacher Intervention for Agentic On-Policy Distillation
+  paper: https://openreview.net/forum?id=jP1CaRJ03z
+  url: https://opencvopen.cv/zh/index.html#p46164
+  topic: 图表与固定种子序列
+  locator: '投稿 #46164 · 初稿已有 · Figure 4, Divergence panel · seed 7'
+  note: 报告只匹配到 FutureBridge-OPD 基线，涉及指数平滑后叠加到下降趋势上的波动。其余曲线未报告相同现象。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: 'Region-to-Fake: Perceptual Reinforcement learning for Fine-Grained Forgery Reasoning'
+  paper: https://openreview.net/forum?id=lMgjnXrWPA
+  url: https://opencvopen.cv/zh/index.html#p32428
+  topic: 图表与固定种子序列
+  locator: '投稿 #32428 · 初稿已有 · Figure 6 · seed 42'
+  note: 报告称第一条线与九点滑动平均后的波动吻合，第二条的起点接续其后。两条相关系数分别为 0.95 和 0.66，后者较弱。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: 'Rethinking Efficiency in Neural Combinatorial Optimization: Batched Preference Optimization with Mamba'
+  paper: https://openreview.net/forum?id=UK937HbLDh
+  url: https://opencvopen.cv/zh/index.html#p39832
+  topic: 图表与固定种子序列
+  locator: '投稿 #39832 · 初稿已有 · Figure 1 · seed 42; 43; 44; 45'
+  note: AM、POMO、LEHD、CNF 四条线按图例顺序对应连续种子。后两条匹配较弱，报告未在论文自有的 ECO 曲线上检出相同模式。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: 'Den2MoEE: Reconstructing Dense LLMs into Expert-Specialized Mixture-of-Experts for Efficient Embedding Models'
+  paper: https://openreview.net/forum?id=a9wKPp7xvR
+  url: https://opencvopen.cv/zh/index.html#p27704
+  topic: 图表与固定种子序列
+  locator: '投稿 #27704 · 初稿已有 · Figure 4(a) · seed 42; 123; 231; 321'
+  note: 报告逐条比较四条损失曲线，每条约 1,170 至 1,204 个点，分别指向不同种子。需核对训练日志与画图过程。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: 'PathSpeed: Accelerating Structural Recovery in Flow Matching'
+  paper: https://openreview.net/forum?id=CYZbnNobTC
+  url: https://opencvopen.cv/zh/index.html#p39139
+  topic: 图表与固定种子序列
+  locator: '投稿 #39139 · 初稿已有 · Figure 3 · seed 42'
+  note: Gaussian25 和 COIL-100 两个面板中 12 条线的匹配位置呈连续分段。个别相关性较低，一条未超过对照，线索主要是起点排列。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: 'EditR$^{2}$: Robust Image Watermarking by Learning How Generative Editing Transforms the Watermark'
+  paper: https://openreview.net/forum?id=HqaVqrvKGQ
+  url: https://opencvopen.cv/zh/index.html#p38599
+  topic: 图表与固定种子序列
+  locator: '投稿 #38599 · 初稿已有 · Figure 6(a) · seed 20260924'
+  note: 报告称两条线各 101 个点的波动对应同一生成器的相邻两段，相关系数分别为 0.98、0.99。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: Correctness-Conditioned On-Policy Distillation for Reflective Multi-Turn Reasoning
+  paper: https://openreview.net/forum?id=1hA3HMyD74
+  url: https://opencvopen.cv/zh/index.html#p7430
+  topic: 图表与固定种子序列
+  locator: '投稿 #7430 · 答辩期间新增 · Figure 6 · seed 20261614; 20261715'
+  note: 报告把两组各 300 点的波动分别对应到两个种子，两组的相关系数均超过 0.99。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: Dynamic Clustering and Label Weighting for Unsupervised Aerial-Ground Person Re-Identification
+  paper: https://openreview.net/forum?id=zE8ngOW6Gg
+  url: https://opencvopen.cv/zh/index.html#p18290
+  topic: 图表与固定种子序列
+  locator: '投稿 #18290 · 答辩期间新增 · Figure 8 · seed 7; 42'
+  note: 报告称 AG-ReID.v1 和 LAGPeR 两条曲线的波动分别与种子 42 和 7 对应，相关系数约为 0.9999 和 0.95。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+  focus: reconstruction
+- title: 'ARISE-RL: Agentic Rubric-Grounded Iterative Self-Evolution with Reinforcement Learning'
+  paper: https://openreview.net/forum?id=NGw5SOukHy
+  url: https://opencvopen.cv/zh/index.html#p59656
+  topic: 图表与固定种子序列（原报告标为较弱）
+  locator: '投稿 #59656 · 初稿已有 · Figure 12 · seed 37'
+  note: 原报告标为较弱。两条线的局部波动与同一种子对应，相关系数为 0.83、0.63，其他种子也可达到 0.52。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: 'BanditSched: Adaptive Data Scheduling with Contextual Bandits for Efficient Reasoning Reinforcement Learning'
+  paper: https://openreview.net/forum?id=jMC3j2D1QK
+  url: https://opencvopen.cv/zh/index.html#p13417
+  topic: 标准差的规律性
+  locator: '投稿 #13417 · 初稿已有 · Tables 2 and 10'
+  note: 报告指出两张表的 20 组对比中有 18 组，DEPO 标准差恰比 Full-GRPO 大 0.1。需结合原始重复实验解释。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: Environment-Staleness-Aware Replay for Language Agents
+  paper: https://openreview.net/forum?id=3IYbqozUiB
+  url: https://opencvopen.cv/zh/index.html#p47942
+  topic: 标准差的规律性
+  locator: '投稿 #47942 · 初稿已有 · Table 6'
+  note: 报告称十种方法在五项指标上的标准差近乎按相同比例缩放。需要了解各项指标是否源自同一批重复实验。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: 'Domain3D-CIL: Evaluating and Improving Heterogeneous 3D Class-Incremental Learning'
+  paper: https://openreview.net/forum?id=FJeh7fEsBN
+  url: https://opencvopen.cv/zh/index.html#p13443
+  topic: 标准差的规律性
+  locator: '投稿 #13443 · 初稿已有 · Table 6'
+  note: 十一种方法、六项指标的标准差接近成比例。原报告注明两列均值由其余列计算，列间本身存在相关性。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: 'CORTEX: Learning to Share and Specialize in Dense Language Models'
+  paper: https://openreview.net/forum?id=eNPLqnZHfT
+  url: https://opencvopen.cv/zh/index.html#p17074
+  topic: 标准差的规律性
+  locator: '投稿 #17074 · 初稿已有 · Tables 14 and 15'
+  note: 两个模型规模的标准差矩阵都接近成比例。所列为 11 月修订版表号，初稿对应表 11、12。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: One-Step Latent-free EEG Generation with Mean-Field Flow
+  paper: https://openreview.net/forum?id=vGevyOeTXG
+  url: https://opencvopen.cv/zh/index.html#p23142
+  topic: 标准差的规律性
+  locator: '投稿 #23142 · 初稿已有 · Table 7'
+  note: 十种方法在十四个数据集上的标准差近乎成比例。原报告提示共用基线可解释部分相关性。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: Can Visual Prompts Inherit Full Fine-Tuning?
+  paper: https://openreview.net/forum?id=yG0egEqlof
+  url: https://opencvopen.cv/zh/index.html#p33282
+  topic: 标准差的规律性
+  locator: '投稿 #33282 · 初稿已有 · Table 10, structured tasks'
+  note: 八项结构化任务中，Abrupt、Ours 的标准差分别比 VPT 高、低 0.1。原报告提示配对种子可造成相关。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: MANIFOLD-CONSTRAINED DISTILLATION FOR MISSING-MODALITY BRAIN TUMOR SEGMENTATION
+  paper: https://openreview.net/forum?id=Iyf3G75YFJ
+  url: https://opencvopen.cv/zh/index.html#p40244
+  topic: 多列分数的固定差值
+  locator: '投稿 #40244 · 初稿已有 · Table 1, BraTS 2018'
+  note: 报告称 TC 指标的 15 种组合中，三种方法相对 RFNet 的增量各自近乎固定。已有基线也出现相似模式，需追溯数字来源。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: 'Breaking Babel: A Self-Evolving Multi-Agent System for Long-Form Subtitle Translation'
+  paper: https://openreview.net/forum?id=d8rnvJ77pH
+  url: https://opencvopen.cv/zh/index.html#p7549
+  topic: 多列分数的固定差值
+  locator: '投稿 #7549 · 初稿已有 · Table 13, Online rows'
+  note: Online 分组第 3–7 列中，法语分数均比意大利语高 0.10，西班牙语均低 0.10。其余列和语言不一定如此。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: 'EntroKine3D: Shared Kinetic-Profile Supervision for Single-Reference 3D Dance Camera Synthesis'
+  paper: https://openreview.net/forum?id=buPaR5aZPu
+  url: https://opencvopen.cv/zh/index.html#p22811
+  topic: 区间估计或计分分母
+  locator: '投稿 #22811 · 初稿已有 · Tables 4, 27 and 28'
+  note: 报告比较三张表，每格评分数约 108、144 和 360，平均区间宽度却都在 0.32 左右。推断取决于区间构造和评分相关性。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- title: 'OmniOPD:  Logit-Free On-Policy Distillation via Speculative Verification'
+  paper: https://openreview.net/forum?id=rZc9uOU2OO
+  url: https://opencvopen.cv/zh/index.html#p2362
+  topic: 区间估计或计分分母（原报告标为较弱）
+  locator: '投稿 #2362 · 初稿已有 · Table 1, AIME columns'
+  note: 原报告标为较弱。按每年 30 题、每题 16 次推算，部分 AIME 分数与分母 480 不符。舍入能解释一部分，仍需厘清计分口径。
+  links:
+  - label: 原始清单与保留意见 / Source CSV
+    url: https://opencvopen.cv/downloads/papers.csv
+  - label: 录用状态 / SRI submission index
+    url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json

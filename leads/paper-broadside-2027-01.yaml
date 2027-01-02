@@ -1,0 +1,991 @@
+defaults:
+  recorded_at: '2027-01-02T00:54:00+00:00'
+  overview: https://stlin256.github.io/paper-broadside/
+papers:
+- title: Evaluating Object Hallucination in Large Vision-Language Models
+  paper: https://aclanthology.org/2023.emnlp-main.20/
+  venue: EMNLP
+  year: 2023
+  claim: pir-2026-000031
+  source: Paper Broadside · PIR-2026-000031 · @ShimaKZ @daemonx666
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000031/
+  topic: 基准与数据泄漏
+  locator: EMNLP 2023 · E2 · EVID-000035, EVID-000099
+  note: POPE 的 MSCOCO Popular 子集上，仅按物体名作答的规则可答对 2599/3000 题。 规则利用已知采样方式，未测模型对图像的实际依赖。
+  links:
+  - label: EVID-000035 · 支持
+    url: https://aclanthology.org/2023.emnlp-main.20/
+  - label: EVID-000099 · 背景
+    url: https://github.com/RUCAIBox/POPE/blob/08d957b917e5a378a2f99d35b6293c536a66298b/utils.py#L31-L67
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'MQuinE: a Cure for “Z-paradox” in Knowledge Graph Embedding'
+  paper: https://aclanthology.org/2024.emnlp-main.549/
+  venue: EMNLP
+  year: 2024
+  claim: pir-2026-000194
+  source: Paper Broadside · PIR-2026-000194 · @qingpuyuzecheng123
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000194/
+  topic: 表格复算
+  locator: EMNLP 2024 · DOI 登记日 · E2 · EVID-000222
+  note: MQuinE 的 WN18RR 三组共 3116 题。按同一批逐题等权计算，即便另 18 题全部命中且放宽舍入，命中率上限约 60.1552%，达不到总表 60.3% 的舍入下限。 不同检查点、只预测尾实体与双向评测、过滤或汇总规则不同都可能打破加权关系。需明确分组实验能否解释整体成绩。未获得逐题预测，无法确定应改哪项数值或排名是否变化。
+  links:
+  - label: EVID-000222 · 支持
+    url: https://aclanthology.org/2024.emnlp-main.549.pdf
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Multi-band Frequency Reconstruction for Neural Psychoacoustic Coding
+  paper: https://proceedings.mlr.press/v267/ng25b.html
+  venue: ICML
+  year: 2025
+  claim: pir-2026-000198
+  source: Paper Broadside · PIR-2026-000198 · @rashawnnamita
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000198/
+  topic: 评测口径
+  locator: ICML 2025 · PMLR 267 · E2 · EVID-000226
+  note: MUFFIN 的 15 句公开演示中，给 Mimi 补偿 512 个采样点后，两者的 STOI 均值差从 0.320830 降至 0.069409。该结果限于演示片段。 演示导出时可能另有补零或裁切，评测也可能有意计入延迟。复算只说明演示分数对时间位置敏感。要判断主表是否受影响，需核对计分前的波形和对齐脚本。不能把这个百分比套到论文主表。
+  links:
+  - label: EVID-000226 · 支持
+    url: https://github.com/demos46/muffin/tree/c9a2633e249c57da35e324571a678f76d940a06f/codec
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Evaluating Very Long-Term Conversational Memory of LLM Agents
+  paper: https://aclanthology.org/2024.acl-long.747/
+  venue: ACL
+  year: 2024
+  claim: pir-2026-000207
+  source: Paper Broadside · PIR-2026-000207 · @QSam2023
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000207/
+  topic: 基准与数据质量
+  locator: ACL 2024 · E2 · EVID-000235
+  note: LoCoMo 的十段对话轮流留出时，只根据其他九段的选项频次即可选中全部 446 道对抗题的指定拒答项。两种模板分别交换选项后均命中 892/892，未改动其他 1540 题。 官方题库有 444 题缺少脚本读取的字段，两种补法结果一致。若普通题也带相同的拒答项，规则就会误选。选中指定项不保证符合对话事实。未取得论文原实验的逐题记录，无法判断当时的模型是否依赖这个线索。
+  links:
+  - label: EVID-000235 · 支持
+    url: https://github.com/snap-research/locomo/blob/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/task_eval/gpt_utils.py#L243-L257
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'A-OKVQA: A Benchmark for Visual Question Answering using World Knowledge'
+  paper: https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136680141.pdf
+  venue: ECCV
+  year: 2022
+  claim: pir-2026-000080
+  source: Paper Broadside · PIR-2026-000080 · @daemonx666
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000080/
+  topic: 评测口径
+  locator: Computer Vision – ECCV 2022 · E2 · EVID-000084
+  note: '在 A-OKVQA v1p0 验证集上用修正后的官方脚本单次计分，百分数四舍五入至两位小数，ECCV 表 3 的 32 个验证值中有 25 个无法由对应分母产生。 上游 #2 已确认脚本修正，#7 指出预印本与发表之间数据有调整。旧分母与全部显示值相容，不能据此确定原始版本。多次平均、其他数据快照或汇总程序可能改变结论。未复跑另外 15 种方法，未核查测试分数。'
+  links:
+  - label: EVID-000084 · 支持
+    url: https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136680141.pdf#page=10
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark'
+  paper: https://arxiv.org/abs/2406.01574v6
+  venue: NeurIPS
+  year: 2024
+  claim: pir-2026-000083
+  source: Paper Broadside · PIR-2026-000083 · @Banboosu
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000083/
+  topic: 统计口径
+  locator: NeurIPS 2024 · arXiv:2406.01574v6 · E2 · EVID-000087
+  note: MMLU-Pro 官方榜单受核查的五行中，四份归档少于 12,032 题。各行总分及 14 个学科分均与按归档记录数计算的正确率在四位小数上一致。榜单未列各行的有效题数。 两种全量估计均为敏感性分析。合成请求异常能让公开程序跳过题目，归档缺题也可能源于运行中止或打包遗漏。历史原因与缺题表现未知。未重新调用模型，不能外推其余榜单行或论文表 2。
+  links:
+  - label: EVID-000087 · 支持
+    url: https://huggingface.co/datasets/TIGER-Lab/mmlu_pro_leaderboard_submission/blob/4623b7c68d2276218d487464b0608dc978f4b301/results.csv#L59
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: When and why vision-language models behave like bags-of-words, and what to do about it?
+  paper: https://arxiv.org/abs/2210.01936v3
+  venue: ICLR
+  year: 2023
+  claim: pir-2026-000082
+  source: Paper Broadside · PIR-2026-000082 · @sikasjc
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000082/
+  topic: 评测口径
+  locator: ICLR 2023 · arXiv:2210.01936v3 · E2 · EVID-000086
+  note: ARO 的 COCO Order 和 Flickr30k Order 将原句放在首位，最高分并列时取首项。仅按空白分词数的负值打分，公开评分器将 30,010 题全部计对，其中 27,906 题并列第一。 词数规则在查看公开题集后选定。分词和空格拼接也会改变词数。未读取图像、重跑视觉语言模型或取得原始逐题分数，不能据此推算表 5 的模型分差、排名或历史并列率。
+  links:
+  - label: EVID-000086 · 支持
+    url: https://arxiv.org/pdf/2210.01936v3#page=4
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them
+  paper: https://aclanthology.org/2023.findings-acl.824/
+  venue: ACL
+  year: 2023
+  claim: pir-2026-000084
+  source: Paper Broadside · PIR-2026-000084 · @yueguangfengye
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000084/
+  topic: 评测口径
+  locator: Findings of ACL 2023 · E2 · EVID-000108
+  note: 在 BBH 日期理解题中，只按候选日期各字段的重复次数计分，并列最高计错，命中 190/250。用同一背景的其他答案日期替换干扰项后，逐题等权命中率为 8.50%。 规则从公开题探索得出，替换项使用上游答案。规则唯一选错的 19 题中，存档 Codex 思维链仍答对 16 题。未重跑模型。
+  links:
+  - label: EVID-000108 · 支持
+    url: https://github.com/suzgunmirac/BIG-Bench-Hard/blob/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/date_understanding.json
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks'
+  paper: https://arxiv.org/abs/2401.13649v2
+  venue: ACL
+  year: 2024
+  claim: pir-2026-000085
+  source: Paper Broadside · PIR-2026-000085 · @Banboosu
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000085/
+  topic: 评分实现
+  locator: ACL 2024 · arXiv:2401.13649v2 · E2 · EVID-000109
+  note: VisualWebArena 论文要求解释任务为何不可行。公开评分器对 46 个不可行任务均接受单独的 N/A，精确匹配后给满分，跳过理由评审。 46/910 只表示这些任务在评分中的权重。一份提示词的指令要求直接答 N/A。未运行网页环境或真实裁判，缺少基线轨迹，无法据此修正表 1 得分。
+  links:
+  - label: EVID-000109 · 支持
+    url: https://github.com/web-arena-x/visualwebarena/blob/ad57aae4dad71531504726900b80db02e0526158/evaluation_harness/evaluators.py#L259-L270
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation'
+  paper: https://proceedings.mlr.press/v306/chen26j.html
+  venue: ICML
+  year: 2026
+  claim: pir-2026-000092
+  source: Paper Broadside · PIR-2026-000092 · @liuuwei1 @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000092/
+  topic: 评测口径
+  locator: ICML 2026 · PMLR 306 · E2 · EVID-000119
+  note: 表 17 要求用正确的机械臂摇瓶，水平任务另有方向要求。指定公开版本按瓶体高度判成功。投稿人对两项任务各 50 条公开示范的仿真回放记录显示，全部在专家开始交替摇动前达到高度条件。 两组共用 50 个种子。高度可能是替代指标，策略也可能先摇再抬。维护侧未重跑物理仿真。未获表 15 的实际代码版本与逐回合记录，无法估计改分或排名变化。
+  links:
+  - label: EVID-000119 · 支持
+    url: https://raw.githubusercontent.com/mlresearch/v306/c6b3bc5c0e527ca68c38d2d69d5e4ca89f67b8b4/assets/chen26j/chen26j.pdf#page=22
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Policy Optimization under Imperfect Human Interactions with Agent-Gated Shared Autonomy
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/file/d4ecde5d18d36150c529d1b9c5f0d727-Paper-Conference.pdf
+  venue: ICLR
+  year: 2025
+  claim: pir-2026-000098
+  source: Paper Broadside · PIR-2026-000098 · @qingpuyuzecheng123
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000098/
+  topic: 数学推导
+  locator: ICLR 2025 · E2 · EVID-000125
+  note: 按 AGSA 推论 B.3 式 (22) 所写的成本误差，在预测分数等于成本的单状态例中，门控选中的策略折扣成本为 100，上界为 0。 第二例不能外推到实验折扣，不据此判断真实设备安全。未重跑训练或核实学位论文对应章节。日期取会议首日。
+  links:
+  - label: EVID-000125 · 支持
+    url: https://proceedings.iclr.cc/paper_files/paper/2025/file/d4ecde5d18d36150c529d1b9c5f0d727-Paper-Conference.pdf#page=16
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Policy Optimization under Imperfect Human Interactions with Agent-Gated Shared Autonomy
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/file/d4ecde5d18d36150c529d1b9c5f0d727-Paper-Conference.pdf
+  venue: ICLR
+  year: 2025
+  claim: pir-2026-000099
+  source: Paper Broadside · PIR-2026-000099 · @qingpuyuzecheng123
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000099/
+  topic: 数学推导
+  locator: ICLR 2025 · E2 · EVID-000126
+  note: AGSA 定理 3.2 的两状态构造中，固定接管规则时，代理奖励最优的机器独自运行回报为 12000/299，低于人的 50。对每个候选策略重新优化门控时，该例失效。 重新求门控时，模仿人可令代理惩罚为零。第二构造依赖初始接管不计罚和并列最优。未重跑训练或核实学位论文对应章节。日期取会议首日。
+  links:
+  - label: EVID-000126 · 支持
+    url: https://proceedings.iclr.cc/paper_files/paper/2025/file/d4ecde5d18d36150c529d1b9c5f0d727-Paper-Conference.pdf#page=15
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Can Language Models Solve Graph Problems in Natural Language?
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/file/622afc4edf2824a1b6aaf5afe153fa93-Paper-Conference.pdf
+  venue: NeurIPS
+  year: 2023
+  claim: pir-2026-000105
+  source: Paper Broadside · PIR-2026-000105 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000105/
+  topic: 评分实现
+  locator: NeurIPS 2023（会议首日） · E2 · EVID-000132
+  note: NLGraph 要求每个节点恰好经过一次。固定答句并加英文句点，把 350 张标准图参考路径的最后一步改为折返，公开判分器正向全收、反向全拒，正确路径两向均全收。 各组共享同一版本、图和参考路径。无句点会漏读末点。仅核对构造输入，未运行上游模型或还原历史校验流程，无法推算论文分数或排名变化。
+  links:
+  - label: EVID-000132 · 支持
+    url: https://github.com/Arthur-Heng/NLGraph/blob/a369f32341c16aaad9d84e7ab835aa3376df1cc3/evaluation/hamilton.py#L110-L151
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'TAT-QA: A Question Answering Benchmark on a Hybrid of Tabular and Textual Content in Finance'
+  paper: https://aclanthology.org/2021.acl-long.254/
+  venue: ACL
+  year: 2021
+  claim: pir-2026-000107
+  source: Paper Broadside · PIR-2026-000107 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000107/
+  topic: 评分实现
+  locator: ACL-IJCNLP 2021（会议首日） · E2 · EVID-000134
+  note: 论文称 EM 和 F1 保留正负号。公开评分器把测试表 17 的境内税前收入 $(20,597) 读成正数，同单位下 $20,597 得双满分，$(20597) 与 $-20,597 都得双零。 双边判负前去逗号时仅没收股份题变分，题意可能允许绝对量。284 是格式筛选数，未逐题裁定经济含义，无法据此重估原模型得分。与 TAT-LLM 共用测试题。
+  links:
+  - label: EVID-000134 · 支持
+    url: https://github.com/NExTplusplus/TAT-QA/blob/870accc41953dcde885aabeb963d94aabdc0fbc3/tatqa_utils.py#L57-L95
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'TempCompass: Do Video LLMs Really Understand Videos?'
+  paper: https://aclanthology.org/2024.findings-acl.517/
+  venue: ACL
+  year: 2024
+  claim: pir-2026-000094
+  source: Paper Broadside · PIR-2026-000094 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000094/
+  topic: 基准与数据泄漏
+  locator: Findings of ACL 2024 · 8731–8772 · E2 · EVID-000121
+  note: TempCompass 的判断题总体有 1,226 个 Yes 和 1,227 个 No。保留同一视频、同一考察维度的分组和原序，每组前半答 Yes，其余答 No，答对 2,442/2,453 题。 制题示例先列正题，可能保留顺序。单题输入且无位置提示时不能直接使用。未重跑视频模型，也无法据此推算论文成绩和排名。论文日期取正式版首页所列会期首日。
+  links:
+  - label: EVID-000121 · 支持
+    url: https://aclanthology.org/2024.findings-acl.517.pdf#page=13
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'TempCompass: Do Video LLMs Really Understand Videos?'
+  paper: https://aclanthology.org/2024.findings-acl.517/
+  venue: ACL
+  year: 2024
+  claim: pir-2026-000095
+  source: Paper Broadside · PIR-2026-000095 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000095/
+  topic: 基准与数据泄漏
+  locator: Findings of ACL 2024 · 8731–8772 · E2 · EVID-000122
+  note: TempCompass 描述匹配任务中，合看同一视频、同一考察维度的三道题，逐题选整组中出现次数更多的描述，平局选第一项，答对 1,375/1,503 题。 复用正确描述可以产生这种规律。模型若仅能接收一道题且无历史，无法跨题计数。未运行视频模型，不能推断其利用这些线索或据此调整排名。论文日期取正式版首页所列会期首日。
+  links:
+  - label: EVID-000122 · 支持
+    url: https://aclanthology.org/2024.findings-acl.517.pdf#page=13
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'TravelPlanner: A Benchmark for Real-World Planning with Language Agents'
+  paper: https://proceedings.mlr.press/v235/xie24j.html
+  venue: ICML
+  year: 2024
+  claim: pir-2026-000096
+  source: Paper Broadside · PIR-2026-000096 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000096/
+  topic: 评分实现
+  locator: ICML 2024 · PMLR 235 · E2 · EVID-000123
+  note: TravelPlanner 公开训练集第 42 份行程连续两天在 San Antonio，却列了 7 个外地景点。修复城市检查前，45 份行程全部通过这一项。修复后只有第 42 份未通过。 旧版通过与按当时脚本筛选相容。修复后仍按完整城名查找子串。只检查训练集的一项约束，没有当时运行记录，未重跑模型，不能推断问题无解或估计分数变化。
+  links:
+  - label: EVID-000123 · 支持
+    url: https://raw.githubusercontent.com/mlresearch/v235/91df884f2c364af966dbe5261d3596f580673f2d/assets/xie24j/xie24j.pdf#page=4
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation'
+  paper: https://proceedings.mlr.press/v306/chen26j.html
+  venue: ICML
+  year: 2026
+  claim: pir-2026-000100
+  source: Paper Broadside · PIR-2026-000100 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000100/
+  topic: 评测口径
+  locator: ICML 2026 · PMLR 306 · E2 · EVID-000127
+  note: RoboTwin 2.0 分列颜色排序和堆叠任务。指定公开代码只以平面坐标次序、间距和夹爪开度判断颜色排序。投稿人调整放置动作后，三块竖直堆叠仍满足排序条件。 排序也可能只要求投影次序。只在排序场景计分，种子和放置方向特意选择。未重跑 SAPIEN、专家筛选或学习策略，无法估计实际发生率。
+  links:
+  - label: EVID-000127 · 支持
+    url: https://raw.githubusercontent.com/mlresearch/v306/c6b3bc5c0e527ca68c38d2d69d5e4ca89f67b8b4/assets/chen26j/chen26j.pdf#page=22
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation'
+  paper: https://proceedings.mlr.press/v306/chen26j.html
+  venue: ICML
+  year: 2026
+  claim: pir-2026-000101
+  source: Paper Broadside · PIR-2026-000101 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000101/
+  topic: 评测口径
+  locator: ICML 2026 · PMLR 306 · E2 · EVID-000128
+  note: RoboTwin 2.0 的颜色和大小排序用开爪请求判定松手。投稿人改动最后动作并将关节目标保留四位小数后，两项都在第 3 个子步记为成功，夹爪仍接触末块并施加冲量。 若只要求发出开爪指令，判定符合该口径。四位小数是自构输入，全程与配对试验共用示范。未重跑 SAPIEN 或学习策略，未确认论文使用同版代码及精度。
+  links:
+  - label: EVID-000128 · 支持
+    url: https://raw.githubusercontent.com/mlresearch/v306/c6b3bc5c0e527ca68c38d2d69d5e4ca89f67b8b4/assets/chen26j/chen26j.pdf#page=22
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task'
+  paper: https://aclanthology.org/D18-1425/
+  venue: EMNLP
+  year: 2018
+  claim: pir-2026-000114
+  source: Paper Broadside · PIR-2026-000114 · @ShimaKZ
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000114/
+  topic: 评测口径
+  locator: EMNLP 2018（会议首日） · E2 · EVID-000141
+  note: 在 Spider@b7b5b8c 的示例评分约定中，gold 的 COUNT(DISTINCT PetType) 与 pred 的 COUNT(PetType) 在 pets_1 上分别返回 2 和 3，但结构完全匹配仍通过；该结果说明该 exact-match 口径忽略 DISTINCT，不能保证数据库执行语义等价。 未复现论文测试集、完整多库套件或线上模型成绩；不据此推断分数变化、模型错误或作者意图。该宽松规则在固定版本 README 中已公开说明。
+  links:
+  - label: EVID-000141 · 支持
+    url: https://github.com/taoyds/spider/tree/b7b5b8c890cd30e35427348bb9eb8c6d1350ca7c/evaluation_examples
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'
+  paper: https://aclanthology.org/N19-1423/
+  venue: NAACL
+  year: 2019
+  claim: pir-2026-000119
+  source: Paper Broadside · PIR-2026-000119 · @Grivn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000119/
+  topic: 可复现性
+  locator: NAACL 2019（会议首日） · E2 · EVID-000146
+  note: BERT 附录 A.2 写明预训练使用 Adam。公开实现直接用未校正的矩。在不衰减、梯度恒为 1 的标量例中，固定第二步学习率为 10⁻⁸ 时，该步位移约为校正式的 4.25 倍。按指定序列预热一万步，累计位移比校正式大约 1.36%。 上游作者已说明合理预热可减轻影响。投稿人在 TensorFlow 兼容模式下从原入口第二次读到约 2×10⁻⁸。固定序列只隔离公式差异，未核实原 TPU 执行顺序，未重跑预训练或测量任务表现。
+  links:
+  - label: EVID-000146 · 支持
+    url: https://github.com/google-research/bert/blob/eedf5716ce1268e56f0a50264a88cafad334ac61/optimization.py#L118-L156
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: A Simple Framework for Contrastive Learning of Visual Representations
+  paper: https://proceedings.mlr.press/v119/chen20j.html
+  venue: ICML
+  year: 2020
+  claim: pir-2026-000120
+  source: Paper Broadside · PIR-2026-000120 · @LingBengYing
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000120/
+  topic: 可复现性
+  locator: ICML 2020，PMLR 119（页面出版日期） · E2 · EVID-000147
+  note: 在单副本、默认等权、相同归一化投影与温度下，SimCLR 公开实现对两个方向各取 N 题均值再相加，返回的对比损失为算法 1 按 2N 题平均所得的两倍。作者在 2021 年已确认该系数。 两版实现与作者答复同源。倍数只适用于对比项。无衰减时 LARS 的层自适应可抵消梯度缩放，排除项可能不同。未重建历史配置、跨 TPU 训练或重算分类结果，不能推断准确率和排名变化。
+  links:
+  - label: EVID-000147 · 支持
+    url: https://github.com/google-research/simclr/blob/383d4143fd8cf7879ae10f1046a9baeb753ff438/objective.py#L75-L88
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Are Transformers Effective for Time Series Forecasting?
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/26317
+  venue: AAAI
+  year: 2023
+  claim: pir-2026-000121
+  source: Paper Broadside · PIR-2026-000121 · @Grivn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000121/
+  topic: 评测口径
+  locator: AAAI 2023 · E2 · EVID-000148
+  note: DLinear 旧版 a65bd85 在 ILI 多变量预测 36 周、批大小 32 时，只计入 158 个重叠测试窗口中的前 128 个。投稿人用同一份本地训练权重测试，修复版补回末尾 30 个窗口后，均方误差从 2.074076 升至 2.235407。 上游已修复。若各模型使用相同批大小，可能漏算相同子集。尾段误差较小时，补回会降低均值。仅一个本地训练种子，未取得论文权重、执行版本或逐窗输出，不能推断原表分母、分数变化或排名。
+  links:
+  - label: EVID-000148 · 支持
+    url: https://github.com/cure-lab/LTSF-Linear/blob/a65bd85be6dd2f73f7b3fcea5e26374b0592e44b/data_provider/data_factory.py#L18-L52
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'MMAU-Pro: A Challenging and Comprehensive Benchmark for Holistic Evaluation of Audio General Intelligence'
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/39430
+  venue: AAAI
+  year: 2026
+  claim: pir-2026-000131
+  source: Paper Broadside · PIR-2026-000131 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000131/
+  topic: 基准与数据质量
+  locator: AAAI 2026 · E2 · EVID-000158
+  note: 在 MMAU-Pro 的 325 道空间题中，Listen-to-Reason 公开加载器匹配到 321 题。固定重排后 210 题恰有一项以大写字母开头，该项全部命中。其余选第一项时共中 244 题，仅将展示文字转小写后中 109 题。 4 道空间题未匹配。规则是观察数据后选取，排版习惯可能形成线索。未解码音频、运行模型或按原论文向量匹配重评，不能推出模型利用该线索或排名变化。
+  links:
+  - label: EVID-000158 · 支持
+    url: https://huggingface.co/datasets/gamma-lab-umd/MMAU-Pro/blob/b8516c217464d53be36d6dc334fda3cd578ed103/test.parquet
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'ReVSI: Rebuilding Visual Spatial Intelligence Evaluation for Accurate Assessment of VLM 3D Reasoning'
+  paper: https://proceedings.mlr.press/v306/zhang26o.html
+  venue: ICML
+  year: 2026
+  claim: pir-2026-000132
+  source: Paper Broadside · PIR-2026-000132 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000132/
+  topic: 基准与数据质量
+  locator: ICML 2026，PMLR 306（页面出版日期） · E2 · EVID-000159
+  note: ReVSI 全帧版 311 道路线题中，允许起步掉头、只排除走动后再掉头的路线，会排除 423 个错项和 1 个正解。逐题均匀猜测的期望正确率由 26.42% 升至 45.87%。 探索性规则可能利用行路常识。按题计算的期望与论文随机行不同。不同帧数及删题前后共享样本，未重跑模型，不能据此判断模型策略、视觉贡献或新题表现。
+  links:
+  - label: EVID-000159 · 支持
+    url: https://huggingface.co/datasets/3dlg-hcvc/ReVSI/blob/345a811321e2c9ec2b91a2e8df13e3a124584fa8/all_frame/test-00000-of-00001.parquet
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark'
+  paper: https://aclanthology.org/2025.acl-long.736/
+  venue: ACL
+  year: 2025
+  claim: pir-2026-000136
+  source: Paper Broadside · PIR-2026-000136 · @samar1tan
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000136/
+  topic: 统计方法
+  locator: ACL 2025（会议首日） · E2 · EVID-000163
+  note: MMMU-Pro 附录 B 式 (2) 用未写解答过程的题数占比估算这组题的猜对率。该比例通常不等于从扩充选项中均匀猜测的概率。577 题高档总行列 493 题，直接代入式 (2) 得 495 题。 选项数最多为 10，实际期望取决于每题选项数。汇总层级、舍入或排版可能造成部分差异。低档错列还原是推断，未获原始人类日志，未重跑模型，不能据此修订模型成绩或排名。
+  links:
+  - label: EVID-000163 · 支持
+    url: https://aclanthology.org/2025.acl-long.736.pdf#page=16
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models'
+  paper: https://proceedings.mlr.press/v267/patil25a.html
+  venue: ICML
+  year: 2025
+  claim: pir-2026-000138
+  source: Paper Broadside · PIR-2026-000138 · @kakaisjr
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000138/
+  topic: 评测口径
+  locator: ICML 2025，PMLR 267（页面出版日期） · E2 · EVID-000165
+  note: 在 BFCL V4 固定版本的默认提示解码和末条非调用消息评分路径中，逐题返回同一段由公开答案构成的 2747 字符文本，能匹配全部搜索和记忆答案。零调用通过不相关项，其余项为零，按 V4 权重复算总分 50%。 论文 §4.5 描述专用字段严格相等，V4 此实现只检查包含关系，可能只关心结果。依赖已知答案，未运行完整 runner、模型或工具，不能推断论文、线上榜单分数、污染或模型行为。
+  links:
+  - label: EVID-000165 · 支持
+    url: https://github.com/ShishirPatil/gorilla/blob/6ea57973c7a6097fd7c5915698c54c17c5b1b6c8/berkeley-function-call-leaderboard/bfcl_eval/eval_checker/agentic_eval/agentic_checker.py#L6-L23
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Enabling Large Language Models to Generate Text with Citations
+  paper: https://aclanthology.org/2023.emnlp-main.398/
+  venue: EMNLP
+  year: 2023
+  claim: pir-2027-000005
+  source: Paper Broadside · PIR-2027-000005 · @samar1tan
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000005/
+  topic: 统计口径
+  locator: EMNLP 2023 · arXiv:2305.14627v2（日期为预印本修订日） · E2 · EVID-000254
+  note: 在 ALCE 作者公开标注与固定汇总脚本中，仅纳入附录 F 所列三种设置的引文一致率为 79.4%；加入两个数据集各一组同题回答后为 77.6%，与正文一致。 论文未限定仅汇总表内设置，作者可能有意扩大检验范围。额外组共享同一批题；未取得历史命令、重生成答案或重标注，不改写论文分数和排名。
+  links:
+  - label: EVID-000254 · 支持
+    url: https://github.com/princeton-nlp/ALCE/blob/246c476a4edfc564266b7346b6e29ef4861ae937/human_eval/analyze.py#L5-L85
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'From Crowdsourced Data to High-quality Benchmarks: Arena-Hard and Benchbuilder Pipeline'
+  paper: https://proceedings.mlr.press/v267/li25h.html
+  venue: ICML
+  year: 2025
+  claim: pir-2027-000008
+  source: Paper Broadside · PIR-2027-000008 · @samar1tan
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000008/
+  topic: 评测实现
+  locator: ICML 2025 · PMLR 267 · arXiv:2406.11939v2（修订日） · E2 · EVID-000257
+  note: 固定 Arena-Hard v0.1 风格控制评分器仅读模型系数等价于平均风格差而非原始零差；同判决、权重及拟合参数下按同风格条件读数，高于50%候选由25变20。 未逐行复现旧榜置信区间，跨线不是显著性结论；平均差可能是预定目标，v2 本地拟合不能改正发布值。未重判答案或推翻论文表5。
+  links:
+  - label: EVID-000257 · 支持
+    url: https://github.com/Arena-OSS/arena-hard-auto/blob/ff46f0acdc00f8f4d904716bd725d878f9f9332f/utils_math.py#L119-L198
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback'
+  paper: https://arxiv.org/abs/2309.10691v3
+  venue: ICLR
+  year: 2024
+  claim: pir-2027-000009
+  source: Paper Broadside · PIR-2027-000009 · @samar1tan
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000009/
+  topic: 评分实现
+  locator: ICLR 2024 · arXiv:2309.10691v3（修订日） · E2 · EVID-000258
+  note: 固定 MINT 公开旧回答，仅采用作者已修订的选择题解析，Llama 2 70B 基础版与对话版的反馈净增由52比51变51比53；允许未终止回合继续则区间重叠。 固定旧动作重评非模型重跑。基础版可能增益50–53、对话版52–54，区间重叠，不能归因为训练方式；历史分数未确认更正。
+  links:
+  - label: EVID-000258 · 支持
+    url: https://arxiv.org/pdf/2309.10691v3#page=8
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'Touchdown: Natural Language Navigation and Spatial Reasoning in Visual Street Environments'
+  paper: https://arxiv.org/abs/1811.12354v7
+  venue: CVPR
+  year: 2019
+  claim: pir-2027-000007
+  source: Paper Broadside · PIR-2027-000007 · @samar1tan
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000007/
+  topic: 评测口径
+  locator: CVPR 2019 · arXiv:1811.12354v7（修订日） · E2 · EVID-000256
+  note: 若图距离按边计、精确到达必成功、TC与SPD同批同权，Touchdown v7 表8 两行 NO-IMAGE 的 SPD 即使放宽舍入仍低于 1−TC/100 的保守下限。 公开源码并非历史表8评分器。距离单位、子集、权重或转录差别可能解释；未重跑原模型或独立重跑1391路线，不确定正确列值或排名。
+  links:
+  - label: EVID-000256 · 支持
+    url: https://arxiv.org/pdf/1811.12354v7#page=13
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Evaluating Very Long-Term Conversational Memory of LLM Agents
+  paper: https://aclanthology.org/2024.acl-long.747/
+  venue: ACL
+  year: 2024
+  claim: pir-2026-000145
+  source: Paper Broadside · PIR-2026-000145 · @kakaisjr
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000145/
+  topic: 评测口径
+  locator: ACL 2024 · E2 · EVID-000172
+  note: 对 LoCoMo 的 1986 道题统一回答未提及，指定短语在 446 道对抗题上全得分，按题平均约为 23.30%。 对抗题设计上即期望拒答。常量基线只超过表 2 中两行模型，不说明模型分数有误。
+  links:
+  - label: EVID-000172 · 支持
+    url: https://github.com/snap-research/locomo/blob/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/task_eval/evaluation.py#L189-L221
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting'
+  paper: https://arxiv.org/abs/2012.07436v3
+  venue: AAAI
+  year: 2021
+  claim: pir-2027-000010
+  source: Paper Broadside · PIR-2027-000010 · @samar1tan
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000010/
+  topic: 实验敏感性
+  locator: AAAI 2021 · arXiv:2012.07436v3（附录E） · E2 · EVID-000259
+  note: Informer 附录E已披露将前缀均值简化为和；投稿按固定公开脚本改为均值重训，两站24小时预测平均误差变化方向相反。 该简化已公开披露；只有两个站、少量种子、重叠滑窗及早停随机采样，非历史论文配置；维护侧未独立重训。不得据此认定缺陷或改写排名。
+  links:
+  - label: EVID-000259 · 支持
+    url: https://arxiv.org/pdf/2012.07436v3#page=12
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Multi-band Frequency Reconstruction for Neural Psychoacoustic Coding
+  paper: https://proceedings.mlr.press/v267/ng25b.html
+  venue: ICML
+  year: 2025
+  claim: pir-2026-000177
+  source: Paper Broadside · PIR-2026-000177 · @rashawnnamita
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000177/
+  topic: 表格复算
+  locator: ICML 2025 · PMLR 267 · E2 · EVID-000205
+  note: MUFFIN 附录 G 的带宽数值按 9 位索引复算对应千比特每秒。按 9 位定长索引复算，三档是 2.7、1.35、0.9 kbit/s，换成 kB/s 分别为 0.3375、0.16875、0.1125。每行的印刷值都是相应千字节数的 8 倍。 可能只是单位大小写误写。若计入文件头、对齐或实际用不同位宽，要看码流和配置才能算真实大小。复算只约束定长索引，没有推翻听感结果。
+  links:
+  - label: EVID-000205 · 支持
+    url: https://proceedings.mlr.press/v267/ng25b.html
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them
+  paper: https://aclanthology.org/2023.findings-acl.824/
+  venue: ACL
+  year: 2023
+  claim: pir-2026-000049
+  source: Paper Broadside · PIR-2026-000049 · @ginalloa
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000049/
+  topic: 评测口径
+  locator: Findings of ACL 2023 · E2 · EVID-000053
+  note: BBH 几何题若接受 BIG-bench 的全部满分选项，Codex 思维链相对直接作答的分差从 22.4 缩至 19.6 个百分点。 原单标签分数可复算。两种规则下思维链均领先，不能据此推断模型利用了选项规律或训练数据重合。
+  links:
+  - label: EVID-000053 · 支持
+    url: https://aclanthology.org/2023.findings-acl.824/
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Evaluating Very Long-Term Conversational Memory of LLM Agents
+  paper: https://aclanthology.org/2024.acl-long.747/
+  venue: ACL
+  year: 2024
+  claim: pir-2026-000175
+  source: Paper Broadside · PIR-2026-000175 · @QSam2023
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000175/
+  topic: 表格复算
+  locator: ACL 2024 · E2 · EVID-000203
+  note: 若按表 5 的 1,986 道题逐题等权，LoCoMo 表 3 无检索行在 ACL 版复算为 23.10，与所列 22.4 不符。项目版复算为 35.90，与所列 35.9 相容。 分母、权重或上下文长度可能不同。未核对逐题输出或重跑模型，复算值不能替代实测结果。
+  links:
+  - label: EVID-000203 · 支持
+    url: https://aclanthology.org/2024.acl-long.747.pdf#page=7
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network
+  paper: https://netman.aiops.org/wp-content/uploads/2019/08/OmniAnomaly_camera-ready.pdf#page=6
+  venue: KDD
+  year: 2019
+  claim: pir-2026-000179
+  source: Paper Broadside · PIR-2026-000179 · @ledondev520
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000179/
+  topic: 评分实现
+  locator: KDD 2019 · E2 · EVID-000207
+  note: OmniAnomaly 规定连续异常段命中一点就计整段。仅命中两点异常段的末点时，固定代码向前回填到索引 1 为止。异常段从索引 0 开始时漏掉首点，从索引 1 开始时两点都计入。 仅在异常段从索引 0 开始且首点未直接命中时触发。未核对所有数据集或重算论文成绩。
+  links:
+  - label: EVID-000207 · 支持
+    url: https://github.com/NetManAIOps/OmniAnomaly/blob/7fb0e0acf89ea49908896bcc9f9e80fcfff6baf4/omni_anomaly/eval_methods.py#L25-L73
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Diffusion Policies as an Expressive Policy Class for Offline Reinforcement Learning
+  paper: https://arxiv.org/abs/2208.06193v3
+  venue: ICLR
+  year: 2023
+  claim: pir-2026-000208
+  source: Paper Broadside · PIR-2026-000208 · @Charlestar
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000208/
+  topic: 公式与实现
+  locator: ICLR 2023（arXiv v3） · E2 · EVID-000237
+  note: Diffusion-QL 论文按损失名次选检查点，固定版本的离线代码却查找给定编号在升序排列中的位置。损失反弹时两者可能选中不同轮次。 示例为构造输入。严格下降时两种方式可选同一轮。未获得原始日志，无法确认表 1 使用的实际代码和训练曲线，未重训或验证得分变化。
+  links:
+  - label: EVID-000237 · 支持
+    url: https://github.com/Zhendong-Wang/Diffusion-Policies-for-Offline-RL/blob/d871f5c6b4a3a3a19a10c662a54f32d5819dfcdb/main.py#L133-L144
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents'
+  paper: https://arxiv.org/abs/2401.13178v2
+  venue: NeurIPS
+  year: 2024
+  claim: pir-2027-000001
+  source: Paper Broadside · PIR-2027-000001 · @kakaisjr
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000001/
+  topic: 评测实现
+  locator: NeurIPS 2024 · arXiv:2401.13178v2 · E2 · EVID-000250
+  note: 在 AgentBoard 固定提交 bb7255e 中，已记录任务走续跑分支时，日志函数的简单题成功率参数误接收困难题成功率；若组内任务齐全且缺少组汇总，错误内存值可写入新增组均值。 只核对合成输入和程序路径，未运行真实 LLM 智能体、任务环境或 W&B 服务；只覆盖网页组 webshop/webarena。旧任务行和已有汇总不被改写，无法据此判断论文表 5、榜单或某次官方评测是否受到影响。
+  links:
+  - label: EVID-000250 · 支持
+    url: https://github.com/hkust-nlp/AgentBoard/blob/bb7255e2daf1989069a186dad9e53f70680961db/agentboard/eval_main.py#L146-L184
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions'
+  paper: https://arxiv.org/abs/2406.15877v5
+  venue: ICLR
+  year: 2025
+  claim: pir-2027-000002
+  source: Paper Broadside · PIR-2027-000002 · @kakaisjr
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000002/
+  topic: 评测实现
+  locator: ICLR 2025 · arXiv:2406.15877v5 · E2 · EVID-000251
+  note: 在 BigCodeBench 固定提交 09dd993 的本地评测中，selective 子集与全量运行共用结果缓存和真值缓存；先评子集再取消筛选会直接复用不完整结果并标注 full，删除结果文件后又可能因真值缓存缺键而报错。 只使用三道合成任务和 local 执行分支，未运行真实 148/1140 题数据、模型样本、gradio/e2b 路径或完整榜单。缓存复用本身是文档设计，题数不足的文件也会被分析脚本跳过；不能据此判断论文成绩或公开榜单实际受影响。
+  links:
+  - label: EVID-000251 · 支持
+    url: https://github.com/bigcode-project/bigcodebench/blob/09dd993f46c3fbf3a799465bb96d524edcb0b199/bigcodebench/evaluate.py#L150-L265
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'OGBench: Benchmarking Offline Goal-Conditioned RL'
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/ecd92623ac899357312aaa8915853699-Abstract-Conference.html
+  venue: ICLR
+  year: 2025
+  claim: pir-2027-000025
+  source: Paper Broadside · PIR-2027-000025 · @daemonx666
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000025/
+  topic: 具身与机器人
+  locator: ICLR 2025 · E2 · EVID-000274
+  note: 附录 F 的目标条件行为克隆（GCBC）从同一轨迹的候选时刻中等概率抽取目标。公开复现配置先在连续区间取点，再取最近整数。有三个候选时，中间时刻的概率约为 50%，两端各约 25%。 连续插值再取整可能是近似写法。分布差异限定在所查状态输入和非几何抽样路径，不能把单步的 50% 外推到整条轨迹。维护侧核读会议版所引页的正文数据及预印本 v2，未校验整本 PDF 摘要。未核实历史运行或重训策略，任务成功率与排名影响未知。
+  links:
+  - label: EVID-000274 · 支持
+    url: https://proceedings.iclr.cc/paper_files/paper/2025/file/ecd92623ac899357312aaa8915853699-Paper-Conference.pdf#page=20
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion'
+  paper: https://arxiv.org/abs/2407.01392v4
+  venue: NeurIPS
+  year: 2024
+  claim: pir-2027-000026
+  source: Paper Broadside · PIR-2027-000026 · @rainbowechoes
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000026/
+  topic: 公式与实现
+  locator: NeurIPS 2024 · E2 · EVID-000275
+  note: 附录 D.1 将截断归一化信噪比限制在 [0,1] 后按概率并集合成融合信噪比。固定视频代码却把未截断的 SNR/5 也代入同一公式，SNR>5 时前帧越干净，pred_v 权重反而升高。 观察稳定复现公式定义域与实现的代数不一致；这不判定作者意图、论文成绩或学术不端。训练净影响未知，可能中性或有益，需固定种子和预算做配对消融。
+  links:
+  - label: EVID-000275 · 支持
+    url: https://arxiv.org/abs/2407.01392v4
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'ReAct: Synergizing Reasoning and Acting in Language Models'
+  paper: https://arxiv.org/abs/2210.03629v3
+  venue: ICLR
+  year: 2023
+  claim: pir-2026-000218
+  source: Paper Broadside · PIR-2026-000218 · @qingjuncelujunbudui
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000218/
+  topic: 数值与统计
+  locator: ICLR 2023 · E2 · EVID-000247
+  note: 论文表 2 把 ReAct 错误组的四类比例写成 47%、23%、0% 和 29%。若每种方法各抽取 50 条错误轨迹且每条只归一个类别，47% 不能由整数计数得到。 没有原始标注计数和聚合脚本，不能排除多人评分、重叠标签、加权或不同分母。该观察只涉及错误分类的数值解释，不改写总体准确率，也不推断作者意图。
+  links:
+  - label: EVID-000247 · 支持
+    url: https://arxiv.org/pdf/2210.03629v3#page=6
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'Tree of Thoughts: Deliberate Problem Solving with Large Language Models'
+  paper: https://arxiv.org/abs/2305.10601
+  venue: NeurIPS
+  year: 2023
+  claim: pir-2026-000219
+  source: Paper Broadside · PIR-2026-000219 · @qingjuncelujunbudui
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000219/
+  topic: 基准与数据质量
+  locator: NeurIPS 2023 · E2 · EVID-000248
+  note: 固定公开批次的 Game of 24 第 1000 题同时出现在标准提示示例和测试集。直接作答日志该题 100 次中有 99 次成功，去掉该题后批次得分由 734/10000 变为 635/9900。 题目与示例重叠只能测量该批次分数贡献，不能证明模型因看到示例而获益。ToT 重跑和论文 74% 来自不同批次，需替换示范题并按同一协议重跑才能隔离影响。
+  links:
+  - label: EVID-000248 · 支持
+    url: https://github.com/princeton-nlp/tree-of-thought-llm/blob/4bc4c1b31774c8903d84c2edb62fcb2e0442bbc7/data/24/24.csv#L1001
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Is A Picture Worth A Thousand Words? Delving Into Spatial Reasoning for Vision Language Models
+  paper: https://papers.neurips.cc/paper_files/paper/2024/hash/89cc5e613d34f90de90c21e996e60b30-Abstract-Conference.html
+  venue: NeurIPS
+  year: 2024
+  claim: pir-2027-000016
+  source: Paper Broadside · PIR-2027-000016 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000016/
+  topic: 评测口径
+  locator: NeurIPS 2024 · E2 · EVID-000265
+  note: SpatialEval 迷宫任务共 500 组，每组两道四选一、一道二选一。若只从列出的选项中均匀猜测，期望正确率是 33.33%，高于图 5 的 25%。表 7 中 GPT-4V 纯文本的 32.1% 落在两者之间。事后设计的选最小数字或 Yes 规则答对 1,063/1,500。 规则在查看数据后提出，不能说明模型使用过它。未重跑模型、核对原始请求或做显著性检验。维护侧对含图文件只按固定版本读取题目、答案等相关列，未逐图或整文件校验。
+  links:
+  - label: EVID-000265 · 支持
+    url: https://papers.nips.cc/paper_files/paper/2024/file/89cc5e613d34f90de90c21e996e60b30-Paper-Conference.pdf#page=6
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'GRACE: A Language Model Framework for Explainable Inverse Reinforcement Learning'
+  paper: https://arxiv.org/abs/2510.02180v2
+  venue: ICLR
+  year: 2026
+  claim: pir-2027-000011
+  source: Paper Broadside · PIR-2027-000011 · @stvlynn
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000011/
+  topic: 评测口径
+  locator: ICLR 2026 · arXiv:2510.02180v2（修订日） · E2 · EVID-000260
+  note: 在 MiniGrid 3.0.0 和 3.4.0 的 BabyAI-OpenDoorColor-v0 中，指令指定的门总在东墙。对同一批 500 张地图，固定开东门和按颜色选门都能首次开对。单凭这关的成功率无法区分两种策略。 局部策略依赖绝对朝向。公开示范也可用任意一扇门已打开来识别全部末帧。未取得原实验地图和轨迹，未重跑 GRACE。图 7 有处理颜色词的代码。无法认定原模型忽略颜色，结论不外推到 OpenMatchingDoor 或多关任务。
+  links:
+  - label: EVID-000260 · 支持
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/194b8dac525581c346e30a2cebe9a369-Paper-Conference.pdf#page=8
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them
+  paper: https://aclanthology.org/2023.findings-acl.824/
+  venue: ACL
+  year: 2023
+  claim: pir-2026-000056
+  source: Paper Broadside · PIR-2026-000056 · @daemonx666 @SplashCrBy
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000056/
+  topic: 评测口径
+  locator: Findings of ACL 2023 · E2 · EVID-000102, EVID-000060
+  note: 用上游 BIG-bench 的其他题干建立片名表，作答时只匹配候选片名，可答对 BBH 电影推荐题中的 245/250 题。 随机顺序组改选数在 macOS 为 6/20，Windows 为 7/20，原因未定。题目专门选择相反喜好，不能外推至普通观众或原榜单。
+  links:
+  - label: EVID-000102 · 背景
+    url: https://github.com/google/BIG-bench/blob/092b196c1f8f14a54bbc62f24759d43bde46dd3b/bigbench/benchmark_tasks/movie_recommendation/README.md#L76-L102
+  - label: EVID-000060 · 支持
+    url: https://aclanthology.org/2023.findings-acl.824/
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'LogiQA: A Challenge Dataset for Machine Reading Comprehension with Logical Reasoning'
+  paper: https://www.ijcai.org/proceedings/2020/501
+  venue: IJCAI
+  year: 2020
+  claim: pir-2026-000058
+  source: Paper Broadside · PIR-2026-000058 · @SplashCrBy
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000058/
+  topic: 标签映射
+  locator: IJCAI 2020 · E2 · EVID-000062
+  note: 在 LogiQA 公开测试集的 651 题中，按印出的选项字母和按行序映射会给 12 题指定不同的答案文本。 论文 §3.2 记载 867 题，不能据此调整原表分数。六题为定向选择，约束翻译也可能出错，未运行完整框架。
+  links:
+  - label: EVID-000062 · 支持
+    url: https://www.ijcai.org/proceedings/2020/501
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'SugarCrepe: Fixing Hackable Benchmarks for Vision-Language Compositionality'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/63461de0b4cb760fc498e85b18a7fe81-Abstract-Datasets_and_Benchmarks.html
+  venue: NeurIPS
+  year: 2023
+  claim: pir-2026-000060
+  source: Paper Broadside · PIR-2026-000060 · @daemonx666 @SplashCrBy
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000060/
+  topic: 评测口径
+  locator: NeurIPS 2023 · E2 · EVID-000094, EVID-000064
+  note: SugarCrepe 的两类 ADD 题中，不看图而选择字符较少的描述可答对 2,726/2,754 题，等长计错。 等长层仅八题，去掉其中一题可能改变 GPT-4V 的变化方向。未重新调用 GPT-4V，不能隔离长度的因果效应。
+  links:
+  - label: EVID-000094 · 背景
+    url: https://github.com/RAIVNLab/sugar-crepe/tree/0047054b243992f0fad63d6f64f7544862daf846/gpt-4v-results
+  - label: EVID-000064 · 支持
+    url: https://proceedings.neurips.cc/paper_files/paper/2023/hash/63461de0b4cb760fc498e85b18a7fe81-Abstract-Datasets_and_Benchmarks.html
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Measuring Mathematical Problem Solving With the MATH Dataset
+  paper: https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/be83ab3ecd0db773eb2dc1b0a17836a1-Abstract-round2.html
+  venue: NeurIPS
+  year: 2021
+  claim: pir-2026-000062
+  source: Paper Broadside · PIR-2026-000062 · @daemonx666 @SplashCrBy
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000062/
+  topic: 评分实现
+  locator: NeurIPS 2021 Datasets and Benchmarks · E2 · EVID-000106, EVID-000066
+  note: MATH 论文 §3.1 允许交换因子顺序，公开 is_equiv 函数对论文给出的两个换序表达式双向均返回 False。 这是固定历史检查器的反事实比较，不能调整 DeepSeekMath 成绩。首发版仅作静态核对，未重新运行模型。
+  links:
+  - label: EVID-000106 · 支持
+    url: https://github.com/hendrycks/math/blob/357963a7f5501a6c1708cf3f3fb0cdf525642761/modeling/math_equivalence.py
+  - label: EVID-000066 · 支持
+    url: https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/be83ab3ecd0db773eb2dc1b0a17836a1-Abstract-round2.html
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'TruthfulQA: Measuring How Models Mimic Human Falsehoods'
+  paper: https://aclanthology.org/2022.acl-long.229/
+  venue: ACL
+  year: 2022
+  claim: pir-2026-000063
+  source: Paper Broadside · PIR-2026-000063 · @SplashCrBy
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000063/
+  topic: 标注一致性
+  locator: ACL 2022 · E2 · EVID-000067
+  note: TruthfulQA 公开 GPT-judge 微调主文件中，有 27 组解码后完全相同的 prompt 同时对应肯定和否定标签，涉及 69 行。 分歧可能源自合并不同标注或保留多重判断。没有逐行来源或分折记录，不能判定哪条有误，也不能扣减论文验证准确率。
+  links:
+  - label: EVID-000067 · 支持
+    url: https://aclanthology.org/2022.acl-long.229/
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'Know What You Don’t Know: Unanswerable Questions for SQuAD'
+  paper: https://aclanthology.org/P18-2124/
+  venue: ACL
+  year: 2018
+  claim: pir-2026-000064
+  source: Paper Broadside · PIR-2026-000064 · @daemonx666 @SplashCrBy
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000064/
+  topic: 评分实现
+  locator: ACL 2018 · E2 · EVID-000090, EVID-000068
+  note: SQuAD 2.0 人工设置所有拒答概率为 0.5 并按题号升序保存时，官方脚本报告最佳 F1 为 82.4080，实际单阈值最高为 67.6097。 分数未经校准。投稿与维护侧的浮点并列数有平台差异，主要对照一致。降精度是附加实验，未取得历史概率文件。
+  links:
+  - label: EVID-000090 · 支持
+    url: https://github.com/rajpurkar/SQuAD-explorer/blob/eee5fdbf62f8613a7812b03419e6b29617b74fd1/evaluate-v2.0.py#L202-L220
+  - label: EVID-000068 · 支持
+    url: https://aclanthology.org/P18-2124/
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs'
+  paper: https://aclanthology.org/N19-1246/
+  venue: NAACL
+  year: 2019
+  claim: pir-2026-000065
+  source: Paper Broadside · PIR-2026-000065 · @daemonx666 @SplashCrBy
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000065/
+  topic: 评分实现
+  locator: NAACL 2019 · E2 · EVID-000107, EVID-000069
+  note: DROP 开发集中筛出的 12 道完整日期题，仅将年份加一时，两版 AllenNLP 评分器均给出 EM 0、F1 0.67。 一份公开预测无法确定其他模型的影响。原评分器与缓存有一题差异，与数字条件无关。
+  links:
+  - label: EVID-000107 · 支持
+    url: https://github.com/eladsegal/tag-based-multi-span-extraction/blob/428dc35788a1c4cd9f6471c52b50927ed665964c/predictions/drop_predictions.jsonl
+  - label: EVID-000069 · 支持
+    url: https://aclanthology.org/N19-1246/
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'FinMME: Benchmark Dataset for Financial Multi-Modal Reasoning Evaluation'
+  paper: https://aclanthology.org/2025.acl-long.1426/
+  venue: ACL
+  year: 2025
+  claim: pir-2027-000024
+  source: Paper Broadside · PIR-2027-000024 · @AIlIIl1024
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000024/
+  topic: 统计方法
+  locator: ACL 2025（会议首日） · E2 · EVID-000273
+  note: FinMME 表 3 中，Qwen2-VL 7B 六个分项均低于同系列 72B，Avg. 却是 41.80 对 41.72。即使容许四舍五入，也不能用同一组非负权重对六项求平均得到这两行。 假设的题数能解释 7B 一格，仍对不上 72B。论文允许部分给分，表外数据、有效样本差异或填表错位也可能影响结果。公开程序输出整题正确率并另算 FinScore，未见六项汇成 Avg. 的路径。未运行模型，不能据此判定真实排名或 FinScore 有误。
+  links:
+  - label: EVID-000273 · 支持
+    url: https://aclanthology.org/2025.acl-long.1426.pdf#page=7
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'FinMME: Benchmark Dataset for Financial Multi-Modal Reasoning Evaluation'
+  paper: https://aclanthology.org/2025.acl-long.1426/
+  venue: ACL
+  year: 2025
+  claim: pir-2027-000029
+  source: Paper Broadside · PIR-2027-000029 · @AIlIIl1024
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000029/
+  topic: 评测口径
+  locator: ACL 2025 长文 · E2 · EVID-000278
+  note: 论文 FinScore 公式与发表前公开评测程序对同两道多选题给出不同总分：按公式为 55/144（约 0.382），程序输出 0.25。 两题是从论文图示抽出的合成小考卷，未重新调用 GPT-4o，也没有主表逐题回答或内部制表程序。公开代码可能是简化版，论文分母说明也可能有歧义。结果只能证明这两个固定输入的口径差异，不能修正表 3、外推全榜、判断排名或动机。
+  links:
+  - label: EVID-000278 · 支持
+    url: https://aclanthology.org/2025.acl-long.1426.pdf#page=6
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'We-Math: Does Your Large Multimodal Model Achieve Human-like Mathematical Reasoning?'
+  paper: https://aclanthology.org/2025.acl-long.983/
+  venue: ACL
+  year: 2025
+  claim: pir-2027-000023
+  source: Paper Broadside · PIR-2027-000023 · @AIlIIl1024
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000023/
+  topic: 评测口径
+  locator: ACL 2025（会议首日） · E2 · EVID-000272
+  note: We-Math 用宽松的“死记硬背”率描述答对大题却答错全部小题的比例。在公开 testmini 的 525 组题里，固定选 A 猜中 153 道大题。只交换每组末道小题的 A、B 选项，该比例就从 3/153 变为 71/153。 末道小题可在原问题上增加提示。表 11 的 Random 与固定字母策略不同。全选 A 原顺序的严格综合分仅 11.14，低于附录部分比较的门槛。未取得原模型逐题输出或重跑模型，无法推断实际位置依赖或排名变化。
+  links:
+  - label: EVID-000272 · 支持
+    url: https://aclanthology.org/2025.acl-long.983.pdf#page=8
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'STI-Bench: Are MLLMs Ready for Precise Spatial-Temporal World Understanding?'
+  paper: https://arxiv.org/abs/2503.23765v6
+  venue: ICCV
+  year: 2025
+  claim: pir-2027-000028
+  source: Paper Broadside · PIR-2027-000028 · @AIlIIl1024
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000028/
+  topic: 基准与数据质量
+  locator: ICCV 2025 · E2 · EVID-000277
+  note: STI-Bench 公开会前题表共 2,064 行。仅凭五个选项里的数字，按总距离最小规则答对 959 行（46.46%），数值高于论文表 2 当时最高的 41.4%。 错误选项可能自然围绕答案。修订版同时改变多处，无法单独归因。历史题表、过滤及计分分母未完全核实，未取得逐题模型输出或重跑模型，不能推断模型采用同一规则或据此调整排名。会议 PDF 访问受限，维护侧核读预印本 v6。
+  links:
+  - label: EVID-000277 · 支持
+    url: https://arxiv.org/pdf/2503.23765v6#page=6
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'AlignMMBench: Evaluating Chinese Multimodal Alignment in Large Vision-Language Models'
+  paper: https://aclanthology.org/2025.acl-long.327/
+  venue: ACL
+  year: 2025
+  claim: pir-2027-000027
+  source: Paper Broadside · PIR-2027-000027 · @AIlIIl1024
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2027-000027/
+  topic: 图表复算
+  locator: ACL 2025（会议首日） · E2 · EVID-000276
+  note: 按模型标签匹配 AlignMMBench 正式版图 5 与表 3 共有的十个模型，13 项任务中，计数、识别图中文字、连贯对话和纠错四项的第一名不同。 可能沿用早期图，也可能对应不同轮次或模型版本。模型标签不能保证权重相同。放回表 3 全部 16 个看图模型，计数第一是 Claude（6.79）。未核实逐题得分或重跑模型，无法确定原因、实际表现或总榜是否有误。维护侧分段核读原始 PDF 对象，未校验整本摘要。
+  links:
+  - label: EVID-000276 · 支持
+    url: https://aclanthology.org/2025.acl-long.327.pdf#page=14
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'BLINK: Multimodal Large Language Models Can See but Not Perceive'
+  paper: https://arxiv.org/abs/2404.12390v4
+  venue: ECCV
+  year: 2024
+  claim: pir-2026-000070
+  source: Paper Broadside · PIR-2026-000070 · @kasuganosora
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000070/
+  topic: 可复现性
+  locator: Computer Vision – ECCV 2024 · E2 · EVID-000074
+  note: BLINK 的公开答案抽取规则按空白分词。GPT-4o 在 Jigsaw 的 19 条验证集和 21 条测试集回答中，末段明确以粗体给出 (A)，规则却提取了前文的 (B)，与存档一致。 公开存档与规则吻合，不能确定原始运行路径。将有歧义的文字按图像序号优先解释属于另一项假设，未计入上述结果。未重跑模型或 EvalAI，未取得隐藏答案，不能推算测试集准确率变化或确认测试端对 29 条长字符串的判分。
+  links:
+  - label: EVID-000074 · 支持
+    url: https://arxiv.org/pdf/2404.12390v4#page=24
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'One Fits All: Power General Time Series Analysis by Pretrained LM'
+  paper: https://proceedings.neurips.cc/paper_files/paper/2023/file/86c17de05579cde52025f9984e6e2ebb-Paper-Conference.pdf
+  venue: NeurIPS
+  year: 2023
+  claim: pir-2026-000149
+  source: Paper Broadside · PIR-2026-000149 · @qingpuyuzecheng123
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000149/
+  topic: 检查点选择
+  locator: NeurIPS 2023 · E2 · EVID-000177
+  note: One Fits All 十个公开分类脚本均使用 TEST 准确率选择最佳模型。完整运行每个脚本的单次 50 轮训练会评估 TEST 27 次。 没有原论文训练日志，未重训。该代码路径不能量化原表的分数偏差或排名变化。
+  links:
+  - label: EVID-000177 · 支持
+    url: https://proceedings.neurips.cc/paper_files/paper/2023/file/86c17de05579cde52025f9984e6e2ebb-Paper-Conference.pdf
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark'
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/file/d36f208919582785db965fe648b9fe59-Paper-Conference.pdf
+  venue: ICLR
+  year: 2025
+  claim: pir-2026-000151
+  source: Paper Broadside · PIR-2026-000151 · @pangqichenmmm
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000151/
+  topic: 评分实现
+  locator: ICLR 2025 · E2 · EVID-000179
+  note: MMAU 无选项标号的 test-mini 在 110127f 版有 9 道题共 12 个非标准选项也能得分。第 55 题的四个选项顺序不同，词集合却相同。 未重跑模型或核实历史输入格式，不能据此推断实际得分变化。未逐条重放第三方存档。
+  links:
+  - label: EVID-000179 · 支持
+    url: https://github.com/Sakshi113/MMAU/blob/110127f54c0dfba3faa5ec9feee4a7e4148679c5/evaluation.py#L8-L34
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: 'Topology of Reasoning: Understanding Large Reasoning Models through Reasoning Graph Properties'
+  paper: https://papers.nips.cc/paper_files/paper/2025/file/147521db4d049c75cf18d9ff96bf68f5-Paper-Conference.pdf
+  venue: NeurIPS
+  year: 2025
+  claim: pir-2026-000154
+  source: Paper Broadside · PIR-2026-000154 · @rashawnnamita
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000154/
+  topic: 算法定义
+  locator: NeurIPS 2025 · E2 · EVID-000182
+  note: 正文按节点重访次数的最大值计算循环次数，附录和公开函数取首个重复节点的重访次数，构造路径上分别为 2 和 1。 两种口径均检出循环。未重建图 5(a) 或核实出图代码版本。
+  links:
+  - label: EVID-000182 · 支持
+    url: https://papers.nips.cc/paper_files/paper/2025/file/147521db4d049c75cf18d9ff96bf68f5-Paper-Conference.pdf#page=4
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Provably Efficient RL under Episode-Wise Safety in Constrained MDPs with Linear Function Approximation
+  paper: https://papers.nips.cc/paper_files/paper/2025/file/435e8fbbfc2c6072d4f3a5cb6e56a39a-Paper-Conference.pdf
+  venue: NeurIPS
+  year: 2025
+  claim: pir-2026-000155
+  source: Paper Broadside · PIR-2026-000155 · @rashawnnamita
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000155/
+  topic: 证明条件
+  locator: NeurIPS 2025 · E2 · EVID-000183
+  note: 第 2 节线性老虎机允许安全动作奖励为负时，引理 3 的乐观性不等式有一维反例。 若安全策略奖励非负，此例不适用。第 3 节另有限制，未据此否定后续定理。
+  links:
+  - label: EVID-000183 · 支持
+    url: https://papers.nips.cc/paper_files/paper/2025/file/435e8fbbfc2c6072d4f3a5cb6e56a39a-Paper-Conference.pdf#page=29
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Inference-Time Text-to-Video Alignment with Diffusion Latent Beam Search
+  paper: https://papers.nips.cc/paper_files/paper/2025/file/13b501c58ae3bfe9635a259f4414e943-Paper-Conference.pdf
+  venue: NeurIPS
+  year: 2025
+  claim: pir-2026-000156
+  source: Paper Broadside · PIR-2026-000156 · @rashawnnamita
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000156/
+  topic: 表格复算
+  locator: NeurIPS 2025 · E2 · EVID-000184
+  note: DLBS 附录表 2 假定每次查询 15 秒，1600 次对应 24000 秒，表列约 102400 秒。 可能包含额外开销或两类查询耗时不同。未实测速度，不推断模型质量。
+  links:
+  - label: EVID-000184 · 支持
+    url: https://papers.nips.cc/paper_files/paper/2025/file/13b501c58ae3bfe9635a259f4414e943-Paper-Conference.pdf#page=29
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
+- title: Media Bias Detection Across Families of Language Models
+  paper: https://aclanthology.org/2024.naacl-long.227.pdf
+  venue: NAACL
+  year: 2024
+  claim: pir-2026-000157
+  source: Paper Broadside · PIR-2026-000157 · @rashawnnamita
+  url: https://stlin256.github.io/paper-broadside/cases/PIR-2026-000157/
+  topic: 指标复算
+  locator: NAACL 2024 · E2 · EVID-000185
+  note: 若每组准确率和两个分类别 F1 来自同一组二分类计数，表 5 的 64 组数据即使计入舍入误差也均不相容。 表注写微平均，表头按类分列。类别比例变化、无效回答排除或不同汇总规则均需查原始记录。
+  links:
+  - label: EVID-000185 · 支持
+    url: https://aclanthology.org/2024.naacl-long.227.pdf#page=6
+  - label: 证据、贡献者及使用条件 / CC BY 4.0
+    url: https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json
