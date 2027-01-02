@@ -1,0 +1,117 @@
+defaults:
+  recorded_at: '2027-01-02T00:14:00+00:00'
+  venue: ICLR
+  source: PaperTrail · 图表复核
+  overview: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities
+  focus: reconstruction
+papers:
+- title: 'CO2: Efficient Distributed Training with Full Communication-Computation Overlap'
+  year: 2024
+  paper: https://openreview.net/forum?id=ZO5cn4IfaN
+  url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/#co2
+  topic: 图表复核 · 图 2 的 ViT 准确率差值
+  locator: 'ETH Zürich SRI #2582 · 第 7、16 页 · PaperTrail 按公开版本复算（AI 辅助）'
+  note: CO₂ 减 SlowMo，264 个成对顶点中有 262 个与固定随机序列的差值公式吻合。换一个种子后为 0 个。公式保证正差值，无法据此核实表 1 的五次训练均值。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2024/file/a98846e9d9cc01cfb87eb694d946ce6b-Paper-Conference.pdf#page=7
+  - label: 逐点对照
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/points.html#co2
+  - label: 复算包 ZIP
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng.zip
+- title: Towards High Data Efficiency in Reinforcement Learning with Verifiable Reward
+  year: 2026
+  paper: https://openreview.net/forum?id=sruA4AZmZI
+  url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/#depo
+  topic: 图表复核 · 图 3a–c 的折线和阴影
+  locator: 'ETH Zürich SRI #1876 · 第 7 页 · PaperTrail 按公开版本复算（AI 辅助）'
+  note: 分段趋势和种子 42 能重建六条曲线保留的全部 5,320 个顶点和 12,000 个阴影边界值。趋势由全图拟合，无法据此核实真实训练波动、图 3d 或表 2。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/374050dc3f211267bd6bf0ea24eae184-Paper-Conference.pdf#page=7
+  - label: 逐点对照
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/points.html#depo
+  - label: 复算包 ZIP
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng.zip
+- title: 'AgentMath: Empowering Mathematical Reasoning for Large Language Models via Tool-Augmented Agent'
+  year: 2026
+  paper: https://openreview.net/forum?id=e2s7YHeVZW
+  url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/#agentmath
+  topic: 图表复核 · 图 3c、3f 的截断率
+  locator: 'ETH Zürich SRI #18148 · 第 9 页 · PaperTrail 按公开版本复算（AI 辅助）'
+  note: 两条曲线有 541/754 个顶点与分段趋势和种子 42 吻合。工具上限变更的第 140、320 步吻合，长度上限变更的两步未吻合。实际触发记录与测试成绩均未核实。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/5c38f580f7040711b2ccf773e137b539-Paper-Conference.pdf#page=9
+  - label: 逐点对照
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/points.html#agentmath
+  - label: 复算包 ZIP
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng.zip
+- title: 'SRFT: A Single-Stage Method with Supervised and Reinforcement Fine-Tuning for Reasoning'
+  year: 2026
+  paper: https://openreview.net/forum?id=n6E0r6kQWQ
+  url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/#srft
+  topic: 图表复核 · 图 A2 的奖励曲线
+  locator: 'ETH Zürich SRI #1626 · 第 6、18 页 · PaperTrail 按公开版本复算（AI 辅助）'
+  note: 顺序训练基线的末段 85 个二阶差分与平滑随机序列的相关系数约为 0.994。只匹配到局部波动，未复原整条曲线，正文图 5 未得到可靠匹配。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/a79699db176ed0efc04a9da171e52112-Paper-Conference.pdf#page=18
+  - label: 复算包 ZIP
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng.zip
+  focus: evaluation
+- title: 'Taming Hierarchical Image Coding Optimization: A Spectral Regularization Perspective'
+  year: 2026
+  paper: https://openreview.net/forum?id=lO6I66lweK
+  url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/#spectral
+  topic: 图表复核 · 图 8b 的两条失真曲线
+  locator: 'ETH Zürich SRI #10905 · 第 8 页 · PaperTrail 按公开版本复算（AI 辅助）'
+  note: 第三、四尺度朴素训练曲线末段的二阶差分与滤波随机序列的相关系数为 0.864、0.880。图 7 未得到同类匹配，不能据此否定 2.3 倍加速。
+  links:
+  - label: 原文定位
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/file/e5c558991e2b7ba5ed0bf0a5ba74626c-Paper-Conference.pdf#page=8
+  - label: 复算包 ZIP
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng.zip
+  focus: evaluation
+- title: 'TokenCast: Forecasting Token Consumption During LLM Agent Execution'
+  year: 2027
+  paper: https://openreview.net/forum?id=4ZVWEhcgT4
+  url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/#tokencast
+  topic: 图表复核 · 旧版图 5 的散点与修订
+  locator: 'ETH Zürich SRI #22873 · 第 9 页图 5b、5f，附修订说明 · PaperTrail 按公开版本复算（AI 辅助）'
+  note: arXiv v2 图 5b、5f 的 2,000 个横坐标都能由同一随机流重建。纵坐标未精确复原。v3 已移除相关散点，团队发布了使用警告，未说明散点的具体生成过程。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2609.35760v2#page=10
+  - label: 作者团队警告
+    url: https://github.com/DEFENSE-SEU/TokenCast/blob/6e6e3dbbc0d1ad7abffc189fb66b5e52970b135e/README.md#L1-L10
+  - label: 复算包 ZIP
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng.zip
+- title: 'STEPS: Selective On-Policy Self-Distillation for Reasoning'
+  year: 2027
+  paper: https://openreview.net/forum?id=1GB4DBIf4p
+  url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/#steps
+  topic: 图表复核 · 图 4d 的合成补点与重跑
+  locator: 'ETH Zürich SRI #1539 · 第 7 页图 4、表 2，附重跑数据 · PaperTrail 按公开版本复算（AI 辅助）'
+  note: 作者在 v3 说明旧版曲线有未标明的合成补点。v2 图 4d 四条奖励曲线末段与种子 11 对应。核对作者重跑导出后，1.7B 的相对优势仍可见，原表 2 的成绩未获独立验证。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2605.10194v2#page=8
+  - label: v3 更正与重跑
+    url: https://arxiv.org/pdf/2605.10194v3#page=27
+  - label: 复算包 ZIP
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng.zip
+- title: Progressive Agent Skill Generation via Reinforcement Learning
+  year: 2027
+  paper: https://openreview.net/forum?id=V1zG5WErz2
+  url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng/#skill-α
+  topic: 图表复核 · 图 2a 的勘误和更正数据
+  locator: 'ETH Zürich SRI #1431 · 第 8 页图 2(a)，附勘误 · PaperTrail 按公开版本复算（AI 辅助）'
+  note: v3 的三条消融曲线与种子 11、12、13 对应。作者说明旧版误用了数据。用作者提供的 CSV 能重画 v5 图 2a 全部 1,024 个点，新数据仍支持完整模型在末段领先。
+  links:
+  - label: 原文定位
+    url: https://arxiv.org/pdf/2608.01678v3#page=8
+  - label: 作者勘误
+    url: https://arxiv.org/abs/2608.01678v5
+  - label: 复算包 ZIP
+    url: https://alfredszhao-art.github.io/cs-paper-trail/checks/iclr-rng.zip
