@@ -155,6 +155,16 @@
       "intro": "77 份公开调查，涉及 82 个评测及修复情况。"
     },
     {
+      "id": "journal-retractions",
+      "name": "跨学科期刊撤稿",
+      "credit": "各期刊、调查机构与复核作者 · PaperTrail 整理。来源入口为 Crossref 索引，逐篇公告见「原始出处」。",
+      "source": "https://api.crossref.org/works?filter=type:journal-article,update-type:retraction,from-pub-date:2026-12-04,until-pub-date:2027-01-02&select=DOI,title,update-to,published&rows=1000",
+      "scope": "按撤稿公告上线日倒序，收录 2026-12-04 至 2027-01-02 期间已整理的论文。可搜署名、主题、图号和 DOI。「论文层面已证实」仅指已查明或可复现的具体问题，个人造假责任以机构认定为准。",
+      "unit": "篇论文",
+      "group": "发表与引文",
+      "intro": "按撤稿日期查看具体证据、作者回应和机构认定。每篇论文保留公告和原文。"
+    },
+    {
       "id": "rw",
       "name": "Retraction Watch · 计算机科学",
       "credit": "Retraction Watch Database · Crossref 与 The Center for Scientific Integrity",

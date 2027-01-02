@@ -6,7 +6,7 @@
 
 [浏览外部资料库](https://alfredszhao-art.github.io/cs-paper-trail/archives.html) · [下载全部 CSV](https://alfredszhao-art.github.io/cs-paper-trail/data/archives.csv) · [下载全部 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/archives.json) · [来源清单](catalog.json) · [原件地址及校验值](snapshots.csv) · [另存的 ETH SRI 报告](../eth-sri/)
 
-每组资料的具体覆盖范围、计数单位和署名见下表。一个 PIR 对应一个案件，复现项目按日志计，勘误按题目或表格行计，出版变动按通知计。论文、回应、对照结果可能反复出现。这里没有把学科筛选结果改写成全领域结论，也没有把自动标记转为独立复核。
+每组资料的具体覆盖范围、计数单位和署名见下表。一个 PIR 对应一个案件，复现项目按日志计，勘误按题目或表格行计，Retraction Watch 按通知计，跨学科期刊撤稿按原论文 DOI 去重。论文、回应、对照结果可能反复出现。这里没有把学科筛选结果改写成全领域结论，也没有把自动标记转为独立复核。
 
 ## 资料与署名
 
@@ -71,9 +71,19 @@ AuditOwl 数据由 Pascal Iversen、Ferdous Nasri、Bernhard Y Renard 和 Kathar
 
 | 资料 | 快照 | 原始来源与署名 | 覆盖范围 |
 |---|---|---|---|
+| [跨学科期刊撤稿](https://alfredszhao-art.github.io/cs-paper-trail/archives.html?source=journal-retractions) | [86 篇论文](records/journal-retractions.jsonl) | 各期刊、调查机构与公开复核作者，逐条附公告和原文 | 按撤稿公告上线日倒序，覆盖 2026-12-04 至 2027-01-02 期间已整理的论文。非全量统计。 |
 | [Retraction Watch · 计算机科学](https://alfredszhao-art.github.io/cs-paper-trail/archives.html?source=rw) | [10,102 条通知](records/rw.jsonl) | [Retraction Watch Database · Crossref 与 The Center for Scientific Integrity](https://gitlab.com/crossref/retraction-watch-data) | 按 2026-12-31 版 Subject 含 (B/T) Computer Science 筛选。按通知编号计数，含交叉学科，原始分类和原因沿用来源。可有更正、关注及恢复，不能把历史通知当成论文最新状态。 |
 | [RefChecker](https://alfredszhao-art.github.io/cs-paper-trail/archives.html?source=refchecker) | [408 条记录](records/refchecker.jsonl) | [Mark Russinovich · RefChecker](https://github.com/markrussinovich/refchecker-iclr2026) | 会议清单只列出报告中实际给出题名的条目。另收录获奖论文的 70 条引文复查，59 条误报、11 条保留。复查和初筛可能重叠，判断仅涉及引文。 |
 | [GPTZero 引文清单](https://alfredszhao-art.github.io/cs-paper-trail/archives.html?source=gptzero) | [100 行](records/gptzero.jsonl) | [GPTZero · NeurIPS 2025](https://gptzero.me/news/neurips/) | 按公开表格的 100 行保留题名、比对类型与示例位置。标记只涉及引文，未独立核实。 |
+
+#### 跨学科期刊撤稿的分类
+
+以期刊首次公开撤稿公告的日期为准。原论文发表年份、调查报告日期及数据库收录日期分开处理。每篇保留原论文链接、撤稿公告 DOI、证据位置以及已知的作者回应。与其他来源收录同篇论文时，保留各自的材料，例如 [随机序列复核](records/mo.jsonl) 和该论文的撤稿决定。
+
+- **机构认定造假**要求调查报告指向本篇论文并认定个人责任。认定不延伸到其他署名者或其他论文。
+- **论文层面已证实**记录可以复现、作者确认或期刊查实的具体事实，例如固定种子重现数据、占位数据进入发表图表、不同实验共用图片或虚构引文。单项事实不能确定个人意图。
+- **重大疑点待解**保留能定位的异常和未解决的争议，未将怀疑写为定论。
+- **其他撤稿原因**包括授权、署名、数据交易、方法或整理错误等。另有机构处理时保留其原有认定范围。
 
 ### 社区与其他材料
 
