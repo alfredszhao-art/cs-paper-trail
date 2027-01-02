@@ -1,8 +1,10 @@
 """The front page is a reading aid. Evidence, identity and outcomes come from the catalog."""
 import unittest
+from hashlib import sha256
+from unittest.mock import patch
 
 from scripts.catalog import ROOT, read, taxonomy
-from scripts.home import comparison, concern_index, developments, question_cards, rank_example, update_cards
+from scripts.home import comparison, concern_index, developments, home_files, question_cards, rank_example, update_cards
 from scripts.progress import derive
 
 
@@ -29,6 +31,16 @@ class Home(unittest.TestCase):
         self.assertEqual((data["before"], data["after"], data["total"]), (28, 0, 28))
         self.assertEqual((data["old_gap"], data["new_gap"]), ("24.28", "15.96"))
         self.assertEqual(data["score_rows"].count("<tr><td>"), data["total"])
+
+    def test_concern_version_matches_the_published_json_independently_of_stylesheets(self):
+        with patch("scripts.home.homepage", return_value="") as homepage:
+            files = dict(home_files([], [], {}))
+        version = sha256(files["data/concerns.json"].encode()).hexdigest()[:12]
+        homepage.assert_called_once_with([], [], {}, 0, version)
+        for name in ("home.js", "home.css", "app.js", "style.css"):
+            asset = "website/" + name
+            digest = sha256((ROOT / asset).read_bytes()).hexdigest()[:12]
+            self.assertIn(f'{asset}?v={digest}', files["index.html"])
 
     def test_concerns_retain_each_public_source_but_skip_scans_and_promoted_cases(self):
         report = {"report_type": "concern", "topic": "评测实现", "source": "Reader",

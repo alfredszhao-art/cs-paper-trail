@@ -321,7 +321,7 @@ def home_files(rows, papers, tax):
     concerns = concern_index(papers)
     data = json.dumps(concerns, ensure_ascii=False, separators=(",", ":")) + "\n"
     yield "data/concerns.json", data
-    version = sha256(data.encode()).hexdigest()[:12]
+    concern_version = sha256(data.encode()).hexdigest()[:12]
     index = (ROOT / "website/index.html").read_text(encoding="utf-8")
     index = index.replace('<base href="../">', '<base href="./">')
     # A cached copy of app.js expects the old page structure. Version these
@@ -330,5 +330,5 @@ def home_files(rows, papers, tax):
         asset = "website/" + name
         version = sha256((ROOT / asset).read_bytes()).hexdigest()[:12]
         index = index.replace(f'"{asset}"', f'"{asset}?v={version}"')
-    page = homepage(rows, papers, tax, len(concerns["items"]), version)
+    page = homepage(rows, papers, tax, len(concerns["items"]), concern_version)
     yield "index.html", index.replace("<!-- investigations -->", page)
