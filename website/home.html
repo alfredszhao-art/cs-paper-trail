@@ -33,10 +33,10 @@
         <button type="button" data-show="pending" data-en="Pending">待确认</button>
       </div>
       <div id="outcome-notes" aria-live="polite">
-        <p data-note="closed" data-en="Most recent public records first. Report updates may postdate withdrawal.">按公开记录倒序。调查方更新日期可能晚于实际撤回日期。</p>
+        <p data-note="closed" data-en="Newest public records first. Withdrawal may predate a report.">按记录公开日倒序，实际撤回时间可能更早。</p>
         <p data-note="retracted" hidden><span data-en="Showing retracted publications only.">只看正式出版后被撤稿的论文。</span> <a data-local href="./" data-en="Show both →">同时看录用后撤回 →</a></p>
-        <p data-note="withdrawn" hidden><span data-en="Withdrawal after acceptance. The date is when SRI updated each status.">只看录用后撤回的论文。日期为 SRI 更新状态的时间。</span> <a data-local href="./" data-en="Show both →">同时看撤稿 →</a></p>
-        <p data-note="accountability" hidden data-en="Selected notices of findings, admissions and sanctions. A byline alone assigns no responsibility.">选读公开公告中的调查认定、作者承认和实际处分。论文署名不等于责任认定。</p>
+        <p data-note="withdrawn" hidden><span data-en="Withdrawal after acceptance. The date is when SRI updated each status.">只看录用后撤回。SRI 更新日见原始记录。</span> <a data-local href="./" data-en="Show both →">同时看撤稿 →</a></p>
+        <p data-note="accountability" hidden data-en="Selected notices of findings, admissions and sanctions. A byline alone assigns no responsibility.">公告中的认定、承认与处分仅限所指对象。</p>
         <p data-note="corrections" hidden data-en="Corrections, clarifications and rebuttals are separate from retractions.">这里记录作者更正和澄清，也保留推翻原质疑的证据。</p>
         <p data-note="pending" hidden data-en="These cases still need a public decision. Send a source if you find one.">撤回申请仍待确认。找到会议或出版方决定后，可在「论文与署名」中补充。</p>
       </div>
@@ -45,10 +45,19 @@
     </section>
 
     <section id="home" hidden>
-      <p class="checks-intro" data-en="PaperTrail rechecked two public reports. The checks below document what we verified and what remains open.">PaperTrail 接着公开报告做了哪些复核？以下对照给出本站复算结果和仍缺的证据。</p>
+      <article class="checks-intro">
+        <div class="byline"><strong>2027-01-02</strong> ICLR <span data-en="PaperTrail follow-up">本站复核</span></div>
+        <h2 data-en="Eight ICLR papers, checked point by point">八篇 ICLR 论文，逐点核对图表</h2>
+        <p data-en="ETH Zürich SRI first flagged these plots. Our fit matched 262 of 264 gaps between the CO₂ and SlowMo curves in one plot. Changing a seed dropped that to zero. This cannot verify the original training scores.">ETH Zürich SRI 先标出疑点。本站复算发现，CO₂ 图 2 中两条曲线的 264 个差值，有 262 个与拟合公式吻合。换一个随机种子后，吻合数降为 0。这无法证明原始训练分数的真伪。</p>
+        <div class="references">
+          <a href="checks/iclr-rng/points.html#co2" data-en="Change the seed (中文) →">自己换个种子试试 →</a>
+          <a href="checks/iclr-rng/index.html" data-en="All eight checks (中文)">八篇复核与反证</a>
+          <a href="https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities" target="_blank" rel="noopener" data-en="SRI report ↗">SRI 原报告 ↗</a>
+        </div>
+      </article>
       <article class="story">
         <div class="story-copy">
-          <div class="byline"><strong>FLAME</strong> ICML 2026 <span data-en="Authors issued a correction">作者已更正</span></div>
+          <div class="byline"><strong>FLAME</strong> ICML 2026 <span data-en="Correction predates our check">作者更正在先，本站复算在后</span></div>
           <h2 data-en="Two rows of baseline scores match a random sequence, value for value">表 2 的两行基线分数，与一串随机数逐项吻合</h2>
           <p data-en="The authors say random placeholders were left in by mistake. Recomputing mean AP over the last five datasets, FLAME’s lead over SparseViT fell from $old_gap to $new_gap percentage points.">作者确认误留了随机占位值。按后五个数据集重算平均 AP，FLAME 对 SparseViT 的优势从 $old_gap 缩至 $new_gap 个百分点，仍然领先。</p>
           <div class="references">

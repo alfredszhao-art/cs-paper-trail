@@ -178,7 +178,10 @@ def update_cards(rows, tax, notes=None):
         name = text(*note["title"]) if note else escape(row["title"])
         if note:
             summary = text(*note["detail"])
-            links = " ".join(ref(cited_url(row, link), zh, en) for link, zh, en in note["links"])
+            # Do not link the same statement twice when its sanction enters the case.
+            penalty_url = source(row, sanction["source"]) if sanction else None
+            links = " ".join(ref(href, zh, en) for link, zh, en in note["links"]
+                             if (href := cited_url(row, link)) != penalty_url)
         else:
             summary = text(event["summary"], event.get("summary_en") or event["summary"])
             if event["summary"] == label[0]:
@@ -201,7 +204,7 @@ def update_cards(rows, tax, notes=None):
             <p>{summary}</p>
             {penalty}
             <div class="references">{links}
-              <a data-local class="case-link" href="?view=updates&amp;case={key}&amp;section=timeline">{text("事件档案", "Case history")} →</a>
+              <a data-local class="case-link" href="?view=updates&amp;case={key}">{text("事件档案", "Case history")} →</a>
             </div>
             {paper_info(row)}
           </div>
