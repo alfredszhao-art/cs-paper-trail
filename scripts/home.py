@@ -204,6 +204,7 @@ def paper_info(row):
 
 def update_cards(rows, tax):
     """One card per case. All labels, links and dates come from active events."""
+    priorities = {"accountability": 3, "closed": 2, "corrections": 1, "responses": 0}
     cards = []
     for row, event, label in developments(rows, tax):
         key, status = row["id"], row["resolution"]
@@ -250,7 +251,10 @@ def update_cards(rows, tax):
         badge = text(*label)
         if "closed" in groups and event["type"] != "disposition":
             badge = text(*tax["resolution"][status]) + " · " + badge
-        cards.append((day, f"""
+        # A decision (including a reversal) can also concern a retracted paper.
+        # Show it once, in the highest applicable group, and retain both filters.
+        priority = max(priorities[group] for group in groups if group in priorities)
+        cards.append((priority, day, f"""
         <article class="development-item" data-paper="{key}" data-groups="{' '.join(groups)}"
                  data-outcome="{status}">
           <div class="stamp">{stamp}{kind}</div>
@@ -265,8 +269,8 @@ def update_cards(rows, tax):
             {paper_info(row)}
           </div>
         </article>"""))
-    # Dates without a reliable source stay at the end. Preserve case order within a day.
-    for _, card in sorted(cards, key=lambda entry: entry[0], reverse=True):
+    # Within each group use sourced dates, leaving undated cases last.
+    for _, _, card in sorted(cards, key=lambda entry: entry[:2], reverse=True):
         yield card
 
 

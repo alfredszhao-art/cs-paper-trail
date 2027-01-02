@@ -2,10 +2,12 @@
 
 // A clean landing page must not swallow old links with a query, facet or case ID.
 function frontView(params, facets) {
-  const view = params.get("view") || "questions";
   const catalog = ["case", "scope", "q", "author", "group", "cohort", "status", "sort", ...facets];
   if (catalog.some(k => params.has(k))) return null;
-  return ["questions", "checks", "updates"].includes(view) ? view : null;
+  // Previously, sharing an expanded selection or topic did not require a view parameter.
+  const concerns = params.has("topic") || params.get("more") === "1";
+  const view = params.get("view") || (concerns ? "questions" : "updates");
+  return ["updates", "checks", "questions"].includes(view) ? view : null;
 }
 
 // The catalog stores paper identifiers. Drop version and page suffixes only for
@@ -54,7 +56,7 @@ function setupFront(view) {
     $(tab.dataset.tab).hidden = !active;
     if (active) {
       tab.setAttribute("aria-current", "page");
-      document.title = "PaperTrail · " + (view === "questions" ? $("front").querySelector("h1") : tab).textContent;
+      document.title = "PaperTrail · " + (view === "updates" ? $("front").querySelector("h1") : tab).textContent;
     }
   }
   $("lang").onclick = () => {
@@ -203,11 +205,25 @@ async function setupConcerns() {
 }
 
 function setupOutcomes() {
+  const toggle = $("record-toggle");
+  toggle.onclick = () => {
+    const links = $("record-links");
+    links.hidden = !links.hidden;
+    toggle.setAttribute("aria-expanded", String(!links.hidden));
+  };
   const filters = $("outcome-filters");
+  const order = $("outcome-order");
   if (en) filters.setAttribute("aria-label", "Outcomes");
+  if (en) order.setAttribute("aria-label", "Sort updates");
   const buttons = [...filters.querySelectorAll("button")];
   const cards = [...$("results-line").children];
   const matches = (card, group) => group === "all" || card.dataset.groups.split(" ").includes(group);
+  const date = card => card.querySelector("time")?.dateTime || "";
+  const latest = [...cards].sort((a, b) => date(b).localeCompare(date(a)));
+  order.value = params.get("order") === "latest" ? "latest" : "priority";
+  function sort() {
+    $("results-line").replaceChildren(...(order.value === "latest" ? latest : cards));
+  }
   function filter(group) {
     for (const button of buttons) button.setAttribute("aria-pressed", String(button.dataset.show === group));
     for (const card of cards) {
@@ -216,6 +232,8 @@ function setupOutcomes() {
       const url = new URL(link.href);
       if (group === "all") url.searchParams.delete("show");
       else url.searchParams.set("show", group);
+      if (order.value === "latest") url.searchParams.set("order", "latest");
+      else url.searchParams.delete("order");
       link.href = url.href;
     }
   }
@@ -228,8 +246,15 @@ function setupOutcomes() {
       sync();
     };
   }
-  const requested = params.get("show");
-  if (buttons.some(b => !b.hidden && b.dataset.show === requested)) filter(requested);
+  const current = () => buttons.find(b => !b.hidden && b.dataset.show === params.get("show"))?.dataset.show || "all";
+  order.onchange = () => {
+    updateParam("order", order.value === "latest" ? "latest" : "");
+    sync();
+    sort();
+    filter(current());
+  };
+  if (order.value === "latest") sort();
+  filter(current());
 }
 
 function returnToSection(target) {

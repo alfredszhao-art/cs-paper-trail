@@ -42,6 +42,18 @@ class Home(unittest.TestCase):
             digest = sha256((ROOT / asset).read_bytes()).hexdigest()[:12]
             self.assertIn(f'{asset}?v={digest}', files["index.html"])
 
+    def test_landing_page_and_search_nav_lead_with_updates(self):
+        home = (ROOT / "website/home.html").read_text(encoding="utf-8")
+        search = (ROOT / "website/index.html").read_text(encoding="utf-8")
+        for page in (home, search):
+            nav = page.split("<nav ", 1)[1].split("</nav>", 1)[0]
+            self.assertLess(nav.index("处理进展"), nav.index("重点调查"))
+            self.assertLess(nav.index("重点调查"), nav.index("有人质疑"))
+            self.assertIn('href="?view=questions"', nav)
+        self.assertIn('<section id="updates">', home)
+        self.assertIn('<section id="checks" hidden>', home)
+        self.assertIn('<section id="questions" hidden>', home)
+
     def test_concerns_retain_each_public_source_but_skip_scans_and_promoted_cases(self):
         report = {"report_type": "concern", "topic": "评测实现", "source": "Reader",
                   "url": "https://example.org/report", "note": "质疑",
@@ -130,6 +142,23 @@ class Home(unittest.TestCase):
             self.assertIn(f'data-paper="{key}"', card)
             self.assertIn('data-groups="closed retracted"', card)
         self.assertNotIn("<time", cards[-1])
+
+    def test_home_prioritizes_existing_decisions_and_outcomes_over_newer_requests(self):
+        rows = [
+            self.record("request", "withdrawal-requested",
+                        {"id": "applied", "type": "disposition", "occurred_on": "2026-12-29"}),
+            self.record("correction", "corrected",
+                        {"id": "fix", "type": "disposition", "occurred_on": "2026-12-25"}),
+            self.record("withdrawal", "withdrawn", {"id": "done", "type": "disposition"}),
+            self.record("ruling", "retracted",
+                        {"id": "decision", "type": "decision", "result": "misconduct", "occurred_on": "2021-02-08"},
+                        {"id": "notice", "type": "disposition"}),
+        ]
+        cards = list(update_cards(rows, self.tax))
+        self.assertEqual(len(cards), len(rows))
+        for key, card in zip(("ruling", "withdrawal", "correction", "request"), cards):
+            self.assertIn(f'data-paper="{key}"', card)
+        self.assertIn('data-groups="closed retracted accountability"', cards[0])
 
     def test_only_current_official_sanction_is_shown_and_it_can_be_reversed(self):
         row = self.record(
