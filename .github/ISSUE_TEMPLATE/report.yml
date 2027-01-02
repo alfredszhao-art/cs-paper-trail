@@ -1,12 +1,12 @@
 name: 提交一条公开线索
 labels: [lead]
-description: 贴一个公开链接即可。疑点可以后续核实。
+description: 看到有人公开质疑论文？贴一条原帖链接即可。
 title: "[线索] 公开论文线索"
 body:
   - type: textarea
     id: link
     attributes:
-      label: 公开链接
+      label: 公开原帖或报告链接
       description: 贴论文、X、GitHub、知乎、Reddit 或 OpenReview 等公开链接。Issue 公开，请勿贴隐私资料。
       placeholder: https://...
     validations:
@@ -19,5 +19,5 @@ body:
   - type: textarea
     id: note
     attributes:
-      label: 具体疑点（可留空）
+      label: 论文名、图表位置或疑点（可留空）
       description: 优先说明哪项主要实验、数据或分数受到影响。如有原始材料、作者回应或反证，请一并补充。请避免人身评价。

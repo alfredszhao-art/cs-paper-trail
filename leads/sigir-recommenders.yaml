@@ -1,0 +1,58 @@
+# 四条公开质疑均来自同一项复核研究。仅索引，不列入复核分配。
+defaults:
+  report_type: concern
+  recorded_at: '2027-01-01T16:48:04-08:00'
+  focus: general
+papers:
+- title: 'Less is More: Reweighting Important Spectral Graph Features for Recommendation'
+  venue: SIGIR
+  year: 2022
+  paper: https://doi.org/10.1145/3477495.3532014
+  url: https://arxiv.org/pdf/2503.07823#page=12
+  source: Ferrari Dacrema、Benigni 与 Ferro · §3.2
+  topic: 训练集和测试集中的重复交互
+  locator: GDE · §3.2 · 第 12 页起
+  note: Ferrari Dacrema 等报告，在所查 GDE 数据划分中，Pinterest 有 7,884 条交互同时出现在训练集和测试集，CiteULike-a 有 11 条。团队从训练集去重并做了其他调整，无法把分数差异单独归因于重合。更换超参数后，Pinterest 上的结果仍有竞争力。
+  links:
+  - label: 会议论文集
+    url: https://sigir.org/sigir2022/program/proceedings/
+- title: Hypergraph Contrastive Collaborative Filtering
+  venue: SIGIR
+  year: 2022
+  paper: https://doi.org/10.1145/3477495.3532058
+  url: https://arxiv.org/pdf/2503.07823#page=18
+  source: Ferrari Dacrema、Benigni 与 Ferro · §3.6
+  topic: 实现差异与论文报告的超参数搜索范围
+  locator: HCCF · §3.6 · 第 18 页起
+  note: Ferrari Dacrema 等指出，公开代码里两组对比损失权重低于论文所述的搜索下限，两个代码版本的模型结构也有差异。团队调整了 PyTorch 实现以对齐论文，能够复现 Yelp2018 的结果。仅凭公开版本差异无法断定论文实际运行了哪版代码。
+  links:
+  - label: 会议论文集
+    url: https://sigir.org/sigir2022/program/proceedings/
+  - label: 论文项目仓库
+    url: https://github.com/akaxlh/HCCF
+- title: 'LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation'
+  venue: SIGIR
+  year: 2020
+  paper: https://doi.org/10.1145/3397271.3401063
+  url: https://arxiv.org/pdf/2503.07823#page=8
+  source: Ferrari Dacrema、Benigni 与 Ferro · §3.1
+  topic: 公开数据与按用户随机划分的描述是否一致
+  locator: LightGCN · §3.1 · 第 8 页起
+  note: Ferrari Dacrema 等对照物品流行度分布，质疑公开的 Amazon-Book、Yelp2018 划分是否符合所述随机留出方式。数据沿用自较早工作。复核团队能接近复现 Gowalla 和 Amazon-Book 的原结果。
+  links:
+  - label: 会议书目
+    url: https://dblp.dagstuhl.de/rec/conf/sigir/0001DWLZ020.html
+  - label: 论文原文
+    url: https://arxiv.org/abs/2002.02126
+- title: 'Are Graph Augmentations Necessary?: Simple Graph Contrastive Learning for Recommendation'
+  venue: SIGIR
+  year: 2022
+  paper: https://doi.org/10.1145/3477495.3531937
+  url: https://arxiv.org/pdf/2503.07823#page=13
+  source: Ferrari Dacrema、Benigni 与 Ferro · §3.3
+  topic: 沿用的数据划分与敏感性分析设置
+  locator: SimGCL · §3.3 · 第 13 页起
+  note: Ferrari Dacrema 等指出，SimGCL 在两个数据集上沿用了 LightGCN 的划分，并提出文中推荐的噪声参数与部分敏感性分析图不一致。团队能复现 Amazon-Book 和 Yelp2018 的结果，Douban Books 的结果较低。与 LightGCN 共用划分的质疑来自同一研究。
+  links:
+  - label: 会议论文集
+    url: https://sigir.org/sigir2022/program/proceedings/

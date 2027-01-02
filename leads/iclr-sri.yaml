@@ -1,4 +1,5 @@
 defaults:
+  report_type: concern
   recorded_at: "2027-01-01T06:56:11+00:00"
   source: ETH Zürich · SRI Lab
   venue: ICLR
@@ -36,6 +37,7 @@ papers:
 - title: 'AIS-Bench: An AI Scientist Benchmark for Autonomous Scientific Discovery'
   year: 2027
   paper: https://openreview.net/forum?id=RT78MFtfKQ
+  report_type: discussion
   topic: 公开报告中的论文对照
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-RT78MFtfKQ
   locator: '检索表 #39831 · RT78MFtfKQ'
@@ -84,6 +86,7 @@ papers:
 - title: 'Broximal Gradient Descent: A Projection-Free Sister of Projected Gradient Descen'
   year: 2027
   paper: https://openreview.net/forum?id=qcR1vctbGZ
+  report_type: discussion
   topic: 文本对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #59714 · qcR1vctbGZ · introduction, reference list'
@@ -132,6 +135,7 @@ papers:
 - title: 'Diagnosing Recoverability: Suppression-Like vs. Overwrite-Like Capability Loss in LLM Post-Training'
   year: 2027
   paper: https://openreview.net/forum?id=ifnqPJaf0e
+  report_type: discussion
   topic: 公开报告中的论文对照
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ifnqPJaf0e
   locator: '检索表 #40652 · ifnqPJaf0e'
@@ -166,6 +170,7 @@ papers:
 - title: 'ENGRAM: Associative Recall for Prolonged Test-Time Adaptation'
   year: 2027
   paper: https://openreview.net/forum?id=bkwlR0ND2g
+  report_type: discussion
   topic: 公开报告中的论文对照
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-bkwlR0ND2g
   locator: '检索表 #18804 · bkwlR0ND2g'
@@ -186,6 +191,7 @@ papers:
 - title: 'Faithful by Construction: Hierarchy-Aware Decision Rules for Better Mistakes'
   year: 2027
   paper: https://openreview.net/forum?id=z64dYJk8FX
+  report_type: discussion
   topic: 图表或结果对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #26812 · z64dYJk8FX · Appendix Fig. 4(b), Fig. 4(a)'
@@ -248,6 +254,7 @@ papers:
 - title: 'Hierarchical Contrastive Control: Learning Subgoals via Future-State Density Estimation'
   year: 2027
   paper: https://openreview.net/forum?id=6pdXuMT1h0
+  report_type: discussion
   topic: 图表或结果对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #56610 · 6pdXuMT1h0 · Fig. 2(b), Appendix A.7 rollout frames'
@@ -331,6 +338,7 @@ papers:
 - title: 'Not All Privilege Is Distillable: Calibrating Teacher Corrections for Few-Step Video Generation'
   year: 2027
   paper: https://openreview.net/forum?id=ZFCw6a3QKH
+  report_type: discussion
   topic: 公开报告中的论文对照
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-ZFCw6a3QKH
   locator: '检索表 #492 · ZFCw6a3QKH'
@@ -425,6 +433,7 @@ papers:
 - title: 'ReAl: Refine neural operators via aligning dynamical flow'
   year: 2027
   paper: https://openreview.net/forum?id=tzEomMtqDX
+  report_type: discussion
   topic: 图表或结果对照
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
   locator: '检索表 #10312 · tzEomMtqDX · Fig. 1(b)'
@@ -586,6 +595,7 @@ papers:
 - title: Towards Hierarchical Invariant Semantics for Inductive Knowledge Graph Reasoning
   year: 2027
   paper: https://openreview.net/forum?id=6vvzb6nMSe
+  report_type: discussion
   topic: 公开报告中的论文对照
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-6vvzb6nMSe
   locator: '检索表 #31498 · 6vvzb6nMSe'
@@ -606,12 +616,14 @@ papers:
 - title: Uncertainty-Driven Trustworthy Multi-modal Information Bottleneck Clustering
   year: 2027
   paper: https://openreview.net/forum?id=n9zG3wmMK9
+  report_type: discussion
   topic: 公开报告中的论文对照
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-n9zG3wmMK9
   locator: '检索表 #11848 · n9zG3wmMK9'
 - title: Verifiable Paper-to-Video Generation
   year: 2027
   paper: https://openreview.net/forum?id=wUmx9uhfE5
+  report_type: discussion
   topic: 公开报告中的论文对照
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-wUmx9uhfE5
   locator: '检索表 #10491 · wUmx9uhfE5'

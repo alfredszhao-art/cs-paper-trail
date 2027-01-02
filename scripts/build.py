@@ -17,6 +17,7 @@ from scripts.bibliography import add_bibliography
 from scripts.catalog import (AXES, ISSUE, LEGACY, REPO, ROLES, ROOT, SITE, as_json, by_update,
                              group, label, load_cases, read, taxonomy, timestamp, values)
 from scripts.connection import connection_page
+from scripts.home import index_page
 from scripts.leads import PRIORITY_FOCUS, load_leads
 from scripts.monitor_pages import monitor_files, prepare
 from scripts.pages import OUTPUT, publish
@@ -159,8 +160,8 @@ def browse(axis, keys=None, prefix=""):
 
 def paper_summary(pending):
     priority = sum(p["reports"][0].get("focus") in PRIORITY_FOCUS for p in pending)
-    return (f"[{len(pending):,} 篇被质疑的论文](leads.md)，其中 "
-            f"[{priority:,} 篇重点可疑论文](index.html?scope=checks)")
+    return (f"[{len(pending):,} 篇论文线索](leads.md)，其中 "
+            f"[{priority:,} 篇列入重点调查](index.html?scope=checks)")
 
 
 def home(rows, pending):
@@ -174,7 +175,7 @@ def home(rows, pending):
         groups.append(f"| Other | {browse('venue', other)} |")
     return page("# PaperTrail", "", "**An open, reproducible database of research integrity cases.**", "",
                 "汇总散落在论文、代码、论坛和更正公告里的公开发现。按会议、问题或检测方法检索，沿原始链接独立复核。", "",
-                " · ".join([link("搜索案例 / Search", SITE) if SITE else link("所有案例 / Catalog", "INDEX.md"), link("按会议查 / Browse", "index/by-venue/"),
+                " · ".join([link("搜索案例 / Search", SITE + "?view=search") if SITE else link("所有案例 / Catalog", "INDEX.md"), link("按会议查 / Browse", "index/by-venue/"),
                             link("案件进展 / Case progress", "index.html?view=progress"), link("关联查询 / Explore", "index/links.md"), link("下载 JSON", SITE + "data/cases.json"),
                             link("RSS", SITE + "feed.xml")]), "",
                 f"{paper_summary(pending)}。另有 **{len(rows):,} 份事件档案**。", "",
@@ -226,9 +227,9 @@ def weekly(rows):
 
 
 def lead_index(pending):
-    intro = ["# 被质疑的论文 / Questioned papers", "",
-             f"以下 {len(pending):,} 篇论文有公开质疑，尚未建立事件档案。其中[重点可疑论文](index.html?scope=checks)涉及实验数据真实性或评测有效性。收录不代表认定不端。",
-             "", "[搜索全部](index.html) · [事件档案](INDEX.md) · [来源说明](leads/README.md) · [分配复核任务](participate.html) · [ETH 报告存档](eth-sri.html) · [八篇 ICLR 图表复核](checks/iclr-rng/README.md)", ""]
+    intro = ["# 论文线索 / Paper leads", "",
+             f"共 {len(pending):,} 篇未建档的论文，含[公开质疑](index.html?lead_type=concern)、[工具标记](index.html?lead_type=tool)、讨论和出版记录。仅[重点调查](index.html?scope=checks)参与复核分配。收录不代表认定不端。",
+             "", "[搜索全部](index.html?view=search) · [事件档案](INDEX.md) · [来源说明](leads/README.md) · [分配复核任务](participate.html) · [ETH 报告存档](eth-sri.html) · [八篇 ICLR 图表复核](checks/iclr-rng/README.md)", ""]
     for venue in sorted({row["venue"] or "其他" for row in pending}):
         subset = [p for p in pending if (p["venue"] or "其他") == venue]
         intro += [f"## {md(venue)} · {len(subset)}", "", "| 年份 | 论文 | 公开线索 |", "|---|---|---|"]
@@ -272,17 +273,18 @@ def render(rows, papers):
     yield "participate.html", (ROOT / "website/participate.html").read_text(encoding="utf-8")
     yield "data/participation.json", participation(rows, papers)
     yield "data/record-ids.txt", "".join(r["id"] + "\n" for r in [*rows, *papers])
-    for asset in ("tasks.js", "participate.js", "participate.css", "connection.js", "connection.css"):
+    for asset in ("tasks.js", "participate.js", "participate.css", "connection.js", "connection.css",
+                  "home.css", "home.js"):
         yield "website/" + asset, (ROOT / "website" / asset).read_text(encoding="utf-8")
     yield "data/leads.json", as_json(papers)
-    yield "index.html", (ROOT / "website/index.html").read_text().replace('<base href="../">', '<base href="./">')
+    yield "index.html", index_page(rows, papers, T)
     yield "data/cases.json", as_json(rows)
     yield "data/taxonomy.json", as_json(T)
     yield "README.md", home(rows, pending)
     yield "feed.xml", feeds(rows)
     for r in rows:
         yield r["path"] + "/README.md", detail(r, linked[r["id"]])
-    intro = ["# PaperTrail · 事件档案 / Case files", "", paper_summary(pending) + " · " + link("组合搜索 / Search", SITE),
+    intro = ["# PaperTrail · 事件档案 / Case files", "", paper_summary(pending) + " · " + link("组合搜索 / Search", SITE + "?view=search"),
              "", "[更新](index/latest.md) · [关联](index/links.md) · [周报](index/weekly/) · [首页](README.md)"]
     for key, (folder, name) in AXES.items():
         ordered = sorted(G[key], reverse=key == "year")
@@ -378,7 +380,7 @@ def main():
                 dst.unlink()
     if stale:
         sys.exit("Regenerate with python scripts/build.py\n" + "\n".join(stale))
-    print(f"{sum(not p['case_id'] for p in papers)} questioned papers, {len(rows)} cases, {len(G['venue'])} venues, {len(generated)} generated files")
+    print(f"{sum(not p['case_id'] for p in papers)} paper leads, {len(rows)} cases, {len(G['venue'])} venues, {len(generated)} generated files")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,64 @@
+# 首页选读。按编号和原始出处绑定，不改变论文的证据状态或复核分配。
+- id: L-6f1d0b65307c
+  name: GDE
+  source: https://arxiv.org/pdf/2503.07823#page=12
+  by: [Ferrari Dacrema 等 · §3.2, Ferrari Dacrema et al. · §3.2]
+  headline: ['训练集和测试集为何重合了 7,884 条记录？', 'Why do 7,884 interactions appear in both training and test sets?']
+  detail: [复核团队在 Pinterest 的划分中发现重复交互，在 CiteULike-a 也发现了 11 条。, The reviewers found overlap in the Pinterest split and 11 shared interactions in CiteULike-a.]
+  follow: [去重并调参后，GDE 在 Pinterest 上仍有竞争力。无法把分数差异全部归因于重合。, GDE remained competitive on Pinterest after deduplication and retuning. The effect of overlap alone is unknown.]
+- id: L-2f013d7ccad0
+  name: GEBD
+  source: https://github.com/StanLei52/GEBD/issues/2
+  by: ['GitHub 原帖 #2', 'GitHub issue #2']
+  headline: [一行列表乘法，算错了基线分数？, 'Did list multiplication distort the baseline?']
+  detail: [读者指出，评测代码把帧号列表重复了几遍，原本要做的是把每个帧号乘以采样倍数。, A reader pointed out that the code repeated the list of frames instead of scaling each frame number.]
+  follow: [维护者确认两套数据上的 PA 基线受影响，并更新了评测结果。, The maintainer confirmed an error in the PA baseline on two datasets and updated the results.]
+- id: L-9e770113a28d
+  name: M2EU
+  source: https://github.com/zhenchaowu/M2EU/issues/1
+  by: ['GitHub 原帖 #1', 'GitHub issue #1']
+  headline: [冷启动测试混入了老用户吗？, 'Did the cold-start test include existing users?']
+  detail: [提问者发现用户编号重叠，怀疑测试用户已经在训练中出现。, A reader noticed overlapping user IDs and questioned whether the test users had already appeared in training.]
+  follow: [提问者重读代码后撤回了用户冷启动部分的质疑，仍对物品冷启动的划分有疑问。, The reader withdrew the user cold-start concern after reviewing the code. Questions about the item cold-start split remained.]
+- id: L-9cc241989330
+  name: HCCF
+  source: https://arxiv.org/pdf/2503.07823#page=18
+  by: [Ferrari Dacrema 等 · §3.6, Ferrari Dacrema et al. · §3.6]
+  headline: [代码中的参数为何超出了论文给出的搜索范围？, 'Why do the weights fall outside the reported search range?']
+  detail: [复核团队指出，公开实现中的两组对比损失权重低于论文列出的搜索下限。, The reviewers found two contrastive loss weights below the lower bound reported in the paper.]
+  follow: [团队调整实现后复现了 Yelp2018 的结果。仅凭公开版本无法确定原实验的设置。, The team reproduced the Yelp2018 result after aligning the implementation. The original run settings remain uncertain.]
+- id: L-086a53c5457d
+  name: LightGCN
+  source: https://arxiv.org/pdf/2503.07823#page=8
+  by: [Ferrari Dacrema 等 · §3.1, Ferrari Dacrema et al. · §3.1]
+  headline: [公开数据符合论文所述的随机划分吗？, 'Do the public splits match the reported random sampling?']
+  detail: [复核团队对照物品流行度分布，质疑 Amazon-Book 和 Yelp2018 的划分方式。, The reviewers compared item popularity distributions and questioned the Amazon-Book and Yelp2018 splits.]
+  follow: [划分沿用自早期工作。团队在 Gowalla 和 Amazon-Book 上得到了接近原文的结果。, The splits came from earlier work. Results on Gowalla and Amazon-Book were close to those reported.]
+- id: L-d9d29bd7529d
+  name: SimGCL
+  source: https://arxiv.org/pdf/2503.07823#page=13
+  by: [Ferrari Dacrema 等 · §3.3, Ferrari Dacrema et al. · §3.3]
+  headline: [推荐的噪声参数与敏感性分析图一致吗？, 'Do the sensitivity plots support the recommended noise level?']
+  detail: [复核团队指出，部分图示的最优值与推荐值不同。两套数据也沿用了 LightGCN 的划分。, The reviewers identified differences between plotted optima and the recommended value. Two datasets reused the LightGCN splits.]
+  follow: [团队复现了两个数据集的结果，在 Douban Books 上的复测得分较低。, The team reproduced results on two datasets and obtained lower scores on Douban Books.]
+- id: L-94f6b036db12
+  name: UCAD
+  source: https://github.com/jiaq-liu/UCAD/issues/27
+  by: ['GitHub 原帖 #27', 'GitHub issue #27']
+  headline: [测试集分数是否影响了模型状态的选择？, 'Did test scores influence model selection?']
+  detail: [提问者指出，代码根据测试集上的 AUROC 更新记忆特征，询问这是否会引入数据泄漏。, A reader asked whether updating memory features using test AUROC could leak information.]
+  follow: [维护者说明了保留最优状态的用意，并提出固定训练轮数的替代办法。, The maintainer explained the selection step and suggested a fixed number of training epochs.]
+- id: L-88d5ae7c5081
+  name: MedTrinity-25M
+  source: https://github.com/UCSC-VLAA/MedTrinity-25M/issues/26
+  by: ['GitHub 原帖 #26', 'GitHub issue #26']
+  headline: [VQA-RAD 评测用了训练样本吗？, 'Did the VQA-RAD evaluation include training examples?']
+  detail: [读者对照两版数据，指出旧测试集与训练集存在重合。, A reader compared two versions of the dataset and reported overlap between the old test set and training data.]
+  follow: [仓库合作者表示已更换测试集、重新评测并更新论文。, A contributor reported replacing the test set and updating both the evaluation and the paper.]
+- id: L-f68e868bb867
+  name: Manifold Mixup
+  source: https://github.com/vikasverma1077/manifold_mixup/issues/3
+  by: ['GitHub 原帖 #3', 'GitHub issue #3']
+  headline: [半监督实验的错误率为何从约 10% 变成了 18%？, 'Why did the error rate rise from about 10% to 18%?']
+  detail: [提问者称早期代码在 CIFAR-10 上得到的错误率高于文中所报结果。, A reader reported higher error rates on CIFAR-10 with an early version of the code.]
+  follow: [维护者指出，计算 ZCA 时数据维度的排列有误。, The maintainer identified a dimension ordering error in the ZCA computation.]

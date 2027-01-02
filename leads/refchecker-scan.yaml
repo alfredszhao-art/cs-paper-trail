@@ -1,8 +1,9 @@
 defaults:
+  report_type: tool
   focus: references
   recorded_at: '2027-01-01T07:18:20+00:00'
   source: RefChecker · 自动扫描
-  topic: 引文匹配待核
+  topic: 引文匹配标记
   note: RefChecker 在这个版本中标记了多条参考文献。扫描可能受 PDF 解析、预印本和索引覆盖影响，清单只给出数量，不能据此断定引文不存在或使用了生成式 AI。
   overview: https://arxiv.org/abs/2607.00738
 papers:

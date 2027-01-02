@@ -1,10 +1,15 @@
 # Categories are descriptive, not an ordinal severity scale.
 levels:
-  report: [公开报告待核, Unverified report]
+  report: [公开报告, Public report]
   replication: [独立复核, Independent check]
   author: [作者确认, Author confirmation]
   action: [正式处理记录, Formal action]
   finding: [正式调查认定, Formal finding]
+lead_type:
+  concern: [有人质疑, Public concern]
+  tool: [工具标记, Automated flag]
+  discussion: [公开线索, Public lead]
+  notice: [出版记录, Publication record]
 outcomes:
   unconfirmed: [未核实处置, No verified disposition]
   investigation: [调查中, Under investigation]

@@ -1,8 +1,8 @@
-# 被质疑的论文
+# 论文线索
 
 [搜索](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads) · [按会议浏览](https://alfredszhao-art.github.io/cs-paper-trail/leads.html) · [下载线索 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/leads.json)
 
-这里收录有公开质疑、尚未建立事件档案的论文。重点可疑论文已包含在内。指向一份复现日志、代码检查表或社交帖子，只说明存在这份材料。**这些记录没有经过 PaperTrail 逐项核实，不用于判断论文对错、作者意图或会议质量。** 公开论文的初稿、修订稿、已发表版本及回应可能有实质差别。
+这里收录公开质疑、讨论、工具标记及出版记录。[有人质疑](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads&lead_type=concern)只显示有明确来源和具体疑点的线索。指向一份复现日志、代码检查表或社交帖子，只说明存在这份材料。**这些记录没有经过 PaperTrail 逐项核实，不用于判断论文对错、作者意图或会议质量。** 公开论文的初稿、修订稿、已发表版本及回应可能有实质差别。
 
 ## 直接收录
 
@@ -10,13 +10,28 @@
 
 一份公开清单用一个文件，`defaults` 填通用信息，`papers` 下逐篇列最少字段。同一篇的补充材料可用 `links` 列出标注与链接，或另建来源文件。保留反例、更正和不同复现结果。不要转贴全文、私信或未公开材料。
 
+## 线索类型
+
+`report_type` 描述一条来源。可在 `defaults` 统一填写，再逐条覆盖。
+
+| 字段值 | 显示 | 收录方式 |
+|---|---|---|
+| `concern` | 有人质疑 | 写明 `source`、`topic` 和 `note`，引用具体质疑及其限制。回复和反证一并保留。 |
+| `discussion` | 公开线索 | 默认。含普通讨论、复现求助、对照材料和未细分的历史记录。 |
+| `tool` | 工具标记 | 自动扫描或自动评审结果，独立的人工质疑另列一条来源。 |
+| `notice` | 出版记录 | 会议、期刊或作者的版本说明。带 `publication_status` 的来源默认归入此类。 |
+
+检索时，未建档论文按上述来源合并成一个 `lead_type`。有明确质疑时优先显示质疑，其次为出版记录、普通线索。只有全部来源都为工具标记才归入工具类。撤稿等出版状态仍独立展示，已建档事件沿用档案证据。分类不改变复核分配。
+
+[首页选读](../website/questions.yaml)使用稳定编号和原始链接定位具体质疑，中英文同时概述问题和后续。普通线索无需写入选读。已转入档案或已有正式出版变动的论文自动退出选读。
+
 ## 会议撤稿
 
 [会议撤稿](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&resolution=retracted) · [录用后撤回](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&resolution=withdrawn) · [原稿已替换](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&resolution=replaced) · [首批出处](proceedings-retractions.yaml) · [第二批出处](proceedings-updates-2027-01.yaml)
 
 卷编辑或会议说明录用后已撤回时用 `publication_status: withdrawn`。论文集将旧稿换为另一份说明时用 `publication_status: replaced`，并分别链接原稿和替换稿。仅有历史书目或未明确撤稿的出版规范通知时保留出处，暂不填处理结果。
 
-核对会议版原文与正式公告、论文集标注或出版方登记的撤稿题名后，才在对应来源上填写 `publication_status: retracted`，附会议、年份、出处、说明和记录时间。撤稿申请、预印本撤回和自动监控提示不能使用该字段。每篇论文只在“处理结果”筛选中显示一次。未建档的论文仍计入被质疑的论文，撤稿事实不证明质疑成立。已有档案的处理结果仍取自该档案时间线。
+核对会议版原文与正式公告、论文集标注或出版方登记的撤稿题名后，才在对应来源上填写 `publication_status: retracted`，附会议、年份、出处、说明和记录时间。撤稿申请、预印本撤回和自动监控提示不能使用该字段。每篇论文只在“处理结果”筛选中显示一次。未建档的论文仍可在论文线索中检索，撤稿事实不证明质疑成立。已有档案的处理结果仍取自该档案时间线。
 
 ## AI Connection 1
 
@@ -37,14 +52,14 @@
 | 来源 | 记录了什么 | 如何解读 |
 |---|---|---|
 | [社区帖子与公开报道](community-2027-01.yaml) | GitHub Issues、Reddit、知乎、X、Hacker News、Medium 等平台的具体讨论。部分出处为转述，附上已找到的回应。 | [GEBD](https://github.com/StanLei52/GEBD/issues/2) 有维护者重算的结果。[M2EU](https://github.com/zhenchaowu/M2EU/issues/1) 的提问者后来撤回了部分质疑。 |
-| [Benchmark Errata](https://huggingface.co/datasets/jonnynadeau/benchmark-errata) · [收录条目](benchmark-errata.yaml) | 取能对应会议论文的题库，逐项链接整理者报告给维护者的 Issue，附一道待查题目的编号。 | 数量来自 jonnynadeau 发布的 [CSV](https://huggingface.co/datasets/jonnynadeau/benchmark-errata/blob/main/benchmark_errata.csv) 汇总，可能与最初帖文不同。条目用中文概述，原数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布。 |
+| [Benchmark Errata](https://huggingface.co/datasets/jonnynadeau/benchmark-errata) · [收录条目](benchmark-errata.yaml) | 取能对应会议论文的题库，逐项链接整理者报告给维护者的 Issue，附一道相关题目的编号。 | 数量来自 jonnynadeau 发布的 [CSV](https://huggingface.co/datasets/jonnynadeau/benchmark-errata/blob/main/benchmark_errata.csv) 汇总，可能与最初帖文不同。条目用中文概述，原数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布。 |
 | [ML Reproducibility Challenge](https://github.com/ReScience/MLRC) · [收录条目](ml-reproduction-challenge.yaml) | 从复现报告中选取结果差异、设置缺失或适用范围存疑的部分，链接 OpenReview 和报告原稿。 | 复现团队也可能支持部分或大部分主张。扩展实验与原设置分开看。 |
 | [评测讨论](benchmark-discussions.yaml) | 通过 [Benchmark Almanac](https://www.benchmarkalmanac.com/audits/) 查找原始研究、公开博客及更正，记录具体涉及的基准。 | 有些问题只涉及后来的数据版本、使用方式或外部打分服务，不能归到原论文作者身上。 |
 | [RefChecker](https://github.com/markrussinovich/refchecker-iclr2026/tree/0d097918df6dce3d3a8ea4a534df23e0085217da/reports) · [扫描清单](refchecker-scan.yaml) · [复查记录](refchecker-review.yaml) | 收入各会议清单列出的至少三条引文被标记的论文。按会议、年份、题名或论文网址关联，合并重复扫描。另收录获奖论文复查表中被保留的引文疑问。 | 对[复查表](https://github.com/markrussinovich/refchecker-iclr2026/blob/0d097918df6dce3d3a8ea4a534df23e0085217da/_workspace/overview/awarded_paper_hallucination_review.md)覆盖的论文只采用复查后保留的疑问。其他扫描没有逐条复查，标记可能源于解析、译名或索引缺失。 |
 
 ## 如何分配复核
 
-线索可选填 `focus`，只描述适合做哪种检查，不代表已确认问题。只有前两类进入[重点可疑论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks)。标记前要能指出具体实测数据、主要比较或评测流程及其可能失效的原因。普通环境问题、未复现和引文告警不入选。分配程序在同一篇的所有线索中优先展示有复算依据的来源。同类任务随机分配，候选不足时不补普通任务。
+线索可选填 `focus`，只描述适合做哪种检查，不代表已确认问题。只有前两类进入[重点调查线索](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks)。标记前要能指出具体实测数据、主要比较或评测流程及其可能失效的原因。普通环境问题、未复现和引文告警不入选。分配程序在同一篇的所有线索中优先展示有复算依据的来源。同类任务随机分配，候选不足时不补普通任务。
 
 - `reconstruction` 有明确生成规则或可复算序列，可检查实验数据来源。注明页表、公开方法和已知更正。
 - `evaluation` 有具体依据追查可能使主要结果失效的实验记录、数据划分、计分或基线问题。
@@ -88,9 +103,9 @@
 
 ## 如何计数
 
-同一论文按原文链接或规范化题名归并。新线索不分配 PT 编号。若已有详细档案，公开来源随原案展示，不重复列入待核名单。自动匹配有误可[提出更正](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)。
+同一论文按原文链接或规范化题名归并。新线索不分配 PT 编号。若已有详细档案，公开来源随原案展示，不在论文线索中重复列出。自动匹配有误可[提出更正](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)。
 
-`data/leads.json` 包含全部来源所涉及的论文。`case_id` 为空表示仍单列待核，非空表示已关联到事件。同一事件可关联多篇论文。线索的 `status` 固定为 `unverified`，即使已关联也不改变主档的证据状态。`data/cases.json`、周报和 RSS 保持原来的事件口径。
+`data/leads.json` 包含全部来源所涉及的论文。`case_id` 为空表示仍单列为线索，非空表示已关联到事件。同一事件可关联多篇论文。线索的 `status` 固定为 `unverified`，即使已关联也不改变主档的证据状态。`data/cases.json`、周报和 RSS 保持原来的事件口径。
 
 ### 外部调查存档
 

@@ -1,4 +1,5 @@
 defaults:
+  report_type: concern
   recorded_at: '2027-01-01T07:18:20+00:00'
   source: 社区讨论 · Benchmark Errata
   topic: 评测题与参考答案

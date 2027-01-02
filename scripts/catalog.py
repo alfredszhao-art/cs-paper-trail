@@ -41,7 +41,7 @@ def taxonomy():
     return {**read("taxonomy/fields.yaml"), "venues": read("taxonomy/venues.yaml"),
             "cohorts": read("sources/cohorts.yaml"), "kinds": read("taxonomy/kinds.yaml"),
             "issues": read("taxonomy/issues.yaml"), "methods": read("taxonomy/methods.yaml"),
-            "evidence_level": evidence["levels"], "resolution": evidence["outcomes"],
+            "lead_type": evidence["lead_type"], "evidence_level": evidence["levels"], "resolution": evidence["outcomes"],
             "impact": evidence["impact"]}
 
 

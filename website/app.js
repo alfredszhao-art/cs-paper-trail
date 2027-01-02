@@ -7,6 +7,21 @@ const t = (zh, eng) => (en ? eng : zh);
 const formatCount = new Intl.NumberFormat("en-US").format;
 
 const captions = {
+  investigations: ["重点调查", "Investigations"],
+  questions: ["有人质疑", "Public concerns"],
+  updates: ["处理进展", "Updates"],
+  tools: ["调查工具与数据", "Tools and data"],
+  breakdown: ["收录统计与证据分布", "Coverage and evidence"],
+  publicNotice: ["看到有人公开质疑论文？贴原帖链接即可。GitHub 会显示你的账号和帖子，请勿提交私信、私人信息或未公开评审。",
+    "One public link is enough. GitHub displays your account and post. Omit private messages, personal details and confidential reviews."],
+  publicURL: ["公开链接", "Public link"],
+  whatToCheck: ["论文名、图表位置或疑点（选填）", "Title, figure or concern (optional)"],
+  preview: ["预览线索", "Preview lead"],
+  draft: ["待提交内容", "Your draft"],
+  confirmOnGitHub: ["下一步将把内容带到 GitHub 表单，在那里确认后才会公开。",
+    "The next step transfers this draft to GitHub. It becomes public only after you submit it there."],
+  edit: ["返回修改", "Edit"],
+  openDraft: ["到 GitHub 确认 ↗", "Continue to GitHub ↗"],
   trails: ["串联线索", "Build a trail (中文)"],
   sriArchive: ["ETH 存档", "SRI archive (中文)"],
   connection: ["合著图谱", "Co-authorship (中文)"],
@@ -23,19 +38,19 @@ const captions = {
   standards: ["收录标准", "Standards"],
   linksShort: ["关联", "Links"],
   links: ["跨论文关联", "Cross-paper links"],
-  title: ["论文线索与复核目录", "CS paper leads & case files"],
+  title: ["查论文", "Search CS papers"],
   mission: [
-    "主目录收录计算机会议已录用论文的公开质疑、复核和回应，重点关注实验数据真实性与评测有效性。期刊与预印本另列。收录不代表认定不端。",
-    "This catalog tracks public concerns, checks and responses about accepted CS conference papers, prioritizing experimental data and evaluation validity. Journals and preprints are listed separately. Inclusion is not a finding of misconduct."
+    "检索公开质疑、讨论、工具标记和出版记录。收录不代表认定不端。",
+    "Search public concerns, discussions, automated flags and publication records. Inclusion is not a finding of misconduct."
   ],
-  scopeAll: ["全部会议", "All conferences"],
+  scopeAll: ["全部记录", "All records"],
   csPapers: ["期刊与预印本 ↗", "Journals & preprints (中文) ↗"],
   scopeCases: ["事件档案", "Case files"],
-  scopeLeads: ["被质疑的论文", "Questioned papers"],
-  scopeChecks: ["重点可疑论文", "Priority papers"],
+  scopeLeads: ["论文线索", "Paper leads"],
+  scopeChecks: ["重点调查", "Priority leads"],
   subsetNote: [
-    "重点可疑论文已计入被质疑的论文，事件档案另计。",
-    "Priority papers are included in questioned papers. Case files are counted separately."
+    "重点调查线索已计入论文线索，事件档案另计。",
+    "Priority leads are included in paper leads. Case files are counted separately."
   ],
   distribution: ["事件档案证据分布", "Evidence breakdown (case files)"],
   filters: ["筛选", "Filters"],
@@ -55,16 +70,17 @@ const captions = {
     "多个条件取交集。共同特征本身不能证明不端。",
     "Filters intersect. Shared features alone do not establish misconduct."
   ],
-  lead: ["提交线索", "Submit lead"],
+  lead: ["提供原帖", "Share a link"],
   linked: ["跨论文关联索引 ↗", "Cross-paper index ↗"],
   browseCases: ["事件档案页", "Cases index"],
-  browseLeads: ["按会议浏览被质疑的论文", "Questioned papers by venue"],
+  browseLeads: ["按会议浏览论文线索", "Paper leads by venue"],
   allData: ["档案 JSON", "Cases JSON"],
   leadData: ["线索 JSON", "Leads JSON"],
   correct: ["纠错或回应", "Correct or respond"]
 };
 
 const axes = {
+  lead_type: ["线索类型", "Lead type"],
   venue: ["会议", "Conference"],
   year: ["会议年份", "Year"],
   origin: ["线索来源", "Lead source"],
@@ -78,7 +94,7 @@ const axes = {
   disciplines: ["学科", "Discipline"]
 };
 
-const commonAxes = ["venue", "year", "origin", "resolution"];
+const commonAxes = ["lead_type", "venue", "year", "origin", "resolution"];
 const caseFilters = Object.keys(axes).filter(key => !commonAxes.includes(key));
 const colors = {
   report: "#94632b",
@@ -90,7 +106,7 @@ const colors = {
 
 const PAGE_SIZE = 30;
 const FACET_PREVIEW = 6;
-const openFacets = new Set(["venue", "year", "origin", "resolution", "evidence_level", "issues"]);
+const openFacets = new Set(["lead_type", "venue", "year", "origin", "resolution", "evidence_level", "issues"]);
 const expandedFacets = new Set();
 
 let data = [];
@@ -100,6 +116,7 @@ let searchable = new Map();
 let limit = PAGE_SIZE;
 let copyTimer = null;
 const linked = new Map();
+const aliases = new Map();
 const totalDistinct = new Map();
 
 function el(tag, text, cls) {
@@ -164,7 +181,7 @@ function evidenceBadge(row) {
     return el("span", t("有撤稿记录", "Retraction recorded"), "badge");
   if (row.reports && row.resolution)
     return el("span", label("resolution", row.resolution), "badge");
-  if (row.reports) return el("span", t("质疑待核实", "Unverified concern"), "badge is-pending");
+  if (row.reports) return el("span", label("lead_type", row.lead_type || "discussion"), "badge");
   const node = el("span", label("evidence_level", row.evidence_level), "badge");
   node.prepend(swatch(colors[row.evidence_level]));
   return node;
@@ -190,7 +207,12 @@ function displayLang() {
     node.href = repo + node.dataset.doc;
   });
   $("lang").textContent = t("EN", "中文");
-  $("participate-link").href = "participate.html" + (en ? "?lang=en" : "");
+  $("participate-link").href = "participate.html?lang=" + t("zh", "en");
+  for (const link of document.querySelectorAll("a[data-local]")) {
+    const href = new URL(link.href);
+    href.searchParams.set("lang", t("zh", "en"));
+    link.href = href.href;
+  }
   $("query").placeholder = innerWidth < 760
     ? t("搜索论文标题、会议或链接…", "Search title, venue, or link…")
     : t("搜索论文标题、PT 编号、会议、数据集，或粘贴公开链接…", "Search titles, PT IDs, venues, datasets, or paste a public link…");
@@ -259,6 +281,7 @@ const isProgress = () => params.get("view") === "progress";
 function progressLink() {
   const next = new URLSearchParams(params);
   next.set("scope", "cases");
+  next.delete("lead_type");
   next.set("view", "progress");
   next.delete("case");
   next.delete("section");
@@ -481,13 +504,19 @@ function leadScope(scope) {
 
 function change(key, value) {
   if (key === "scope") {
-    for (const k of ["view", "cohort", "status"]) params.delete(k);
+    if (value === "cases") params.delete("lead_type");
+    params.set("view", "search");
+    for (const k of ["cohort", "status"]) params.delete(k);
   }
   if (key === "scope" && leadScope(value)) {
     for (const k of caseFilters) params.delete(k);
   }
-  if (caseFilters.includes(key) && value && leadScope(params.get("scope"))) {
-    params.delete("scope");
+  if (caseFilters.includes(key) && value) {
+    params.delete("lead_type");
+    if (leadScope(params.get("scope"))) params.delete("scope");
+  }
+  if (key === "lead_type" && value) {
+    for (const k of caseFilters) params.delete(k);
   }
   updateParam(key, value);
   sync();
@@ -498,6 +527,7 @@ function change(key, value) {
 function reset() {
   for (const key of [...Object.keys(axes), "author", "group", "q", "sort", "case", "section", "scope", "cohort", "status"]) params.delete(key);
   if (isProgress()) params.set("scope", "cases");
+  else params.set("view", "search");
   sync();
   limit = PAGE_SIZE;
   render();
@@ -605,10 +635,11 @@ function renderFacets(scopedRows, scope) {
 function render() {
   if (isProgress()) params.set("scope", "cases");
   renderProgressHeader();
-  const qVal = params.get("q") || "";
-  $("query").value = qVal;
-  $("clear-query").hidden = !qVal;
-  $("slash-hint").hidden = Boolean(qVal);
+  const raw = params.get("q") || "";
+  $("query").value = raw;
+  $("clear-query").hidden = !raw;
+  $("slash-hint").hidden = Boolean(raw);
+  const qVal = linked.get(raw.trim()) || paperQuery(raw);
   const scope = params.get("scope") || "all";
   const casesOpt = $("sort").querySelector('option[value="cases"]');
   if (casesOpt) casesOpt.hidden = scope !== "all";
@@ -630,7 +661,13 @@ function render() {
     const val = params.get(key);
     if (val) tabBase = tabBase.filter(r => vals(r, key).includes(val));
   }
-  for (const [key, count] of Object.entries(scopeCounts(tabBase))) {
+  const counts = scopeCounts(tabBase);
+  // A lead category cannot apply to cases and is cleared when switching to them.
+  if (params.has("lead_type")) {
+    counts.cases = queryRows.filter(row => !row.reports && commonAxes.every(axis =>
+      axis === "lead_type" || !params.has(axis) || vals(row, axis).includes(params.get(axis)))).length;
+  }
+  for (const [key, count] of Object.entries(counts)) {
     $("n-" + key).textContent = formatCount(count);
   }
 
@@ -682,19 +719,25 @@ function render() {
     oldest: (a, b) => (a.year || 9999) - (b.year || 9999) || Number(!!a.reports) - Number(!!b.reports) || recent(a, b),
     name: (a, b) => a.title.localeCompare(b.title)
   };
-  matches.sort(sorters[$("sort").value] || sorters.cases);
+  const order = sorters[$("sort").value] || sorters.cases;
+  const exact = query.toLowerCase();
+  const named = r => r.id.toLowerCase() === exact || r.title.toLowerCase() === exact
+    || Boolean(aliases.get(r.id)?.some(name => name.toLowerCase() === exact));
+  matches.sort(query && !requestedSort
+    ? (a, b) => Number(named(b)) - Number(named(a)) || order(a, b)
+    : order);
 
   const matched = scopeCounts(matches);
   const total = formatCount(matched.all);
   if (scope === "checks") {
     $("count").textContent = t(
-      `${total} 篇重点可疑论文 · 实验数据或评测存在具体疑点，含已有复核的论文`,
-      `${total} priority papers with concerns about measurements or evaluation, including papers with prior checks.`
+      `${total} 篇重点调查线索 · 实验数据或评测存在具体疑点，含已有复核的论文`,
+      `${total} priority leads with concerns about measurements or evaluation, including papers with prior checks.`
     );
   } else if (scope === "leads") {
     $("count").textContent = t(
-      `${total} 篇被质疑的论文，其中 ${formatCount(matched.checks)} 篇重点可疑论文`,
-      `${total} questioned papers, including ${formatCount(matched.checks)} priority papers`
+      `${total} 篇论文线索，其中 ${formatCount(matched.checks)} 篇重点调查线索`,
+      `${total} paper leads, including ${formatCount(matched.checks)} priority leads`
     );
   } else if (scope === "cases") {
     $("count").textContent = t(
@@ -703,8 +746,8 @@ function render() {
     );
   } else if (matched.cases && matched.leads) {
     $("count").textContent = t(
-      `${total} 条记录（${formatCount(matched.leads)} 篇被质疑的论文 · ${formatCount(matched.cases)} 份事件档案）`,
-      `${total} records (${formatCount(matched.leads)} questioned papers · ${formatCount(matched.cases)} case files)`
+      `${total} 条记录（${formatCount(matched.leads)} 篇论文线索 · ${formatCount(matched.cases)} 份事件档案）`,
+      `${total} records (${formatCount(matched.leads)} paper leads · ${formatCount(matched.cases)} case files)`
     );
   } else {
     $("count").textContent = t(
@@ -716,10 +759,10 @@ function render() {
   $("download").disabled = !matches.length;
   drawChart();
   renderFacets(scopedRows, scope);
-  renderList();
+  renderList(queryRows.length);
 }
 
-function renderList() {
+function renderList(queryCount) {
   $("rows").replaceChildren();
   for (const r of matches.slice(0, limit)) {
     if (isProgress()) {
@@ -746,18 +789,21 @@ function renderList() {
 
     const meta = el("span", undefined, "metadata");
     if (r.review_issues?.length) {
-      meta.append(el("span", t(`${r.review_issues.length} 份社区复核 · 待核`, `${r.review_issues.length} community checks · unreviewed`)));
+      meta.append(el("span", t(`${r.review_issues.length} 份社区复核 · 未经审核`, `${r.review_issues.length} community checks · unreviewed`)));
     }
     if (r.reports) {
+      const report = r.reports.find(item => item.report_type === r.lead_type) || r.reports[0];
       meta.append(el("span", vals(r, "origin").join(" · ")));
-      if (!en && r.reports[0].topic) meta.append(el("span", r.reports[0].topic));
+      if (!en && report.topic) meta.append(el("span", report.topic));
       if (r.reports.length > 1) {
         meta.append(el("span", t(`${r.reports.length} 条公开线索`, `${r.reports.length} reports`)));
       }
       colMain.append(meta);
-      if (r.reports[0].locator) {
-        const loc = el("span", r.reports[0].locator, "plocator");
-        loc.title = r.reports[0].locator;
+      if (report.report_type === "concern" && report.note && !en) {
+        colMain.append(el("span", report.note, "concern-summary"));
+      } else if (report.locator) {
+        const loc = el("span", report.locator, "plocator");
+        loc.title = report.locator;
         colMain.append(loc);
       }
     } else {
@@ -795,9 +841,16 @@ function renderList() {
       button(t(...captions.reset), reset, "text-btn")
     );
     const query = $("query").value.trim();
-    if (/^https:\/\/[^\s]+$/.test(query)) {
-      const target = repo + "/issues/new?template=report.yml&link=" + encodeURIComponent(query);
-      blank.append(anchor(t("将这个链接提交到 GitHub ↗", "Submit this link on GitHub ↗"), target));
+    if (query && (queryCount || params.has("author") || params.has("group"))) {
+      const all = new URLSearchParams({lang: t("zh", "en"), q: query});
+      blank.replaceChildren(el("p", t("当前范围内没有匹配记录。", "No matches in this selection.")),
+        localAnchor(t("去掉筛选，在全部记录中查找 →", "Search all records without filters →"), "?" + all));
+    } else if ($("report") && /^https:\/\/[^\s]+$/.test(query)) {
+      blank.append(button(t("预览并提交这个链接", "Preview this link as a lead"), () => {
+        $("report-url").value = query;
+        $("report-url").setCustomValidity("");
+        $("submit-lead").click();
+      }, "text-btn"));
     }
     $("rows").append(blank);
   }
@@ -819,15 +872,16 @@ function showPaperInfo(info) {
 function showReports(body, reports) {
   for (const report of reports) {
     const section = el("section", undefined, "lead-report");
-    section.append(el("h3", report.topic || t("公开线索", "Public lead")));
+    const heading = label("lead_type", report.report_type || "discussion");
+    section.append(el("h3", [heading, report.topic].filter(Boolean).join(" · ")));
     const links = el("div", undefined, "doc-links");
     links.append(anchor(report.source + " ↗", report.url));
     for (const ref of report.links || []) links.append(anchor(ref.label + " ↗", ref.url));
     if (report.overview) links.append(anchor(t("来源说明 ↗", "Methodology ↗"), report.overview));
-    section.append(links);
     if (report.credit) section.append(el("p", t("线索贡献 · ", "Contributed by · ") + report.credit, "locator"));
     if (report.locator) section.append(el("p", report.locator, "locator"));
     if (report.note) section.append(el("p", report.note));
+    section.append(links);
     if (report.paper_info) section.append(showPaperInfo(report.paper_info));
     body.append(section);
   }
@@ -855,13 +909,19 @@ function show(row) {
   heading.tabIndex = -1;
 
   const primary = el("div", undefined, "doc-links");
+  const resources = el("details", undefined, "paper-tools");
+  resources.append(el("summary", t("论文链接、复核工具与下载", "Paper links, review tools and downloads")), primary);
   const id = linked.get(params.get("case")) === row.id ? params.get("case") : row.id;
   const participate = "participate.html?id=" + encodeURIComponent(id) + (en ? "&lang=en" : "");
+  const respond = el("div", undefined, "doc-links respond");
+  respond.append(
+    localAnchor(t("补充证据", "Add evidence"), participate + "&action=report"),
+    localAnchor(t("作者回应", "Author response"), participate + "&action=response"),
+    anchor(t("纠错 ↗", "Correct ↗"), repo + "/issues/new?template=correction.yml&case=" + encodeURIComponent(id))
+  );
   primary.append(
     localAnchor(t(...captions.trails), "trails.html?start=" + encodeURIComponent(row.id)),
-    localAnchor(t("参与讨论", "Discuss"), participate),
-    localAnchor(t("提交复核结果", "Submit a check"), participate + "&action=report"),
-    localAnchor(t("作者澄清", "Author response"), participate + "&action=response")
+    localAnchor(t("参与讨论", "Discuss"), participate)
   );
   for (const forum of row.sri || []) {
     const suffix = row.sri.length > 1 ? " · " + forum : "";
@@ -888,21 +948,18 @@ function show(row) {
   if (row.arxiv) primary.append(anchor("arXiv ↗", "https://arxiv.org/abs/" + row.arxiv));
   if (row.proceedings) primary.append(anchor(t("会议官网 ↗", "Proceedings ↗"), row.proceedings));
   for (const notice of row.notices || [])
-    primary.append(anchor(t("待核 · ", "Check · ") + notice.source + " · " + notice.label + " ↗", notice.url));
+    primary.append(anchor(t("监控提示 · ", "Watch alert · ") + notice.source + " · " + notice.label + " ↗", notice.url));
   if (row.reports) {
     if (![row.proceedings, "https://openreview.net/forum?id=" + row.forum, "https://arxiv.org/abs/" + row.arxiv,
           "https://doi.org/" + row.doi].includes(row.paper))
       primary.append(anchor(t("论文与会议记录 ↗", "Paper record ↗"), row.paper));
-    body.append(heading, primary);
+    body.append(heading, respond);
 
     const ledger = el("dl", undefined, "dossier-meta");
     ledger.append(
       metaField(t("状态", "Status"), evidenceBadge(row)),
       metaField(t("会议与年份", "Conference"), [row.venue || "—", row.year || ""].filter(Boolean).join(" "))
     );
-    body.append(ledger);
-    bylines.details(row, body);
-
     body.append(el("p", row.resolution ? t(
       "下方列出会议版处理依据。出版状态本身不能证明具体质疑成立或作者存在不端。",
       "The sources below document a change to the conference publication. It does not by itself establish any allegation or misconduct."
@@ -910,15 +967,18 @@ function show(row) {
       "已有社区复核报告，尚未经人工审核。请结合原始材料、复算过程及最新回应判断本次检查的适用范围。",
       "Community checks are unreviewed. Consult the primary sources, methods and latest replies to assess their scope."
     ) : t(
-      "以下公开质疑仍待核实。请查看原始出处和后续回应，不能仅凭收录认定论文有误或作者不端。",
-      "These public reports have not been independently checked by PaperTrail. They establish neither error nor misconduct."
+      "请对照原始出处和后续回应。收录不代表认定论文有误或作者不端。",
+      "Read the sources alongside any replies. Inclusion does not establish error or misconduct."
     ), "lead-notice"));
 
-    showReports(body, row.reports);
+    showReports(body, [...row.reports].sort((a, b) =>
+      Number(b.report_type === row.lead_type) - Number(a.report_type === row.lead_type)));
+
+    body.append(resources, ledger);
+    bylines.details(row, body);
 
     const next = el("div", undefined, "dossier-actions");
     next.append(
-      anchor(t(...captions.correct) + " ↗", repo + "/issues/new?template=correction.yml&case=" + encodeURIComponent(row.title)),
       anchor(t("补充公开来源 ↗", "Add a source ↗"), repo + "/issues/new?template=report.yml&note=" + encodeURIComponent(row.title))
     );
     body.append(next);
@@ -937,7 +997,7 @@ function show(row) {
   const issue = row.id.match(/-I([1-9][0-9]*)$/);
   if (issue) primary.append(anchor(t("线索", "Issue") + " #" + issue[1] + " ↗", repo + "/issues/" + issue[1]));
   for (const l of row.links) primary.append(anchor(t("关联论文", "Related") + " · " + l.title + " ↗", l.url));
-  body.append(heading, primary);
+  body.append(heading, respond);
 
   const ledger = el("dl", undefined, "dossier-meta");
   ledger.append(
@@ -946,9 +1006,6 @@ function show(row) {
     metaField(t("影响范围", "Impact"), label("impact", row.impact)),
     metaField(t("最近更新", "Updated"), (row.updated_at || "").slice(0, 10))
   );
-  body.append(ledger);
-  bylines.details(row, body);
-
   if (isProgress()) body.append(progressDetails(row));
 
   if (en) {
@@ -956,12 +1013,14 @@ function show(row) {
   }
 
   body.append(
-    el("h3", t("公开材料摘要", "Summary") + (row.kind ? " · " + row.kind : "")),
+    el("h3", t("发现了什么", "What was reported") + (row.kind ? " · " + row.kind : "")),
     el("p", row.finding),
     el("h3", t("范围与回应", "Scope and responses")),
     el("p", row.limit),
-    el("h3", t("公开证据", "Public evidence"))
+    resources, ledger
   );
+  bylines.details(row, body);
+  body.append(el("h3", t("公开证据", "Public evidence")));
 
   const refs = el("ul");
   const derived = new Set(row.verifications.map(v => v.source));
@@ -994,7 +1053,7 @@ function show(row) {
   body.append(trace);
 
   if (row.relatedLeads) {
-    body.append(el("h3", t("其他公开线索（待核）", "Additional unverified leads")));
+    body.append(el("h3", t("其他公开线索", "Additional public leads")));
     showReports(body, row.relatedLeads);
   }
 
@@ -1019,7 +1078,6 @@ function show(row) {
   const form = name => repo + "/issues/new?template=" + name + ".yml&case=" + encodeURIComponent(row.id);
   contribute.append(
     anchor(t("提交独立复核 ↗", "Submit verification ↗"), form("verification")),
-    anchor(t(...captions.correct) + " ↗", form("correction")),
     anchor(t(...captions.guide) + " ↗", repo + "/blob/main/CONTRIBUTING.md")
   );
   body.append(contribute);
@@ -1049,6 +1107,9 @@ function fromURL() {
 
 async function start() {
   displayLang();
+  const view = $("front") && frontView(params, Object.keys(axes));
+  setupFront(view);
+  if (view) return;
   const [cases, taxonomy, papers] = await Promise.all(["cases", "taxonomy", "leads"].map(async name => {
     const res = await fetch(new URL("data/" + name + ".json", document.baseURI));
     if (!res.ok) throw new Error(String(res.status));
@@ -1081,10 +1142,20 @@ async function start() {
   });
 
   bylines.init();
+  for (const card of document.querySelectorAll("#selections [data-paper], #checks [data-paper]")) {
+    const id = linked.get(card.dataset.paper) || card.dataset.paper;
+    if (!aliases.has(id)) aliases.set(id, []);
+    aliases.get(id).push(card.querySelector(".byline strong").textContent);
+  }
+  for (const [lead, id] of linked) {
+    if (!aliases.has(id)) aliases.set(id, []);
+    aliases.get(id).push(lead);
+  }
   searchable = new Map(data.map(r => {
     const extra = bylines.searchText(r);
     const terms = Object.keys(axes).flatMap(k => vals(r, k).flatMap(v => tax[k]?.[v] || []));
     if (r.venue === "NeurIPS") terms.push("NIPS");
+    if (aliases.has(r.id)) terms.push(...aliases.get(r.id));
     if (r.forum) terms.push("https://openreview.net/forum?id=" + r.forum);
     if (r.arxiv) terms.push("https://arxiv.org/abs/" + r.arxiv);
     if (r.doi) terms.push("https://doi.org/" + r.doi);
@@ -1130,6 +1201,10 @@ async function start() {
     if (!$("details").open && params.has("case")) {
       params.delete("case");
       params.delete("section");
+      if (params.has("view") && window.frontView?.(params, Object.keys(axes))) {
+        returnToSection(params);
+        return;
+      }
       sync();
     }
   };
@@ -1148,7 +1223,7 @@ async function start() {
     setTimeout(() => URL.revokeObjectURL(href), 1000);
   };
   document.addEventListener("keydown", e => {
-    if (e.key === "/" && !$("details").open && !e.metaKey && !e.ctrlKey && !["INPUT", "SELECT", "TEXTAREA"].includes(e.target.tagName)) {
+    if (e.key === "/" && !$("details").open && !$("report")?.open && !e.metaKey && !e.ctrlKey && !["INPUT", "SELECT", "TEXTAREA"].includes(e.target.tagName)) {
       e.preventDefault();
       $("query").focus();
     }

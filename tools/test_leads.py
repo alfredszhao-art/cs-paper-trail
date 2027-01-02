@@ -61,8 +61,8 @@ class PaperLeads(unittest.TestCase):
         ]
         (self.root / "two.yaml").write_text(yaml.safe_dump({"papers": batch}))
         summary = paper_summary(load_leads([], self.root))
-        self.assertIn("[2 篇被质疑的论文](leads.md)", summary)
-        self.assertIn("[1 篇重点可疑论文](index.html?scope=checks)", summary)
+        self.assertIn("[2 篇论文线索](leads.md)", summary)
+        self.assertIn("[1 篇列入重点调查](index.html?scope=checks)", summary)
 
     def test_promotion_preserves_link_and_does_not_change_case(self):
         before, = load_leads([], self.root)
@@ -132,3 +132,26 @@ class PaperLeads(unittest.TestCase):
         self.assertEqual(info["authors"], ["First Author"])
         self.assertNotIn("publication", info)
         self.assertNotIn("scholar", info)
+
+    def test_report_type_distinguishes_tools_discussion_and_explicit_concerns(self):
+        path = self.root / "one.yaml"
+        row, = load_leads([], self.root)
+        self.assertEqual(row["lead_type"], "discussion")
+        path.write_text(yaml.safe_dump({**self.paper, "report_type": "tool"}))
+        row, = load_leads([], self.root)
+        self.assertEqual(row["lead_type"], "tool")
+        concern = {**self.paper, "url": "https://example.org/question", "report_type": "concern",
+                   "source": "Reader", "topic": "Data split", "note": "A reader questions the split."}
+        other = self.root / "two.yaml"
+        other.write_text(yaml.safe_dump(concern))
+        row, = load_leads([], self.root)
+        self.assertEqual(row["lead_type"], "concern")
+        self.assertEqual([r["report_type"] for r in row["reports"]], ["tool", "concern"])
+        self.assertEqual(row["status"], "unverified")
+        self.assertNotIn("focus", row["reports"][1])
+        for invalid in [dict(concern, report_type="verdict"), dict(concern, note=""),
+                        dict(concern, publication_status="retracted", venue="SIGIR",
+                             year=2022, recorded_at="2027-01-01T00:00:00Z")]:
+            other.write_text(yaml.safe_dump(invalid))
+            with self.assertRaises(ValueError):
+                load_leads([], self.root)

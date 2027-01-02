@@ -1,4 +1,5 @@
 defaults:
+  report_type: tool
   recorded_at: "2027-01-01T06:56:11+00:00"
   source: AuditOwl
   venue: NeurIPS

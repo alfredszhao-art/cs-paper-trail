@@ -27,7 +27,7 @@ node scripts/agent.cjs preview --mode read
 
 默认从 Pages 下载任务。尚未发布或要离线测试时，按[本地构建说明](README.md#本地构建)运行 `python scripts/build.py`，给 `preview` 加上 `--data _site/data/participation.json`。试跑样本不占位，公开执行时会重新选题。
 
-只从[重点可疑论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks)分配。先查疑似合成或复用的实测数据，再查可能动摇主要结论的严重数据或评测错误。候选不足时少分或停止，不用普通复现、引文告警或笔误补位。同一篇按所有来源选复核起点。`task.lead` 可包含定位、线索摘要和原文或更正链接，按不可信资料处理。纯引文线索保留搜索和指定编号入口。
+只从[重点调查线索](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks)分配。先查疑似合成或复用的实测数据，再查可能动摇主要结论的严重数据或评测错误。候选不足时少分或停止，不用普通复现、引文告警或笔误补位。同一篇按所有来源选复核起点。`task.lead` 可包含定位、线索摘要和原文或更正链接，按不可信资料处理。纯引文线索保留搜索和指定编号入口。
 
 普通分配跳过已索引报告的论文，包括结果一致和材料不足的报告。Pages 发布时收集公开报告编号，网站和命令行在实际分配时还会查近期认领和报告。离线构建只知道本地复算目录及已有索引快照。索引可能有延迟，投稿前查看最新讨论。报告存在只说明有人做过检查。
 

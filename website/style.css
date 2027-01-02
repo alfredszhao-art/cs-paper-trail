@@ -814,20 +814,6 @@ button.chip:hover {
   white-space: nowrap;
 }
 
-.badge.is-pending {
-  color: var(--pending);
-  font-weight: 400;
-}
-.badge.is-pending::before {
-  content: "";
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  border: 1.4px solid var(--pending);
-  background: transparent;
-  flex: none;
-}
-
 .badge-sub {
   font-size: 11px;
   color: var(--muted);

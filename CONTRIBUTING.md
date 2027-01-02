@@ -1,6 +1,6 @@
 # 如何参与
 
-[提交一个公开链接](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml)即可。可以是关于已录用论文的 GitHub 讨论、知乎回答、Reddit 帖子或原始证据。只提供链接也可以，维护者再追溯到原始材料。GitHub Issue 公开可见，请勿贴私人通信、个人联系方式或未公开的评审材料。
+[提交一个公开链接](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml)即可。可以是关于已录用论文的 GitHub 讨论、知乎回答、Reddit 帖子或原始证据。首页「提供原帖」可先预览。预览会识别 DOI、arXiv 和 OpenReview 链接，在本地匹配目录中的论文链接和每条记录的首个来源。其余原帖可直接提交，由维护者再追溯到原始材料。GitHub Issue 公开可见，请勿贴私人通信、个人联系方式或未公开的评审材料。
 
 **查到相反证据同样欢迎提交。** [更正或回应](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)请注明编号和出处。若材料涉及隐私，请仅说明公开条目的位置，不要转贴隐私内容。
 
@@ -36,7 +36,14 @@ node scripts/assign.cjs --mode gpu --venue ICML --count 1 --en
 
 ## 快速收录
 
-先收论文，后核实质疑。只提供公开链接可用上方表单。在仓库中直接补充 [leads/](leads/README.md) 时，一个独立文件写题名、论文链接、来源链接即可，无需先开 Issue、分配 PT 编号或复算。一个来源可以批量列出多篇，附已有回应或反证。待核记录直接进入搜索，不改变原案的证据标签。
+收录有出处的质疑，按证据和影响选取重点调查。只提供公开链接可用上方表单。在仓库中直接补充 [leads/](leads/README.md) 时，一个独立文件写题名、论文链接、来源链接即可，无需先开 Issue、分配 PT 编号或复算。一个来源可以批量列出多篇，附已有回应或反证。线索直接进入搜索，不改变原案的证据标签。
+
+### 怎样找到更多有出处的质疑
+
+1. 先从已有调查倒查。逐节看报告、附录和引用它的后续研究。只关联作者明确提出具体问题的论文，保留页码。例见[四篇 SIGIR 论文](leads/sigir-recommenders.yaml)，均来自同一项复核，不能算成四份独立证据。
+2. 在论文代码仓库中搜索 `is:issue "data leakage"`、`is:issue "wrong evaluation"` 等关键词。查阅已关闭的帖子、作者回应和提问者的更正。一次运行失败或单纯求助只记普通线索。
+3. 通过知乎、X、PubPeer、公开 OpenReview 讨论和出版通知追溯原文。按题名、DOI、OpenReview ID 和链接查重。多篇论文共用的计分规则有争议时，写清被质疑的是哪条规则，不给涉及的每篇论文都加一项造假指控。
+4. 按[来源类型](leads/README.md#线索类型)填写 `report_type`。有明确核查对象且可能影响主要结果时，再单独选择 `focus`。一般收录不增加复核任务。
 
 外部贡献者可以直接从 fork 提交线索 PR。外部提交的详细档案和独立复核按下方流程办理。
 

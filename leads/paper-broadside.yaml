@@ -1,3 +1,4 @@
+report_type: concern
 title: Measuring Massive Multitask Language Understanding
 paper: https://arxiv.org/abs/2009.03300v3
 venue: ICLR

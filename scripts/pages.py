@@ -64,10 +64,10 @@ def html_page(path, content, generated):
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href="{root}index.html"><img alt="" src="{root}website/mark.svg" width="22" height="22"><span>PaperTrail</span></a>
 <nav class="links" aria-label="Primary">
-<a href="{root}index.html">检索首页</a>
+<a href="{root}index.html?view=search">查论文</a>
 <a href="{root}browse.html">事件档案</a>
 <a href="{root}index.html?view=progress">案件进展</a>
-<a href="{root}leads.html">被质疑的论文</a>
+<a href="{root}leads.html">论文线索</a>
 <a href="{root}participate.html">参与复核</a>
 <a href="{root}index/weekly/">周报</a>
 <a href="{root}sources/">来源</a>
@@ -78,7 +78,7 @@ def html_page(path, content, generated):
 <main class="wrap doc">{body}</main>
 <footer class="wrap site-footer"><span class="foot-brand">PaperTrail</span>
 <div class="foot-links">
-<a href="{root}index.html">检索首页</a>
+<a href="{root}index.html?view=search">查论文</a>
 <a href="{root}index/latest.html">最近更新</a>
 <a href="{root}feed.xml">RSS</a>
 <a href="{REPO}/blob/main/STANDARDS.md">收录标准</a>

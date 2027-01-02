@@ -1,3 +1,5 @@
+defaults:
+  report_type: notice
 papers:
 - title: 'Macrocosm: Social Media Persona Linking for Open Source Intelligence Applications'
   venue: EMNLP

@@ -1,12 +1,14 @@
-# PaperTrail
+# PaperTrail · 计算机顶会学术打假
 
-主目录收录计算机会议已录用论文的公开质疑、复核与回应，期刊与预印本另列。**被质疑的论文**中，涉及实验数据真实性或评测有效性等具体疑点的列为**重点可疑论文**。已建档的记录单独计入**事件档案**。**收录不代表认定不端。**
+[有人质疑](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh) · [重点调查](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=checks) · [处理进展](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=updates) · [查论文](https://alfredszhao-art.github.io/cs-paper-trail/?view=search) · [提供原帖](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml)
 
-[搜索全部](https://alfredszhao-art.github.io/cs-paper-trail/) · [被质疑的论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads) · [重点可疑论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks) · [事件档案](https://alfredszhao-art.github.io/cs-paper-trail/browse.html) · [案件进展](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress) · [最新进展](https://alfredszhao-art.github.io/cs-paper-trail/index/latest.html) · [周报](https://alfredszhao-art.github.io/cs-paper-trail/index/weekly/) · [跨论文关联](https://alfredszhao-art.github.io/cs-paper-trail/index/links.html) · [线索 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/leads.json) · [档案 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cases.json) · [RSS](https://alfredszhao-art.github.io/cs-paper-trail/feed.xml)
+追踪计算机会议已录用论文的公开质疑，附上原始出处、回应和更正。只对少数可能改变主要结果的问题开展重点调查。工具标记、普通讨论和出版记录可单独检索。**收录不代表认定不端。**
+
+[论文线索](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads) · [重点调查线索](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks) · [事件档案](https://alfredszhao-art.github.io/cs-paper-trail/browse.html) · [案件进展](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress) · [最新进展](https://alfredszhao-art.github.io/cs-paper-trail/index/latest.html) · [周报](https://alfredszhao-art.github.io/cs-paper-trail/index/weekly/) · [跨论文关联](https://alfredszhao-art.github.io/cs-paper-trail/index/links.html) · [线索 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/leads.json) · [档案 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cases.json) · [RSS](https://alfredszhao-art.github.io/cs-paper-trail/feed.xml)
 
 **[ETH Zürich SRI 报告存档](https://alfredszhao-art.github.io/cs-paper-trail/eth-sri.html)** · [中文索引与备份说明](sources/eth-sri/) · [原始文件 fork](https://github.com/alfredszhao-art/papertrail-eth-sri-archive/tree/iclr-irregularities-2027-01-02) · [下载 CSV](https://alfredszhao-art.github.io/cs-paper-trail/data/eth-sri.csv)。来源档案保留全部带标记的投稿及相关回应，未录用投稿不计入主目录。
 
-**PaperTrail tracks public reports about accepted CS conference papers. Inclusion is not a finding of misconduct.** [Search in English](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en) · [Case progress](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en&scope=cases&view=progress) · [Evidence policy](STANDARDS.md) · [Corrections](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)
+**PaperTrail tracks public reports about accepted CS conference papers. Inclusion is not a finding of misconduct.** [Search in English](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en&view=search) · [Case progress](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en&scope=cases&view=progress) · [Evidence policy](STANDARDS.md) · [Corrections](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)
 
 **让你的 AI 接着查**　把 [SKILL.md](https://alfredszhao-art.github.io/cs-paper-trail/SKILL.md) 和论文链接一起发给 AI，或从[已有复核](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?reviews=1)点「复制给 AI 接着查」。默认只给你本地草稿。以 [SHINE](checks/L-5cecc1b82ab3/0012/) 为例，可以看[前次讨论](https://github.com/alfredszhao-art/cs-paper-trail/issues/12)、[逐题索引](checks/L-5cecc1b82ab3/0012/checks.csv)和[复算包](https://alfredszhao-art.github.io/cs-paper-trail/checks/L-5cecc1b82ab3/0012.zip)。[Skill 源文件](.agents/skills/papertrail-review/SKILL.md) · [接入说明](AGENT_GUIDE.md)
 
@@ -24,7 +26,7 @@
 
 [AI Connection 1 · 合著图谱](https://alfredszhao-art.github.io/cs-paper-trail/ai-connection.html) · [查看已纳入会议目录的线索](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=ai-connection-1-265)。点多个署名查看共同论文，可切换 DRILL 的会议日程和首版预印本署名。[来源与范围](leads/README.md#ai-connection-1)
 
-**按作者和课题组查论文**　[首页](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh)可选择多个合著署名，或用课题组简称和中文别名筛选。姓名按文字匹配，课题组关联附论文目录或项目页。同名和共同署名不能确定个人身份或责任。[查询示例及数据来源](bibliography/README.md)
+**按作者和课题组查论文**　[检索页](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=search)可选择多个合著署名，或用课题组简称和中文别名筛选。姓名按文字匹配，课题组关联附论文目录或项目页。同名和共同署名不能确定个人身份或责任。[查询示例及数据来源](bibliography/README.md)
 
 ## 参与
 
@@ -37,7 +39,7 @@
 
 [多机分配、认领与署名说明](CONTRIBUTING.md#参与复核和讨论)
 
-**看到一条帖子，直接贴链接即可。** 在[搜索页](https://alfredszhao-art.github.io/cs-paper-trail/)粘贴公开链接可以先查重。没有结果时可把链接带入投稿表单。维护者也可[直接收录](leads/README.md)，无需预先开 Issue 或复算。[查看 OmniSpatial 示例](https://alfredszhao-art.github.io/cs-paper-trail/?case=L-c62816e9b9ca)
+**看到一条帖子，直接贴链接即可。** 在[搜索页](https://alfredszhao-art.github.io/cs-paper-trail/?view=search)粘贴公开链接可以先查重。没有结果时可把链接带入投稿表单。维护者也可[直接收录](leads/README.md)，无需预先开 Issue 或复算。[查看 OmniSpatial 示例](https://alfredszhao-art.github.io/cs-paper-trail/?case=L-c62816e9b9ca)
 
 | 想做什么 | 从哪里开始 | 需要提交 |
 |---|---|---|

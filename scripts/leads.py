@@ -13,6 +13,8 @@ from .validate import fields, require, url
 
 # The order selects a starting point for a review, never a verdict on the paper.
 PRIORITY_FOCUS = ("evaluation", "reconstruction")
+# A human question must be explicitly attributed. Assignment focus is independent.
+REPORT_TYPES = ("concern", "notice", "discussion", "tool")
 REVIEW_FOCUS = ("references", "general", *PRIORITY_FOCUS)
 
 
@@ -53,6 +55,10 @@ def records(path):
             value = row["credit"]
             require(isinstance(value, str) and len(value) <= 80 and len(value.splitlines()) <= 1,
                     "贡献者署名需为 80 字符内的单行文本")
+        if "report_type" in row:
+            require(row["report_type"] in REPORT_TYPES, "Unknown report_type")
+        if row.get("report_type") == "concern":
+            fields(row, "source topic note")
         if "focus" in row:
             require(row["focus"] in REVIEW_FOCUS, "Unknown review focus")
         if "claim" in row:
@@ -60,7 +66,8 @@ def records(path):
         if "publication_status" in row:
             fields(row, "source note recorded_at")
             require(row["publication_status"] in ("retracted", "withdrawn", "replaced") and row.get("venue")
-                    and type(row.get("year")) is int and "claim" not in row,
+                    and type(row.get("year")) is int and "claim" not in row
+                    and row.get("report_type", "notice") == "notice",
                     "会议出版变动须注明会议、年份和出版依据，不能绑定某项质疑")
         if "paper_info" in row:
             info = row["paper_info"]
@@ -125,6 +132,7 @@ def load_leads(cases, directory=ROOT / "leads"):
             report = {k: r[k] for k in ("url", "topic", "focus", "claim", "note", "locator", "overview", "links",
                                         "recorded_at", "credit", "publication_status")
                       if r.get(k)}
+            report["report_type"] = r.get("report_type", "notice" if r.get("publication_status") else "discussion")
             report["source"] = r.get("source") or urlsplit(r["url"]).hostname
             if "paper_info" in r:
                 # Keep the title of the source version even when the case groups multiple papers.
@@ -138,8 +146,10 @@ def load_leads(cases, directory=ROOT / "leads"):
     # A notice describes the published version, never the merits of a report.
     # Linked cases retain their own source-backed timeline and disposition.
     for paper in papers.values():
-        # Use the same first public source on catalog cards and in the task feed.
+        # Preserve task order independently of the source highlighted in search.
         paper["reports"].sort(key=review_priority, reverse=True)
+        types = {report["report_type"] for report in paper["reports"]}
+        paper["lead_type"] = next(kind for kind in REPORT_TYPES if kind in types)
         if not paper["case_id"]:
             outcomes = {r["publication_status"] for r in paper["reports"] if "publication_status" in r}
             require(len(outcomes) <= 1, f"{paper['id']} 出版状态冲突，请核对版本和来源")

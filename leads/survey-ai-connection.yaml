@@ -66,6 +66,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=52
   focus: evaluation
   locator: 报告第 52 页 · 条目 006 · 第 8 页图 8，第 9 页正文 · 合作图 01
+  report_type: concern
   topic: 奖励与效率的时间对齐
   note: 报告称图 8 的两条曲线错开一步后，178 对读数几乎一致。需核对指标定义和记录时点。
   links:
@@ -92,6 +93,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=53
   focus: evaluation
   locator: 报告第 53 页 · 条目 007 · 本文表 3 与《RevisitNSF》表 2 · 合作图 01
+  report_type: concern
   topic: 跨论文的扰动评测
   note: 报告将表 3 与 RevisitNSF 表 2 重排行列后对照，称 18 项中有 15 项相同。两表列名不同，需核对任务对应关系。
   links:
@@ -117,6 +119,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=54
   focus: evaluation
   locator: 报告第 54 页 · 条目 008 · 第 11 页表 3，MMSI-Video-Bench
+  report_type: concern
   topic: 视频推理的基线分差
   note: 报告称表 3 两种取帧条件下，四种模型在各子任务上的分差固定。问题限于该组比较。
   links:
@@ -142,6 +145,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=55
   focus: evaluation
   locator: 报告第 55 页 · 条目 009 · 第 7 页表 2，第 14 页表 5
+  report_type: concern
   topic: 零样本与常规评测
   note: 报告对照表 2、5，称多项交通控制结果改变了整数部分却保留相同的小数。两种设置本身可能产生性能差异。
   links:
@@ -172,6 +176,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=56
   focus: evaluation
   locator: 报告第 56 页 · 条目 010 · 第 7 页表 1，第 15 页表 8
+  report_type: concern
   topic: 更换基础模型后的表现
   note: 报告称表 1、8 中的 40 对分数可按数据集逐列缩放得到。需用各模型的独立输出核对。
   links:
@@ -229,6 +234,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=58
   focus: evaluation
   locator: 报告第 58 页 · 条目 012 · 第 7 页表 2 和表 4
+  report_type: concern
   topic: 不同采样策略的得分
   note: 报告对照表 2、4，指出多组基线跨五项任务整行重合。未据此检验 FlowTracer 的得分。
   links:
@@ -317,6 +323,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=63
   focus: reconstruction
   locator: 报告第 63 页 · 条目 017 · 附录第 17 页图 6
+  report_type: concern
   topic: 难度分组与词元数
   note: 报告称图 6 的千个回答长度可用固定种子的抽样结果分组缩放得到。需对照实际生成记录。
   links:
@@ -354,6 +361,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=65
   focus: reconstruction
   locator: 报告第 65 页 · 条目 019 · 第 22 页图 5，第 23 页的解释
+  report_type: concern
   topic: 关键词元嵌入图
   note: 报告称按组拟合投影后，固定随机序列能对应图 5 的彩色点。灰色背景点不在核对范围内。SRI 另标注报告后撤回，保留论文集链接。
   links:
@@ -512,6 +520,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=83
   focus: evaluation
   locator: 报告第 83 页 · 条目 037 · 第 7、21、25 页，表 1 与表 10 · 合作图 06
+  report_type: concern
   topic: 整组计分的最小步长
   note: 报告称按首版附录 E.1 的 86 组计分，表 1 中多项正值不足一组。预印本撤回说明涉及公开授权，会议记录另列。
   links:
@@ -695,6 +704,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=88
   focus: reconstruction
   locator: 报告第 88 页 · 条目 042 · 第 6 页图 5，视觉词元剪枝
+  report_type: concern
   topic: 视觉词元剪枝的散点图
   note: 报告称用首版图 5 前半部分拟合，再以固定随机序列匹配了后半部分。未检验加速或画质。录用信息据作者在 arXiv 的说明。
   links:
@@ -720,6 +730,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=89
   focus: evaluation
   locator: 报告第 89 页 · 条目 043 · 附录 D，第 20 页表 1 · 合作图 15
+  report_type: concern
   topic: 人评名次与跨论文对照
   note: 报告称若每次完整等权排序，表 1 各列名次和应为 15，实际均超过 15。另与 EffiVMT 对照了部分小数位，需查原始选票。
   links:
@@ -775,6 +786,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=91
   focus: evaluation
   locator: 报告第 91 页 · 条目 045 · 第 7 页表 1
+  report_type: concern
   topic: 实际耗时与词元数
   note: 报告称表 1 的 20 项训练时长均能用同一条词元数换算公式解释，需核对实际计时方式。
   links:
@@ -862,6 +874,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=95
   focus: evaluation
   locator: 报告第 95 页 · 条目 049 · 第 10 页图 3
+  report_type: concern
   topic: 跨数据集的收敛波动
   note: 报告转引 SRI 对图 3 的分析，两组准确率曲线去趋势后的波动高度相似。未重建完整训练过程。
   links:
@@ -904,6 +917,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=97
   focus: evaluation
   locator: 报告第 97 页 · 条目 051 · 第 35、36 页及第 8、46 页 · 合作图 08
+  report_type: concern
   topic: 误差指标间的约束
   note: 报告称 HNd 任务表 9、10 的两种误差超出公式 5 所允许的范围。另提示跨表任务列可能错位。
   links:
@@ -925,6 +939,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=98
   focus: reconstruction
   locator: 报告第 98 页 · 条目 052 · 第二版第 22、23 页，图 A3
+  report_type: concern
   topic: 成本预测与版本变化
   note: 报告称 arXiv v2 图 A3 的散点和误差可同时由固定种子生成。v3 同编号图已改为另一项统计。录用信息据作者在 arXiv 的说明。
   links:
@@ -1046,6 +1061,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=103
   focus: evaluation
   locator: 报告第 103 页 · 条目 057 · 正文图 3、5 与补充材料图 3
+  report_type: concern
   topic: 正文与附录的回报曲线
   note: 报告引用 FakeReview 对正文与补充图的对齐结果，称部分训练均值有固定偏移，部分测试区间宽度不同。
   links:
@@ -1072,6 +1088,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=104
   focus: evaluation
   locator: 报告第 104 页 · 条目 058 · 第 8 页表 2、第 19 页附录 B.4
+  report_type: concern
   topic: 训练集与评测题重合
   note: 报告引述公开比对，称 MS MARCO v2.1 中 543 道评测题有 537 道连同文档出现在训练材料中。未测量对成绩的影响。
   links:
@@ -1126,6 +1143,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=106
   focus: evaluation
   locator: 报告第 106 页 · 条目 060 · 论文集第 7654 页表 14 · 合作图 14
+  report_type: concern
   topic: 检索指标的上下界
   note: 报告称按公开脚本，表 14 多行的 MRR@5 与首位和前五位命中率不相容。实际生成表格的代码版本未知。
   links:
@@ -1164,6 +1182,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=124
   focus: evaluation
   locator: 报告第 124 页 · 条目 078 · 图 3a，附录式（34） · 合作图 14
+  report_type: concern
   topic: 知识图谱推理的逐轮指标
   note: 报告称图 3a 两对方法在连续多轮中保持固定的 MRR 差值。需对照训练日志。
   links:
@@ -1245,6 +1264,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=128
   focus: evaluation
   locator: 报告第 128 页 · 条目 082 · 表 1、表 4 的 GCN 和 JKNet 成绩 · 合作图 14
+  report_type: concern
   topic: 跨表的图网络均值
   note: 报告称表 1、4 中 GCN 和 JKNet 有 124 对均值重复。另一项关于固定比例的说法未获该报告支持。
   links:
@@ -1263,6 +1283,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=129
   focus: evaluation
   locator: 报告第 129 页 · 条目 083 · Stream3D-Bench 的 Forward 测试子集，公开的 4B 权重
+  report_type: concern
   topic: 公开权重与测试集重合
   note: 报告汇总了 Forward 子集的对照和作者回复。作者确认公开的 4B 权重训练使用了该子集，并表示已申请撤稿。会议最终处理待核。
   links:
@@ -1293,6 +1314,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=130
   focus: evaluation
   locator: 报告第 130 页 · 条目 084 · 图 3 和图 5 的回报曲线
+  report_type: concern
   topic: 回报曲线的固定差值
   note: 报告对照图 3、5，称部分任务的多处读数保持固定间距。公开讨论有不同解释，未查原始数据。
   links:
@@ -1313,6 +1335,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=131
   focus: reconstruction
   locator: 报告第 131 页 · 条目 085 · 表 2，SAFIRE、SparseViT 两行
+  report_type: concern
   topic: 图像级检测基线的取值与更正
   note: 会议版两行 28 项均匹配种子 42 的连续随机序列。作者确认误留占位值并发布更正。重算后 SparseViT 平均 AP 在七个基线中从第七升至第三。FLAME 分项未变，两个印刷均值各上调 10 个百分点，仍逐项领先。写入成因与修订值的实测依据待核。
   links:
@@ -1343,6 +1366,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=133
   focus: evaluation
   locator: 报告第 133 页 · 条目 087 · 图 1 · Visual recall 及同一绘图文件
+  report_type: concern
   topic: 视觉回忆图的中间数据
   note: 报告引述 FakeReview 对图 1 的质疑，涉及绘图前的数据改动及两个峰值。撤回说法来自转述，报告同时列有论文集记录。
   links:
@@ -1367,6 +1391,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=134
   focus: reconstruction
   locator: 报告第 134 页 · 条目 088 · IROS 2026 第 6 页图 3b
+  report_type: concern
   topic: 触觉实验的轨迹图
   note: 报告引述 FakeReview 对图 3b 的分析，称分段趋势加固定随机扰动可匹配图中的 795 个顶点。需核对传感器记录。
   links:
@@ -1400,6 +1425,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=138
   focus: evaluation
   locator: 报告第 138 页 · 条目 092 · 表 2、表 3 的分类准确率
+  report_type: concern
   topic: 域适应方法的分类分差
   note: 报告称表 2 各类别中两种方法的差值都为三个百分点。表 3 未呈现相同的逐列关系。
   links:
@@ -1448,6 +1474,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=168
   focus: reconstruction
   locator: 报告第 168 页 · 条目 122 · 会议版图 3、图 5
+  report_type: concern
   topic: 长视频理解的训练轨迹
   note: 报告引述 FakeReview 对图 3、5 的重建，涉及曲线中的局部下降。图中顶点数量不等于训练轮数。
   links:
@@ -1472,6 +1499,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=169
   focus: reconstruction
   locator: 报告第 169 页 · 条目 123 · ACL 会议版第 11608 页图 3c
+  report_type: concern
   topic: 记忆向量的可视化
   note: 报告引述 FakeReview 的图 3c 对照，称按六个类别抽样可复现散点。需与实际嵌入及降维输出对应。
   links:
@@ -1497,6 +1525,7 @@ papers:
   url: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=170
   focus: reconstruction
   locator: 报告第 170 页 · 条目 124 · 会议版第 14 页图 8a 和 8b
+  report_type: concern
   topic: 门控权重与去噪过程
   note: 报告引述 FakeReview 对图 8 的重建，涉及六条曲线。论坛提及申请撤回，出版方处理待核。
   links:
