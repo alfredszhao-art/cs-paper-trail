@@ -725,8 +725,9 @@ function render() {
   const exact = query.toLowerCase();
   const named = r => r.id.toLowerCase() === exact || r.title.toLowerCase() === exact
     || Boolean(aliases.get(r.id)?.some(name => name.toLowerCase() === exact));
+  const relevance = r => named(r) ? 2 : Number(r.title.toLowerCase().includes(exact));
   matches.sort(query && !requestedSort
-    ? (a, b) => Number(named(b)) - Number(named(a)) || order(a, b)
+    ? (a, b) => relevance(b) - relevance(a) || order(a, b)
     : order);
 
   const matched = scopeCounts(matches);
@@ -759,8 +760,21 @@ function render() {
   }
 
   $("download").disabled = !matches.length;
-  drawChart();
-  renderFacets(scopedRows, scope);
+  // Keep shared facets and scoped searches visible. A simple title lookup can
+  // defer the statistics and filter lists until the reader opens them.
+  const simple = params.get("view") === "search" && scope === "all" && !activeFilterCount;
+  const compact = simple && params.get("advanced") !== "1";
+  $("directory").classList.toggle("simple-search", simple);
+  $("directory").classList.toggle("compact", compact);
+  $("sort").closest("label").hidden = compact && matches.length < 2 && !requestedSort;
+  if (simple) $("panel").classList.toggle("open", !compact);
+  $("mobile").firstElementChild.textContent = !simple ? t(...captions.filters) :
+    compact ? t("高级筛选", "More filters") : t("收起筛选", "Hide filters");
+  $("mobile").setAttribute("aria-expanded", String($("panel").classList.contains("open")));
+  if (!compact) {
+    drawChart();
+    renderFacets(scopedRows, scope);
+  }
   renderList(queryRows.length);
 }
 
@@ -847,10 +861,16 @@ function renderList(queryCount) {
       const all = new URLSearchParams({lang: t("zh", "en"), q: query});
       blank.replaceChildren(el("p", t("当前范围内没有匹配记录。", "No matches in this selection.")),
         localAnchor(t("去掉筛选，在全部记录中查找 →", "Search all records without filters →"), "?" + all));
-    } else if ($("report") && /^https:\/\/[^\s]+$/.test(query)) {
-      blank.append(button(t("预览并提交这个链接", "Preview this link as a lead"), () => {
-        $("report-url").value = query;
-        $("report-url").setCustomValidity("");
+    } else if (query && $("report")) {
+      const isURL = /^https:\/\/[^\s]+$/.test(query);
+      blank.replaceChildren(
+        el("p", t("站内没有匹配记录。还可以查外部调查资料，或提供公开质疑的原帖。",
+          "No catalog matches. Search the source archives or share a public concern.")),
+        localAnchor(t("用相同关键词查外部资料库 →", "Search the archives for this query →"), $("archive-link").href)
+      );
+      const label = isURL ? t("预览并提交这个链接", "Preview this link as a lead") : t("提供原帖", "Share a link");
+      blank.append(button(label, () => {
+        if (isURL) $("report-url").value = query;
         $("submit-lead").click();
       }, "text-btn"));
     }
@@ -1166,7 +1186,7 @@ async function start() {
     if (r.forum) terms.push("https://openreview.net/forum?id=" + r.forum);
     if (r.arxiv) terms.push("https://arxiv.org/abs/" + r.arxiv);
     if (r.doi) terms.push("https://doi.org/" + r.doi);
-    return [r, (JSON.stringify(r) + " " + terms.concat(extra).join(" ")).toLocaleLowerCase()];
+    return [r, recordText([r, terms, extra])];
   }));
 
   $("query").oninput = e => change("q", e.target.value);
@@ -1186,6 +1206,12 @@ async function start() {
     renderList();
   };
   $("mobile").onclick = () => {
+    if ($("directory").classList.contains("simple-search")) {
+      updateParam("advanced", $("directory").classList.contains("compact") ? "1" : "");
+      sync();
+      render();
+      return;
+    }
     const open = $("panel").classList.toggle("open");
     $("mobile").setAttribute("aria-expanded", String(open));
   };

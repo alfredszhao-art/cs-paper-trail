@@ -18,7 +18,7 @@ from scripts.bibliography import add_bibliography
 from scripts.catalog import (AXES, ISSUE, LEGACY, REPO, ROLES, ROOT, SITE, as_json, by_update,
                              group, label, load_cases, read, taxonomy, timestamp, values)
 from scripts.connection import connection_page
-from scripts.home import index_page
+from scripts.home import home_files
 from scripts.leads import PRIORITY_FOCUS, load_leads
 from scripts.monitor_pages import monitor_files, prepare
 from scripts.pages import OUTPUT, publish
@@ -279,7 +279,7 @@ def render(rows, papers):
                   "home.css", "home.js"):
         yield "website/" + asset, (ROOT / "website" / asset).read_text(encoding="utf-8")
     yield "data/leads.json", as_json(papers)
-    yield "index.html", index_page(rows, papers, T)
+    yield from home_files(rows, papers, T)
     yield "data/cases.json", as_json(rows)
     yield "data/taxonomy.json", as_json(T)
     yield "README.md", home(rows, pending)

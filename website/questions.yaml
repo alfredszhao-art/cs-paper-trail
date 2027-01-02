@@ -1,17 +1,25 @@
 # 首页选读。按编号和原始出处绑定，不改变论文的证据状态或复核分配。
-- id: L-6f1d0b65307c
-  name: GDE
-  source: https://arxiv.org/pdf/2503.07823#page=12
-  by: [Ferrari Dacrema 等 · §3.2, Ferrari Dacrema et al. · §3.2]
-  headline: ['训练集和测试集为何重合了 7,884 条记录？', 'Why do 7,884 interactions appear in both training and test sets?']
-  detail: [复核团队在 Pinterest 的划分中发现重复交互，在 CiteULike-a 也发现了 11 条。, The reviewers found overlap in the Pinterest split and 11 shared interactions in CiteULike-a.]
-  follow: [去重并调参后，GDE 在 Pinterest 上仍有竞争力。无法把分数差异全部归因于重合。, GDE remained competitive on Pinterest after deduplication and retuning. The effect of overlap alone is unknown.]
+- id: L-90a725ebfaae
+  name: EasyCreator
+  source: https://archive.org/download/ai-connection-1-265/AI-Connection-1-265.pdf#page=89
+  by: [AI Connection 1 · 第 89 页, AI Connection 1 · p. 89]
+  headline: [从第 1 排到第 5，平均名次加起来为什么超过 15？, 'Why do five average ranks add up to more than 15?']
+  detail: [报告指出，表 1 中四项评价的名次之和都超过了 15。以综合评价为例，五种方法的平均名次合计 16.320。, 'The report questions all four columns in Table 1. For instance, the five average ranks for overall quality sum to 16.320.']
+  label: [成立条件, Assumption]
+  follow: [如果每张票都排满五个名次、没有并列，且五种方法按同一批票等权平均，合计应为 15。实际计票方式还需核对原始问卷。, 'A total of 15 assumes complete rankings without ties, averaged over the same equally weighted ballots. The questionnaire and ballots would help establish how the scores were calculated.']
+  # ICLR Proceedings, Appendix D, Table 1. Each row below follows one column from GCD through Ours.
+  ranks:
+    - [运动保持, Motion Pres., '4.783', '4.283', '3.350', '2.326', '1.132']
+    - [外观多样性, App., '4.642', '4.874', '3.086', '2.417', '1.327']
+    - [文本对齐, Text Align., '4.956', '4.642', '3.205', '2.215', '1.143']
+    - [综合评价, Overall, '4.843', '4.192', '3.883', '2.284', '1.118']
 - id: L-2f013d7ccad0
   name: GEBD
   source: https://github.com/StanLei52/GEBD/issues/2
   by: ['GitHub 原帖 #2', 'GitHub issue #2']
   headline: [一行列表乘法，算错了基线分数？, 'Did list multiplication distort the baseline?']
   detail: [读者指出，评测代码把帧号列表重复了几遍，原本要做的是把每个帧号乘以采样倍数。, A reader pointed out that the code repeated the list of frames instead of scaling each frame number.]
+  label: [维护者更正, Maintainer correction]
   follow: [维护者确认两套数据上的 PA 基线受影响，并更新了评测结果。, The maintainer confirmed an error in the PA baseline on two datasets and updated the results.]
 - id: L-9e770113a28d
   name: M2EU
@@ -19,7 +27,16 @@
   by: ['GitHub 原帖 #1', 'GitHub issue #1']
   headline: [冷启动测试混入了老用户吗？, 'Did the cold-start test include existing users?']
   detail: [提问者发现用户编号重叠，怀疑测试用户已经在训练中出现。, A reader noticed overlapping user IDs and questioned whether the test users had already appeared in training.]
+  label: [提问者更正, Reader correction]
   follow: [提问者重读代码后撤回了用户冷启动部分的质疑，仍对物品冷启动的划分有疑问。, The reader withdrew the user cold-start concern after reviewing the code. Questions about the item cold-start split remained.]
+- id: L-6f1d0b65307c
+  name: GDE
+  source: https://arxiv.org/pdf/2503.07823#page=12
+  by: [Ferrari Dacrema 等 · §3.2, Ferrari Dacrema et al. · §3.2]
+  headline: ['训练集和测试集为何重合了 7,884 条记录？', 'Why do 7,884 interactions appear in both training and test sets?']
+  detail: [复核团队在 Pinterest 的划分中发现重复交互，在 CiteULike-a 也发现了 11 条。, The reviewers found overlap in the Pinterest split and 11 shared interactions in CiteULike-a.]
+  label: [复测结果, Retest]
+  follow: [去重并调参后，GDE 在 Pinterest 上仍有竞争力。无法把分数差异全部归因于重合。, GDE remained competitive on Pinterest after deduplication and retuning. The effect of overlap alone is unknown.]
 - id: L-9cc241989330
   name: HCCF
   source: https://arxiv.org/pdf/2503.07823#page=18

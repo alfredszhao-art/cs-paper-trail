@@ -20,11 +20,30 @@
     </nav>
 
     <section id="questions">
+      <div class="reading-bar">
+        <div class="reading-mode">
+          <a data-local id="featured-link" href="?view=questions" data-en="Selected">选读</a>
+          <a data-local id="browse-link" href="?view=questions&amp;topic=all" data-en="All $concern_count papers">全部 $concern_count 篇</a>
+        </div>
+        <div id="concern-filters" hidden>
+          <select id="concern-topic" aria-label="问题类型"><option value="all" data-en="All topics">全部问题</option></select>
+          <select id="concern-conf" aria-label="会议"><option value="" data-en="All venues">全部会议</option></select>
+          <label><input type="checkbox" id="concern-reply"> <span data-en="With reply link">有回应原帖</span></label>
+        </div>
+      </div>
       <div id="selections">$questions</div>
+      <div id="concern-list" hidden data-src="data/concerns.json?v=$concern_version">
+        <div class="list-status">
+          <span id="concern-count" role="status" data-en="Loading concerns…">正在加载公开质疑…</span>
+          <button type="button" id="reset-concerns" hidden data-en="Clear filters">清除筛选</button>
+        </div>
+        <div id="concern-items"></div>
+        <div id="concern-pages" class="next-step"></div>
+      </div>
       <div class="next-step">
-        <a href="archives.html" data-en="Browse source archives →">查外部调查资料 →</a>
         <button id="read-more" type="button" hidden data-en="Show more ↓">再看几篇 ↓</button>
-        <a data-local href="?scope=leads&amp;lead_type=concern" data-en="Browse public concerns →">浏览更多公开质疑 →</a>
+        <a href="archives.html" data-en="Browse source archives →">查外部调查资料 →</a>
+        <a data-local id="advanced-concerns" hidden href="?scope=leads&amp;lead_type=concern" data-en="Advanced search →">高级检索 →</a>
       </div>
     </section>
 

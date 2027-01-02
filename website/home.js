@@ -26,6 +26,17 @@ function paperQuery(raw) {
   return input;
 }
 
+// Include nested reports, aliases and numeric identifiers, never the JSON field names.
+function recordText(record) {
+  const values = [];
+  function collect(value) {
+    if (typeof value === "string" || typeof value === "number") values.push(value);
+    else if (value && typeof value === "object") Object.values(value).forEach(collect);
+  }
+  collect(record);
+  return values.join(" ").replace(/[‐‑‒–−]/g, "-").toLocaleLowerCase();
+}
+
 function setupFront(view) {
   if ($("front")) $("front").hidden = !view;
   $("catalog-nav").hidden = $("directory").hidden = Boolean(view);
@@ -60,12 +71,28 @@ function setupFront(view) {
 
   if (view === "updates") setupOutcomes();
   if (view === "questions") {
+    const browse = params.has("topic");
+    $(browse ? "browse-link" : "featured-link").setAttribute("aria-current", "page");
+    $("selections").hidden = browse;
+    $("concern-list").hidden = $("advanced-concerns").hidden = !browse;
+    if (browse) {
+      setupConcerns().catch(() => {
+        $("concern-count").textContent = t("列表暂时无法加载，请使用下方的高级检索。",
+          "Unable to load the list. Try advanced search below.");
+      });
+      return;
+    }
     const cards = [...$("selections").children];
     const more = $("read-more");
     let limit = params.get("more") === "1" ? cards.length : 3;
     function reveal() {
       cards.forEach((card, i) => { card.hidden = i >= limit; });
       more.hidden = cards.length <= limit;
+      for (const link of $("selections").querySelectorAll(".references a[data-local]")) {
+        const url = new URL(link.href);
+        if (limit > 3) url.searchParams.set("more", "1");
+        link.href = url.href;
+      }
     }
     more.onclick = () => {
       const first = cards[limit];
@@ -77,6 +104,102 @@ function setupFront(view) {
     };
     reveal();
   }
+}
+
+function concernPage(items, topic, conf, reply, page) {
+  const matches = items.filter(paper => (!conf || paper.venue === conf) &&
+    paper.reports.some(r => (topic === "all" || r.group === topic) && (!reply || r.reply)));
+  const size = 10;
+  const pages = Math.max(1, Math.ceil(matches.length / size));
+  const current = Math.min(pages, Math.max(1, Number.isInteger(Number(page)) ? Number(page) : 1));
+  const start = (current - 1) * size;
+  return {rows: matches.slice(start, start + size), total: matches.length, current, pages};
+}
+
+function concernCard(paper, groups) {
+  const row = el("article", undefined, "question concern");
+  row.dataset.paper = paper.id;
+  const header = el("div", undefined, "byline");
+  header.append(el("strong", paper.venue + " " + paper.year));
+  const topics = new Set(paper.reports.map(r => en || !r.topic ? t(...groups[r.group]) : r.topic));
+  header.append(el("span", [...topics].join(" · ")));
+  const title = el("h2");
+  title.append(anchor(paper.title + " ↗", paper.paper));
+  row.append(header, title);
+  for (const r of paper.reports) {
+    const links = el("div", undefined, "references");
+    if (r.sri) {
+      const where = t("SRI 检索表标记了", "The SRI index flags ") + r.locator;
+      row.append(el("p", where + t("。需结合图注、稿本和更正说明判断。", ". Check the caption, version and corrections.")));
+      if (r.note) row.append(el("p", r.note, "follow"));
+      links.append(localAnchor(t("SRI 条目和附注 →", "SRI entry and notes →"), "eth-sri.html#" + r.sri));
+      links.append(anchor(t("原始数据 ↗", "Source data ↗"), r.url));
+    } else {
+      const note = el("p", r.note);
+      note.lang = "zh-Hans";
+      row.append(note);
+      links.append(anchor(r.source + " ↗", r.url));
+      if (r.reply) links.append(anchor(t("回应原文 ↗", "Reply ↗"), r.reply));
+      if (r.page) links.append(anchor(t("论文对应页 ↗", "Cited page ↗"), r.page));
+    }
+    row.append(links);
+  }
+  const target = new URLSearchParams(params);
+  target.set("view", "questions");
+  target.set("case", paper.id);
+  row.lastElementChild.append(localAnchor(t("完整记录 →", "Full record →"), "?" + target));
+  return row;
+}
+
+async function setupConcerns() {
+  const response = await fetch(new URL($("concern-list").dataset.src, document.baseURI));
+  if (!response.ok) throw new Error(String(response.status));
+  const {groups, items} = await response.json();
+  const topic = $("concern-topic"), conf = $("concern-conf"), reply = $("concern-reply");
+  const reset = $("reset-concerns"), pager = $("concern-pages");
+  for (const [key, label] of Object.entries(groups)) topic.add(new Option(t(...label), key));
+  for (const venue of [...new Set(items.map(p => p.venue))].sort()) conf.add(new Option(venue, venue));
+  topic.setAttribute("aria-label", t("问题类型", "Topic"));
+  conf.setAttribute("aria-label", t("会议", "Venue"));
+  topic.value = params.get("topic");
+  if (!topic.value) topic.value = "all";
+  conf.value = params.get("conf") || "";
+  if (!conf.value) conf.value = "";
+  reply.checked = params.get("reply") === "1";
+
+  function renderPage(page) {
+    const {rows, total, current, pages} = concernPage(items, topic.value, conf.value, reply.checked, page);
+    updateParam("topic", topic.value);
+    updateParam("conf", conf.value);
+    updateParam("reply", reply.checked ? "1" : "");
+    updateParam("page", current > 1 ? current : "");
+    sync();
+    reset.hidden = topic.value === "all" && !conf.value && !reply.checked;
+    $("concern-count").textContent = total
+      ? t(`共 ${total} 篇 · 同一论文的不同质疑合并展示`, `${total} papers · Reports grouped by paper · Notes in Chinese`)
+      : t("没有符合条件的论文，试试清除筛选。", "No matches. Try clearing the filters.");
+    $("concern-items").replaceChildren(...rows.map(row => concernCard(row, groups)));
+    pager.hidden = pages <= 1;
+    pager.replaceChildren();
+    function pageLink(label, number) {
+      const url = new URLSearchParams(params);
+      url.set("page", number);
+      return localAnchor(label, "?" + url + "#questions");
+    }
+    if (current > 1) pager.append(pageLink(t("← 上一页", "← Previous"), current - 1));
+    pager.append(el("span", current + " / " + pages));
+    if (current < pages) pager.append(pageLink(t("下一页 →", "Next →"), current + 1));
+  }
+  $("concern-filters").onchange = () => renderPage(1);
+  reset.onclick = () => {
+    topic.value = "all";
+    conf.value = "";
+    reply.checked = false;
+    renderPage(1);
+    topic.focus();
+  };
+  $("concern-filters").hidden = false;
+  renderPage(params.get("page"));
 }
 
 function setupOutcomes() {
@@ -211,4 +334,4 @@ function setupReport() {
   };
 }
 
-if (typeof module !== "undefined") module.exports = {frontView, paperQuery, reportMatches};
+if (typeof module !== "undefined") module.exports = {frontView, paperQuery, reportMatches, concernPage, recordText};

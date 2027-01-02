@@ -2,7 +2,7 @@
 
 [有人质疑](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh) · [重点调查](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=checks) · [处理进展](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=updates) · [查论文](https://alfredszhao-art.github.io/cs-paper-trail/?view=search) · [提供原帖](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml)
 
-追踪计算机会议已录用论文的公开质疑，附上原始出处、回应和更正。只对少数可能改变主要结果的问题开展重点调查。工具标记、普通讨论和出版记录可单独检索。**收录不代表认定不端。**
+追踪计算机会议已录用论文的公开质疑，附上原始出处、回应和更正。可[按问题类型、会议和回应原帖浏览](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&view=questions&topic=all)。只对少数可能改变主要结果的问题开展重点调查。工具标记、普通讨论和出版记录可单独检索。**收录不代表认定不端。**
 
 [论文线索](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads) · [重点调查线索](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks) · [事件档案](https://alfredszhao-art.github.io/cs-paper-trail/browse.html) · [案件进展](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress) · [最新进展](https://alfredszhao-art.github.io/cs-paper-trail/index/latest.html) · [周报](https://alfredszhao-art.github.io/cs-paper-trail/index/weekly/) · [跨论文关联](https://alfredszhao-art.github.io/cs-paper-trail/index/links.html) · [线索 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/leads.json) · [档案 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cases.json) · [RSS](https://alfredszhao-art.github.io/cs-paper-trail/feed.xml)
 

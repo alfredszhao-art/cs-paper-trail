@@ -1,12 +1,14 @@
 """Build the public investigation desk from existing records, without loading the index."""
 import csv
 import json
+from collections import Counter
 from decimal import Decimal
 from hashlib import sha256
 from html import escape
 from string import Template
 
-from .catalog import ISSUE, REPO, ROOT, read
+from .catalog import ISSUE, REPO, ROOT, read, timestamp
+from .sri import SOURCE as SRI_SOURCE
 from .validate import require, url
 
 FLAME = "PT-2027-I14"
@@ -26,6 +28,82 @@ def source(row, key):
     return next(s["url"] for s in row["sources"] if s["id"] == key)
 
 
+def concern_index(papers):
+    """A reading list of sourced questions. No author index, scans or assignment data."""
+    groups = read("website/question-topics.yaml")
+    labels = {key: g["label"] for key, g in groups.items()}
+    topics = {}
+    for key, group in groups.items():
+        for topic in group["topics"]:
+            require(topic not in topics, f"Duplicate question topic: {topic}")
+            topics[topic] = key
+
+    # The SRI table has one common URL. Link its archived entries individually
+    # and keep the corrections and explanations alongside the flags.
+    sri = json.loads((SRI_SOURCE / "index.json").read_text(encoding="utf-8"))
+    entries = {p["forum"]: p for p in sri["papers"] if p.get("flags")}
+    items = []
+    dates = {}
+    for paper in papers:
+        if paper["case_id"] or paper.get("resolution"):
+            continue
+        reports = []
+        for report in paper["reports"]:
+            if report.get("report_type") != "concern":
+                continue
+            group = topics.get(report.get("topic"), "other")
+            if group == "other":
+                labels[group] = ["其他问题", "Other concerns"]
+            item = {k: report[k] for k in ("topic", "source", "url", "note") if report.get(k)}
+            item["group"] = group
+            if report.get("recorded_at"):
+                dates[paper["id"]] = max(dates.get(paper["id"], 0), timestamp(report["recorded_at"]).timestamp())
+            for link in report.get("links", []):
+                if link["label"] == "后续回应":
+                    item["reply"] = link["url"]
+                elif link["label"] == "原文定位":
+                    item["page"] = link["url"]
+            forum = paper.get("forum")
+            if (report["source"] == "ETH Zürich · SRI Lab" and forum in entries
+                    and forum in paper.get("sri", [])):
+                entry = entries[forum]
+                item.update(sri=forum, locator=" · ".join(f["location"] for f in entry["flags"]),
+                            note=entry.get("note", ""))
+            reports.append(item)
+        if reports:
+            row = {k: paper[k] for k in ("id", "title", "venue", "year", "paper")}
+            row["reports"] = reports
+            items.append(row)
+    # Interleave sources so a bulk import doesn't fill several consecutive pages.
+    counts = Counter()
+
+    def order(row):
+        family = row["reports"][0]["source"].split(" · ")[0]
+        counts[family] += 1
+        return counts[family]
+
+    items.sort(key=lambda row: (-dates.get(row["id"], 0), row["id"]))
+    return {"groups": labels, "items": sorted(items, key=order)}
+
+
+def rank_example(ranks, report):
+    table = next(link["url"] for link in report["links"] if link["label"] == "原文定位")
+    lines = []
+    for zh, en, *scores in ranks:
+        require(len(scores) == 5, "Expected five ranks per column in Table 1")
+        total = sum(map(Decimal, scores))
+        lines.append(f'<li>{text(zh, en)} <code>{" + ".join(map(escape, scores))} = <b>{total}</b></code></li>')
+    return f"""
+          <details class="evidence-note rank-example">
+            <summary>{text("对照原表，看看怎么算", "Check the sums against Table 1")}</summary>
+            <p>{text("每张完整选票的名次之和是 1 + 2 + 3 + 4 + 5 = 15。对同一批选票取平均，加总仍应是 15。",
+                     "Each full ranking sums to 1 + 2 + 3 + 4 + 5 = 15. Averaging over the same ballots preserves that sum.")}</p>
+            <ul>{"".join(lines)}</ul>
+            <p>{ref(table, "会议版第 20 页表 1", "Conference paper, p. 20, Table 1")}
+              {text("每行算式对应原表一列，从 GCD 加到 Ours。", "Each sum reads down one column from GCD to Ours.")}</p>
+          </details>"""
+
+
 def question_cards(papers, questions):
     """Bind each reading note to its exact public report, independent of assignment focus."""
     seen = set()
@@ -40,13 +118,16 @@ def question_cards(papers, questions):
         require(report and report.get("report_type") == "concern", f"Check homepage source for {key}")
         reply = next((r["url"] for r in report.get("links", []) if r["label"] == "后续回应"), None)
         follow = ref(reply, "回应原文", "Reply") if reply else ""
+        label = item.get("label", ("后续", "Follow-up"))
+        example = rank_example(item["ranks"], report) if item.get("ranks") else ""
         yield f"""
         <article class="question" data-paper="{key}">
           <div class="byline"><strong>{escape(item['name'])}</strong> {escape(paper['venue'])} {escape(str(paper['year']))}
             {ref(report['url'], *item['by'])}</div>
           <h2>{text(*item['headline'])}</h2>
           <p>{text(*item['detail'])}</p>
-          <p class="follow"><strong>{text("后续", "Follow-up")}</strong>{text(*item['follow'])} {follow}</p>
+          <p class="follow"><strong>{text(*label)}</strong>{text(*item['follow'])} {follow}</p>
+          {example}
           <div class="references">
             <a data-local href="?view=questions&amp;case={key}">{text("出处与说明", "Sources and context")} →</a>
             {ref(paper['paper'], "论文", "Paper")}
@@ -214,7 +295,7 @@ def comparison(folder):
                 after=matches("corrected"), old_gap=gap("recomputed_original"), new_gap=gap("recomputed_corrected"))
 
 
-def homepage(rows, papers, tax):
+def homepage(rows, papers, tax, concern_count, version):
     case = next(r for r in rows if r["id"] == FLAME)
     by_id = {p["id"]: p for p in papers}
     shine = by_id[SHINE]
@@ -232,10 +313,15 @@ def homepage(rows, papers, tax):
         checks=f"{REPO}/blob/main/{bundle}/checks.csv",
         sample=int(counts["sample"]), matched=int(counts["sample_cap_pass"]), strict=int(counts["sample_raw_pass"]),
         questions="".join(cards), updates="".join(update_cards(rows, tax)),
+        concern_count=concern_count, concern_version=version,
     )
 
 
-def index_page(rows, papers, tax):
+def home_files(rows, papers, tax):
+    concerns = concern_index(papers)
+    data = json.dumps(concerns, ensure_ascii=False, separators=(",", ":")) + "\n"
+    yield "data/concerns.json", data
+    version = sha256(data.encode()).hexdigest()[:12]
     index = (ROOT / "website/index.html").read_text(encoding="utf-8")
     index = index.replace('<base href="../">', '<base href="./">')
     # A cached copy of app.js expects the old page structure. Version these
@@ -244,4 +330,5 @@ def index_page(rows, papers, tax):
         asset = "website/" + name
         version = sha256((ROOT / asset).read_bytes()).hexdigest()[:12]
         index = index.replace(f'"{asset}"', f'"{asset}?v={version}"')
-    return index.replace("<!-- investigations -->", homepage(rows, papers, tax))
+    page = homepage(rows, papers, tax, len(concerns["items"]), version)
+    yield "index.html", index.replace("<!-- investigations -->", page)

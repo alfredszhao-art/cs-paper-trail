@@ -1,8 +1,8 @@
 """The front page is a reading aid. Evidence, identity and outcomes come from the catalog."""
 import unittest
 
-from scripts.catalog import ROOT, taxonomy
-from scripts.home import comparison, developments, question_cards, update_cards
+from scripts.catalog import ROOT, read, taxonomy
+from scripts.home import comparison, concern_index, developments, question_cards, rank_example, update_cards
 from scripts.progress import derive
 
 
@@ -29,6 +29,41 @@ class Home(unittest.TestCase):
         self.assertEqual((data["before"], data["after"], data["total"]), (28, 0, 28))
         self.assertEqual((data["old_gap"], data["new_gap"]), ("24.28", "15.96"))
         self.assertEqual(data["score_rows"].count("<tr><td>"), data["total"])
+
+    def test_concerns_retain_each_public_source_but_skip_scans_and_promoted_cases(self):
+        report = {"report_type": "concern", "topic": "评测实现", "source": "Reader",
+                  "url": "https://example.org/report", "note": "质疑",
+                  "links": [{"label": "后续回应", "url": "https://example.org/response"}]}
+        other = dict(report, source="Another reader", topic="New topic", url="https://example.org/2", links=[])
+        scan = dict(report, report_type="tool", source="Scanner")
+        paper = {"id": "L-1", "case_id": None, "venue": "ACL", "year": 2025,
+                 "title": "Title", "paper": "https://example.org/paper", "reports": [scan, report, other]}
+        index = concern_index([paper, dict(paper, id="L-2", case_id="P1"),
+                               dict(paper, id="L-3", reports=[scan]), dict(paper, id="L-4", resolution="rebutted")])
+        row, = index["items"]
+        self.assertEqual(row["id"], "L-1")
+        first, second = row["reports"]
+        self.assertEqual((first["group"], first["reply"]), ("evaluation", "https://example.org/response"))
+        self.assertEqual((second["group"], second["url"]), ("other", "https://example.org/2"))
+        self.assertNotIn("reply", second)
+        self.assertIn("other", index["groups"])
+
+    def test_sri_flags_keep_the_archived_location_and_correction(self):
+        report = {"report_type": "concern", "source": "ETH Zürich · SRI Lab", "topic": "实验曲线与随机序列的对照",
+                  "url": "https://example.org/table", "note": "Generic note"}
+        paper = {"id": "L-1", "case_id": None, "venue": "ICLR", "year": 2027, "forum": "V1zG5WErz2",
+                 "sri": ["V1zG5WErz2"], "title": "Title", "paper": "https://example.org/paper", "reports": [report]}
+        item, = concern_index([paper])["items"][0]["reports"]
+        self.assertEqual(item["sri"], "V1zG5WErz2")
+        self.assertIn("Fig. 2(a)", item["locator"])
+        self.assertIn("勘误", item["note"])
+
+    def test_rank_sums_use_the_published_three_decimal_values(self):
+        item = next(q for q in read("website/questions.yaml") if q["name"] == "EasyCreator")
+        example = rank_example(item["ranks"], {"links": [{"label": "原文定位", "url": "https://example.org/#page=20"}]})
+        for total in ("15.874", "16.346", "16.161", "16.320"):
+            self.assertIn(f"<b>{total}</b>", example)
+        self.assertIn("#page=20", example)
 
     def test_request_is_not_retraction_and_superseded_announcement_stays_out(self):
         row = self.record(

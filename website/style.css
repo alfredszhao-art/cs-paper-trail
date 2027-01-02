@@ -417,6 +417,13 @@ summary:focus-visible {
   margin-bottom: 0;
 }
 
+.simple-search #mobile { display: inline-flex; }
+#directory.compact { max-width: 976px; }
+.compact .masthead, .compact .catalog { display: block; }
+.compact .masthead { padding-bottom: 0; border-bottom: 0; }
+.compact .dek { max-width: none; }
+.compact #ledger, .compact .scope-bar, .compact #panel, .compact #byline-controls { display: none; }
+
 .filter-badge {
   display: inline-flex;
   align-items: center;
@@ -849,7 +856,7 @@ button.chip:hover {
 }
 .empty a {
   display: block;
-  margin-top: 14px;
+  margin: 14px 0;
   text-decoration: underline;
   text-underline-offset: 3px;
 }

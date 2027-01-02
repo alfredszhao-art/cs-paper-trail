@@ -1,12 +1,14 @@
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
-const { frontView, paperQuery, reportMatches } = require("../website/home.js");
+const { frontView, paperQuery, reportMatches, concernPage, recordText } = require("../website/home.js");
 
 test("home sections never hide a shared search, case, facet or progress link", () => {
   const view = q => frontView(new URLSearchParams(q), ["venue", "year", "issues", "lead_type"]);
   assert.equal(view("lang=zh"), "questions");
   assert.equal(view("view=updates&show=accountability"), "updates");
   assert.equal(view("view=checks&lang=en"), "checks");
+  assert.equal(view("view=questions&topic=figures&conf=ICLR&page=4"), "questions");
+  assert.equal(view("view=questions&topic=data&reply=1&case=L-123"), null);
   assert.equal(view("view=updates&show=pending&case=PT-2026-0011"), null);
   assert.equal(view("lang=en&utm_source=post&view=questions"), "questions");
   assert.equal(view("view=updates"), "updates");
@@ -15,6 +17,31 @@ test("home sections never hide a shared search, case, facet or progress link", (
     "author=Name", "group=lab", "sort=recent", "scope=cases&status=finding"]) {
     assert.equal(view(query), null, query);
   }
+});
+
+test("concern filters apply to the same report and count each paper once", () => {
+  const rows = [
+    {venue: "ACL", reports: [{group: "data"}, {group: "figures", reply: "https://example.org"}]},
+    {venue: "ICLR", reports: [{group: "data", reply: "https://example.net"}]}
+  ];
+  assert.deepEqual(concernPage(rows, "all", "", false, 1).rows, rows);
+  assert.equal(concernPage(rows, "data", "ACL", true, 1).total, 0);
+  assert.deepEqual(concernPage(rows, "figures", "", true, 1).rows, [rows[0]]);
+  assert.deepEqual(concernPage(rows, "data", "", true, 1).rows, [rows[1]]);
+});
+
+test("paging clamps old links after the list shrinks and never drops a paper", () => {
+  const rows = Array.from({length: 12}, (_, id) => ({id, reports: [{group: "data"}]}));
+  const page = n => concernPage(rows, "all", "", false, n);
+  for (const n of [null, "NaN", 0, -3, 1.5]) assert.equal(page(n).current, 1);
+  assert.equal(page(90).current, 2);
+  assert.deepEqual([...page(1).rows, ...page("2").rows], rows);
+});
+
+test("search indexes content, including nested source URLs, without JSON keys or nulls", () => {
+  const content = recordText({title: "A‑B", year: 2027, byline: null,
+    reports: [{note: "图 3", url: "https://example.org/#fig3"}]});
+  assert.equal(content, "a-b 2027 图 3 https://example.org/#fig3");
 });
 
 test("paper identifiers survive PDF paths, versions, shares and pasted typography", () => {
