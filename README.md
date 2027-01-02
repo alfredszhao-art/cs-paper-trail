@@ -1,10 +1,14 @@
-# PaperTrail
+# PaperTrail · 计算机顶会学术打假
 
-主目录收录计算机会议已录用论文的公开质疑、复核与回应，期刊与预印本另列。**被质疑的论文**中，涉及实验数据真实性或评测有效性等具体疑点的列为**重点可疑论文**。已建档的记录单独计入**事件档案**。**收录不代表认定不端。**
+[结果时间线](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh) · [调查与问责](https://alfredszhao-art.github.io/cs-paper-trail/?view=updates&show=accountability&lang=zh) · [本站复核](https://alfredszhao-art.github.io/cs-paper-trail/?view=home&lang=zh) · [参与核查](https://alfredszhao-art.github.io/cs-paper-trail/?view=work&lang=zh) · [提交公开线索](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=report.yml)
 
-[搜索全部](https://alfredszhao-art.github.io/cs-paper-trail/) · [被质疑的论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads) · [重点可疑论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks) · [事件档案](https://alfredszhao-art.github.io/cs-paper-trail/browse.html) · [案件进展](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress) · [最新进展](https://alfredszhao-art.github.io/cs-paper-trail/index/latest.html) · [周报](https://alfredszhao-art.github.io/cs-paper-trail/index/weekly/) · [跨论文关联](https://alfredszhao-art.github.io/cs-paper-trail/index/links.html) · [线索 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/leads.json) · [档案 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cases.json) · [RSS](https://alfredszhao-art.github.io/cs-paper-trail/feed.xml)
+按公开记录追踪计算机顶会论文被质疑后发生了什么。首页默认展示已建档的[撤稿](https://alfredszhao-art.github.io/cs-paper-trail/?show=retracted)和[录用后撤回](https://alfredszhao-art.github.io/cs-paper-trail/?show=withdrawn)。更正、澄清和待确认的申请分开看。**撤稿本身不能证明造假，论文署名不等于责任认定。**
 
-**PaperTrail tracks public reports about accepted CS conference papers. Inclusion is not a finding of misconduct.** [Search in English](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en) · [Case progress](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en&scope=cases&view=progress) · [Evidence policy](STANDARDS.md) · [Corrections](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)
+完整目录区分待核论文和事件档案。重点核查线索属于待核论文，具体分配规则见[线索说明](leads/README.md#如何分配复核)。期刊与预印本另列。
+
+[搜索全部](https://alfredszhao-art.github.io/cs-paper-trail/?view=search) · [被质疑的论文](https://alfredszhao-art.github.io/cs-paper-trail/?scope=leads) · [重点核查线索](https://alfredszhao-art.github.io/cs-paper-trail/?scope=checks) · [事件档案](https://alfredszhao-art.github.io/cs-paper-trail/browse.html) · [案件进展](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&scope=cases&view=progress) · [最新进展](https://alfredszhao-art.github.io/cs-paper-trail/index/latest.html) · [周报](https://alfredszhao-art.github.io/cs-paper-trail/index/weekly/) · [跨论文关联](https://alfredszhao-art.github.io/cs-paper-trail/index/links.html) · [线索 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/leads.json) · [档案 JSON](https://alfredszhao-art.github.io/cs-paper-trail/data/cases.json) · [RSS](https://alfredszhao-art.github.io/cs-paper-trail/feed.xml)
+
+**PaperTrail tracks public reports about accepted CS conference papers. Inclusion is not a finding of misconduct.** [Outcome timeline](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en) · [Search in English](https://alfredszhao-art.github.io/cs-paper-trail/?view=search&lang=en) · [Case progress](https://alfredszhao-art.github.io/cs-paper-trail/?lang=en&scope=cases&view=progress) · [Evidence policy](STANDARDS.md) · [Corrections](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)
 
 **让你的 AI 接着查**　把 [SKILL.md](https://alfredszhao-art.github.io/cs-paper-trail/SKILL.md) 和论文链接一起发给 AI，或从[已有复核](https://alfredszhao-art.github.io/cs-paper-trail/participate.html?reviews=1)点「复制给 AI 接着查」。默认只给你本地草稿。以 [SHINE](checks/L-5cecc1b82ab3/0012/) 为例，可以看[前次讨论](https://github.com/alfredszhao-art/cs-paper-trail/issues/12)、[逐题索引](checks/L-5cecc1b82ab3/0012/checks.csv)和[复算包](https://alfredszhao-art.github.io/cs-paper-trail/checks/L-5cecc1b82ab3/0012.zip)。[Skill 源文件](.agents/skills/papertrail-review/SKILL.md) · [接入说明](AGENT_GUIDE.md)
 
@@ -22,7 +26,7 @@
 
 [AI Connection 1 · 合著图谱](https://alfredszhao-art.github.io/cs-paper-trail/ai-connection.html) · [查看已纳入会议目录的线索](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh&q=ai-connection-1-265)。点多个署名查看共同论文，可切换 DRILL 的会议日程和首版预印本署名。[来源与范围](leads/README.md#ai-connection-1)
 
-**按作者和课题组查论文**　[首页](https://alfredszhao-art.github.io/cs-paper-trail/?lang=zh)可选择多个合著署名，或用课题组简称和中文别名筛选。姓名按文字匹配，课题组关联附论文目录或项目页。同名和共同署名不能确定个人身份或责任。[查询示例及数据来源](bibliography/README.md)
+**按作者和课题组查论文**　[检索页](https://alfredszhao-art.github.io/cs-paper-trail/?view=search&lang=zh)可选择多个合著署名，或用课题组简称和中文别名筛选。姓名按文字匹配，课题组关联附论文目录或项目页。同名和共同署名不能确定个人身份或责任。[查询示例及数据来源](bibliography/README.md)
 
 ## 参与
 
@@ -35,7 +39,7 @@
 
 [多机分配、认领与署名说明](CONTRIBUTING.md#参与复核和讨论)
 
-**看到一条帖子，直接贴链接即可。** 在[搜索页](https://alfredszhao-art.github.io/cs-paper-trail/)粘贴公开链接可以先查重。没有结果时可把链接带入投稿表单。维护者也可[直接收录](leads/README.md)，无需预先开 Issue 或复算。[查看 OmniSpatial 示例](https://alfredszhao-art.github.io/cs-paper-trail/?case=L-c62816e9b9ca)
+**看到一条帖子，直接贴链接即可。** 在[搜索页](https://alfredszhao-art.github.io/cs-paper-trail/?view=search)粘贴公开链接可以先查重。选择「提交线索」可先在本地预览，再到 GitHub 确认公开。维护者也可[直接收录](leads/README.md)，无需预先开 Issue 或复算。[查看 OmniSpatial 示例](https://alfredszhao-art.github.io/cs-paper-trail/?case=L-c62816e9b9ca)
 
 | 想做什么 | 从哪里开始 | 需要提交 |
 |---|---|---|
@@ -48,6 +52,13 @@
 作者及读者可随时[回应、补证或申请更正](https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml)。请只贴公开材料，注明论文或编号。复核推翻原质疑也欢迎提交。
 
 [贡献步骤与审核规则](CONTRIBUTING.md) · [收录标准](STANDARDS.md) · [案例源文件](cases/) · [含复核的样例](cases/2026/PT-2026-0028/) · [来源追踪](sources/GUIDE.md) · [当前进度](ROADMAP.md) · [AI 协作规则](AGENTS.md)
+
+## 更新首页
+
+- [结果时间线](website/outcomes.yaml)以 PT 档案为准，每案一条，按有效事件的公开日期倒序。无确切日期时可注明来源更新日并链接到对应版本。两者都缺时列在末尾，不用收录日或会议年份代替。线索中的出版状态仍可在完整目录检索，未建档前不计入首页。
+- 中英文摘要的 `pin` 必须匹配当前处理状态和有效事件 ID（旧事件无 ID 时用来源 ID）。状态变更或原决定被撤销后，页面自动回到有效档案记录。`accountability` 用于挑选有公开公告的案例，不改变证据等级。个人处分取自档案有效的 `sanction` 记录，保留机构、范围和公告链接。补充或更新处分按[单案流程](CONTRIBUTING.md#提交与审核)提交。
+- [本站复核](website/home.html)包括接续 ETH 公开标记的[八篇 ICLR 图表复核](checks/iclr-rng/README.md)。表 2 对照和重合题计数由[构建脚本](scripts/home.py)读取 [FLAME](checks/L-0e3913571184/0014/) 和 [SHINE](checks/L-5cecc1b82ab3/0012/) 的公开复算文件。更换专题或收到新回应时，同步核对两种语言里的影响范围、局限和出处。
+- [参与核查](website/questions.yaml)按线索编号和来源链接末尾定位原帖。每条写一个具体问题，并说明哪些证据能解释或推翻质疑。建档、已有出版处理记录或不再属于重点复核的线索会退出选读。认领仍在参与复核页完成。
 
 ## 本地构建
 

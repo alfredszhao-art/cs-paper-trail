@@ -98,7 +98,7 @@ function dashboard(rows) {
   function available() {
     const n = candidates().length;
     $("availability").textContent = n
-      ? tr("有 " + n + " 篇重点可疑论文可供领取。请先确认实际算力需求。",
+      ? tr("有 " + n + " 篇论文可供重点核查。请先确认实际算力需求。",
         n + " candidates with specific concerns about measurements or evaluation. Verify costs before starting.")
       : tr("暂无符合条件的重点任务。可更换筛选条件或接续已有复核。",
         "No matching priority checks. Change filters or continue an existing review.");
@@ -554,7 +554,7 @@ async function start() {
     document.title = "Participate · PaperTrail";
     for (const el of document.querySelectorAll("[data-en]")) el.textContent = el.dataset.en;
     $("lang").textContent = "中文";
-    $("home").href = "./?lang=en";
+    $("home").href = "./?view=search&lang=en";
     $("priority").href += "&lang=en";
     $("queue").href += "?lang=en";
   }

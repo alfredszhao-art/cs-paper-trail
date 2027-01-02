@@ -62,7 +62,7 @@ class PaperLeads(unittest.TestCase):
         (self.root / "two.yaml").write_text(yaml.safe_dump({"papers": batch}))
         summary = paper_summary(load_leads([], self.root))
         self.assertIn("[2 篇被质疑的论文](leads.md)", summary)
-        self.assertIn("[1 篇重点可疑论文](index.html?scope=checks)", summary)
+        self.assertIn("[1 篇需重点核查的论文](index.html?scope=checks)", summary)
 
     def test_promotion_preserves_link_and_does_not_change_case(self):
         before, = load_leads([], self.root)
