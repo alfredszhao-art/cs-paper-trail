@@ -6,3 +6,7 @@
   role: publication
   label: OpenReview · AIS-Bench
   url: https://openreview.net/forum?id=RT78MFtfKQ
+- id: sri-3d7d9d9fb
+  role: context
+  label: 'SRI 报告更新 / Report update'
+  url: https://github.com/eth-sri/eth-sri.github.io/commit/3d7d9d9fbb5bfdee49bd5c5a9f5dd838878ce042

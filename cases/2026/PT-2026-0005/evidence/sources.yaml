@@ -6,3 +6,7 @@
   role: publication
   label: Crossref · 公开署名 / Byline
   url: https://api.crossref.org/works/10.1609/aaai.v37i5.25813
+- id: rw-date
+  role: context
+  label: 'Retraction Watch #71096 · 撤稿日期 / Retraction date'
+  url: https://alfredszhao-art.github.io/cs-paper-trail/archives.html?source=rw&id=RW-71096

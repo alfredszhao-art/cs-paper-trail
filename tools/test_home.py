@@ -5,6 +5,7 @@ from unittest.mock import patch
 
 from scripts.catalog import ROOT, read, taxonomy
 from scripts.home import comparison, concern_index, developments, home_files, question_cards, rank_example, update_cards
+from scripts.validate import validate_progress
 from scripts.progress import derive
 
 
@@ -193,6 +194,23 @@ class Home(unittest.TestCase):
         self.assertIn('data-groups="responses"', card)
         self.assertIn("作者说明", card)
         self.assertNotIn("已撤稿", card)
+
+    def test_source_revision_requires_its_own_reference_and_distinct_label(self):
+        row = self.record("P1", "withdrawn", {"id": "post", "type": "disposition",
+                          "reported_on": "2026-12-24", "records": ["revision"]})
+        row["claim"]["id"] = "claim"
+        row["timeline"].append({"type": "added"})
+        row["sources"].append({"id": "revision", "url": "https://example.org/revision"})
+        sources = {s["id"]: s for s in row["sources"]}
+        validate_progress(row, sources, self.tax["resolution"])
+        card, = update_cards([row], self.tax)
+        self.assertIn("来源更新", card)
+        self.assertIn('datetime="2026-12-24"', card)
+        self.assertIn('https://example.org/revision', card)
+        for changes in [{"occurred_on": "2026-12-20"}, {"records": ["unknown"]}, {"records": []}]:
+            with self.subTest(changes=changes), self.assertRaisesRegex(ValueError, "来源更新日"):
+                timeline = [dict(row["timeline"][0], **changes), row["timeline"][1]]
+                validate_progress(dict(row, timeline=timeline), sources, self.tax["resolution"])
 
     def test_pending_and_preprint_actions_are_not_counted_as_conference_outcomes(self):
         for status in ["preprint-withdrawn", "withdrawal-announced", "withdrawal-requested"]:

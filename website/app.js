@@ -381,6 +381,7 @@ function eventLink(row, e) {
   const line = el("span");
   line.append(sourceLink(row, e.source, eventText(row, e)));
   if (e.occurred_on) line.append(t(" · 公开于 ", " · Public on "), el("time", e.occurred_on));
+  if (e.reported_on) line.append(t(" · 来源更新于 ", " · Source updated "), el("time", e.reported_on));
   if (e.version && e.version !== "paper") line.append(" · ", sourceLink(row, e.version, t("版本", "Version")));
   for (const id of e.records || []) {
     if (id !== e.source) line.append(" · ", sourceLink(row, id));

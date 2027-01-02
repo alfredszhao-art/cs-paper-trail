@@ -2,3 +2,7 @@
   role: report
   label: 'ETH Zürich SRI Lab · 检索表 notes #28544（XQ4fu2Go1z）'
   url: https://www.sri.inf.ethz.ch/assets/blog/iclr2027-irregularities/iclr2027-submissions.json
+- id: sri-3d7d9d9fb
+  role: context
+  label: 'SRI 报告更新 / Report update'
+  url: https://github.com/eth-sri/eth-sri.github.io/commit/3d7d9d9fbb5bfdee49bd5c5a9f5dd838878ce042

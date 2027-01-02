@@ -14,3 +14,11 @@
   role: context
   label: 后续讨论
   url: https://github.com/RUC-NLPIR/Agent-Reflex/issues/9
+- id: sri-d12315d34
+  role: context
+  label: 'SRI 报告更新 / Report update'
+  url: https://github.com/eth-sri/eth-sri.github.io/commit/d12315d34a9aaba6942ffc785c0f559195f38cdd
+- id: sri-e29f3ccfc
+  role: context
+  label: 'SRI 报告更新 / Report update'
+  url: https://github.com/eth-sri/eth-sri.github.io/commit/e29f3ccfc81921072d9fec83b58d7d236593c185

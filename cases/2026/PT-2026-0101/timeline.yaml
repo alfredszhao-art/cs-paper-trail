@@ -4,6 +4,7 @@
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:19:42-08:00'
   type: response
+  occurred_on: '2026-04-07'
   id: response
   claim: kl-direction
   version: paper
@@ -13,6 +14,7 @@
   attribution: direct
 - recorded_at: '2026-12-31T22:19:42-08:00'
   type: disposition
+  occurred_on: '2026-04-07'
   source: response
   summary: 已澄清
   id: publication

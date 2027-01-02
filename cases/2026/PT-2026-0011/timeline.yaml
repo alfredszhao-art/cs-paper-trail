@@ -4,6 +4,7 @@
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
   type: response
+  occurred_on: '2026-12-28'
   id: response
   claim: forward-test
   version: paper
@@ -13,6 +14,7 @@
   attribution: direct
 - recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
+  occurred_on: '2026-12-28'
   source: response
   summary: 宣布撤回
   id: publication

@@ -2,3 +2,7 @@
   role: report
   label: ETH Zürich SRI Lab
   url: https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities#case-hoVTOkIhvt
+- id: sri-d12315d34
+  role: context
+  label: 'SRI 报告更新 / Report update'
+  url: https://github.com/eth-sri/eth-sri.github.io/commit/d12315d34a9aaba6942ffc785c0f559195f38cdd

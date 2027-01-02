@@ -10,3 +10,7 @@
   role: publication
   label: Crossref · 公开署名 / Byline
   url: https://api.crossref.org/works/10.1145/3774904.3792912
+- id: repo-update
+  role: context
+  label: '作者仓库版本 / Repository revision'
+  url: https://github.com/ZhengGao-30/CSI-Attack/commit/8723e362835a6a61efd11b61f677b3321face3fa

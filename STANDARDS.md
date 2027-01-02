@@ -57,7 +57,7 @@
 |---|---|
 | `case.yaml` | 论文与录用依据、摘要与限制、[分类](taxonomy/)、署名、可关联特征和跨论文关系 |
 | `evidence/sources.yaml` | 带稳定来源 ID 的公开报告、回应、原文、代码与上下文链接 |
-| `timeline.yaml` | `recorded_at` 为数据库记录时间，`occurred_on` 为可确认的公开事件日期，两者分开 |
+| `timeline.yaml` | `recorded_at` 为入库时间，`occurred_on` 为可确认的公开事件日期。只知道来源版本日期时用 `reported_on`，并在 `records` 列出版本依据。来源更新日不能当成实际撤稿、撤回或处分日期。 |
 | `verifications/复核编号/` | 每次复核一份 [report.md](templates/verification/report.md)，可附公开脚本和结果 |
 | `_site/cases/…/index.html` | 生成的单案阅读页，不提交 |
 

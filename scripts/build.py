@@ -127,6 +127,8 @@ def detail(r, papers):
     lines += ["", "## 时间线 / Timeline", "", "记录日是入库或更新日，原事件日期仅在来源明确时列出。", ""]
     for e in reversed(r["timeline"]):
         event_date = " · 发生于 " + str(e["occurred_on"]) if e.get("occurred_on") else ""
+        if e.get("reported_on"):
+            event_date = " · 来源更新于 " + e["reported_on"]
         checked = " · 核查于 " + e["checked_on"] if e.get("checked_on") else ""
         records = [link(refs[k]["label"], refs[k]["url"]) for k in e.get("records", []) if k != e["source"]]
         lines.append(f"- {e['recorded_at'][:10]}{event_date}{checked} · " +

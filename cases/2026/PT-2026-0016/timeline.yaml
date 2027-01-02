@@ -4,6 +4,8 @@
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
   type: response
+  reported_on: '2026-12-27'
+  records: [sri-3d7d9d9fb]
   id: response
   claim: fig8-seeds
   version: paper

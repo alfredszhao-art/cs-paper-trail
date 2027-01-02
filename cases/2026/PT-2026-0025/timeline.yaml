@@ -4,6 +4,8 @@
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
+  reported_on: '2026-12-27'
+  records: [sri-d12315d34]
   source: main
   summary: 录用后撤回
   id: publication

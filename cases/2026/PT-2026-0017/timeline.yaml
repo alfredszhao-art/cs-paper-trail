@@ -13,6 +13,8 @@
   attribution: reported
 - recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
+  reported_on: '2026-12-29'
+  records: [repo-update]
   source: response
   summary: 已更正图表
   id: publication

@@ -180,6 +180,8 @@ def outcome_date(event):
             "sanction": ("处分公告", "Sanction published"),
         }.get(event["type"], ("公开日期", "Published"))
         return event["occurred_on"], text(*label)
+    if event.get("reported_on"):
+        return event["reported_on"], text("来源更新", "Source updated")
     return "", text("公开日期未记录", "Date not recorded")
 
 
@@ -235,6 +237,8 @@ def update_cards(rows, tax):
         if event.get("body"):
             summary = escape(event["body"]) + " · " + summary
         links = ref(source(row, event["source"]), "查阅依据", "Source")
+        if day and event.get("records") and day == (event.get("reported_on") or event.get("occurred_on")):
+            links += " " + ref(source(row, event["records"][0]), "日期依据", "Date source")
         if event["type"] == "disposition":
             responses = [row["timeline"][i] for i in row["progress"]["current"]
                          if row["timeline"][i]["type"] == "response"]

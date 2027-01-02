@@ -4,5 +4,7 @@
   summary: 收录公开报告
 - recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
+  occurred_on: '2025-07-30'
+  records: [rw-date]
   source: main
   summary: 撤稿

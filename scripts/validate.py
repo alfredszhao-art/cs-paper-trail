@@ -40,10 +40,14 @@ def validate_progress(row, sources, outcomes):
     for event in row["timeline"]:
         kind = event["type"]
         require(kind in EVENTS | {"added", "verification", "disposition"}, "未知时间线类型")
-        for key in ("occurred_on", "checked_on"):
+        for key in ("occurred_on", "reported_on", "checked_on"):
             if key in event:
                 fields(event, key)
                 require(date.fromisoformat(event[key]).isoformat() == event[key], f"{key} 应为 YYYY-MM-DD")
+        if "reported_on" in event:
+            records = event.get("records")
+            require("occurred_on" not in event and isinstance(records, list) and records
+                    and all(s in sources for s in records), "来源更新日须另附版本依据，不能代替事件日期")
         if kind in EVENTS or "supersedes" in event or "claim" in event:
             fields(event, "id claim version summary_en")
             require(claim and event["claim"] == claim["id"], "事件须对应本案疑点")

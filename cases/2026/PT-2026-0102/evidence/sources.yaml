@@ -18,3 +18,7 @@
   role: publication
   label: arXiv · 公开署名 / Byline
   url: https://arxiv.org/abs/2508.09628v1
+- id: v2-date
+  role: context
+  label: 'arXiv v2 提交日期 / Revision date'
+  url: https://arxiv.org/abs/2508.09628v2

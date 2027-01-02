@@ -13,6 +13,8 @@
   attribution: reported
 - recorded_at: '2026-12-31T22:19:42-08:00'
   type: disposition
+  reported_on: '2026-10-19'
+  records: [v2-date]
   source: response
   summary: 已修改定理
   id: publication

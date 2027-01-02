@@ -13,6 +13,8 @@
   attribution: reported
 - recorded_at: '2026-12-31T22:00:01-08:00'
   type: disposition
+  reported_on: '2026-12-27'
+  records: [sri-3d7d9d9fb]
   source: main
   summary: 录用后申请撤回
   id: publication
