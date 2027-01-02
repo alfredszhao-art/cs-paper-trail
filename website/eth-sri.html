@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ETH Zürich SRI · ICLR 报告存档 | PaperTrail</title>
+  <link rel="icon" href="website/mark.svg">
+  <link rel="stylesheet" href="website/catalog.css">
+  <link rel="stylesheet" href="website/eth-sri.css">
+  <script src="website/eth-sri.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="./?lang=zh"><img src="website/mark.svg" width="22" height="22" alt="">PaperTrail</a>
+  <a href="__ORIGINAL__">ETH 原报告 ↗</a>
+  <a href="__TAG__">GitHub 原件备份 ↗</a>
+</div></header>
+<main class="wrap">
+  <p class="kicker">来源存档　/　ETH ZÜRICH · SRI LAB　/　__DATE__</p>
+  <h1>ICLR 投稿中的数值异常</h1>
+  <p class="byline">原报告作者　__AUTHORS__</p>
+  <p class="intro">检索表中有 <b>__COUNT__ 篇</b>投稿带标记。其中 <b>__COVERED__ 篇</b>有逐案说明，共 __DETAILED__ 项分析、__FIGURES__ 张图证。没有详文的记录按原表保留问题类型和位置。</p>
+  <p class="scope">以下为 SRI 报告的中文转述，包含未录用及已撤回投稿，不改变主目录计数。状态沿用存档当天的来源记录。标记不代表不端认定。多篇合并分析时保留整组。</p>
+  <div class="downloads">
+    <a href="data/eth-sri.csv" download>下载 CSV</a><a href="data/eth-sri.json" download>JSON</a>
+    <a href="data/eth-sri-SHA256SUMS.txt">文件校验值</a>
+    <a href="checks/iclr-rng/">PaperTrail 八篇复核</a>
+  </div>
+  <form id="filters" role="search" hidden>
+    <input id="q" type="search" placeholder="搜索题名、投稿号、OpenReview ID、图号或具体问题" aria-label="搜索报告">
+    <div class="selects">
+      <select id="kind" aria-label="材料类型"><option value="">全部材料</option><option value="detail">逐案分析</option><option value="brief">仅检索表</option><option value="note">含附注或回应</option></select>
+      <select id="topic" aria-label="问题类型"><option value="">全部问题</option>__TOPICS__</select>
+      <select id="year" aria-label="年份"><option value="">全部年份</option>__YEARS__</select>
+      <select id="status" aria-label="SRI 表内状态"><option value="">全部状态</option>__STATUSES__</select>
+      <button type="reset">清除筛选</button>
+    </div>
+    <output id="total" aria-live="polite"></output>
+  </form>
+  <div id="records">__CARDS__</div>
+  <p><a href="#top">返回顶部 ↑</a></p>
+</main>
+</body>
+</html>

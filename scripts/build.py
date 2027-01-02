@@ -22,6 +22,7 @@ from scripts.monitor_pages import monitor_files, prepare
 from scripts.pages import OUTPUT, publish
 from scripts.participation import index_reviews, participation, review_zip
 from scripts.progress import substantive
+from scripts.sri import sri_files
 from scripts.trails import trail_files
 from scripts.validate import NEW_ID, validate
 
@@ -84,6 +85,8 @@ def detail(r, papers):
                link("参与讨论 / Discuss", "../../../participate.html?id=" + key),
                link("独立复核 / Verify", action("verification", r)),
                link("回应与更正 / Respond", action("correction", r))]
+    for forum in r.get("sri", []):
+        actions.append(link("ETH 报告存档 / SRI archive · " + forum, "../../../eth-sri.html#" + forum))
     if r.get("doi"):
         actions.insert(0, link("出版 DOI", "https://doi.org/" + r["doi"]))
     if match := NEW_ID.fullmatch(key):
@@ -225,7 +228,7 @@ def weekly(rows):
 def lead_index(pending):
     intro = ["# 被质疑的论文 / Questioned papers", "",
              f"以下 {len(pending):,} 篇论文有公开质疑，尚未建立事件档案。其中[重点可疑论文](index.html?scope=checks)涉及实验数据真实性或评测有效性。收录不代表认定不端。",
-             "", "[搜索全部](index.html) · [事件档案](INDEX.md) · [来源说明](leads/README.md) · [分配复核任务](participate.html) · [八篇 ICLR 图表复核](checks/iclr-rng/README.md)", ""]
+             "", "[搜索全部](index.html) · [事件档案](INDEX.md) · [来源说明](leads/README.md) · [分配复核任务](participate.html) · [ETH 报告存档](eth-sri.html) · [八篇 ICLR 图表复核](checks/iclr-rng/README.md)", ""]
     for venue in sorted({row["venue"] or "其他" for row in pending}):
         subset = [p for p in pending if (p["venue"] or "其他") == venue]
         intro += [f"## {md(venue)} · {len(subset)}", "", "| 年份 | 论文 | 公开线索 |", "|---|---|---|"]
@@ -261,6 +264,7 @@ def render(rows, papers):
         if paper["case_id"]:
             linked[paper["case_id"]].append(paper)
     state, flags = prepare(rows, papers)
+    yield from sri_files(rows, papers)
     yield from monitor_files(rows + pending, state, flags, page)
     yield "leads.md", lead_index(pending)
     yield from trail_files(rows, papers, flags)
@@ -320,7 +324,7 @@ def render(rows, papers):
 def source_pages(rows):
     config = read("sources/registry.yaml")
     state = read("sources/status.yaml") or {}
-    lines = ["# 公开来源 / Source coverage", "", "[首页](../README.md) · [追踪说明](GUIDE.md) · [来源配置](registry.yaml)",
+    lines = ["# 公开来源 / Source coverage", "", "[首页](../README.md) · [追踪说明](GUIDE.md) · [来源配置](registry.yaml) · [ETH 报告存档](../eth-sri.html)",
              "", "[自动监控与每周变化清单](../index/monitor/)列出实际检查时间、结果与失败状态。下表为原计划来源清单，空白表示此表未记录检查。", "",
              "| 来源 | 目标间隔 | 拟用方式 | 最近成功（UTC） | 最近尝试 |", "|---|---:|---|---|---|"]
     for key, src in config.items():

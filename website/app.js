@@ -8,6 +8,7 @@ const formatCount = new Intl.NumberFormat("en-US").format;
 
 const captions = {
   trails: ["串联线索", "Build a trail (中文)"],
+  sriArchive: ["ETH 存档", "SRI archive (中文)"],
   connection: ["合著图谱", "Co-authorship (中文)"],
   participate: ["参与复核", "Contribute"],
   byAuthor: ["作者", "Author"],
@@ -862,6 +863,10 @@ function show(row) {
     localAnchor(t("提交复核结果", "Submit a check"), participate + "&action=report"),
     localAnchor(t("作者澄清", "Author response"), participate + "&action=response")
   );
+  for (const forum of row.sri || []) {
+    const suffix = row.sri.length > 1 ? " · " + forum : "";
+    primary.append(localAnchor(t("ETH 报告存档", "SRI archive") + suffix, "eth-sri.html#" + forum));
+  }
   if (row.review_issues?.length) {
     primary.prepend(localAnchor(t("接着查已有复核", "Continue a review"), participate + "#previous"));
     for (const review of row.review_issues.filter(item => item.bundle)) {
