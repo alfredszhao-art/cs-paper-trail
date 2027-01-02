@@ -4,7 +4,10 @@ const { frontView, paperQuery } = require("../website/home.js");
 
 test("home sections never hide a shared search, case, facet or progress link", () => {
   const view = q => frontView(new URLSearchParams(q), ["venue", "year", "issues"]);
-  assert.equal(view("lang=zh"), "home");
+  assert.equal(view("lang=zh"), "updates");
+  assert.equal(view("show=accountability"), "updates");
+  assert.equal(view("view=home&lang=en"), "home");
+  assert.equal(view("view=updates&show=pending&case=PT-2026-0011"), null);
   assert.equal(view("lang=en&utm_source=post&view=work"), "work");
   assert.equal(view("view=updates"), "updates");
   for (const query of ["view=search", "view=progress", "q=FLAME", "q=", "case=C011",

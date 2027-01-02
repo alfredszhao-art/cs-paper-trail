@@ -7,9 +7,9 @@ const t = (zh, eng) => (en ? eng : zh);
 const formatCount = new Intl.NumberFormat("en-US").format;
 
 const captions = {
-  investigations: ["重点调查", "Investigations"],
+  investigations: ["本站复核", "Our checks"],
   work: ["参与核查", "Help check"],
-  updates: ["处理进展", "Outcomes"],
+  updates: ["结果时间线", "Timeline"],
   tools: ["调查工具与数据", "Tools and data"],
   breakdown: ["收录统计与证据分布", "Coverage and evidence"],
   publicNotice: ["只需一个公开链接。GitHub 会显示你的账号和帖子，请勿提交私信、私人信息或未公开评审。",

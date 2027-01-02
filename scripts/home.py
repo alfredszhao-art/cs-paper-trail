@@ -1,12 +1,13 @@
 """Build the public investigation desk from existing records, without loading the index."""
 import csv
 import json
+from datetime import date
 from decimal import Decimal
 from hashlib import sha256
 from html import escape
 from string import Template
 
-from .catalog import ISSUE, REPO, ROOT, by_update, read
+from .catalog import ISSUE, REPO, ROOT, read
 from .leads import PRIORITY_FOCUS
 from .validate import require, url
 
@@ -72,9 +73,8 @@ def question_cards(papers, questions):
 
 
 def developments(rows, tax):
-    """One example per outcome, with the latest relevant, non-superseded source."""
-    seen = set()
-    for row in by_update(rows):
+    """Choose at most one active source per case, not one example per status."""
+    for row in rows:
         events = [row["timeline"][i] for i in row["progress"]["current"]]
         record = next((e for e in reversed(events) if e["type"] in ("reversal", "decision")
                        or (e["type"] == "review" and e["result"] in ("clarified", "rebutted"))), None)
@@ -95,37 +95,120 @@ def developments(rows, tax):
                 if response:
                     label = ("作者澄清", "Authors’ clarification")
                     record = response
-        if label[0] in seen:
-            continue
-        seen.add(label[0])
         yield row, record, label
 
 
-def update_cards(rows, tax):
-    for row, event, label in developments(rows, tax):
-        key = row["id"]
-        name = "FLAME" if key == FLAME else row["title"].split(": ")[0]
-        if "occurred_on" in event:
-            date = text("公开于", "Public on") + " " + escape(event["occurred_on"])
-        else:
-            date = text("本站记录于", "Logged on") + " " + escape(event["recorded_at"][:10])
-        issuer = escape(event["body"]) + " · " if event.get("body") else ""
-        summary = text(event["summary"], event.get("summary_en") or event["summary"])
-        if event["summary"] == label[0]:
-            summary = text("涉及的疑点", "Concern") + " · " + text(*row["progress"]["issue"])
-        cited = ref(source(row, event["source"]), "查阅依据", "Source")
-        yield f"""
-        <article class="development-item" data-paper="{key}">
-          <div class="slug">{text(*label)}<small>{date}</small></div>
+def latest_sanction(row, event):
+    if event["type"] in ("reversal", "review"):
+        return None
+    active = (row["timeline"][i] for i in row["progress"]["current"])
+    return max((e for e in active if e["type"] == "sanction"),
+               key=lambda e: (e.get("occurred_on", ""), e["recorded_at"]), default=None)
+
+
+def cited_url(row, key):
+    return key if key.startswith("https://") else source(row, key)
+
+
+def outcome_date(row, event, note):
+    """An exact event date takes priority over a dated source update. Never sort by ingestion."""
+    if event.get("occurred_on"):
+        label = {
+            "decision": ("调查公告", "Decision published"),
+            "reversal": ("撤销公告", "Reversal published"),
+            "disposition": ("公开记录", "Public record"),
+            "sanction": ("处分公告", "Sanction published"),
+        }.get(event["type"], ("公开日期", "Published"))
+        return event["occurred_on"], text(*label)
+    when = note.get("when")
+    if not when:
+        return "", text("日期待核", "Date unverified")
+    day = date.fromisoformat(when["day"]).isoformat()
+    return day, ref(cited_url(row, when["url"]), *when["label"])
+
+
+def paper_info(row):
+    key = row["id"]
+    authors = row.get("authors")
+    if authors:
+        byline = (text("论文署名", "Byline") + " · " + escape(", ".join(authors)) + " " +
+                  ref(source(row, row["authors_source"]), "署名出处", "Byline source"))
+    else:
+        byline = text("档案未收录公开署名。", "No public byline on file.")
+    return f"""
+        <details class="publication">
+          <summary>{text("论文与署名", "Paper and byline")}</summary>
           <div>
-            <h2>{escape(name)} <small>{escape(row['venue'])} {row['year']}</small></h2>
-            <p>{issuer}{summary}</p>
-            <div class="references">{cited}
-              <a data-local href="?view=updates&amp;case={key}&amp;section=timeline">{text("查看时间线", "Timeline")}</a>
-              {ref(ISSUE + "correction.yml&case=" + key, "补充进展", "Send an update")}
-            </div>
+            <a href="{escape(row['paper'])}" target="_blank" rel="noopener noreferrer">{escape(row['title'])} ↗</a>
+            <p>{byline}</p>
+            {ref(ISSUE + "correction.yml&case=" + key, "补充处理结果或纠错", "Add an outcome or correction")}
           </div>
-        </article>"""
+        </details>"""
+
+
+def update_cards(rows, tax, notes=None):
+    """Reading notes can add detail and links, never a new case or publication status."""
+    cards = []
+    for row, event, label in developments(rows, tax):
+        key, status = row["id"], row["resolution"]
+        note = (notes or {}).get(key, {})
+        # Legacy dispositions have no event ID. A replacement must have one.
+        if note.get("pin") != [status, event.get("id", event["source"])]:
+            note = {}
+        sanction = latest_sanction(row, event)
+        groups = []
+        if status in {"withdrawn", "retracted"}:
+            groups.extend(("closed", status))
+        if sanction or event["type"] in ("decision", "reversal") or note.get("accountability"):
+            groups.append("accountability")
+        if status in {"corrected", "clarified", "rebutted", "replaced"} or event["type"] == "review":
+            groups.append("corrections")
+        if not groups:
+            groups.append("pending")
+        day, kind = outcome_date(row, event, note)
+        penalty = ""
+        if sanction:
+            if sanction.get("occurred_on", "") > day:
+                day, kind = outcome_date(row, sanction, {})
+            penalty = (f'<p class="penalty"><strong>{text("处分", "Sanction")} · '
+                       f'{escape(sanction["body"])}</strong> '
+                       f'{text(sanction["summary"], sanction["summary_en"])} '
+                       f'{ref(source(row, sanction["source"]), "处分原文", "Source")}</p>')
+        stamp = f'<time datetime="{day}">{day}</time>' if day else ""
+        name = text(*note["title"]) if note else escape(row["title"])
+        if note:
+            summary = text(*note["detail"])
+            links = " ".join(ref(cited_url(row, link), zh, en) for link, zh, en in note["links"])
+        else:
+            summary = text(event["summary"], event.get("summary_en") or event["summary"])
+            if event["summary"] == label[0]:
+                summary = text("涉及的疑点", "Concern") + " · " + text(*row["progress"]["issue"])
+            if event.get("body"):
+                summary = escape(event["body"]) + " · " + summary
+            links = ref(source(row, event["source"]), "查阅依据", "Source")
+        if key == FLAME:
+            links += f' <a data-local href="?view=home">{text("本站复算", "Our check")} →</a>'
+        badge = text(*label)
+        if "closed" in groups and event["type"] != "disposition":
+            badge = text(*tax["resolution"][status]) + " · " + badge
+        cards.append((day, f"""
+        <article class="development-item" data-paper="{key}" data-groups="{' '.join(groups)}"
+                 data-outcome="{status}"{'' if 'closed' in groups else ' hidden'}>
+          <div class="stamp">{stamp}{kind}</div>
+          <div class="development-copy">
+            <div class="outcome-meta"><strong>{badge}</strong> {escape(row['venue'])} {row['year']}</div>
+            <h2>{name}</h2>
+            <p>{summary}</p>
+            {penalty}
+            <div class="references">{links}
+              <a data-local class="case-link" href="?view=updates&amp;case={key}&amp;section=timeline">{text("事件档案", "Case history")} →</a>
+            </div>
+            {paper_info(row)}
+          </div>
+        </article>"""))
+    # Dates without a reliable source stay at the end. Preserve case order within a day.
+    for _, card in sorted(cards, key=lambda entry: entry[0], reverse=True):
+        yield card
 
 
 def comparison(folder):
@@ -170,7 +253,9 @@ def homepage(rows, papers, tax):
         shine=SHINE, shine_paper=escape(shine["paper"]), shine_report=escape(report["url"]),
         checks=f"{REPO}/blob/main/{bundle}/checks.csv",
         sample=int(counts["sample"]), matched=int(counts["sample_cap_pass"]), strict=int(counts["sample_raw_pass"]),
-        questions="".join(cards), updates="".join(update_cards(rows, tax)),
+        questions="".join(cards), updates="".join(update_cards(rows, tax, read("website/outcomes.yaml"))),
+        retracted=sum(r["resolution"] == "retracted" for r in rows),
+        withdrawn=sum(r["resolution"] == "withdrawn" for r in rows),
     )
 
 

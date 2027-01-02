@@ -2,7 +2,7 @@
 
 // A clean landing page must not swallow old links with a query, facet or case ID.
 function frontView(params, facets) {
-  const view = params.get("view") || "home";
+  const view = params.get("view") || "updates";
   const catalog = ["case", "scope", "q", "author", "group", "cohort", "status", "sort", ...facets];
   if (catalog.some(k => params.has(k))) return null;
   return ["home", "work", "updates"].includes(view) ? view : null;
@@ -44,7 +44,7 @@ function setupFront(view) {
     $(tab.dataset.tab).hidden = !active;
     if (active) {
       tab.setAttribute("aria-current", "page");
-      document.title = "PaperTrail · " + (view === "home" ? $("front").querySelector("h1") : tab).textContent;
+      document.title = "PaperTrail · " + (view === "updates" ? $("front").querySelector("h1") : tab).textContent;
     }
   }
   $("lang").onclick = () => {
@@ -59,6 +59,7 @@ function setupFront(view) {
     $("lookup-input").focus();
   });
 
+  if (view === "updates") setupOutcomes();
   if (view !== "work") return;
   const cards = [...document.querySelectorAll(".question")];
   const kinds = $("kinds").querySelectorAll("button");
@@ -81,6 +82,48 @@ function setupFront(view) {
     const copy = card.querySelector("[data-task]");
     copy.onclick = () => copyQuestion(card, copy);
   }
+}
+
+function setupOutcomes() {
+  const filters = $("outcome-filters");
+  if (en) filters.setAttribute("aria-label", "Outcomes");
+  const buttons = [...filters.querySelectorAll("button")];
+  const counts = [...document.querySelectorAll(".result-counts a")];
+  const cards = [...$("results-line").querySelectorAll("[data-groups]")];
+  const matches = (card, group) => card.dataset.groups.split(" ").includes(group);
+  function filter(group) {
+    const category = ["retracted", "withdrawn"].includes(group) ? "closed" : group;
+    for (const button of buttons) button.setAttribute("aria-pressed", String(button.dataset.show === category));
+    for (const count of counts) {
+      if (new URL(count.href).searchParams.get("show") === group) count.setAttribute("aria-current", "true");
+      else count.removeAttribute("aria-current");
+    }
+    for (const note of $("outcome-notes").children) note.hidden = note.dataset.note !== group;
+    for (const card of cards) {
+      card.hidden = !matches(card, group);
+      const link = card.querySelector(".case-link");
+      const url = new URL(link.href);
+      if (group === "closed") url.searchParams.delete("show");
+      else url.searchParams.set("show", group);
+      link.href = url.href;
+    }
+  }
+  for (const button of buttons) {
+    const group = button.dataset.show;
+    button.hidden = !cards.some(card => matches(card, group));
+    button.onclick = () => {
+      filter(group);
+      const target = new URL(location.href);
+      if (group === "closed") target.searchParams.delete("show");
+      else target.searchParams.set("show", group);
+      history.replaceState(null, "", target);
+    };
+  }
+  const requested = params.get("show");
+  const first = buttons.find(button => !button.hidden);
+  if (requested && cards.some(card => matches(card, requested))) filter(requested);
+  else if (first) filter(first.dataset.show);
+  else $("outcome-notes").hidden = true;
 }
 
 async function copyQuestion(card, copy) {

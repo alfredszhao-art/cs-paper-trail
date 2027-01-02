@@ -2,7 +2,12 @@
     <section class="intro">
       <div>
         <h1 data-en="Investigating CS conference papers">计算机顶会学术打假</h1>
-        <p data-en="Investigate data fabrication claims, evaluation leakage and peer review violations. Inclusion alone does not establish misconduct.">追查数据造假疑点、评测泄漏和评审违规，公开证据与回应。收录不代表认定不端。</p>
+        <p class="result-counts">
+          <span data-en="Case files">已建档论文</span> ·
+          <a data-local href="?view=updates&amp;show=retracted" data-en="$retracted retractions">$retracted 篇撤稿</a> ·
+          <a data-local href="?view=updates&amp;show=withdrawn" data-en="$withdrawn withdrawn after acceptance">$withdrawn 篇录用后撤回</a>
+          <span data-en="Retraction alone does not establish fraud.">撤稿本身不能证明造假。</span>
+        </p>
       </div>
       <form id="lookup" role="search" action="./">
         <input type="hidden" name="view" value="search">
@@ -14,13 +19,33 @@
     </section>
 
     <nav class="sections" aria-label="PaperTrail">
-      <a data-local data-tab="home" href="./" data-en="Investigations">重点调查</a>
+      <a data-local data-tab="updates" href="./" data-en="Timeline">结果时间线</a>
+      <a data-local data-tab="home" href="?view=home" data-en="Our checks">本站复核</a>
       <a data-local data-tab="work" href="?view=work" data-en="Help check">参与核查</a>
-      <a data-local data-tab="updates" href="?view=updates" data-en="Outcomes">处理进展</a>
       <a data-local class="all-records" href="?view=search" data-en="Catalog →">全部记录 →</a>
     </nav>
 
-    <section id="home">
+    <section id="updates">
+      <div id="outcome-filters" role="group" aria-label="处理结果">
+        <button type="button" data-show="closed" aria-pressed="true" data-en="Retracted or withdrawn">撤稿与撤回</button>
+        <button type="button" data-show="accountability" data-en="Accountability">调查与问责</button>
+        <button type="button" data-show="corrections" data-en="Corrections">更正与澄清</button>
+        <button type="button" data-show="pending" data-en="Pending">待确认</button>
+      </div>
+      <div id="outcome-notes" aria-live="polite">
+        <p data-note="closed" data-en="Most recent public records first. Report updates may postdate withdrawal.">按公开记录倒序。调查方更新日期可能晚于实际撤回日期。</p>
+        <p data-note="retracted" hidden><span data-en="Showing retracted publications only.">只看正式出版后被撤稿的论文。</span> <a data-local href="./" data-en="Show both →">同时看录用后撤回 →</a></p>
+        <p data-note="withdrawn" hidden><span data-en="Withdrawal after acceptance. The date is when SRI updated each status.">只看录用后撤回的论文。日期为 SRI 更新状态的时间。</span> <a data-local href="./" data-en="Show both →">同时看撤稿 →</a></p>
+        <p data-note="accountability" hidden data-en="Selected notices of findings, admissions and sanctions. A byline alone assigns no responsibility.">选读公开公告中的调查认定、作者承认和实际处分。论文署名不等于责任认定。</p>
+        <p data-note="corrections" hidden data-en="Corrections, clarifications and rebuttals are separate from retractions.">这里记录作者更正和澄清，也保留推翻原质疑的证据。</p>
+        <p data-note="pending" hidden data-en="These cases still need a public decision. Send a source if you find one.">撤回申请仍待确认。找到会议或出版方决定后，可在「论文与署名」中补充。</p>
+      </div>
+      <div id="results-line">$updates</div>
+      <div class="next-step"><a data-local href="?view=progress&amp;scope=cases" data-en="All case histories →">查看全部案件进展 →</a></div>
+    </section>
+
+    <section id="home" hidden>
+      <p class="checks-intro" data-en="PaperTrail rechecked two public reports. The checks below document what we verified and what remains open.">PaperTrail 接着公开报告做了哪些复核？以下对照给出本站复算结果和仍缺的证据。</p>
       <article class="story">
         <div class="story-copy">
           <div class="byline"><strong>FLAME</strong> ICML 2026 <span data-en="Authors issued a correction">作者已更正</span></div>
@@ -104,11 +129,4 @@
       <div class="next-step"><a data-local href="?scope=checks" data-en="All priority leads →">全部重点核查线索 →</a></div>
     </section>
 
-    <section id="updates" hidden>
-      <div class="section-head">
-        <p data-en="Selected by outcome. A request does not confirm retraction. An author’s clarification alone cannot settle a concern.">按处理结果选读。申请撤稿仍需确认结果，作者澄清也要与独立复核区分。</p>
-        <a data-local href="?view=progress&amp;scope=cases" data-en="All case histories →">全部案件进展 →</a>
-      </div>
-      $updates
-    </section>
   </main>

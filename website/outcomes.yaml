@@ -1,0 +1,242 @@
+# Bilingual reading notes for existing cases. Publication status and bylines
+# are always taken from the live catalog. Pins bind each note to one event.
+# Dates here are dates of the linked public records, never dates of ingestion.
+PT-2026-0012:
+  pin: [withdrawn, publication]
+  when: &sri27
+    day: '2026-12-27'
+    label: [SRI 更新, SRI update]
+    url: https://github.com/eth-sri/eth-sri.github.io/commit/d12315d34a9aaba6942ffc785c0f559195f38cdd
+  title: [Agent-Reflex 的 24 条曲线吻合随机序列, All 24 Agent-Reflex training curves match a random sequence]
+  detail:
+    - ETH Zürich SRI 用随机数重现了图 4(b) 的训练曲线。据 SRI 转述，第一作者 Guanting Dong 称误用了 AI 生成的占位图。他公开了更正材料，并于 12 月 21 日另行撤回预印本。
+    - ETH Zürich SRI reproduced every curve in Fig. 4(b). SRI reports that first author Guanting Dong attributed the plot to an AI-generated placeholder and released corrections. He also withdrew the preprint on 21 December.
+  links:
+    - [main, SRI 调查, SRI report]
+    - [response, 预印本撤回声明, arXiv withdrawal]
+
+PT-2026-0025:
+  pin: [withdrawn, publication]
+  when: *sri27
+  title: [Beyond Retrieval 的 45 个文本点中，40 个与随机序列吻合, 40 of 45 text points in Beyond Retrieval match a random sequence]
+  detail:
+    - SRI 用种子 42 生成并变换随机数，复现了图 5(c) 中大部分文本点的位置，误差小于 3 个排版点。该结果不覆盖图像点。报告未说明撤回原因。
+    - SRI used a transformed sequence from seed 42 to locate most text points in Fig. 5(c) within three typographic points. This does not extend to the image points. The reason for withdrawal was not reported.
+  links:
+    - [main, SRI 调查, SRI report]
+
+PT-2026-0014:
+  pin: [withdrawn, publication]
+  when: &sri24
+    day: '2026-12-24'
+    label: [SRI 更新, SRI update]
+    url: https://github.com/eth-sri/eth-sri.github.io/commit/b118ca137147f1e25f82081851e15edfa102497a
+  title: [BRIDGE 用于比较性能的六条曲线可由趋势和噪声重现, Six BRIDGE curves reproduced with a trend and noise]
+  detail:
+    - SRI 重现了图 4(c) 和 4(d) 中的六条在线适应曲线。据 SRI 记录，作者向研究团队和程序主席致歉，称使用了 AI 生成的占位数据。
+    - SRI reproduced six online adaptation curves in Figs. 4(c) and 4(d). SRI reports that the authors apologized to its team and the program chair and described the data as AI-generated placeholders.
+  links:
+    - [main, SRI 调查与回应, SRI report and reply]
+
+PT-2026-0015:
+  pin: [withdrawn, publication]
+  when: *sri24
+  title: [Task-State Agents 的四条准确率曲线可用随机数重现, Four Task-State Agents accuracy curves reproduced with random numbers]
+  detail:
+    - SRI 重现了图 2 的 164 个点和图 9 左侧的 123 个点。据 SRI 转述，作者称 AI 将实测结果替换为随机数据。这一解释未经独立证实。
+    - SRI reproduced 164 points in Fig. 2 and 123 in the left panel of Fig. 9. SRI relays the authors’ explanation that AI replaced measurements with random values. That explanation remains unverified.
+  links:
+    - [main, SRI 调查与回应, SRI report and reply]
+
+PT-2026-0019:
+  pin: [withdrawn, publication]
+  when: *sri24
+  title: [GEAR 的八项实验曲线与另一篇论文按比例重合, Eight GEAR curves match scaled results from another paper]
+  detail:
+    - SRI 将 TD-MPC2 的曲线乘约 0.931，重现了 GEAR 在八项 DMC 任务上的曲线。据 SRI 记录，第一作者撤回论文并公开了实际结果。
+    - SRI reproduced GEAR’s curves on eight DMC tasks by scaling TD-MPC2 curves by about 0.931. SRI reports that the first author withdrew the paper and published the actual results.
+  links:
+    - [main, SRI 对照与回应, SRI comparison and reply]
+
+PT-2026-0004:
+  pin: [retracted, main]
+  when:
+    day: '2025-10-26'
+    label: [撤稿库记录, Retraction record]
+    url: byline
+  title: [Multi-modal Graph Fusion 撤稿，记录列出文字抄袭, Multi-modal Graph Fusion retracted over text attribution]
+  detail:
+    - AAAI 已标记撤稿。Retraction Watch 第 71094 号记录将文字抄袭列入原因，未区分各位作者的责任。
+    - AAAI marks the paper as retracted. Retraction Watch record 71094 lists plagiarism of text and does not assign individual responsibility.
+  links:
+    - [main, AAAI 原文, AAAI record]
+
+PT-2026-0006:
+  pin: [retracted, main]
+  when:
+    day: '2025-07-30'
+    label: [撤稿库记录, Retraction record]
+    url: byline
+  title: [测试样本混入训练集，图像融合论文的高分无法复现, Test data in training inflated image fusion scores]
+  detail:
+    - 据 AAAI 撤稿公告，作者复查时发现部分测试样本误入训练集，正确划分后无法复现原有高分。作者申请撤稿，AAAI Press 与大会主席、程序主席批准。
+    - The AAAI notice says the authors found that some test samples had inadvertently entered training. The high scores did not reproduce on the correct split. AAAI Press and the conference chairs approved the authors’ retraction request.
+  links:
+    - ['https://ojs.aaai.org/index.php/AAAI/article/download/20267/20026#page=1', AAAI 撤稿公告, AAAI notice]
+
+PT-2026-0005:
+  pin: [retracted, main]
+  accountability: true
+  when:
+    day: '2024-03-18'
+    label: [AAAI 公告, AAAI notice]
+    url: main
+  title: [McOmet 两位作者承认复制材料, Both McOmet authors acknowledged copying without adequate citation]
+  detail:
+    - AAAI 公告写明，Daoming Zong 和 Shiliang Sun 承认论文复制了 CVPR 2022 论文 UMT 的材料且未充分引用。两位作者申请撤稿，出版方已撤下论文。
+    - AAAI says Daoming Zong and Shiliang Sun acknowledged that McOmet copied material from the CVPR 2022 paper UMT without sufficient attribution. The publisher withdrew McOmet at their request.
+  links:
+    - ['https://ojs.aaai.org/index.php/AAAI/article/download/27728/32777#page=1', 撤稿公告原文, Retraction notice]
+    - [https://doi.org/10.1109/CVPR52688.2022.00305, 被复制的论文, Earlier paper]
+
+PT-2026-0002:
+  pin: [retracted, main]
+  when:
+    day: '2023-05-10'
+    label: [ACM 撤稿, ACM retraction]
+    url: byline
+  title: [TPShare 的评审程序受损，ACM 撤稿, ACM retracted TPShare after compromised peer review]
+  detail:
+    - Retraction Watch 第 71446 号记录列出出版方调查和同行评审受损。该记录未认定实验数据造假。
+    - Retraction Watch record 71446 lists a publisher investigation and compromised peer review. It makes no finding of fabricated experimental data.
+  links:
+    - [main, ACM 原文, ACM record]
+
+PT-2026-0008:
+  pin: [retracted, main]
+  when:
+    day: '2023-03-14'
+    label: [ACM 撤稿, ACM retraction]
+    url: byline
+  title: [跨语言类型推断论文的实验结论被列为不可靠, Cross-lingual type inference results classified as unreliable]
+  detail:
+    - ACM 已撤稿。Retraction Watch 第 71448 号记录列出数据、方法和图像错误，未认定存在主观造假。
+    - ACM retracted the paper. Retraction Watch record 71448 lists errors in data, methods and images without a finding of deliberate fabrication.
+  links:
+    - [main, ACM 原文, ACM record]
+
+PT-2026-0001:
+  pin: [retracted, decision]
+  title: [ISCA 论文撤稿，ACM 查实评审串通与泄密, ACM found review collusion and confidentiality breaches in the ISCA case]
+  detail:
+    - 这篇视频识别论文于 2021 年 1 月 26 日撤稿。ACM 于 2 月 8 日公布评审违规调查结果。该项认定限于评审过程。
+    - This video recognition paper was retracted on 26 January 2021. ACM announced the investigation results on 8 February. This finding concerns the peer review process.
+  links:
+    - [main, 联合调查公告, Joint investigation]
+    - [publication, 撤稿记录, Retraction record]
+
+PT-2026-0003:
+  pin: [retracted, main]
+  accountability: true
+  title: [校方查实核心思路未获恰当署名，AAAI 判定初稿抄袭, UC Merced substantiated missing credit and AAAI found plagiarism in the submission]
+  detail:
+    - UC Merced 调查认定，分层回归论文使用了 NeurIPS 2018 论文的关键新思路却未恰当注明。AAAI 指出，录用后才补上的引用仍不充分，决定撤稿。公告未区分个人责任。
+    - UC Merced found that the hierarchical regression paper took key ideas from a NeurIPS 2018 paper without proper credit. AAAI found that a citation added after acceptance remained inadequate and retracted the paper. The notice does not assign individual responsibility.
+  links:
+    - ['https://ojs.aaai.org/index.php/AAAI/article/download/4447/18387#page=1', AAAI 公告与校方调查, AAAI notice and university findings]
+
+PT-2026-0007:
+  pin: [retracted, main]
+  accountability: true
+  title: [IEEE 认定双域滤波论文复制三篇论文的文字, IEEE found unattributed text from three papers in a deconvolution paper]
+  detail:
+    - IEEE 专家委员会认定该文在未经许可、未标注来源的情况下复制了三篇论文的部分文字，违反出版准则。公告没有分别认定各位作者的责任。
+    - An IEEE panel found that passages from three papers had been copied without permission or attribution, violating publication principles. The notice does not assign individual responsibility.
+  links:
+    - ['https://openaccess.thecvf.com/content_cvpr_2015/papers/Yang_Dual_Domain_Filters_2015_CVPR_paper.pdf#page=1', IEEE 违规公告, IEEE notice]
+    - [byline, 登记记录, Registry entry]
+
+PT-2026-0010:
+  pin: [retracted, proceedings-retraction]
+  title: [IEEE 已将 E2V-SDE 会议版标为撤稿, IEEE marked the conference version of E2V-SDE as retracted]
+  detail:
+    - IEEE 的具体撤稿理由未核实。arXiv 管理员提到的文字重合只涉及预印本，不能代替会议版的处理理由。
+    - The basis of IEEE’s retraction is unverified. The text overlap cited by arXiv moderators concerns only the preprint.
+  links:
+    - [ieee-notice, IEEE 撤稿记录, IEEE record]
+    - [main, 预印本说明, arXiv statement]
+
+PT-2026-0017:
+  pin: [corrected, publication]
+  when:
+    day: '2026-12-29'
+    label: [更正材料发布, Materials released]
+    url: https://github.com/pone7/PRO-MOF/commit/ff3c83f3ff7954448cc6c8ac1bc268c138b26564
+  title: [PRO-MOF 作者公布图 3 和图 4 的更正材料, PRO-MOF authors released corrected material for Figures 3 and 4]
+  detail:
+    - 作者在结果目录中确认原论文误用了占位图，并提供训练日志及重绘材料。本站未复跑更正后的实验。
+    - The authors’ results directory acknowledges placeholder plots and supplies training logs and materials for redrawing the figures. PaperTrail has not rerun the corrected experiments.
+  links:
+    - [https://github.com/pone7/PRO-MOF/blob/ff3c83f3ff7954448cc6c8ac1bc268c138b26564/results/README.md, 作者说明, Authors’ note]
+
+PT-2027-I14:
+  pin: [corrected, erratum]
+  title: [FLAME 作者更正了与随机数吻合的 28 个基线分数, FLAME authors corrected 28 baseline scores matching random values]
+  detail:
+    - AI Connection 1 披露表 2 的异常。作者确认误留占位值并更正。PaperTrail 事后复算发现，FLAME 对 SparseViT 的平均 AP 优势缩小，仍然领先。
+    - AI Connection 1 flagged Table 2. The authors confirmed and corrected leftover placeholders. PaperTrail’s subsequent check found a smaller average AP lead for FLAME over SparseViT.
+  links:
+    - [main, 原始披露, Initial report]
+    - [correction, 作者更正, Authors’ correction]
+
+PT-2026-0102:
+  pin: [corrected, publication]
+  when:
+    day: '2026-10-19'
+    label: [修订稿发布, Revision posted]
+    url: https://arxiv.org/abs/2508.09628v2
+  title: [Attention’s forward pass 修订了定理 3.1 的成立条件, Attention’s forward pass now requires a stronger assumption in Theorem 3.1]
+  detail:
+    - 复核团队找到三点反例。作者在第二版要求每一步的凸包都包含原点，原反例未推翻修订后的结论。
+    - A reproduction team found a three-point counterexample. Version 2 requires the convex hull to contain the origin at every step. The original example does not invalidate the revised claim.
+  links:
+    - [main, 复核报告, Reproduction report]
+    - [response, 修订版定理, Revised theorem]
+
+PT-2026-0101:
+  pin: [clarified, response]
+  when:
+    day: '2026-08-07'
+    label: [修订稿发布, Revision posted]
+    url: https://arxiv.org/abs/2601.19897v2
+  title: [自蒸馏论文澄清实验实际使用的损失函数, Self-distillation authors clarified which loss they used]
+  detail:
+    - 原稿用反向 KL 散度解释方法。作者确认实验用的是逐词元前向 KL，并在第二版澄清了实现。
+    - The paper originally described reverse KL. The authors confirmed that the experiments used token-level forward KL and clarified the implementation in version 2.
+  links:
+    - [response, 作者说明, Authors’ note]
+    - [ref1, 第二版第 4 页, Revision page 4]
+
+PT-2026-0011:
+  pin: [withdrawal-requested, eccv-request]
+  title: [Stream3D-VLM 的 4B 模型误用测试数据，作者已申请撤稿, Stream3D-VLM authors requested retraction over test data in training]
+  detail:
+    - SGEthan 改变测试时间段后发现得分大幅下降。作者确认发布的 4B 权重使用了 Forward 测试数据，已向 ECCV 申请撤稿，处理结果尚待确认。
+    - SGEthan reported a large score drop after shifting the test intervals. The authors confirmed the released 4B model trained on Forward test data and requested retraction from ECCV. No conference outcome has been confirmed.
+  links:
+    - [arxiv-v2-withdrawal, 撤稿申请说明, Retraction request]
+    - [main, 原始披露, Initial report]
+    - [response, 作者回应, Authors’ reply]
+
+PT-2026-0013:
+  pin: [withdrawal-requested, publication]
+  when:
+    day: '2026-12-27'
+    label: [SRI 更新, SRI update]
+    url: https://github.com/eth-sri/eth-sri.github.io/commit/3d7d9d9fbb5bfdee49bd5c5a9f5dd838878ce042
+  title: [AIS-Bench 第一作者已向程序主席申请撤回, AIS-Bench first author requested withdrawal]
+  detail:
+    - SRI 发现图 3 中两套系统有 150 对相同的横坐标，能用随机数重现。据 SRI 转述，第一作者称误用了占位值。尚未确认撤回完成。
+    - SRI reproduced 150 pairs of identical x-coordinates in Fig. 3 with a random sequence. SRI reports that the first author attributed them to placeholders. Withdrawal has not been confirmed.
+  links:
+    - [main, SRI 调查与回应, SRI report and reply]

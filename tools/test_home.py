@@ -1,7 +1,7 @@
 """The front page is a reading aid. Evidence, identity and outcomes come from the catalog."""
 import unittest
 
-from scripts.catalog import ROOT, taxonomy
+from scripts.catalog import ROOT, read, taxonomy
 from scripts.home import comparison, developments, question_cards, update_cards
 from scripts.progress import derive
 
@@ -41,7 +41,9 @@ class Home(unittest.TestCase):
         self.assertIn("已申请撤回", card)
         self.assertNotIn("宣布撤回", card)
         self.assertNotIn('data-en="Retracted"', card)
-        self.assertIn("2026-12-29", card)
+        self.assertIn('data-groups="pending"', card)
+        self.assertNotIn("2026-12-29", card)
+        self.assertIn("日期待核", card)
 
     def test_clarification_and_decision_have_different_sources_and_scopes(self):
         rows = [
@@ -67,6 +69,73 @@ class Home(unittest.TestCase):
         (_, event, label), = developments([row], self.tax)
         self.assertEqual(event["id"], "revised")
         self.assertEqual(label[1], "Reversal")
+
+    def test_timeline_keeps_every_case_and_sorts_by_public_evidence_not_ingestion(self):
+        def closed(key, day=None):
+            fields = {"occurred_on": day} if day else {}
+            return self.record(key, "retracted", {"id": "entry", "type": "disposition", **fields})
+
+        rows = [closed("D"), closed("C", "2020-01-02"), closed("B"), closed("A", "2024-11-03")]
+        rows[0]["updated_at"] = "2027-01-29T00:00:00Z"
+        notes = {"B": {"pin": ["retracted", "entry"], "title": ["说明", "Title"],
+                       "detail": ["内容", "Text"], "links": [["entry", "材料", "Notice"]],
+                       "when": {"day": "2023-01-02", "label": ["来源更新", "Source update"],
+                                "url": "https://example.org/update"}}}
+        cards = list(update_cards(rows, self.tax, notes))
+        self.assertEqual(len(cards), 4)
+        for key, card in zip("ABCD", cards):
+            self.assertIn(f'data-paper="{key}"', card)
+            self.assertIn('data-groups="closed retracted"', card)
+        self.assertIn("来源更新", cards[1])
+        self.assertIn("https://example.org/update", cards[1])
+        self.assertNotIn("<time", cards[-1])
+
+    def test_only_current_official_sanction_is_shown_and_it_can_be_reversed(self):
+        row = self.record(
+            "P1", "retracted",
+            {"id": "paper", "type": "disposition", "occurred_on": "2021-01-26"},
+            {"id": "decision", "type": "decision", "result": "misconduct", "occurred_on": "2021-02-08"},
+            {"id": "early", "type": "sanction", "body": "Board", "summary": "旧公告", "summary_en": "Old"},
+            {"id": "named", "type": "sanction", "body": "Council", "summary": "具名处分",
+             "summary_en": "Named sanction", "occurred_on": "2021-07-26"},
+        )
+        row["authors"] = ["A & B", "Coauthor"]
+        row["authors_source"] = "paper"
+        card, = update_cards([row], self.tax)
+        self.assertIn('datetime="2021-07-26"', card)
+        self.assertIn("https://example.org/named", card)
+        self.assertIn("具名处分", card)
+        self.assertNotIn("旧公告", card)
+        self.assertNotIn("Coauthor", card.split("<details")[0])
+        self.assertIn("A &amp; B, Coauthor", card)
+        row["timeline"].append({"id": "revised", "type": "reversal", "source": "paper",
+                                "summary": "撤销原决定", "supersedes": ["decision", "early", "named"]})
+        row["progress"] = derive(row, self.tax)
+        card, = update_cards([row], self.tax)
+        self.assertIn("原结论已撤销", card)
+        self.assertNotIn("具名处分", card)
+        self.assertNotIn("正式不端认定", card)
+
+    def test_editorial_note_cannot_resurrect_a_superseded_outcome(self):
+        notes = read("website/outcomes.yaml")
+        row = self.record(
+            "PT-2026-0012", "withdrawal-requested",
+            {"id": "publication", "type": "disposition"},
+            {"id": "update", "type": "disposition", "supersedes": ["publication"]},
+        )
+        card, = update_cards([row], self.tax, notes)
+        self.assertIn('data-groups="pending"', card)
+        self.assertNotIn("SRI", card)
+        self.assertNotIn("录用后撤回", card)
+        self.assertNotIn("2026-12-27", card)
+
+    def test_pending_and_preprint_actions_are_not_counted_as_conference_outcomes(self):
+        for status in ["preprint-withdrawn", "withdrawal-announced", "withdrawal-requested"]:
+            with self.subTest(status=status):
+                row = self.record("P1", status, {"id": "source", "type": "disposition"})
+                card, = update_cards([row], self.tax)
+                self.assertIn('data-groups="pending"', card)
+                self.assertNotIn('data-groups="closed', card)
 
     def test_specific_source_and_eligibility_survive_new_reports(self):
         item = {"id": "L-123", "kind": "table", "name": "A&B", "source": "report#page=2",
