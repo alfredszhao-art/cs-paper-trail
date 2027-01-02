@@ -1,0 +1,233 @@
+{
+  "date": "2027-01-02",
+  "collections": [
+    {
+      "id": "irregular",
+      "name": "ICLR 2027 独立数值调查",
+      "credit": "Irregular Numbers · opencvopen.cv",
+      "source": "https://opencvopen.cv/zh/index.html",
+      "scope": "报告列出 15 篇固定种子匹配和 10 篇表格异常。ETH SRI 的录用检索表对这些投稿没有标记。两篇证据较弱，报告同时讨论了示意图、占位数据和计分口径等解释。",
+      "unit": "篇论文",
+      "download": "https://opencvopen.cv/downloads/papers.csv",
+      "group": "图表与数据",
+      "intro": "ICLR 2027 的 15 篇随机序列对照和 10 篇表格比对。"
+    },
+    {
+      "id": "connection",
+      "name": "AI Connection 1",
+      "credit": "《顶级AI人才的Connection（1）》",
+      "source": "https://archive.org/details/ai-connection-1-265",
+      "scope": "保留 265 个报告页的题名、分类与图表位置，覆盖期刊、会议及未录用稿。包含本站较早收录的会议信息。合著关系不代表共同知情。",
+      "unit": "个条目",
+      "group": "图表与数据",
+      "intro": "按报告页定位图表、数据问题与更正。"
+    },
+    {
+      "id": "blacklight",
+      "name": "Blacklight",
+      "credit": "Blacklight · Papers report RNG data",
+      "source": "https://blacklight.science/posts/papers-report-rng-data/",
+      "scope": "500 篇随机序列清单，保留全部 8 条附注，含作图解释与两条原报告更正。图表名、文件名和种子为自动提取的检索提示，同一摘要可能提到多个对照种子。",
+      "unit": "篇论文",
+      "download": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "group": "图表与数据",
+      "intro": "随机数匹配、逐篇分析、作图解释及两则更正。"
+    },
+    {
+      "id": "mo",
+      "name": "Metascience Observatory",
+      "credit": "The Metascience Observatory · Scaling Forensic Metascience",
+      "source": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "scope": "按 8 个公开项目的 CSV 收录，一篇论文可有多条发现。保留 AI 与人工复核的区别、作者回应和处理标记。文件、种子与图表位置由材料自动提取，包含对照实验。",
+      "unit": "条发现",
+      "group": "图表与数据",
+      "intro": "8 个项目的公开发现、回应与复现代码。"
+    },
+    {
+      "id": "broadside",
+      "name": "Paper Broadside",
+      "credit": "© 2026 Paper Broadside contributors · CC BY 4.0",
+      "source": "https://stlin256.github.io/paper-broadside/",
+      "scope": "原表保留 250 个案件、280 条证据、277 条事件及各自的署名和限制。索引摘编主张、反证和局限。E 等级沿用原库，全部案件的评估字段为“未评估”。",
+      "unit": "个案件",
+      "backup": "https://github.com/alfredszhao-art/papertrail-broadside-archive/tree/papertrail-2027-01-02",
+      "download": "https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/paper-broadside.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "567bf19d1e4bc216e4f14960f9bb5f47ac197f54",
+      "group": "论文与代码",
+      "intro": "逐案主张、反证、作者回应与证据编号。"
+    },
+    {
+      "id": "auditowl",
+      "name": "AuditOwl",
+      "credit": "Pascal Iversen、Ferdous Nasri、Bernhard Y Renard、Katharina Baum · CC BY 4.0",
+      "source": "https://github.com/PascalIversen/auditowl-neurips2025",
+      "scope": "87 篇的 607 条逐项发现。保留来源的严重度、置信度及第二套模型的异议和裁定。模型间一致不等于人工确认。原库注明部分检查脚本对应错误，请优先看文件位置。",
+      "unit": "条发现",
+      "backup": "https://github.com/alfredszhao-art/papertrail-auditowl-archive/tree/papertrail-2027-01-02",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://openreview.net/forum?id=xjCJY8Xxcm",
+      "downloadLabel": "方法论文",
+      "revision": "0d57853e320e6e8a752a0714e05f52dbe860054c",
+      "group": "论文与代码",
+      "intro": "NeurIPS 2025 代码核对及交叉检查裁定。"
+    },
+    {
+      "id": "reprocheck",
+      "name": "ReproCheck",
+      "credit": "ReproCheck · WWW 2026",
+      "source": "https://reprocheck.com/",
+      "scope": "全量批次 896 项与先行批次 10 项分别保留，存在重复论文。原分级描述静态检查结果，S 和 A 等标签不代表正式处理。未公开代码与未发现问题分开显示。",
+      "unit": "份报告",
+      "download": "https://reprocheck.com/data.js",
+      "group": "论文与代码",
+      "intro": "WWW 2026 论文与公开实现的逐项对照。"
+    },
+    {
+      "id": "icml-hf",
+      "name": "ICML Open Reproductions",
+      "credit": "Hugging Face · ICML 2026 社区参赛团队及 logbook-judge",
+      "source": "https://huggingface.co/datasets/ICML-2026-agent-repro/verdicts",
+      "scope": "从 verdicts.json 导入 6,885 份日志，涵盖 35,908 项自动判读，含 67 份未匹配题名的日志。括号是日志内主张序号。支持和反向结果可针对不同主张，均为模型判断。活动总结和数据文件口径不同。",
+      "unit": "份日志",
+      "download": "https://huggingface.co/datasets/ICML-2026-agent-repro/verdicts/resolve/f0c5a8b369d6d618ecc9fa060aa2e2f27f9e2602/verdicts.json",
+      "group": "论文与代码",
+      "intro": "ICML 2026 各团队的复现日志和逐项自动判读。"
+    },
+    {
+      "id": "mlrc",
+      "name": "ML Reproducibility Challenge",
+      "credit": "ReScience C · MLRC 2020–2022 各报告作者",
+      "source": "https://github.com/ReScience/MLRC",
+      "scope": "按三届已发表书目收集复现论文，去掉三篇编者按，附 DOI、评审和代码。收录不说明复现成败。部分 GitHub 文件采用 LFS，报告优先链接 Zenodo。",
+      "unit": "份复现报告",
+      "backup": "https://github.com/alfredszhao-art/papertrail-mlrc-archive/tree/papertrail-2027-01-02",
+      "revision": "67b7aa05ed1fb7fa24748f8dc9f2064005e9b9d6",
+      "group": "论文与代码",
+      "intro": "三届复现挑战报告、评审与代码。"
+    },
+    {
+      "id": "hapybeing",
+      "name": "Harvard Dataverse 复现抽样",
+      "credit": "Gaurang Kumar · repro-audit-2026",
+      "source": "https://github.com/hapybeing/repro-audit-2026",
+      "scope": "独立研究者抽取 25 项有 R 或 Python 材料的跨学科研究。两次运行使用同系列模型。保留主要分类和另一种可能读法，不能外推为整体复现率。",
+      "unit": "篇论文",
+      "backup": "https://github.com/alfredszhao-art/papertrail-hapybeing-archive/tree/papertrail-2027-01-02",
+      "revision": "e25085689a8d2538e4670fa228085c7f68dc14a3",
+      "group": "论文与代码",
+      "intro": "25 项公开研究的双次复现和不同解释。"
+    },
+    {
+      "id": "errata",
+      "name": "Benchmark Errata",
+      "credit": "Jonny Nadeau · CC BY 4.0",
+      "source": "https://huggingface.co/datasets/jonnynadeau/benchmark-errata",
+      "scope": "24 个评测的 2,928 条逐题记录。展示原答案、建议、计算理由与是否影响计分的原始标注。原表与同作者 GitHub 汇总表逐字节相同，只索引一次。",
+      "unit": "条记录",
+      "backup": "https://github.com/alfredszhao-art/papertrail-physics-archive/tree/papertrail-2027-01-02",
+      "download": "https://github.com/alfredszhao-art/cs-paper-trail/blob/main/sources/archives/originals/benchmark-errata.csv",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "group": "评测与计分",
+      "intro": "按题号查看原答案、建议和核对理由。"
+    },
+    {
+      "id": "physics",
+      "name": "Nadeau 评测核对表",
+      "credit": "Jonny Nadeau · CC BY 4.0",
+      "source": "https://github.com/nadeaujonny/physics-benchmark-audit",
+      "scope": "原库另有 109 份 CSV，包含原始核查、抽样、跨语言及版本对照。与 Benchmark Errata 有重合，已排除相同的汇总文件。对照行不一定有错误。字段按原名排版。",
+      "unit": "行",
+      "backup": "https://github.com/alfredszhao-art/papertrail-physics-archive/tree/papertrail-2027-01-02",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "726d37035aa87ac994f9be13bfaf9006ec1a6afc",
+      "group": "评测与计分",
+      "intro": "109 份附表，含跨版本比较和抽样对照。"
+    },
+    {
+      "id": "almanac",
+      "name": "Benchmark Almanac",
+      "credit": "Benchmark Almanac 与所列 77 份独立报告的作者",
+      "source": "https://www.benchmarkalmanac.com/audits/",
+      "scope": "保留涉及 82 个评测的 120 条公开发现，区分原版修复、衍生版本修复、已替换及仍有争议等状态。评测自身的元数据完整度检查另计。",
+      "unit": "条发现",
+      "group": "评测与计分",
+      "intro": "77 份公开调查，涉及 82 个评测及修复情况。"
+    },
+    {
+      "id": "rw",
+      "name": "Retraction Watch · 计算机科学",
+      "credit": "Retraction Watch Database · Crossref 与 The Center for Scientific Integrity",
+      "source": "https://gitlab.com/crossref/retraction-watch-data",
+      "scope": "按 2026-12-31 版 Subject 含 (B/T) Computer Science 筛选。按通知编号计数，含交叉学科，原始分类和原因沿用来源。可有更正、关注及恢复，不能把历史通知当成论文最新状态。",
+      "unit": "条通知",
+      "download": "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv",
+      "downloadLabel": "上游全科 CSV",
+      "group": "发表与引文",
+      "intro": "计算机相关的撤稿、关注、更正及恢复通知。"
+    },
+    {
+      "id": "refchecker",
+      "name": "RefChecker",
+      "credit": "Mark Russinovich · RefChecker",
+      "source": "https://github.com/markrussinovich/refchecker-iclr2026",
+      "scope": "会议清单只列出报告中实际给出题名的条目。另收录获奖论文的 70 条引文复查，59 条误报、11 条保留。复查和初筛可能重叠，判断仅涉及引文。",
+      "unit": "条记录",
+      "backup": "https://github.com/alfredszhao-art/papertrail-refchecker-archive/tree/papertrail-2027-01-02",
+      "revision": "0d097918df6dce3d3a8ea4a534df23e0085217da",
+      "group": "发表与引文",
+      "intro": "引文初筛与逐条复查，包含 59 条误报。"
+    },
+    {
+      "id": "gptzero",
+      "name": "GPTZero 引文清单",
+      "credit": "GPTZero · NeurIPS 2025",
+      "source": "https://gptzero.me/news/neurips/",
+      "scope": "按公开表格的 100 行保留题名、比对类型与示例位置。标记只涉及引文，未独立核实。",
+      "unit": "行",
+      "download": "https://docs.google.com/spreadsheets/d/14hIuCK7HCnGhdCuxfwp1wIYbbHMn-K3FNvY9NgWGW0Y/export?format=csv",
+      "group": "发表与引文",
+      "intro": "NeurIPS 2025 原表中的引文示例和比对位置。"
+    },
+    {
+      "id": "github",
+      "name": "GitHub 公开讨论",
+      "credit": "各原帖及回复作者 · 逐条链接至项目",
+      "source": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/leads",
+      "scope": "按公开链接合并 PaperTrail、评测勘误和 Paper Broadside 所引 Issue 与 PR。收录标题、状态、回复数及关联回复。关闭或合并不代表承认问题。仓库角色不等同论文作者身份。",
+      "unit": "个讨论串",
+      "group": "社区与其他材料",
+      "intro": "公开 Issue、PR、讨论状态与相关回复。"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎公开讨论",
+      "credit": "知乎各原帖作者",
+      "source": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/leads",
+      "scope": "含原回答和问题页。部分记录通过同一问题下的关联回答整理，证据位置和已有回应见各条链接。 按论文和引用链接成对计数，可能重复引用同一帖子。",
+      "unit": "条关联",
+      "group": "社区与其他材料",
+      "intro": "公开问题、回答与已收录的不同解释。"
+    },
+    {
+      "id": "x",
+      "name": "X 与 AINews 线索",
+      "credit": "X 各原帖作者与 smol.ai · AINews",
+      "source": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/leads",
+      "scope": "可回查原帖及配套报道。部分内容据 AINews 汇编整理，汇编不是原帖全文。 按论文和引用链接成对计数，可能重复引用同一帖子。",
+      "unit": "条关联",
+      "group": "社区与其他材料",
+      "intro": "公开帖子、AINews 索引与配套报告。"
+    },
+    {
+      "id": "other",
+      "name": "出版记录与其他讨论",
+      "credit": "各会议、出版方及公开讨论作者",
+      "source": "https://github.com/alfredszhao-art/cs-paper-trail/tree/main/leads",
+      "scope": "主目录其余出版说明、撤回记录及独立讨论。撤稿、撤回、替换和提问是不同性质的记录。 按论文和引用链接成对计数，可能重复引用同一帖子。",
+      "unit": "条关联",
+      "group": "社区与其他材料",
+      "intro": "会议与出版方说明、独立报告及讨论。"
+    }
+  ]
+}

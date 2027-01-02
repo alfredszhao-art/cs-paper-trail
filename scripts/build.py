@@ -13,6 +13,7 @@ if not __package__:
     from pathlib import Path
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from scripts.archives import archive_files
 from scripts.bibliography import add_bibliography
 from scripts.catalog import (AXES, ISSUE, LEGACY, REPO, ROLES, ROOT, SITE, as_json, by_update,
                              group, label, load_cases, read, taxonomy, timestamp, values)
@@ -229,7 +230,7 @@ def weekly(rows):
 def lead_index(pending):
     intro = ["# 论文线索 / Paper leads", "",
              f"共 {len(pending):,} 篇未建档的论文，含[公开质疑](index.html?lead_type=concern)、[工具标记](index.html?lead_type=tool)、讨论和出版记录。仅[重点调查](index.html?scope=checks)参与复核分配。收录不代表认定不端。",
-             "", "[搜索全部](index.html?view=search) · [事件档案](INDEX.md) · [来源说明](leads/README.md) · [分配复核任务](participate.html) · [ETH 报告存档](eth-sri.html) · [八篇 ICLR 图表复核](checks/iclr-rng/README.md)", ""]
+             "", "[搜索全部](index.html?view=search) · [事件档案](INDEX.md) · [来源说明](leads/README.md) · [分配复核任务](participate.html) · [外部调查资料库](archives.html) · [ETH 报告存档](eth-sri.html) · [八篇 ICLR 图表复核](checks/iclr-rng/README.md)", ""]
     for venue in sorted({row["venue"] or "其他" for row in pending}):
         subset = [p for p in pending if (p["venue"] or "其他") == venue]
         intro += [f"## {md(venue)} · {len(subset)}", "", "| 年份 | 论文 | 公开线索 |", "|---|---|---|"]
@@ -266,6 +267,7 @@ def render(rows, papers):
             linked[paper["case_id"]].append(paper)
     state, flags = prepare(rows, papers)
     yield from sri_files(rows, papers)
+    yield from archive_files(rows, papers)
     yield from monitor_files(rows + pending, state, flags, page)
     yield "leads.md", lead_index(pending)
     yield from trail_files(rows, papers, flags)
@@ -326,7 +328,7 @@ def render(rows, papers):
 def source_pages(rows):
     config = read("sources/registry.yaml")
     state = read("sources/status.yaml") or {}
-    lines = ["# 公开来源 / Source coverage", "", "[首页](../README.md) · [追踪说明](GUIDE.md) · [来源配置](registry.yaml) · [ETH 报告存档](../eth-sri.html)",
+    lines = ["# 公开来源 / Source coverage", "", "[首页](../README.md) · [追踪说明](GUIDE.md) · [来源配置](registry.yaml) · [外部调查资料库](../archives.html) · [ETH 报告存档](../eth-sri.html)",
              "", "[自动监控与每周变化清单](../index/monitor/)列出实际检查时间、结果与失败状态。下表为原计划来源清单，空白表示此表未记录检查。", "",
              "| 来源 | 目标间隔 | 拟用方式 | 最近成功（UTC） | 最近尝试 |", "|---|---:|---|---|---|"]
     for key, src in config.items():

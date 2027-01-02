@@ -23,6 +23,7 @@ const captions = {
   edit: ["返回修改", "Edit"],
   openDraft: ["到 GitHub 确认 ↗", "Continue to GitHub ↗"],
   trails: ["串联线索", "Build a trail (中文)"],
+  archives: ["外部调查资料库", "Source archives"],
   sriArchive: ["ETH 存档", "SRI archive (中文)"],
   connection: ["合著图谱", "Co-authorship (中文)"],
   participate: ["参与复核", "Contribute"],
@@ -649,6 +650,7 @@ function render() {
 
   const query = qVal.trim();
   const csQuery = [query, ...params.getAll("author")].filter(Boolean).join(" ");
+  $("archive-link").href = "archives.html" + (query ? "?q=" + encodeURIComponent(query) : "");
   $("cs-link").href = "trails.html?collection=cs" + (csQuery ? "&q=" + encodeURIComponent(csQuery) : "");
   const post = query.match(/^https?:\/\/(?:www\.)?(?:twitter\.com|x\.com)\/[^/]+\/status\/(\d+)/i);
   const terms = (post ? post[1] : query).toLocaleLowerCase().split(/\s+/).filter(Boolean);
@@ -923,6 +925,11 @@ function show(row) {
     localAnchor(t(...captions.trails), "trails.html?start=" + encodeURIComponent(row.id)),
     localAnchor(t("参与讨论", "Discuss"), participate)
   );
+  if (row.archive_count) {
+    const query = new URLSearchParams({trail: row.id});
+    if (row.archive_source) query.set("source", row.archive_source);
+    primary.append(localAnchor(t("外部资料", "Archived records") + " · " + row.archive_count, "archives.html?" + query));
+  }
   for (const forum of row.sri || []) {
     const suffix = row.sri.length > 1 ? " · " + forum : "";
     primary.append(localAnchor(t("ETH 报告存档", "SRI archive") + suffix, "eth-sri.html#" + forum));

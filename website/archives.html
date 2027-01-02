@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>外部调查资料库 · PaperTrail</title>
+  <meta name="description" content="按来源检索论文调查、实验复现、评测勘误和出版通知。保留误报、回应、更正及版本链接。">
+  <link rel="icon" href="website/mark.svg">
+  <link rel="stylesheet" href="website/catalog.css">
+  <link rel="stylesheet" href="website/archives.css">
+  <script src="website/archives.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="./?lang=zh"><img alt="" src="website/mark.svg" width="22" height="22">PaperTrail</a>
+  <nav><a href="./?view=search&amp;lang=zh">主站查论文</a><a href="eth-sri.html">ETH 存档</a><a href="https://github.com/alfredszhao-art/cs-paper-trail/tree/main/sources/archives">原件与署名 ↗</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <div>
+      <p class="stamp">公开来源快照　__DATE__</p>
+      <h1><a href="archives.html">外部调查资料库</a></h1>
+      <p>__SOURCES__ 组资料，共 __COUNT__ 条。包括复现成功、初筛误报和后续更正。<br>同一篇论文可对应多份材料。本站未逐项复核，收录不代表认定不端。</p>
+    </div>
+    <div class="downloads"><span>全部索引</span><a download href="data/archives.csv">CSV ↓</a><a download href="data/archives.json">JSON ↓</a></div>
+  </div>
+  <form id="filters" role="search">
+    <label><span>检索范围</span><select id="source" name="source"><option value="">全部来源</option></select></label>
+    <label class="query"><span>搜索资料</span><input type="search" name="q" id="q" placeholder="题名、DOI、报告编号、题号、图表或 seed" autocomplete="off"></label>
+    <button type="submit">搜索</button>
+  </form>
+  <noscript>检索需要 JavaScript。也可下载全库 CSV 或 JSON，查找“原始出处”字段。</noscript>
+  <div id="library">
+    <div class="shortcuts">常用检索
+      <a href="?source=irregular&amp;q=seed">固定种子</a>
+      <a href="?source=broadside&amp;q=泄漏">数据泄漏</a>
+      <a href="?source=blacklight&amp;state=原报告已更正">已更正</a>
+      <a href="?source=refchecker&amp;state=复查判为误报">引文误报</a>
+    </div>
+    __SHELVES__
+  </div>
+  <section id="view" hidden>
+    <div class="crumbs"><a href="archives.html">← 全部来源</a><a id="clear" href="archives.html">清除筛选</a></div>
+    <div id="summary"></div>
+    <div class="result-head">
+      <div aria-live="polite" id="count"></div>
+      <label id="status-filter" hidden>按状态或分类 <select id="state"><option value="">全部</option></select></label>
+      <a id="export" download hidden>本次结果 CSV ↓</a>
+    </div>
+    <div id="rows" aria-busy="false"></div>
+    <button id="more" type="button" hidden>显示更多</button>
+  </section>
+  <p id="error" role="alert" hidden></p>
+</main>
+<footer class="wrap"><a href="./?lang=zh">PaperTrail 首页</a><a href="sources/">来源说明</a><a href="https://github.com/alfredszhao-art/cs-paper-trail/issues/new?template=correction.yml">回应与更正 ↗</a></footer>
+</body>
+</html>
