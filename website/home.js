@@ -6,8 +6,9 @@ function frontView(params, facets) {
   if (catalog.some(k => params.has(k))) return null;
   // Previously, sharing an expanded selection or topic did not require a view parameter.
   const concerns = params.has("topic") || params.get("more") === "1";
-  const view = params.get("view") || (concerns ? "questions" : "updates");
-  return ["updates", "checks", "questions"].includes(view) ? view : null;
+  const updates = params.has("show") || params.has("order");
+  const view = params.get("view") || (concerns ? "questions" : updates ? "updates" : "home");
+  return ["home", "updates", "checks", "questions"].includes(view) ? view : null;
 }
 
 // The catalog stores paper identifiers. Drop version and page suffixes only for
@@ -40,11 +41,16 @@ function recordText(record) {
 }
 
 function setupFront(view) {
+  const home = view === "home";
+  $("home-tools").hidden = $("brand-scope").hidden = !home;
   if ($("front")) $("front").hidden = !view;
   $("catalog-nav").hidden = $("directory").hidden = Boolean(view);
   document.body.classList.toggle("is-front", Boolean(view));
   setupReport();
   if (!view) return;
+  $("home").hidden = !home;
+  const intro = $("front").querySelector(".intro");
+  intro.hidden = $("front").querySelector(":scope > .sections").hidden = home;
   if (en) {
     for (const node of $("front").querySelectorAll("[data-en]")) node.textContent = node.dataset.en;
     $("lookup-input").placeholder = "Paper title, DOI or link";
@@ -64,14 +70,53 @@ function setupFront(view) {
     target.searchParams.set("lang", en ? "zh" : "en");
     location.assign(target);
   };
+  if (home) {
+    document.title = "PaperTrail · " + $("brand-scope").textContent;
+    const links = [...$("home").querySelectorAll("[data-feed]")];
+    function selectFeed(feed) {
+      for (const link of links) {
+        const active = link.dataset.feed === feed;
+        $("feed-" + link.dataset.feed).hidden = !active;
+        if (active) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+      }
+    }
+    for (const link of links) link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const feed = link.dataset.feed;
+      updateParam("feed", feed === "latest" ? "" : feed);
+      sync();
+      selectFeed(feed);
+    };
+    selectFeed(links.find(link => link.dataset.feed === params.get("feed"))?.dataset.feed || "latest");
+    intro.classList.add("quick-search");
+    $("find-paper").setAttribute("aria-controls", "lookup");
+    $("find-paper").setAttribute("aria-expanded", "false");
+    $("find-paper").onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      intro.hidden = !intro.hidden;
+      $("find-paper").setAttribute("aria-expanded", String(!intro.hidden));
+      if (!intro.hidden) $("lookup-input").focus();
+    };
+  }
   document.addEventListener("keydown", event => {
+    if (home && event.key === "Escape" && !intro.hidden && !$("report").open) {
+      $("find-paper").click();
+      $("find-paper").focus();
+    }
     if (event.key !== "/" || event.metaKey || event.ctrlKey || $("report").open ||
         ["INPUT", "TEXTAREA", "SELECT"].includes(event.target.tagName)) return;
     event.preventDefault();
-    $("lookup-input").focus();
+    if (home && intro.hidden) $("find-paper").click();
+    else $("lookup-input").focus();
   });
 
   if (view === "updates") setupOutcomes();
+  if (view === "checks" && ["#flame", "#shine"].includes(location.hash)) {
+    $(location.hash.slice(1)).scrollIntoView();
+  }
   if (view === "questions") {
     const browse = params.has("topic");
     $(browse ? "browse-link" : "featured-link").setAttribute("aria-current", "page");
@@ -205,6 +250,8 @@ async function setupConcerns() {
 }
 
 function setupOutcomes() {
+  // Old links used show/order alone. Keep this page when those filters are cleared.
+  updateParam("view", "updates");
   const toggle = $("record-toggle");
   toggle.onclick = () => {
     const links = $("record-links");
@@ -220,7 +267,7 @@ function setupOutcomes() {
   const matches = (card, group) => group === "all" || card.dataset.groups.split(" ").includes(group);
   const date = card => card.querySelector("time")?.dateTime || "";
   const latest = [...cards].sort((a, b) => date(b).localeCompare(date(a)));
-  order.value = params.get("order") === "latest" ? "latest" : "priority";
+  order.value = params.get("order") === "priority" ? "priority" : "latest";
   function sort() {
     $("results-line").replaceChildren(...(order.value === "latest" ? latest : cards));
   }
@@ -232,7 +279,7 @@ function setupOutcomes() {
       const url = new URL(link.href);
       if (group === "all") url.searchParams.delete("show");
       else url.searchParams.set("show", group);
-      if (order.value === "latest") url.searchParams.set("order", "latest");
+      if (order.value === "priority") url.searchParams.set("order", "priority");
       else url.searchParams.delete("order");
       link.href = url.href;
     }
@@ -248,7 +295,7 @@ function setupOutcomes() {
   }
   const current = () => buttons.find(b => !b.hidden && b.dataset.show === params.get("show"))?.dataset.show || "all";
   order.onchange = () => {
-    updateParam("order", order.value === "latest" ? "latest" : "");
+    updateParam("order", order.value === "priority" ? "priority" : "");
     sync();
     sort();
     filter(current());

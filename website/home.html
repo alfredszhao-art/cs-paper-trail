@@ -1,5 +1,5 @@
   <main class="wrap front" id="front">
-    <section class="intro">
+    <section class="intro" hidden>
       <div>
         <h1 data-en="Investigating CS conference papers">计算机顶会学术打假</h1>
         <p data-en="Follow decisions, retractions and corrections. Read the evidence and public concerns. Inclusion alone does not establish misconduct.">跟踪处理决定、撤稿与更正，查阅调查依据和公开质疑。收录不代表认定不端。</p>
@@ -13,13 +13,69 @@
       </form>
     </section>
 
-    <nav class="sections" aria-label="PaperTrail">
-      <a data-local data-tab="updates" href="./" data-en="Updates">处理进展</a>
+    <nav class="sections" aria-label="PaperTrail" hidden>
+      <a data-local data-tab="updates" href="?view=updates" data-en="Updates">处理进展</a>
       <a data-local data-tab="checks" href="?view=checks" data-en="Investigations">重点调查</a>
       <a data-local data-tab="questions" href="?view=questions" data-en="Public concerns">有人质疑</a>
     </nav>
 
-    <section id="updates">
+    <section id="home">
+      <article class="spotlight">
+        <div>
+          <div class="brief-info">
+            <b data-en="Featured">本期追踪</b>
+            <span>ICML 2026</span>
+            <strong data-en="Author correction">作者已更正</strong>
+            <time datetime="$featured_on">$featured_on</time>
+          </div>
+          <h1 data-en="FLAME’s lead shrank by a third after a baseline correction">FLAME 更正基线分数后，领先幅度缩小约三分之一</h1>
+          <p data-en="The authors reported leaving random placeholders in two rows. Our automated check matched all $total original scores using seed 42. FLAME still leads SparseViT after correction.">作者确认误留了随机占位值。本站用随机种子 42 自动复算，重现了原表两行的全部 $total 个分数。更正后，FLAME 仍领先 SparseViT。</p>
+          <div class="references">
+            <a data-local href="?view=checks#flame" data-en="Check the scores →">查看复算与证据 →</a>
+            <a href="$response" target="_blank" rel="noopener noreferrer" data-en="Authors’ correction ↗">作者更正 ↗</a>
+          </div>
+        </div>
+        <figure class="gap-chart" style="--baseline:$old_gap">
+          <figcaption><strong data-en="Mean AP lead">平均 AP 领先幅度</strong> · <span data-en="percentage points">百分点</span></figcaption>
+          <div><span data-en="Before">更正前</span><i aria-hidden="true"></i><b>$old_gap</b></div>
+          <div><span data-en="After">更正后</span><i aria-hidden="true" style="--score:$new_gap"></i><b>$new_gap</b></div>
+          <small data-en="Recomputed on the last five datasets in Table 2">按表 2 后五个数据集复算</small>
+        </figure>
+      </article>
+      <nav class="sections digest-tabs" aria-label="PaperTrail">
+        <a data-local data-feed="latest" href="./" aria-current="page" data-en="Latest">最新进展</a>
+        <a data-local data-feed="closed" href="?feed=closed" data-en="Retractions &amp; sanctions">撤稿与处分</a>
+        <a data-local data-feed="concerns" href="?feed=concerns" data-en="Concerns">公开质疑</a>
+      </nav>
+      <section id="feed-latest">
+        $recent
+        <div class="more-links">
+          <a data-local href="?view=checks" data-en="Investigations →">重点调查 →</a>
+          <a data-local href="?view=updates" data-en="All updates →">全部处理进展 →</a>
+        </div>
+      </section>
+      <section id="feed-closed" hidden>
+        $closed
+        <div class="more-links">
+          <a data-local href="?view=updates&amp;show=accountability" data-en="Official decisions →">正式决定与处分 →</a>
+          <a data-local href="?view=updates&amp;show=closed" data-en="Retractions and withdrawals →">撤稿与撤回 →</a>
+        </div>
+      </section>
+      <section id="feed-concerns" hidden>
+        <p class="scope-note" data-en="These are public questions. Inclusion alone does not establish misconduct.">以下为公开质疑，收录不代表认定不端。</p>
+        $public_questions
+        <div class="more-links">
+          <a data-local href="?view=questions" data-en="Selected concerns →">质疑选读 →</a>
+          <a data-local href="?view=questions&amp;topic=all" data-en="All $concern_count papers →">全部 $concern_count 篇 →</a>
+        </div>
+      </section>
+      <aside class="journal-shelf">
+        <div><strong data-en="Across disciplines">跨学科资料库</strong> <span data-en="$journals retracted journal papers">$journals 篇期刊撤稿记录</span></div>
+        <a href="archives.html?source=journal-retractions" data-en="Notices and responses (中文) →">查看撤稿公告与作者回应 →</a>
+      </aside>
+    </section>
+
+    <section id="updates" hidden>
       <div class="outcome-toolbar">
         <div id="outcome-filters" role="group" aria-label="处理结果">
           <button type="button" data-show="all" aria-pressed="true" data-en="All">全部</button>
@@ -30,8 +86,8 @@
         </div>
         <div class="outcome-actions">
           <select id="outcome-order" aria-label="进展排序">
-            <option value="priority" data-en="Priority first">重要进展优先</option>
             <option value="latest" data-en="Newest first">最新日期优先</option>
+            <option value="priority" data-en="Priority first">重要进展优先</option>
           </select>
           <button type="button" id="record-toggle" aria-controls="record-links" aria-expanded="false" data-en="More records">更多记录</button>
         </div>
@@ -41,6 +97,7 @@
         <a data-local href="?resolution=retracted" data-en="All retraction records →">全部撤稿记录 →</a>
         <a data-local href="?resolution=withdrawn" data-en="All withdrawals after acceptance →">全部录用后撤回 →</a>
       </div>
+      <p class="scope-note" data-en="Source updates date a report or revision, not the underlying decision. Undated records appear last in date order.">「来源更新」指报告或版本的更新日期，实际处理日期待核实。按日期排序时，日期未确认的记录列在末尾。</p>
       <div id="results-line">$updates</div>
     </section>
 
@@ -55,7 +112,7 @@
           <a href="https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities" target="_blank" rel="noopener" data-en="SRI report ↗">SRI 原报告 ↗</a>
         </div>
       </article>
-      <article class="story" data-paper="$flame">
+      <article class="story" id="flame" data-paper="$flame">
         <div class="story-copy">
           <div class="byline"><strong>FLAME</strong> ICML 2026 <span data-en="Correction predates our check">作者更正在先，本站复算在后</span></div>
           <h2 data-en="Two rows of baseline scores match a random sequence, value for value">表 2 的两行基线分数，与一串随机数逐项吻合</h2>
@@ -90,7 +147,7 @@
         </details>
       </article>
 
-      <article class="story" data-paper="$shine">
+      <article class="story" id="shine" data-paper="$shine">
         <div class="story-copy">
           <div class="byline"><strong>SHINE</strong> ICML 2026 <span data-en="Public data comparison">公开数据对照</span></div>
           <h2 data-en="$matched of $sample evaluation questions and answers also appear in public fine-tuning data">$sample 道评测题中，$matched 道连同答案出现在公开微调样本中</h2>

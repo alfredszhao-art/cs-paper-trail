@@ -7,6 +7,9 @@ const t = (zh, eng) => (en ? eng : zh);
 const formatCount = new Intl.NumberFormat("en-US").format;
 
 const captions = {
+  brandScope: ["计算机顶会学术打假", "CS conference investigations"],
+  findPaper: ["查论文", "Search"],
+  library: ["资料库", "Archives"],
   investigations: ["重点调查", "Investigations"],
   questions: ["有人质疑", "Public concerns"],
   updates: ["处理进展", "Updates"],

@@ -1,0 +1,26 @@
+# 首页短标题只对应列出的有效事件。后续有新决定或撤销时，退回档案原文。
+PT-2026-0011:
+  event: eccv-request
+  name: Stream3D-VLM
+  headline: [作者确认训练时误用测试集，已申请撤回, Authors report training on test data and request retraction]
+  detail: [4B 模型的训练数据混入了 Forward 测试子集。会议处理结果待确认。, The authors used the Forward test subset for the 4B model. The conference outcome remains unconfirmed.]
+PT-2026-0017:
+  event: publication
+  name: PRO-MOF
+  headline: [图 3 和图 4 误用占位图，作者发布更正材料, Authors release corrections for placeholder plots in Figures 3 and 4]
+  detail: [作者公开了训练日志和绘图数据，本站尚未独立复跑更正后的实验。, The authors released training logs and plotting data. PaperTrail has not rerun the experiments.]
+PT-2026-0012:
+  event: publication
+  name: Agent-Reflex
+  headline: [24 条训练曲线可用同一随机序列重现, One random sequence reproduced all 24 training curves]
+  detail: [据 ETH Zürich SRI 记录，第一作者称图 4(b) 误用了占位数据，论文录用后撤回。, ETH Zürich SRI reports that the first author cited placeholder data in Figure 4(b) and that the paper was withdrawn after acceptance.]
+PT-2026-0025:
+  event: publication
+  name: LatentStream
+  headline: [图 5(c) 的 45 个文本点中，40 个贴近随机序列生成的位置, 40 of 45 text points in Figure 5(c) fell close to a seeded sequence]
+  detail: [SRI 记录论文录用后撤回。比对只涉及这张可视化图，不能据此判断主表成绩。, SRI reports withdrawal after acceptance. The comparison concerns one plot and cannot establish how the main scores were obtained.]
+PT-2026-0001:
+  event: decision
+  name: 3D video recognition
+  headline: [论文已撤稿，ACM 认定评审串通与泄密, ACM found collusion and breaches of reviewer confidentiality]
+  detail: [相关处分最重为 15 年的出版及评审等禁令。公告未说明本篇哪些作者受到哪项处分。, The paper was retracted. Sanctions included bans of up to 15 years. The notice did not link penalties to specific authors of this paper.]

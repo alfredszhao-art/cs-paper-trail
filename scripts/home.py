@@ -278,6 +278,76 @@ def update_cards(rows, tax):
         yield card
 
 
+def brief(key, venue, name, badge, headline, detail, href, day="", reported=False):
+    stamp = (f'<time datetime="{day}">{day}</time>' if day else "")
+    if reported:
+        stamp += text("来源更新", "Source updated")
+    return f"""
+        <article class="brief" data-paper="{escape(key)}">
+          <div class="brief-date">{stamp}</div>
+          <div>
+            <div class="brief-info"><strong>{text(*badge)}</strong> {escape(venue)} · {escape(name)}</div>
+            <h2><a data-local href="{escape(href)}">{text(*headline)}</a></h2>
+            <p>{text(*detail)}</p>
+          </div>
+        </article>"""
+
+
+def home_updates(rows, tax, checks):
+    """Separate the chronological feed from a selection of publication decisions."""
+    notes = read("website/highlights.yaml")
+    latest = list(checks)
+    outcomes = []
+    for row, event, label in developments(rows, tax):
+        key = row["id"]
+        # The lead story already shows this correction. Later actions must remain visible.
+        if key == FLAME and event.get("id") == "erratum":
+            continue
+        day, _ = outcome_date(event)
+        sanction = latest_sanction(row, event)
+        if sanction and sanction.get("occurred_on", "") > day:
+            event = sanction
+            day = sanction["occurred_on"]
+            label = ("正式处分", "Sanction")
+        if not day:
+            continue
+        decision = event["type"] in ("decision", "sanction", "reversal")
+        closed = row["resolution"] in ("withdrawn", "retracted")
+        note = notes.get(key, {})
+        if note.get("event") != event.get("id"):
+            note = {}
+        venue = f"{row['venue']} {row['year']}" if note else row["venue"]
+        headline = note.get("headline", [row["title"]] * 2)
+        detail = note.get("detail", [event["summary"], event.get("summary_en") or label[1]])
+
+        def item(feed):
+            return brief(key, venue, note.get("name", str(row["year"])), label, headline, detail,
+                         f"?view=home&feed={feed}&case={key}", day, "reported_on" in event)
+
+        latest.append((day, item("latest")))
+        if decision or closed:
+            outcomes.append((decision, day, item("closed")))
+    latest.sort(key=lambda entry: entry[0], reverse=True)
+    outcomes.sort(key=lambda entry: entry[:2], reverse=True)
+    return "".join(item for _, item in latest[:4]), "".join(item for _, _, item in outcomes[:3])
+
+
+def home_questions(questions, by_id):
+    for q in questions:
+        key = q["id"]
+        paper = by_id[key]
+        if paper["case_id"] or paper.get("resolution"):
+            continue
+        yield brief(key, f"{paper['venue']} {paper['year']}", q["name"], ("公开质疑", "Public concern"),
+                    q["headline"], q["follow"], f"?view=home&feed=concerns&case={key}")
+
+
+def check_brief(row, day, name, headline, detail, href):
+    """Use the public check date, not the conference year or import date."""
+    venue = f"{row['venue']} {row['year']}"
+    return day, brief(row["id"], venue, name, ("本站复算", "PaperTrail check"), headline, detail, href, day)
+
+
 def comparison(folder):
     with (folder / "comparison.csv").open(encoding="utf-8") as handle:
         scores = list(csv.DictReader(handle))
@@ -313,8 +383,30 @@ def homepage(rows, papers, tax, concern_count, version):
     cards = list(question_cards(by_id, questions))
     report = next(r for r in shine["reports"] if r["url"].endswith("AI-Connection-1-265.pdf#page=104"))
     template = Template((ROOT / "website/home.html").read_text(encoding="utf-8"))
+    scores = comparison(ROOT / "checks/L-0e3913571184/0014")
+    correction = next(e for e in case["timeline"] if e.get("id") == "erratum")
+    archive = ROOT / "sources/archives/records/journal-retractions.jsonl"
+    journals = len({json.loads(line)["paper"].lower() for line in archive.read_text(encoding="utf-8").splitlines()})
+    checks = [
+        check_brief(
+            by_id["L-cb07ae600995"], "2027-01-02", "CO₂",
+            ("264 个曲线差值中，262 个与拟合公式吻合", "A fitted formula matches 262 of 264 gaps between two curves"),
+            ("换种子后，匹配数降为 0。原始训练成绩待核实。",
+             "Changing the seed reduced matches to zero. The original training scores remain unverified."),
+            "checks/iclr-rng/points.html#co2"),
+        check_brief(
+            shine, "2027-01-01", "SHINE",
+            (f"{counts['sample']} 道评测题中，{counts['sample_cap_pass']} 道连同答案出现在公开微调样本中",
+             f"{counts['sample_cap_pass']} of {counts['sample']} questions and answers also appear in public fine-tuning data"),
+            ("按公开代码和数据重建了样本。实际训练用过哪些题，还需核对训练日志。",
+             "We reconstructed the public recipe. Training logs are needed to establish which examples were actually used."),
+            "?view=checks#shine"),
+    ]
+    recent, closed = home_updates(rows, tax, checks)
     return template.substitute(
-        **comparison(ROOT / "checks/L-0e3913571184/0014"),
+        **scores, recent=recent, closed=closed, journals=journals,
+        featured_on=correction["occurred_on"],
+        public_questions="".join(list(home_questions(questions, by_id))[:3]),
         flame=FLAME, original=escape(source(case, "original")), response=escape(source(case, "correction")),
         report=escape(source(case, "main")), replay=escape(source(case, "replay")),
         shine=SHINE, shine_paper=escape(shine["paper"]), shine_report=escape(report["url"]),

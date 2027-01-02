@@ -4,7 +4,8 @@ from hashlib import sha256
 from unittest.mock import patch
 
 from scripts.catalog import ROOT, read, taxonomy
-from scripts.home import comparison, concern_index, developments, home_files, question_cards, rank_example, update_cards
+from scripts.home import (comparison, concern_index, developments, home_files, home_updates,
+                          question_cards, rank_example, update_cards)
 from scripts.validate import validate_progress
 from scripts.progress import derive
 
@@ -43,7 +44,7 @@ class Home(unittest.TestCase):
             digest = sha256((ROOT / asset).read_bytes()).hexdigest()[:12]
             self.assertIn(f'{asset}?v={digest}', files["index.html"])
 
-    def test_landing_page_and_search_nav_lead_with_updates(self):
+    def test_home_has_one_feature_and_keeps_the_section_and_search_routes(self):
         home = (ROOT / "website/home.html").read_text(encoding="utf-8")
         search = (ROOT / "website/index.html").read_text(encoding="utf-8")
         for page in (home, search):
@@ -51,9 +52,42 @@ class Home(unittest.TestCase):
             self.assertLess(nav.index("处理进展"), nav.index("重点调查"))
             self.assertLess(nav.index("重点调查"), nav.index("有人质疑"))
             self.assertIn('href="?view=questions"', nav)
-        self.assertIn('<section id="updates">', home)
+        self.assertIn('<section id="home">', home)
+        self.assertIn('<section id="updates" hidden>', home)
+        self.assertLess(home.index('class="spotlight"'), home.index('id="feed-latest"'))
+        for key in ("latest", "closed", "concerns"):
+            self.assertIn(f'data-feed="{key}"', home)
+            self.assertIn(f'id="feed-{key}"', home)
+        self.assertIn('href="archives.html?source=journal-retractions"', home)
+        self.assertLess(home.index('option value="latest"'), home.index('option value="priority"'))
         self.assertIn('<section id="checks" hidden>', home)
         self.assertIn('<section id="questions" hidden>', home)
+
+    def test_home_orders_reviews_and_public_events_without_inventing_dates(self):
+        rows = [
+            self.record("old", "retracted", {"id": "paper", "type": "disposition", "occurred_on": "2021-02-08"}),
+            self.record("unknown", "retracted", {"id": "unknown", "type": "disposition"}),
+            self.record("request", "withdrawal-requested",
+                        {"id": "applied", "type": "disposition", "occurred_on": "2026-12-29"}),
+            self.record("source", "withdrawn", {"id": "version", "type": "disposition", "reported_on": "2026-12-24"}),
+        ]
+        recent, closed = home_updates(rows, self.tax, [("2027-01-02", "REVIEW")])
+        self.assertLess(recent.index("REVIEW"), recent.index('data-paper="request"'))
+        self.assertLess(recent.index("2026-12-29"), recent.index("2026-12-24"))
+        self.assertIn("来源更新", closed)
+        self.assertIn('data-paper="old"', closed)
+        self.assertNotIn("request", closed)
+        self.assertNotIn("REVIEW", closed)
+        self.assertNotIn('data-paper="unknown"', recent + closed)
+
+    def test_reversal_removes_editorial_note_for_superseded_finding(self):
+        row = self.record("PT-2026-0001", "retracted",
+                          {"id": "decision", "type": "decision", "result": "misconduct", "occurred_on": "2021-02-08"},
+                          {"id": "revised", "type": "reversal", "supersedes": ["decision"], "occurred_on": "2026-12-29"})
+        recent, closed = home_updates([row], self.tax, [])
+        for section in (recent, closed):
+            self.assertIn("原结论已撤销", section)
+            self.assertNotIn("评审串通", section)
 
     def test_concerns_retain_each_public_source_but_skip_scans_and_promoted_cases(self):
         report = {"report_type": "concern", "topic": "评测实现", "source": "Reader",
